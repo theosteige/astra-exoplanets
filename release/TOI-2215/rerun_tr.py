@@ -1,9 +1,8 @@
 """Fresh, optional TRICERATOPS 1.1.0 replay. Use the separate tr environment.
 
-Read the post-calc_depths star table including flux ratios and tdepth. This
-replays calc_probs without issuing a new remote TIC or synthetic field query.
-See src/tic425_stress.py and src/tic425_coretr.py in the parent repository
-for the archive, WCS propagation and aperture stage.
+Recompute stellar positions, aperture flux ratios and minimum eclipse depths
+from the saved TIC/Gaia field, pointing calibrations and masks, compare with
+the original star tables, then replay calc_probs with an archived seed.
 """
 from pathlib import Path
 import os
@@ -28,13 +27,8 @@ def rerun(key,seed):
     r=results.set_index('seed').loc[seed]
     info=json.loads((V/('fit_'+x.phot+'.json')).read_text())
     a=pd.read_csv(V/('fold_'+x.phot+'.csv'))
-    m=tr.target.__new__(tr.target)
-    m.ID=425561347
-    m.mission='TESS';m.sectors=np.asarray(info['sectors'])
-    m.search_radius=10;m.N_pix=22
-    m.background_population_source="gaia"
-    m.trilegal_fname=str(V/"425561347_gaia_background.csv");m.trilegal_url=None
-    m.stars=pd.read_csv(V/x.stars,dtype={'ID':str},float_precision='round_trip')
+    from camera import replay
+    m=replay(x,info,True)
     require(m.stars.ID.iloc[0]=='425561347' and m.stars.tdepth.iloc[0]>0,'field star order')
     files=None if x.curve=='none' else [str(V/(x.curve+'.csv'))]
     print(f"Running {key} with seed {seed}",flush=True)

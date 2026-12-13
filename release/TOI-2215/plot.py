@@ -51,7 +51,7 @@ def epochs():
     fig.subplots_adjust(left=.309,right=.795,bottom=.17,top=.89)
     ax.axvspan(0,500,fc='#eff3f6',lw=0)
     ax.axvline(1255.849748,color=dim,lw=.9,ls=(0,(3,3)))
-    for j,(x,t) in enumerate([(0.0,'Sector'),(.135,'Cycle'),(.267,'Date in TDB'),(1.047,'Depth (ppm)')]):
+    for j,(x,t) in enumerate([(0.0,'Sector'),(.151,'Cycle'),(.289,'Date in TDB'),(1.047,'Depth (ppm)')]):
         ax.text(x-.607 if j<3 else x,1.05,t,transform=ax.transAxes,size=8.6,weight='bold',va='bottom',color=ink)
     axis(ax,'x')
     for i,r in enumerate(tab):
@@ -59,7 +59,7 @@ def epochs():
         if i==2:ax.axhline(1.5,xmin=0,xmax=1,color=grid,lw=.8)
         x=r['dep'];e=r['se']
         ax.errorbar(x,i,xerr=e,fmt='o',color=c,ms=5,mec=white,mew=.65,capsize=2,lw=1.2)
-        for u,txt in [(-.607,str(r['s'])),(-.472,str(r['cy']).replace('-','−')),(-.34,r['date']+(' *' if r['mix']else '')),(1.047,f'{x:,} ± {e}')]:
+        for u,txt in [(-.607,str(r['s'])),(-.456,str(r['cy']).replace('-','−')),(-.318,r['date']+(' *' if r['mix']else '')),(1.047,f'{x:,} ± {e}')]:
             ax.text(u,i,txt,transform=ax.get_yaxis_transform(),va='center',ha='left',size=8.7,color=c if u<-.38 else ink)
     ax.set(ylim=(8.63,-.6),yticks=[],xlim=(0.,2500.),xticks=[0,500,1000,1500,2000,2500],xlabel='Depth at the fixed clock (ppm)')
     finish(fig,'epochs')
@@ -106,8 +106,8 @@ def location():
     a.scatter([0],[0],s=85,c=ink,marker='*',ec=white,lw=.5,zorder=5)
     a.scatter(*xy,s=27,c=teal,edgecolor=white,lw=.6,zorder=4)
     a.scatter(*xy2,s=28,marker='+',c=rust,lw=1.1,zorder=5)
-    a.annotate('Target',(0,0),(-3.8,.94),color=ink,size=8.3,arrowprops=dict(arrowstyle='-',lw=.6,color=ink))
-    for j,name,dx,dy in [(1,'3.17″ SE',1.75,-1.36),(2,'3.53″ N',3.85,3.32)]:
+    a.annotate('Target',(0,0),(-2.37,1.83),color=ink,size=8.3,arrowprops=dict(arrowstyle='-',lw=.6,color=ink))
+    for j,name,dx,dy in [(1,'3.17″ SE',3.93,-3.51),(2,'3.53″ N',3.85,3.32)]:
         x,y=field.loc[j,['E','N']]
         a.scatter(x,y,s=32,fc='white',ec=rust,lw=1.15,zorder=5)
         a.annotate(name,(x,y),(dx,dy),size=8.1,color=rust,arrowprops=dict(arrowstyle='-',color=rust,lw=.6))
@@ -121,7 +121,7 @@ def location():
             d=z[(z.rule==rule)&(z.star==star)].iloc[0]
             b.errorbar(d.joint_dep,y+off,xerr=d.joint_se,fmt='o' if star==0 else 's',c=col,lw=1.2,ms=5.2,capsize=2,mec=white,mew=.6)
     b.axvline(0,color=dim,lw=.7)
-    b.set(xlim=(-360,1720),ylim=(3.65,-.65),yticks=[0,1,2,3],yticklabels=['Four PRFs','Core','Masked','Wide'],
+    b.set(xlim=(-360,1720),ylim=(3.65,-.65),yticks=[0,1,2,3],yticklabels=['Four PRFs','Core','Outer','Wide'],
           xticks=[0,500,1000,1500],xlabel='Apparent depth (ppm)')
     headline(b,'Aperture test','62.6″ pair')
     b.text(.715,.94,'Target',transform=b.transAxes,color=teal,va='center',size=8.1,weight='bold')

@@ -1,0 +1,24 @@
+
+def replay(row,info,verbose=False):
+    v=HERE/'validation'
+    if row.host!='tic':
+        m,r,teff={'small':(.69,.680,4700.),'big':(.85,.782,4930.),'cool':(.73,.754,4720.),'gaia':(.78,.750,4856.)}[row.host]
+        info=dict(info,M=m,R=r,teff=teff)
+    k=target(info,row.field,v,HERE/'inputs/camera')
+    if 'pixels' in info:
+        pixels=[np.array(info['pixels'][str(s)])+np.array([x,y]) for s,x,y in zip(info['sectors'],k.col0s,k.row0s)]
+        k.calc_depths(tdepth=info['depth']*1.e-6,all_ap_pixels=pixels,dilution_corrected=True)
+    ref=pd.read_csv(v/row.stars,dtype={'ID':str},float_precision='round_trip')
+    require(list(ref.ID)==list(k.stars.ID),'catalog mismatch '+row.stars)
+    for s in ['mass','rad','Teff','Tmag','plx','logg','fluxratio','tdepth']:
+        np.testing.assert_allclose(k.stars[s],ref[s],rtol=1.e-7,atol=2.e-12,err_msg=row.stars+' '+s,equal_nan=True)
+    require(np.array_equal(k.stars.tdepth>0.,ref.tdepth>0.),'scenario eligibility')
+    if verbose:print(row.phot,row.field,row.host,len(ref),int((k.stars.tdepth>0.).sum()),flush=True)
+    return k
+def check_all():
+    rows=pd.read_csv(HERE/'validation/cases.csv').drop_duplicates(['phot','field','host'])
+    for row in rows.itertuples():
+        info=json.loads((HERE/'validation'/('fit_'+row.phot+'.json')).read_text())
+        replay(row,info,True)
+    print('Reproduced',len(rows),'aperture, catalog and host combinations.')
+if __name__=='__main__':check_all()

@@ -171,6 +171,8 @@ def main():
     holdout()
     from localize import localize
     localize(check=args.verify_pixels)
+    from aperture import check
+    check()
     verify()
     if args.full:
         import fit, velocity
@@ -180,5 +182,7 @@ def main():
             fit.replay(h,True)
             fit.phase_test()
             velocity.limits(h)
+            import binary
+            binary.run()
     print("Reproduction checks passed. A matching signal alone cannot establish a planet.")
 if __name__=='__main__':main()
