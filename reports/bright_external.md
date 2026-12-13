@@ -1,0 +1,12 @@
+# Tests against other observers
+
+13 December 2026 UTC. Freeze two independent ensemble runs of each TESS-only fit for 80682484, 28116365, 356158613 and 63698669 before retrieving external photometry. Additional ensemble runs and robustness checks are in progress. The transit shapes have uniform impact parameters subject to transit, broad limb darkening and durations free of the stellar density. The stellar mass and radius terms only inform physical interpretation later. Test all three period aliases for 80682484 by keeping the fitted epoch and scaling the fitted periods 1, 1.5 and 3. The phase-dependent shapes are practically identical at the selected durations.
+
+The archive inventory for SuperWASP and KELT has been checked. Some have observations near these targets, many have none. No nearby NGTS sources were returned. ExoFOP imaging, spectroscopy and observation file names, some host properties, catalogue-planet attributes, survey dates and stellar catalogues are known. I have not examined targeted ground-based flux or velocity series for these four additional signals. External archival testing uses observations available publicly before this record and does not assert prospective independence of the observers. Detectability, actual coverage and systematics always need checking. Light curves labeled as the same exposure stream in different reductions count once.
+
+## What will be measured
+
+For direct photometry, use the frozen ephemeris and integrated transit prediction. Report usable exposure and distinct dates. Include estimates of dilution or amplitude scaling where a different detector or passband warrants it. Estimate signed depths allowing brightening, compare an eclipse to the constant baseline, and inspect off-phase competition and injection recovery if precision warrants. Several of the older instruments are unlikely to resolve a few hundred parts per million. Opposite-phase results and missing data must stay visible.
+
+Velocity phases are relative to TESS inferior conjunction. The main radial-velocity template is a negative sine with zero at transit. Evaluate positive amplitudes (including eclipsing binary scales) against offsets and scatter. A flat result from Gaia at kilometer-per-second precision cannot rule out a small planet. Data from higher resolution will be treated separately. Ground clocks referenced to HJD UTC are to be placed on BJD TDB. Where needed, estimate the effect of timing differences.
+

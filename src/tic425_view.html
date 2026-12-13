@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOI-2215 · A 14.245-day transit candidate</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:transparent;color:var(--foreground,#192a37);font:13px/1.46 var(--font-sans,system-ui,-apple-system,sans-serif);font-variant-numeric:tabular-nums}
+main{--ink:var(--foreground,#192a37);--mut:color-mix(in srgb,var(--ink) 69%,transparent);--lite:color-mix(in srgb,var(--ink) 14%,transparent);--fill:color-mix(in srgb,var(--ink) 6%,transparent);--o:var(--chart-1,#057978);--b:var(--chart-3,#8052b9);--a:var(--chart-5,#bb5c27);--panel:var(--popover,#fff);width:100%;max-width:940px;margin:auto;padding:0;}
+@media(prefers-color-scheme:dark){body{color:var(--foreground,#edf2f6)}main{--o:var(--chart-1,#53cfc6);--b:var(--chart-3,#bc9bf8);--a:var(--chart-5,#ffaf78);--ink:var(--foreground,#edf2f6);--panel:var(--popover,#21242c)}}
+h1{font-size:19px;font-weight:620;margin:0;letter-spacing:-.035em}small{font-size:11.5px;color:var(--mut)}.title,.grp,.top,.tabs,nav,.key{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.title,nav,.top{justify-content:space-between}.title span{font-size:11px;color:var(--mut);letter-spacing:.02em}
+.tabs{gap:18px;border-bottom:1px solid var(--lite);margin:9px 0 12px}
+button{font:inherit;background:none;border:0;padding:5px 9px;cursor:pointer;color:var(--mut);border-radius:5px;font-size:12px;line-height:1.35}
+.tabs button{position:relative;padding:7px 0 9px;font-size:13px;border-radius:0}
+.tabs button[aria-pressed=true]:after{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:currentColor;content:""}
+button[aria-pressed=true]{font-weight:600;color:var(--ink)}button:hover{color:var(--o)}button:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+.grp{gap:0;border-radius:7px;padding:2px;border:1px solid var(--lite)}
+.grp button[aria-pressed=true]{background:var(--fill);box-shadow:inset 0 0 0 1px var(--lite)}
+.key{gap:4px 15px;color:var(--mut);font-size:12px;margin:13px 0 2px}
+.key span{display:flex;align-items:center;gap:5px}.key i{height:7px;width:7px;display:block;border-radius:8px}.key i.line{width:16px;height:2px;border-radius:0}.key i.area{height:10px;width:12px;border-radius:2px}
+svg{display:block;overflow:visible;font:12px var(--font-sans,system-ui)}figure{margin:0;position:relative}
+output{position:absolute;box-shadow:0 2px 18px #0002;z-index:1;pointer-events:none;font-size:12px;background:var(--panel);border:1px solid var(--lite);border-radius:6px;padding:6px 8px;max-width:230px}
+footer{font-size:12px;color:var(--mut);max-width:94ch;line-height:1.48;border-top:1px solid var(--lite);padding-top:9px;margin-top:6px}
+@media(max-width:560px){.tabs{gap:14px;margin-top:6px}.tabs button{font-size:12px}button{font-size:11px;padding:5px 6px}.key{gap:3px 11px;font-size:11px}h1{font-size:16px}.title span{font-size:10.5px}.title{gap:2px 8px}nav{justify-content:flex-start;gap:5px}footer{font-size:11.5px}}
+</style></head><body><main>
+<div class="title"><h1>TOI-2215 · 14.245-day candidate</h1><span>NASA TESS &nbsp; / &nbsp; 2019–2025</span></div>
+<div class="tabs" role="group" aria-label="Chart" data-key="view"><button value="fold">Prediction test</button><button value="grid">Nine visits</button><button value="field">Nearby star</button></div>
+<nav aria-label="Plot options" id="options"></nav>
+<div class="key" id="key"></div>
+<figure><svg id="plot" width="100%" role="img"></svg><output hidden id="tip"></output></figure>
+<footer id="note"></footer>
+</main>
+<script>
+const d=@@DATA@@;
+const s={view:'fold',mode:'pdc',bin:'30',extra:'remove',field:'psf4',test:'both'};
+const $=id=>document.getElementById(id),svg=$('plot'),tip=$('tip'),key=$('key');
+let W,H,pts=[];
+const fmt=n=>Math.round(n).toLocaleString('en-US').replace('-','−'),signed=n=>(n>0?'+':'')+fmt(n);
+const txt=(x,y,str,a='start',col='var(--mut)',size=11.5,wt=400)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" font-weight="'+wt+'" text-anchor="'+a+'" fill="'+col+'">'+str+'</text>';
+const line=(x,y,u,v,col='var(--lite)',w=1,alpha=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+col+'" stroke-width="'+w+'" opacity="'+alpha+'"/>';
+const path=(a,col='var(--ink)',w=2,opaque=1)=>'<path fill="none" d="M'+a.map(p=>p.join(',')).join(' L')+'" stroke="'+col+'" stroke-linejoin="round" stroke-width="'+w+'" opacity="'+opaque+'"/>';
+const dot=(x,y,col,r=3)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+col+'"/>';
+const block=(x,y,w,h,fill='var(--fill)')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+fill+'"/>';
+const badge=(c,t,kind='')=>'<span><i class="'+kind+'" style="background:var(--'+c+')"></i>'+t+'</span>';
+const toggles=(k,ls,label)=>'<div class="grp" role="group" aria-label="'+label+'" data-key="'+k+'">'+ls.map(p=>'<button value="'+p[0]+'">'+p[1]+'</button>').join('')+'</div>';
+function setup(){
+ const ap=toggles('mode',[['pdc','Corrected'],['sap','Aperture']],'TESS light curve');
+ const bins=toggles('bin',[['30','30 min'],['45','45'],['60','60']],'Bin width');
+ let choices=ap;
+ if(s.view==='grid')choices+=toggles('extra',[['remove','Other dips removed'],['keep','Kept']],'Previously reported signals');
+ if(s.view==='fold')choices+=toggles('test',[['both','Compare'],['disc','7 only'],['pred','2 only']],'Visits');
+ if(s.view==='field')choices=toggles('field',[['psf4','Separate stars'],['core','Core pixels'],['wide','Wide aperture']],'Aperture');
+ $('options').innerHTML=choices+bins;
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.value===s[b.parentNode.dataset.key]));
+}
+const source=['TOI-2215','Neighbor'];
+function big(field){
+ H=W<480?317:349;
+ const days=d.duration/2,ix=55,iy=36,b=W-12,bot=H-43,h=bot-iy;
+ const X=t=>ix+(t+5.5)/11*(b-ix),Y=v=>iy+(1100-v)*h/3500;
+ let a=block(X(-days),iy,X(days)-X(-days),h);
+ for(let v of [-2000,-1000,0,1000]){
+   a+=line(ix,Y(v),b,Y(v),'var(--ink)',1,v===0?.26:.105)+txt(ix-8,Y(v)+4,signed(v),'end');
+ }
+ for(let v of [-4,-2,0,2,4])a+=txt(X(v),bot+16,signed(v),'middle');
+ a+=txt(ix,18,'Brightness change (ppm)')+txt(.5*(ix+b),H-4,'Hours from predicted center','middle');
+ const colors=['var(--o)','var(--b)'];
+ if(!field){
+   const idx=s.test==='pred'?0:2;
+   a+=path(d[s.mode].rows[idx].curve.map(r=>[X(r[0]),Y(r[1])]),'var(--ink)',2.25,.90);
+ }
+ for(let i=0;i<2;i++){
+  if(!field && ((i===0 && s.test==='pred') || (i===1 && s.test==='disc')))continue;
+  const items=field?d.field[s.field][i][s.bin]:d[s.mode].fold[i?'forecast':'discovery'][s.bin];
+  if(field) a+=path(items.map(r=>[X(r[0]),Y(r[5])]),colors[i],2.1,.7);
+  const title=field?source[i]:i?'Held out':'Discovery';
+  items.forEach(p=>{
+   const [t,v,e,o,n]=p,x=X(t),y=Y(v);
+   a+=line(x,Y(v-e),x,Y(v+e),colors[i],1.35,.58);
+   if(i)a+=dot(x,y,colors[i],3.4)+dot(x,y,'var(--panel)',1.35);
+   else a+=dot(x,y,colors[i],3.1);
+   pts.push({x,y,t,v,e,title,n});
+  });
+ }
+ if(field){
+  key.innerHTML=badge('o','TOI-2215')+badge('b','TIC 425561258')+badge('ink','Expected if TOI-2215 dims','line');
+  $('note').textContent='The neighboring star is 62.6″ away. A wide aperture includes light from both stars. Separating their images leaves the dip on TOI-2215. Curves show predicted changes, including leakage. These measurements use the same TESS exposures.';
+  svg.setAttribute('aria-label','The 14.245-day dip is deeper at TOI-2215 than at the nearby star, whose wide aperture picks up target light.');
+ }else{
+  key.innerHTML=(s.test==='pred'?'':badge('o','Discovery · 7 visits'))+(s.test==='disc'?'':badge('b','Held out · 2 visits'))+badge('ink','Discovery fit','line');
+  $('note').textContent='The seven later visits predicted two earlier dips in 2019. Each point averages brightness after removing a local trend and two previously reported signals. Bars show measurement errors. The individual fits also allow for correlated noise. Both reductions use the same TESS observations.';
+  svg.setAttribute('aria-label','Dips of about 0.12 percent near the predicted time in both the discovery observations and the held-out TESS data.');
+ }
+ return a;
+}
+function grid(){
+ const small=W<500, left=small?0:2, gap=small?9:17, bot=30;
+ const w=(W-2*left-2*gap)/3, h=small?135:143;
+ H=h*3+bot;let a='';
+ const extra=s.extra==='keep';
+ const data=d[s.mode].rows;
+ data.forEach((r,k)=>{
+   const l=left+(k%3)*(w+gap),j=h*Math.floor(k/3);
+   const X=t=>l+(t+5.5)*w/11,Y=y=>j+40+(1400-y)*(h-53)/(extra?5000:4000);
+   const color=r.test?'var(--b)':'var(--o)';
+   a+=txt(l,j+15,'S'+r.s+' · '+r.date.slice(0,4)+(r.mix?' *':''),'start',color,small?10:12,600);
+   a+=txt(l,j+30,fmt(r.dep)+' ± '+fmt(r.se)+(small?'':' ppm'),'start','var(--mut)',small?10:11.5);
+   a+=block(X(-d.duration/2),j+37,X(d.duration/2)-X(-d.duration/2),h-48);
+   for(let v of [0,-1000,-2000])a+=line(l,Y(v),l+w,Y(v),'var(--ink)',1,v===0?.25:.09);
+   if(k>=6)for(let t of [-4,0,4])a+=txt(X(t),j+h+4,signed(t),'middle','var(--mut)',10);
+   if(extra&&r.mix)a+=path(r.curve.map(v=>[X(v[0]),Y(v[2])]),'var(--a)',1.4);
+   a+=path(r.curve.map(v=>[X(v[0]),Y(v[1]+(extra?v[2]:0))]),color,1.9);
+   for(let q of r[s.bin]){
+     const [t,f,e,o,n]=q,v=f+(extra?o:0),x=X(t),y=Y(v);
+     a+=line(x,Y(v-e),x,Y(v+e),'var(--ink)',1,.33)+dot(x,y,'var(--ink)',small?1.6:2.2);
+     pts.push({x,y,t,v,e,title:r.date+' · S'+r.s,n});
+   }
+ });
+ a+=txt(W/2,H-4,'Hours from predicted center','middle');
+ key.innerHTML=badge('o','Discovery','line')+badge('b','Held out','line')+(extra?badge('a','Other dips','line'):'')+badge('ink','Data ± 1σ');
+ $('note').textContent='All panels use the same vertical scale. Horizontal guides mark 0, −1,000 and −2,000 ppm. Depths come from separate fits after accounting for the earlier signals. The asterisks mark overlaps. Sector 94 also shows an instrumental disturbance.';
+ svg.setAttribute('aria-label','All nine transit windows on the same scale, with two visits from Sector 13 held out. The first and last dips overlap other reported signals.');
+ return a;
+}
+function paint(){
+ W=Math.max(264,Math.round(svg.getBoundingClientRect().width));pts=[];tip.hidden=true;
+ svg.innerHTML=s.view==='grid'?grid():big(s.view==='field');
+ svg.setAttribute('height',H);svg.setAttribute('viewBox','0 0 '+W+' '+H);
+}
+document.querySelector('main').addEventListener('click',ev=>{
+ const b=ev.target.closest('button');if(!b)return;
+ const name=b.parentNode.dataset.key;s[name]=b.value;
+ if(name==='view')setup();else document.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',c.value===s[c.parentNode.dataset.key]));
+ paint();
+});
+svg.addEventListener('pointermove',ev=>{
+ const r=svg.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;
+ const dist=a=>Math.hypot(a.x-x,a.y-y);const p=pts.reduce((u,v)=>dist(u)<dist(v)?u:v);
+ if(dist(p)>24){tip.hidden=true;return}
+ tip.innerHTML='<b>'+p.title+'</b><br>'+p.t.toFixed(2)+' h &nbsp; · &nbsp; '+p.n+' samples<br>'+signed(p.v)+' ± '+fmt(p.e)+' ppm';
+ tip.hidden=false;tip.style.left=Math.min(W-tip.offsetWidth-2,Math.max(2,p.x+12))+'px';
+ tip.style.top=(p.y>100?p.y-tip.offsetHeight-9:p.y+12)+'px';
+});
+svg.addEventListener('pointerleave',()=>tip.hidden=true);
+setup();paint();new ResizeObserver(paint).observe(document.querySelector('figure'));
+</script></body></html>
