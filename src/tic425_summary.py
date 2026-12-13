@@ -61,5 +61,9 @@ def store():
     if '--final'in sys.argv:
         assert len(s)==13+len(specifications())
         verify(O)
+        import nearby
+        nearby.run(O/'nearby.csv')
+        import risk_plot
+        (PKG/'figures/sensitivity.html').write_text(risk_plot.render())
         s.to_csv(D/'all_validation.csv',index=False)
 if __name__=='__main__':store()

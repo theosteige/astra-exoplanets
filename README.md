@@ -2,15 +2,18 @@
 
 A private research archive for searching public light curves, rejecting false positives and testing transit candidates. The scripts and notes were produced with an AI research assistant. Scientific interpretations require independent review.
 
-## Current lead
+## TOI-2215 at 14.245 days
 
-**TIC 425561347 · TOI-2215** has an additional 14.245-day transit signal. Nine useful events appear in five TESS sectors. The first seven used in the search were in Sectors 27, 67, 92 and 94. Two earlier events in Sector 13 were tested at a frozen prediction. The radius estimate of about 2.6 Earth radii assumes the bright target is the host. The 5.777-day and 2.216-day signals on this star were already reported.
+**[Read the discovery note](release/TOI-2215/TOI-2215.pdf)** · [Reproduce the analysis](release/TOI-2215/README.md) · [Inspect the public-record review](release/TOI-2215/checks/priority/README.md)
 
-There is no measured mass or official planet designation for the new signal here. Interpret the false-positive probabilities together with the sensitivity tests, the source localization, the prior-search record and the stellar variability. Multiple reductions of one exposure share the same photons.
+TIC 425561347 shows an additional transit signal at **14.24516767 ± 0.000025 days**. Seven events in TESS Sectors 27, 67, 92 and 94 predict two more in the earlier Sector 13 data. One of those overlaps another transit. The radius is about **2.62 Earth radii** if the bright K dwarf hosts it. The 5.777-day and 2.216-day signals on this star were already reported. We found no public match to the 14.245-day ephemeris in the records checked on 13 December 2026.
 
-* Read the [search record](reports/2215_log.md), [original follow-up plan](reports/2215_plan.md), [control design](reports/2215_controls.md), [independent image check](reports/2215_skymapper.md) and [validation protocol](reports/2215_validation2.md).
-* Download and open [the interactive transit views](figures/toi2215/visits.html) locally. The [three-period joint fit](results/tic425561347/joint/summary.csv), [statistical tests](results/tic425561347/validation_summary.csv), [phase tests](results/tic425561347/phase/) and [follow-up windows](results/tic425561347/followup/) contain the numerical results.
-* [ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=425561347), [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) and [MAST](https://archive.stsci.edu/missions-and-data/tess) provide observing records. The [H Company deposit](https://doi.org/10.5281/zenodo.24033274) matters for determining priority on the shorter signal.
+The evidence supports a **candidate for independent review**. The two custom apertures with SOAR imaging pass the project's statistical thresholds. They share data. Two stress tests on the wider pipeline aperture exceed the nearby-source limit and removing the imaging constraint can exceed the overall false-positive limit. An extreme test of the close neighbors also crosses the nearby-source limit. The [interactive sensitivity chart](release/TOI-2215/figures/sensitivity.html), [full table](release/TOI-2215/validation/summary.csv), [individual stars](release/TOI-2215/validation/nearby.csv) and [image constraints](release/TOI-2215/checks/lco/METHOD.md) explain why the distinction matters. Some automated tests flag variability and noise. The mass remains unknown. No official planet designation or submission is claimed.
+
+* For the evidence in time order, read the [search record](reports/2215_log.md), [follow-up plan](reports/2215_plan.md), [control design](reports/2215_controls.md), [SkyMapper test](reports/2215_skymapper.md) and [first](reports/2215_validation2.md) and [combined](reports/2215_validation3.md) aperture tests.
+* Open the [interactive transit views](release/TOI-2215/figures/visits.html) and [64 control stars](release/TOI-2215/figures/archive-controls.html) locally. See the [three-period joint fit](results/tic425561347/joint/summary.csv), [phase tests](results/tic425561347/phase/) and [follow-up windows](results/tic425561347/followup/).
+* The [ExoFOP note](release/TOI-2215/community/ExoFOP-summary.md) and [Skydex finding](release/TOI-2215/community/skydex/findings/tic-425561347-14d245.md) are private drafts. ExoFOP requires a publication link for the proposed new community candidate. The [live ExoFOP record](https://exofop.ipac.caltech.edu/tess/target.php?id=425561347) and [H Company deposit](https://doi.org/10.5281/zenodo.24033274) identify the earlier signals.
+* The [comparison checkpoint](reports/comparison-control-checkpoint.md) describes two incomplete control experiments for other searches and their recovery commands.
 
 ## Finding a previous analysis
 
@@ -24,7 +27,18 @@ There is no measured mass or official planet designation for the new signal here
 | [Release packages](release/) | Selected measurements and offline checks |
 | [Environment records](provenance/) | Recorded package versions and a snapshot of excluded local caches |
 
-Treat each historical rank and plan as a snapshot. HIP 37171 is a useful example of a rejected target. An eclipse on a faint star about 33 arcsec away can reproduce a planet-like signal in the bright star's aperture. See the [difference images and positions](results/hip37171/location/) and [Gaia check](results/tic425561347/scene/gaia.csv). [HIP 8152](reports/HIP8152.pdf) is an earlier research case with separate priority considerations.
+Treat each historical rank and plan as a snapshot. HIP 37171 is a useful example of a rejected target. An eclipse on a faint star about 33 arcsec away can reproduce a planet-like signal in the bright star's aperture. See the [difference images and positions](results/hip37171/location/) and [Gaia field](results/hip37171/field.csv). [HIP 8152](reports/HIP8152.pdf) is an earlier research case with separate priority considerations.
+
+## Export the candidate
+
+Use an unmodified checkout. Git creates a standalone ZIP with the PDF, inputs, scripts, drafts, diagnostic tables, checksums and plots. The time is fixed for repeatable ZIP metadata. The checker uses the standard Python library and Poppler’s `pdfinfo` and `pdftotext`.
+
+```sh
+TZ=UTC git archive --format=zip --mtime=2026-12-13T00:00:00Z --output=TOI-2215-reproduction.zip HEAD:release/TOI-2215
+python3 tools/check_toi2215.py TOI-2215-reproduction.zip --reference release/TOI-2215
+```
+
+This checks the export, every probability shown in the sensitivity chart and the PDF tables. The [numerical replay](release/TOI-2215/README.md) separately checks the underlying measurements.
 
 ## Reuse
 

@@ -29,17 +29,18 @@ def checksums():
         require(path.is_relative_to(ROOT),"unsafe path in manifest")
         require(hashlib.sha256(path.read_bytes()).hexdigest()==expected,"checksum mismatch in "+name)
     required={'inputs/sources.json','inputs/pixels.npz','inputs/pretest_draws.npz',
-              'validation/summary.csv','validation/branches.csv.gz','community/ExoFOP-summary.md',
+              'validation/summary.csv','validation/branches.csv.gz','validation/nearby.csv','community/ExoFOP-summary.md',
               'inputs/joint.npz','reproduce.py','audit.py','checks/summary.csv'}
     require(required<=seen,'missing core manifest entries')
     print("Verified",len(seen),"file checksums.")
 
 def download():
-    import requests
+    from archive_http import archive_session
+    session=archive_session()
     from astropy.io import fits
     for k,h in m.metadata.items():
         require(h['url'].startswith(('https://stpubdata.s3.amazonaws.com/tess/public/','https://archive.stsci.edu/hlsps/qlp/')),'unexpected archive host')
-        r=requests.get(h['url'],timeout=(20,150))
+        r=session.get(h['url'],timeout=(20,150))
         r.raise_for_status()
         require(hashlib.sha256(r.content).hexdigest()==h['archive_sha256'],"archive file has changed, sector "+k)
         with fits.open(io.BytesIO(r.content),memmap=False) as a, np.load(m.A/h['file']) as z:
@@ -183,17 +184,22 @@ def main():
     from aperture import check
     check()
     verify()
+    import nearby
+    nearby.run()
     from community.check_drafts import run as drafts
     drafts()
     if args.full:
-        import neighbors,dwarfs
+        import neighbors,dwarfs,controls,external
+        external.run()
+        controls.run()
         neighbors.run()
         dwarfs.run()
         import fit, velocity
         with tempfile.TemporaryDirectory() as d:
             fit.f.setup(d)
             h=fit.f.Fold()
-            fit.replay(h,True)
+            import forecast
+            forecast.run(fit.replay(h,True))
             fit.phase_test()
             velocity.limits(h)
             import binary

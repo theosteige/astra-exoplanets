@@ -90,7 +90,7 @@ TESS observed nine usable events from 2019 to 2025. They follow a different peri
 
 With the measured SOAR imaging limits, the small-aperture TRICERATOPS runs give mean false-positive probability #cen.fpp and nearby-source probability #cen.nfpp. The second extraction gives #ext.fpp and #ext.nfpp. The limitations of those estimates matter as much as the numbers.
 
-#note([Status   /   Candidate for independent review],[Two tests of a wider pipeline aperture exceed the nearby-source limit. Resolved images strongly disfavor the star responsible. Some automated noise checks also flag this signal. A precise mass, an independent resolved transit and an official designation remain outstanding.],c:rust)
+#note([Status   /   Candidate for independent review],[Two wider-aperture tests and one extreme neighbor model exceed the nearby-source limit. Images disfavor the sources involved. Some automated noise checks flag the signal. A resolved transit, a mass measurement and an official designation remain outstanding.],c:rust)
 
 
 #new
@@ -113,20 +113,23 @@ The joint calculation averages over shared parameters after combining the visits
 #new
 #label[02   /   FALSE ALARMS]
 = Could stellar variability mimic the dips?
-Gaia reports rotation near 9.23 days. TESS shows power near 4.7 days, about one third of the candidate period. A Gaussian process modeled variability across each sector. Its noise fit accounted for the two earlier signals and kept the proposed transit in the data.
+Gaia reports 9.23-day rotation. TESS shows power near 4.7 days, about a third of the candidate period. A Gaussian process fitted each sector with both prior signals modeled and the proposed transit left in.
 
 #fig("phase")
 #cap([Fig. 3],[A fixed waveform at 4,096 trial phases. The score is fitted depth divided by conditional error. Comparable controls are more than 1.5 transit durations from the prediction and have at least half its information. The scores are correlated and apply at the selected period.])
 
 == A test against shifts in time
-The corrected series gives 1,173 ± 113 ppm at the prediction. The local score is 10.40. Of the 3,967 comparable phase shifts, the strongest dip scores 3.38 and the strongest brightening 3.55. The discovery and archive subsets score 8.66 and 5.87 separately. Omitting all of Sector 94 gives 10.09.
+Corrected flux gives 1,173 ± 113 ppm at the prediction, a local score of 10.40. Among 3,967 comparable shifts the strongest dip scores 3.38 and the strongest brightening 3.55. Discovery and archive scores are 8.66 and 5.87. In both reductions the dip exceeds controls of either sign in all ten three-sector combinations. Three single sectors fail in corrected flux.
 
-The search was repeated after shifting each sector independently. After subtracting an approximate transit, 5 of 4,096 trials matched the rank and recurrence count. One also passed depth and leave-one-out checks. With the transit retained, these counts rose to 15 and 5. The rules were chosen after selection.
+After transit subtraction and independent sector shifts, 5 of 4,096 searches matched rank and recurrence. One also passed depth and omission tests. Keeping the transit gave 15 and 5. We chose these rules after selection.
+
+== Did other stars dim at the same times?
+Fitting both prior signals in Sector 13 gives a mean corrected dip of 863 ppm. No deeper mean dip appeared among 64 detector controls. Two brightened more. In the largest aperture one control dipped more. None of 364 shifted pairs went deeper in any of four series. Exposures overlap.
 
 == Where automated vetting disagrees
-#url("https://doi.org/10.3847/1538-3881/ae070a")[LEO-Vetter] flags weakness, inconsistent event strengths and non-unique events in several reductions. Even with a rotation model, the unprotected five-sector corrected series fails its false-alarm checks. The corresponding simple-aperture series passes. Both pass the binary checks in this comparison.
+#url("https://doi.org/10.3847/1538-3881/ae070a")[LEO-Vetter] flags weak, uneven or non-unique events. With a rotation model and no transit masking, corrected flux fails its five-sector false-alarm tests. Simple-aperture flux passes. Both pass the binary checks.
 
-#note([A limit on the interpretation],[Of 5,238 stars with four or more sectors, 34 dimming and 19 brightening stars reached the recurrence rank. The probabilities on pages 8–9 omit survey selection and instrumental false alarms.],c:rust)
+#note([A limit on the interpretation],[Of 5,238 stars with ≥4 sectors, 34 reached this rank in dips and 19 in brightenings. Pages 8–9 omit survey selection and instrumental false alarms.],c:rust)
 
 
 #new
@@ -190,7 +193,7 @@ The two closest catalog sources are 3.17 and 3.53 arcseconds from the target, fa
 #cap([Table 2],[T model gives the nominal TESS magnitude, including assumed values for faint stars. The image cost is the loss of profile log likelihood relative to the target at fixed position and diagonal pixel weights. It ranks possible hosts. Residuals are correlated, so these costs have no direct probability interpretation.])
 
 == Can either source supply the missing light?
-At the SE star’s measured G contrast, none of 1,428 trial spectra supplies more than 586 ppm in TESS. A total eclipse would fall short. Its very bright catalog red magnitude comes from one RP observation. The second star, to the north, has 662 ppm of the primary’s G flux. Of the same 1,428 models, 650 could supply 1,256 ppm in TESS. Every one of those predicts at least 1,704 ppm in both red filter approximations.
+At the SE star’s measured G contrast, the brightest of 1,428 trial spectra supplies about 586 ppm in TESS. A total eclipse would fall short. Its very bright catalog red magnitude comes from one RP observation. The second star, to the north, has 662 ppm of the primary’s G flux. Of the same 1,428 models, 650 could supply 1,256 ppm in TESS. Every one of those predicts at least 1,704 ppm in both red filter approximations.
 
 Differential fits to 25 archival LCO image pairs in the zs band give 306 ± 68 ppm SE and 630 ± 177 ppm north. A similar-offset source near the reference star complicates the northern measurement. Changing the fitted basis or dropping a camera gives estimates as high as 1,210 ppm there. Artificial sources recover well at the catalog position, but a shift of 0.33 pixels in each axis can strongly bias the fit.
 
@@ -235,9 +238,9 @@ A radius of 1.25 pixels defines the core aperture. A second aperture uses a radi
 #cap([Table 3],[Mean of seeded integrations using version 1.1.0. M denotes one million Monte Carlo draws per run. The uncertainty per time bin is the largest of propagated noise, residual scatter and out-of-transit scatter. The core FPP has run-to-run standard deviation #cen.fpp_std and the outer FPP #ext.fpp_std.])
 
 == Why the wider aperture matters
-Two SPOC variants breach the nearby limit. Almost all the nearby probability there belongs to TIC 425561258, the star tested on page 5. Its predicted contribution depends on the camera model. The package’s Gaussian approximation gives a different leakage fraction from the measured profiles. The custom aperture tests were designed after seeing these failures.
+Two SPOC variants breach the nearby limit. Over 99.9% of the nearby probability there belongs to TIC 425561258, the star tested on page 5. Its predicted contribution depends on the camera model. The package’s Gaussian approximation gives a different leakage fraction from the measured profiles. The custom aperture tests were designed after seeing these failures.
 
-As a sensitivity check, retaining one quarter of this star’s scenario weight and renormalizing gives a maximum nearby probability of 0.0905% across those two tests. This is a hypothetical reweighting. It does not replace the raw results. No neighbor has been manually removed to obtain the reported aperture probabilities.
+As a sensitivity check, retaining one quarter of this star’s scenario weight and renormalizing gives a maximum nearby probability of 0.09045% across those two tests. This is a hypothetical reweighting. It does not replace the raw results. No neighbor has been manually removed to obtain the reported aperture probabilities.
 
 #note([The imaging dependence is real],[Without the observed SOAR contrast curve, the larger no-imaging experiment fails the FPP limit. The conclusion depends on the imaging, its passband conversion and assumptions about unresolved stars.],c:rust)
 #new
@@ -251,7 +254,7 @@ Each pair uses the actual pixels selected in the two custom apertures. Entries a
 == Model variations
 The smaller and larger host cases use mass and radius pairs (0.69, 0.680) and (0.85, 0.782) in solar units. The Gaia-based alternative uses (0.78, 0.750). The brighter neighbor case assumes T = 17.4 and 16.8. The red catalog case uses T = 15.325 and 16.29, including the single RP measurement. A further mismatch keeps the extreme brightness but changes the assumed stellar properties.
 
-Joint A masks the two earlier periods and removes Sector 94. Joint B uses a quadratic baseline and the Gaia-based star. Both brighten the neighbors, weaken the contrast curve by another 0.5 mag and increase the noise by 25%. Joint C combines the mismatched red estimates with 50% more noise, deliberately contradicting the observed colors.
+Joint A masks the two earlier periods and removes Sector 94. Joint B uses a quadratic baseline and the Gaia-based star. Both brighten the neighbors, weaken the contrast curve by another 0.5 mag and increase the noise by 25%. Joint C adds 50% noise to the mismatched case. It assumes 7,258 ppm of TESS flux relative to the target at the SE star, 12.4 times the maximum on the spectral grid.
 
 #note([Across the two custom apertures],[Excluding Joint C, the largest single-run FPP is #stats.physical.high and the largest single-run NFPP is #stats.physical.near across #stats.physical.runs integrations. #stats.verdict])
 
@@ -306,7 +309,7 @@ Obtain time-resolved imaging that separates the target from the 3.17″ and 3.53
 #new
 #label[11   /   REPRODUCIBILITY AND DATA CREDIT]
 = How to check this result
-The companion archive contains the photometric measurements, cutouts around the nine events, fixed calibration inputs, model draws and validation scenarios. The full project also records the unsuccessful searches. The numbers in this note are conditional on the selection and assumptions described above.
+The archive contains photometry, cutouts around nine events, model draws and calibration data. It records #stats.runs probability integrations in #stats.configs configurations, including failed tests. The full project preserves earlier searches and rejections.
 
 #note([Reproduce the analysis offline],[In the extracted package, use a Python 3.12 environment with #fn[requirements.txt] and a C++17 compiler. Run #fn[python reproduce.py --full]. The script checks the data hashes, repeats the four-sector search, evaluates the Sector 13 prediction and rebuilds the detector position, validation inputs, probability tables, timing controls and velocity limits.])
 

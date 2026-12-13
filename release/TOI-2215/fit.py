@@ -40,6 +40,7 @@ def replay(h,full=False):
     worst=np.max(abs(result-lp[ix]))
     print(f"Evaluated {len(ix):,} posterior log densities from the light curves. Max |Δ| = {worst:.3g}")
     require(worst<.005,'joint posterior density mismatch')
+    return z
 
 def phase_test():
     # Compute control templates in each individual sector before summing
@@ -48,6 +49,8 @@ def phase_test():
     m=f.body(0)
     for source in ['pdc','sap']:
         data=pd.concat([f.phases(f.normalize(s,source),4096)for s in f.SALL],ignore_index=True)
+        import subsets
+        subsets.check(source,data,m.days)
         for label,sectors in [('all',f.SALL),('train',f.SECS),('earlier',[13]),('omit94',[13,27,67,92])]:
             z=f.combine(data[data.s.isin(sectors)])
             hit=z[z.phase==0.].iloc[0]

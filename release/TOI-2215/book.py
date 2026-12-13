@@ -66,6 +66,12 @@ def numbers(draft=False):
                   'One aperture mean exceeds a limit in Joint C.',
                   'Both aperture means exceed a limit in Joint C.'][count]
             out['verdict']=f"{desc} The full panel peaks at {out['whole']['high']} and {out['whole']['near']}, respectively."
+            if count==1 and float(seeds[258299]['NFPP'])>=.001:
+                with open(D/'validation/nearby.csv') as f:
+                    row=next(r for r in csv.DictReader(f) if r['config']==seeds[258299]['config']
+                             and r['ID']=='6756796546689632128')
+                out['outer_se_share']=float(row['share'])
+                out['verdict']=f"Joint C exceeds the outer NFPP limit. The SE star accounts for {float(row['share']):.1%} of that mean."
     (D/'evidence.json').write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\n')
     print(json.dumps({k:v for k,v in out.items()if k not in ['table','outer','core']}))
 def build(draft=False):

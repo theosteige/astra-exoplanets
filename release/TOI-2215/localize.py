@@ -25,12 +25,13 @@ def verify_products(visit):
     TESSCut regenerates a FITS file on demand. A changed header does not
     matter for that product. The BTJDs and included pixels must still match.
     """
-    import requests
+    from archive_http import archive_session
+    session=archive_session()
     from astropy.io import fits
     for s,meta in json.loads((A/'pixels.json').read_text()).items():
         url=meta['url']
         require(url.startswith(('https://stpubdata.s3.amazonaws.com/tess/public/','https://mast.stsci.edu/tesscut/api/')),'unexpected archive host')
-        r=requests.get(url,timeout=(20,300))
+        r=session.get(url,timeout=(20,300))
         r.raise_for_status()
         buf=r.content
         if meta['kind']=='ffi':
