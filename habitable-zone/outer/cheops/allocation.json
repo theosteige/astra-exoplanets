@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "cheops": {
+      "discovery": 782,
+      "reserve": 173
+    },
+    "groups": 855,
+    "near": {},
+    "reserve": 63,
+    "stars": 99,
+    "tess": {
+      "discovery": 412,
+      "reserve": 49
+    },
+    "versions": 955
+  },
+  "files": {
+    "ch_inventory.py": "d2c4f419750229d589e3a9d15bf0714e088f8db8544a2e1c2fcdca80b7f3f401",
+    "ch_plan.py": "c23c33483fba885988ef192408b63d3f48b8f25ff3fce9af7e952e938c41cd7d",
+    "ch_products.py": "fb94e0e8036d89a60ebf930661b8e87642fedfda7462d9343d96e5809a0c47e7",
+    "ch_seal.py": "cbacfbcec12f306d25d0975b5dd98148bed03fca6e42c0b40a85d4f1bdc981f3",
+    "cheops/browse.json": "0b6ca6a46247df85b234d158cdff7ec2e7bb80ed52542a1576ded39f91984f78",
+    "cheops/epic212609826_coverage.json": "0a1e2c0dc682381159d7ba481b66a0014e44e8368c425bfffa075b3e68feb4f9",
+    "cheops/hosts.csv": "098d44cb0ee7e30ceaa7325798b1a17b1b4143aa1fb14f6efb6384be549faa6e",
+    "cheops/matched.csv": "995c1f0a23cf5ea55dd255b4391c480f02915ea06fdb42c9d7a95b6c4e771a2b",
+    "cheops/overlap.csv": "e26eb717515860b152b7daceabddeb3be5fd3806185133f045ce765636310fcd",
+    "cheops/plan.json": "8f3c58904bb5aded22db2b9b1011037ff53649c05eb85214c9ff66731914238b",
+    "cheops/products.csv": "91aad719020593c1d193abef4db1eb554fe3f4d0ccf3fa2027e4621529e23469",
+    "cheops/source.json": "4ef5592d6871e34461fe04ef25bd9844c07e1a6cf8cd5c060b5249c96de70183",
+    "cheops/tess.csv": "eb4fde86d3edde16b093c40e44da0779996d9c71fef49e71b2023adc582cc617",
+    "cheops/unique.csv": "03f95b1007cfa90b6d19bb45b7cb6aad3e1f26b91c094465c232ab15907c61cf",
+    "cheops/visits.csv": "b661368a0437801bb44777e84331fb395aef180a419f1c13fe9c11e598a7c5df",
+    "kb_cheops.py": "1e0242573d341fb895c330b1b03ba9de676c5fd1a4f64decb82461a831481f50",
+    "kb_inventory.py": "ded3e496624eebdbeab32d2ff94b9e26f0eede2320b609b9bf8139d96e6cbd25",
+    "kb_split.py": "7d7344648d5a6b2c6afaa98719f39679de06d3bdaa20b91ce34105735630c878",
+    "kbridge/metadata/cheops_source.json": "bca14e9c052b24a56dc3d9c30af4f0ecc387ee2db95343e753983acca9e3a49f",
+    "kbridge/metadata/cheops_visits.json.gz": "62309d865c21f16aaf47b92c6b2c46ab4196cc1a7bc2eab277ac167b663e5b9e",
+    "overlap.py": "5490e929940aa37ebde8ead454b120e8dd1e567ae81c0489046fa5e4d8b148ae"
+  },
+  "policy": [
+    "Allowed discovery exposures are the exact discovery rows in visits.csv and tess.csv. Every extraction and processing version of a visit shares its role.",
+    "Do not retrieve any reserved CHEOPS measurements, TESS data at any cadence in a reserved sector on that host, or unused independent observations before a separate frozen prediction manifest and timestamp.",
+    "Overlapping CHEOPS exposure ranges and groups separated by <=0.55 days on the same target stay together. Legacy data and all discovery re-uses count only as discovery.",
+    "Use known planets and brightening controls, test timing in BJD TDB, preserve all failed tests and disclose multiple searches. Repeated processing of a visit is not independent."
+  ],
+  "stage": "Allocation only. No CHEOPS light curves in this arm retrieved or viewed before this seal.",
+  "study": "Additional temperate transit signals on catalogued cool hosts.",
+  "utc": "2026-12-13T23:51:50.218249+00:00"
+}
