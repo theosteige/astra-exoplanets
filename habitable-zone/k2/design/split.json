@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-13T22:23:09.877854+00:00",
+  "sources": {
+    "nasa_k2.csv": {
+      "url": "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?table=k2targets&format=csv&select=epic_number,tm_name,k2_campaign_str,k2_kepmag,k2_teff,k2_rad,k2_mass,k2_kmag,k2_dist,rastr,decstr&where=k2_type=%27STAR%27%20and%20k2_kepmag%3C19",
+      "sha256": "e1e3a5a00144f14a44e63cfc152d73dfd9a6ac8845931c5072196390cd81d21e",
+      "size": 31477324,
+      "time": "2026-12-13T22:20:56.823358+00:00"
+    },
+    "hu.tsv": {
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F247%2F28%2Ftable1&-out.max=unlimited&-out=EPIC%2CCamp%2CGaia%2CKpmag%2CKsmag%2CJmag%2CDist%2CE_Dist%2Ce_Dist%2CAKs%2CKsMag%2CSpT%2CTeff%2Ce_Teff%2Clogg%2CRstar%2CE_Rstar%2Ce_Rstar%2CMstar%2CE_Mstar%2Ce_Mstar%2C_RA%2C_DE&Rstar=%3C0.760",
+      "sha256": "f712fed45f736d0f5f97ef0172f2ed3b35c9089d8bdd56b950096c8d8bfce898",
+      "size": 12417690,
+      "time": "2026-12-13T22:22:07.524271+00:00"
+    },
+    "k2ticxmatch_20210831.csv.gz": {
+      "url": "https://exofop.ipac.caltech.edu/tess/k2ticxmatch_20210831.csv.gz",
+      "sha256": "b45566820464f76e2f8a02be9f67088663c57c7661c5591cf41dc9fe1ce59ffc",
+      "size": 6127728,
+      "time": "2026-12-13T22:21:59.312416+00:00"
+    },
+    "k2pandc.csv": {
+      "status": 200,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20k2pandc&format=csv",
+      "sha256": "ed31d240397756a80014cf2edce34f701cfa1e929a21f4c7aa3e38ea32ed6b26",
+      "time": 1797147664.563463,
+      "size": 14814996
+    }
+  },
+  "files": {
+    "sample.csv": "ed249eaec98a2b32fa7f82760beaf0bbb5dae885d72f9810c75e1b26cc862694",
+    "history.csv": "8d933d78db35c724354530cd574d43657ed9c45a037cdfccc4cb1ec5041dfeb4"
+  },
+  "n": 5156,
+  "eligible": 5144,
+  "positive": 12,
+  "policy": "Search signed K2SFF on whole train campaigns, reserve test for sealed forecasts. C5 K2-332 b known positive control checked for data format before splitting, no science curves accessed."
+}
