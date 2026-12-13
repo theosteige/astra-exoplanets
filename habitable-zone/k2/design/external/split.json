@@ -1,0 +1,27 @@
+{
+  "n": 1553,
+  "universe": 1656,
+  "selection": {
+    "evolved": 33,
+    "stellar": 69,
+    "repeat": 1
+  },
+  "split": "external",
+  "utc": "2026-12-13T22:42:06.443379+00:00",
+  "files": {
+    "sample.csv": "f8d8bd30a41ffc732ff0573f3cd4df80e360de57e5df12e8adeb882843a9798f",
+    "history.csv": "82935d0051d3e679b79be3de50e2ec0b9195d7a768269a24f503b69069a1e97f"
+  },
+  "known": {
+    "status": 200,
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20k2pandc&format=csv",
+    "sha256": "ed31d240397756a80014cf2edce34f701cfa1e929a21f4c7aa3e38ea32ed6b26",
+    "time": 1797147664.563463,
+    "size": 14814996
+  },
+  "query": "TIC catalog by ID with Mast.Catalogs.Filtered.Tic.Rows. No TESS photometry retrieved.",
+  "policy": "For EPIC campaign 11, use campaign 112 as training and keep campaign 111 sealed. Otherwise, external uses all K2SFF times and requires separately frozen external observations. Blocked retains BKJD in [first + 28, first + 47) for a separate timing test, with the photometric values removed before storage. Any discovery claim requires independent archive evidence beyond a single K2 campaign.",
+  "telescope": "Kepler K2",
+  "product": "K2SFF v1 default aperture",
+  "parent_lock": "f6e8aa2b691fd69bbeb1df431d11111230fcf3826b5e1e9e338a6f5b4258346e"
+}
