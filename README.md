@@ -4,7 +4,7 @@ A private research archive for searching public light curves, rejecting false po
 
 ## TOI-2215 at 14.245 days
 
-**[Read the discovery note](release/TOI-2215/TOI-2215.pdf)** · [Reproduce the analysis](release/TOI-2215/README.md) · [Inspect the public-record review](release/TOI-2215/checks/priority/README.md)
+**[Read the discovery note](release/TOI-2215/TOI-2215.pdf)** · [Reproduce the analysis](release/TOI-2215/README.md) · [Verification record](reports/TOI-2215-verification.md) · [Inspect the public-record review](release/TOI-2215/checks/priority/README.md)
 
 TIC 425561347 shows an additional transit signal at **14.24516767 ± 0.000025 days**. Seven events in TESS Sectors 27, 67, 92 and 94 predict two more in the earlier Sector 13 data. One of those overlaps another transit. The radius is about **2.62 Earth radii** if the bright K dwarf hosts it. The 5.777-day and 2.216-day signals on this star were already reported. We found no public match to the 14.245-day ephemeris in the records checked on 13 December 2026.
 
