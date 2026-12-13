@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-13T22:28:41.411039+00:00",
+  "counts": {
+    "pair": {
+      "tic": 6503,
+      "nf": 17245,
+      "nh": 7137,
+      "ntrain": 30251,
+      "ntest": 7137
+    },
+    "single": {
+      "tic": 12919,
+      "nf": 49014,
+      "nh": 5952,
+      "ntrain": 49014,
+      "ntest": 18871
+    },
+    "split": {
+      "tic": 7667,
+      "nf": 41048,
+      "nh": 7679,
+      "ntrain": 89746,
+      "ntest": 22982
+    }
+  },
+  "files": {
+    "stars.csv.gz": "378a229fbf1205daa26f6a0be9e173d65c75c6bae7a3c2c929409ecb5bf6c3da",
+    "visits.csv.gz": "1676257be235332228a91e1ac4aa440d570197665134cd3cd2de6f3eddb0e164"
+  },
+  "parent_inputs": {
+    "stars.csv": "cfc74c6ac20568613f473073dcf648d86aa34ee1b4212c17894f30e069d9065b",
+    "visits.csv.gz": "210ffdb166785afe985bf26fd8004009a7425310cf1d4da0af28f1245c4595df",
+    "sample.lock.json": "1b9141b28eb4decd48e32ed47866f74cdcd50b0eeccba99281164403d6c611fe",
+    "local.parquet": "4a3db240f947862f0a589bff12f0e0f939749f46f99ccd102e11e2346002fc34"
+  },
+  "code": {
+    "hybrid_design.py": "d01afe3de79a1410798614cf74d02fb4efe9c02b89e79f6d901ace822856223e",
+    "footprint.py": "37e32ad7ac5ef0a3e8c2e5ca04170a9dcb6dd268f55a86874e4a82f37a364f1f",
+    "select_stars.py": "3416fd6a3d9aaa0fbb7a86e0394e14b081987e97f8ac6596f737f6f793e2acd0"
+  },
+  "policy": "2-minute sector assignments unchanged. Single-sector sample reserves its only 2-minute visit. The FFI sectors marked reserved are sealed for every reduction of the photons. Require a hashed forecast before test access. Predicted visibility does not guarantee useful data. An earlier TCE spanning an event may spoil independence."
+}
