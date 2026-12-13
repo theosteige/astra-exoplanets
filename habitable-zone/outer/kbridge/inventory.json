@@ -1,0 +1,68 @@
+{
+  "catalogs": {
+    "../astra-exoplanets/habitable-zone/kepler/roster.csv.gz": {
+      "rows": 5824,
+      "sha256": "260129b80d4048bbdba5b13d5d0d52567c3ef6b887b39534fa944b5e3355ab71"
+    },
+    "../ffi/cohort.csv": {
+      "rows": 57771,
+      "sha256": "f76e2af760e5505a60a10600c36d67dca1794f8055e02da3313590f7c952ab05"
+    },
+    "../k2/design/blocked/sample.csv": {
+      "rows": 8000,
+      "sha256": "51b78fd6abc33a99a44a27f87ebbe52d512654d60a2b39dd7b902d027d522097"
+    },
+    "../k2/design/external/sample.csv": {
+      "rows": 1553,
+      "sha256": "f8d8bd30a41ffc732ff0573f3cd4df80e360de57e5df12e8adeb882843a9798f"
+    },
+    "../k2/design/sample.csv": {
+      "rows": 5156,
+      "sha256": "ed249eaec98a2b32fa7f82760beaf0bbb5dae885d72f9810c75e1b26cc862694"
+    },
+    "../survey/hybrid/stars.csv.gz": {
+      "rows": 27089,
+      "sha256": "378a229fbf1205daa26f6a0be9e173d65c75c6bae7a3c2c929409ecb5bf6c3da"
+    },
+    "../survey/stars.csv": {
+      "rows": 16468,
+      "sha256": "cfc74c6ac20568613f473073dcf648d86aa34ee1b4212c17894f30e069d9065b"
+    }
+  },
+  "counts": {
+    "confirmed": 116,
+    "eligible": 278,
+    "excluded": 122,
+    "hosts": 1252,
+    "physical": 401,
+    "prior_survey": 116,
+    "repeated": 33
+  },
+  "files": {
+    "kbridge/eligible.csv": "49baf9c8e79dac154544b26726041a5b24e9209566d3eaae6960fcf44cc73aa3",
+    "kbridge/inventory.csv": "70b116725cef3cf8c87f04755647d929984f1625c5353bbeac26ea178e3a83d6",
+    "kbridge/overlaps.csv": "66b30c15b0f2430192e72e3a058388daf9f4128c39a980cf58489f9ec00f99b0"
+  },
+  "public": {
+    "k2pandc": {
+      "sha256": "ed31d240397756a80014cf2edce34f701cfa1e929a21f4c7aa3e38ea32ed6b26",
+      "size": 14814996,
+      "status": 200,
+      "time": 1797147664.563463,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20k2pandc&format=csv"
+    },
+    "k2ticxmatch_20210831.csv.gz": {
+      "sha256": "b45566820464f76e2f8a02be9f67088663c57c7661c5591cf41dc9fe1ce59ffc",
+      "size": 6127728,
+      "time": "2026-12-13T22:21:59.312416+00:00",
+      "url": "https://exofop.ipac.caltech.edu/tess/k2ticxmatch_20210831.csv.gz"
+    },
+    "nasa_k2.csv": {
+      "sha256": "e1e3a5a00144f14a44e63cfc152d73dfd9a6ac8845931c5072196390cd81d21e",
+      "size": 31477324,
+      "time": "2026-12-13T22:20:56.823358+00:00",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?table=k2targets&format=csv&select=epic_number,tm_name,k2_campaign_str,k2_kepmag,k2_teff,k2_rad,k2_mass,k2_kmag,k2_dist,rastr,decstr&where=k2_type=%27STAR%27%20and%20k2_kepmag%3C19"
+    }
+  },
+  "utc": "2026-12-13T23:24:26.383641+00:00"
+}

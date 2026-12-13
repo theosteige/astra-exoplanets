@@ -1,0 +1,48 @@
+{
+  "cheops": "All entries in cheops.csv reserved against future forecasts. Only public visit catalog metadata examined.",
+  "counts": {
+    "blocked": {
+      "211529065": "ffi_114as",
+      "211663688": "ffi_123as",
+      "211741619": "ffi_129as"
+    },
+    "cheops": 97,
+    "cool_test": 16,
+    "eligible_test": 195,
+    "k2": {
+      "discovery": 283,
+      "reserve": 33
+    },
+    "stars": 278,
+    "tess": {
+      "blocked": 12,
+      "discovery": 607,
+      "reserve": 160
+    }
+  },
+  "files": {
+    "kb_cheops.py": "1e0242573d341fb895c330b1b03ba9de676c5fd1a4f64decb82461a831481f50",
+    "kb_inventory.py": "ded3e496624eebdbeab32d2ff94b9e26f0eede2320b609b9bf8139d96e6cbd25",
+    "kb_roster.py": "743e9f245932a95ad644b000f5bd066e5bf960273a7f49fadd3f4064ede74250",
+    "kb_split.py": "7d7344648d5a6b2c6afaa98719f39679de06d3bdaa20b91ce34105735630c878",
+    "kbridge/allocation.json": "5c55b3a903347645de45e4e14fece4d47fbf5b18bbf31ecd65ad4e66cb626914",
+    "kbridge/cheops.csv": "a10d1d495596129085185ea381710fe802222493658d275142a387a760631ae6",
+    "kbridge/eligible.csv": "49baf9c8e79dac154544b26726041a5b24e9209566d3eaae6960fcf44cc73aa3",
+    "kbridge/inventory.csv": "70b116725cef3cf8c87f04755647d929984f1625c5353bbeac26ea178e3a83d6",
+    "kbridge/inventory.json": "a6410443df01d8645f88fb78152cc880b3cbcf3a27223e1ed9c17620a3753032",
+    "kbridge/k2.csv": "3b183ffb8d8d99ce53dfe125dbf33ec0e64fbd7c3c082598bd7c886755d54b5b",
+    "kbridge/k2_prior.csv": "b1d73108c8dbdd8dd3b59758d0acf32cf8c033d17e7e7081f0ce144f342731e8",
+    "kbridge/metadata/cheops_source.json": "bca14e9c052b24a56dc3d9c30af4f0ecc387ee2db95343e753983acca9e3a49f",
+    "kbridge/overlaps.csv": "66b30c15b0f2430192e72e3a058388daf9f4128c39a980cf58489f9ec00f99b0",
+    "kbridge/stars.csv": "902af72543081b62cac5a1cf7bac663a5cf81ce97ac03f177422b125416ac537",
+    "kbridge/tess.csv": "43cc81a7bbc8a3140174782d37a5ddf48e78515e810e5162e8467e6dd2032457",
+    "overlap.py": "5490e929940aa37ebde8ead454b120e8dd1e567ae81c0489046fa5e4d8b148ae"
+  },
+  "k2": "Only the products in k2.csv with role discovery may be read during search. The same campaign in any reduction is the same data. Reserve the middle campaign of three, the later of two. For split C10 and C11, only products 102 and 112 may be used and the other part is not a reserve.",
+  "negatives": "Search both signs with the same code and anchor recovery of catalogued outer and inner known planets. Selection is exploratory. A signed prediction manifest including negative controls and thresholds is required before opening any tests.",
+  "policy": "All other independent instruments and unpublished files remain unopened pending a separate forecast. A dual reduction on the same photons is never considered independent recovery.",
+  "stage": "allocation before any new K2 or CHEOPS flux. Previously searched TESS data remain discovery only.",
+  "tess": "Only rows with role discovery in tess.csv. Previously reserved TESS sectors remain reserved or blocked. Preserve full sectors across cadences and reductions. Additional unconstrained stars reserve the latest unaccessed short cadence visit if available, otherwise a final FFI visit.",
+  "units": "Forecast epochs in BJD TDB. K2 time BJD minus 2454833 = TESS BTJD plus 2167. Native times are converted to BTJD for discovery.",
+  "utc": "2026-12-13T23:28:33.065061+00:00"
+}
