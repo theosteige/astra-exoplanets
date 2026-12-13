@@ -9,6 +9,8 @@ PKG=Path("release/TOI-2215")
 sys.path.insert(0,str(PKG.resolve()))
 from audit import rebuild, verify
 O=PKG/'validation'
+def specifications():
+    return sum([(V/f).read_text().splitlines()for f in ['batch_ap.txt','batch_joint.txt']],[])
 def cases():
     for file in sorted(R.glob('*_stars.csv')):
         key=file.stem[:-6]
@@ -16,7 +18,7 @@ def cases():
         assert mult=='1'
         files=sorted(R.glob(key+'_[0-9]*.csv'))
         yield ('spoc_'+key[len(t)+1:],tag,field,'tic',curve,float(scale),int(ns),int(N),len(files),file,files)
-    for spec in (V/'batch_ap.txt').read_text().splitlines():
+    for spec in specifications():
         tag,field,host,curve,scale,ns,N,r,seed=spec.split(':')
         key=spec.replace(':','_')
         file=S/(key+'_sources.csv')
@@ -25,7 +27,7 @@ def cases():
         if files:yield (key,tag,field,host,curve,float(scale),int(ns),int(N),int(r),file,files)
 def store():
     O.mkdir(parents=True,exist_ok=True)
-    for name in ['soar.csv','loose.csv','425561347_gaia_background.csv','catalogue_summary.json','batch_ap.txt']:
+    for name in ['soar.csv','loose.csv','425561347_gaia_background.csv','catalogue_summary.json','batch_ap.txt','batch_joint.txt']:
         shutil.copyfile(V/name,O/name)
     tables=[];metadata=[]
     for key,tag,field,host,curve,scale,ns,N,r,file,files in cases():
@@ -57,7 +59,7 @@ def store():
     r.to_csv(O/'integrations.csv',index=False)
     s.to_csv(O/'summary.csv',index=False)
     if '--final'in sys.argv:
-        assert len(s)==13+len((V/'batch_ap.txt').read_text().splitlines())
+        assert len(s)==13+len(specifications())
         verify(O)
         s.to_csv(D/'all_validation.csv',index=False)
 if __name__=='__main__':store()

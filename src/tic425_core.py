@@ -1,9 +1,10 @@
 """Fixed core and neighbor-excluded apertures using measured TESS pixels."""
 from tic425_aperture import *
 V=Path('data/validation')/str(T)
-def prepare(rule,degree=1,mask=False,th=8.,sky=False):
+def prepare(rule,degree=1,mask=False,th=8.,sky=False,omit94=False):
     m=body(0);out=[];pix={};meta=[]
-    for s in SECS:
+    sectors=[s for s in SECS if s!=94 or not omit94]
+    for s in sectors:
         v=weights(s,False)[rule,0]
         pix[str(s)]=np.argwhere((v.w!=0).reshape(v.raw.shape))[:,::-1].tolist()
         for k,cy,tc in events(s):
@@ -24,6 +25,7 @@ def prepare(rule,degree=1,mask=False,th=8.,sky=False):
             meta.append(dict(s=s,cy=cy,raw=len(y),use=int(sum(inc)),oot=int(sum(oo)),npix=int(v.npix),leak_B=float(v.resp[1]),
                      depth_B=float(m.depth*1.e-6/v.resp[1]),rms=mad(y[oo]),noise=np.median(q.err)))
     tag=rule+('Q'if degree==2 else '')+('M'if mask else '')+('S'if sky else '')+('F'if th<6 else '')
+    if omit94:tag+='94off'
     df=pd.concat(out,ignore_index=True).sort_values('t')
     df.to_csv(V/f'phot_{tag}.csv',index=False)
     a=df[abs(df.t)<1.25*m.days].copy()
@@ -39,7 +41,7 @@ def prepare(rule,degree=1,mask=False,th=8.,sky=False):
     rawstd=((b.flux-1.)*1.e6-b.model).std();ootstd=b[abs(b.t)>.64*m.days].flux.std()*1.e6
     sigma=b.sigma.median();use=max(rawstd,ootstd,sigma)
     info=dict(noise=rawstd,oot=ootstd,expected=sigma,use=use,period=m.period,duration=m.hours,epoch=m.epoch,depth=m.depth,
-              nraw=len(a),nbin=len(b),exptime=b.width.median(),sectors=SECS,photometry=SECS,mode=tag,
+              nraw=len(a),nbin=len(b),exptime=b.width.median(),sectors=sectors,photometry=sectors,mode=tag,
               tic=T,M=.77,R=.729818,teff=4792.,pixels=pix)
     (V/f'fit_{tag}.json').write_text(json.dumps(info,indent=1))
     pd.DataFrame(meta).to_csv(V/f'vis_{tag}.csv',index=False)
@@ -52,4 +54,8 @@ def main():
     f=np.loadtxt(V/'soar.csv',delimiter=',')
     f[:,1]=np.maximum(f[:,1]-.5,0.)
     np.savetxt(V/'loose.csv',f,delimiter=',',fmt='%.8f')
-if __name__=='__main__':main()
+if __name__=='__main__':
+    if 'omit94' in sys.argv:
+        forecast()
+        for rule in ['core','outer']:prepare(rule,mask=True,omit94=True)
+    else:main()

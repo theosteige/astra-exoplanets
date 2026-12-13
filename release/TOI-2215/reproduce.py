@@ -161,12 +161,24 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--verify-download',action='store_true',help='also verify all five original MAST products')
     p.add_argument('--skip-compiler',action='store_true',help='omit search and alternate fit if no C++ compiler is installed')
+    p.add_argument('--verify-pixels',action='store_true',help='also verify the archive TPFs and TESSCut fluxes in memory')
+    p.add_argument('--full',action='store_true',help='recompute all retained log densities, control phases and velocity limits')
     args=p.parse_args()
     checksums()
     if args.verify_download:download()
     if not args.skip_compiler:independent(*search())
     depths()
     holdout()
+    from localize import localize
+    localize(check=args.verify_pixels)
     verify()
+    if args.full:
+        import fit, velocity
+        with tempfile.TemporaryDirectory() as d:
+            fit.f.setup(d)
+            h=fit.f.Fold()
+            fit.replay(h,True)
+            fit.phase_test()
+            velocity.limits(h)
     print("Reproduction checks passed. A matching signal alone cannot establish a planet.")
 if __name__=='__main__':main()

@@ -18,7 +18,7 @@ def extracts(script, funcs=(),constants=()):
         if isinstance(n,ast.Assign) and isinstance(n.targets[0],ast.Name) and n.targets[0].id in constants:
             res.append(''.join(lines[n.lineno-1:n.end_lineno])+'\n')
             needed.remove(n.targets[0].id)
-        if isinstance(n,ast.FunctionDef) and n.name in funcs:
+        if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in funcs:
             begin=min([n.lineno]+[d.lineno for d in n.decorator_list])
             res.append(''.join(lines[begin-1:n.end_lineno])+'\n')
             needed.remove(n.name)
