@@ -24,10 +24,3 @@ def get(p,url,retries=2):
 def many(jobs,j=2):
  with concurrent.futures.ThreadPoolExecutor(j)as t:
   list(t.map(lambda z:get(*z),jobs))
-if __name__=='__main__':
- many([('mast_bulk.html','https://archive.stsci.edu/missions-and-data/k2/k2-bulk-downloads'),
- ('k2sff.html','https://archive.stsci.edu/hlsp/k2sff'),
- ('apjs_readme.txt','https://cdsarc.cds.unistra.fr/ftp/J/ApJS/247/28/ReadMe'),
- ('apjs.dat.gz','https://cdsarc.cds.unistra.fr/ftp/J/ApJS/247/28/table1.dat.gz'),
- ('example.csv','https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?table=k2targets&format=csv&where=epic_number=211579112'),
- ('everest.html','https://archive.stsci.edu/hlsp/everest')])
