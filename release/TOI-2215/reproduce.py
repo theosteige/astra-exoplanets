@@ -20,12 +20,19 @@ import measure as m
 ROOT=Path(__file__).resolve().parent
 def checksums():
     file=ROOT/'SHA256SUMS'
+    seen=set()
     for line in file.read_text().splitlines():
         expected,name=line.split('  ',1)
+        require(name not in seen,'duplicate manifest entry')
+        seen.add(name)
         path=(ROOT/name).resolve()
         require(path.is_relative_to(ROOT),"unsafe path in manifest")
         require(hashlib.sha256(path.read_bytes()).hexdigest()==expected,"checksum mismatch in "+name)
-    print("Verified",len(file.read_text().splitlines()),"file checksums.")
+    required={'inputs/sources.json','inputs/pixels.npz','inputs/pretest_draws.npz',
+              'validation/summary.csv','validation/branches.csv.gz','community/ExoFOP-summary.md',
+              'inputs/joint.npz','reproduce.py','audit.py','checks/summary.csv'}
+    require(required<=seen,'missing core manifest entries')
+    print("Verified",len(seen),"file checksums.")
 
 def download():
     import requests
@@ -164,6 +171,8 @@ def main():
     p.add_argument('--verify-pixels',action='store_true',help='also verify the archive TPFs and TESSCut fluxes in memory')
     p.add_argument('--full',action='store_true',help='recompute all retained log densities, control phases and velocity limits')
     args=p.parse_args()
+    if args.skip_compiler and args.full:
+        p.error('--full requires a C++ compiler and cannot be combined with --skip-compiler')
     checksums()
     if args.verify_download:download()
     if not args.skip_compiler:independent(*search())
@@ -174,7 +183,12 @@ def main():
     from aperture import check
     check()
     verify()
+    from community.check_drafts import run as drafts
+    drafts()
     if args.full:
+        import neighbors,dwarfs
+        neighbors.run()
+        dwarfs.run()
         import fit, velocity
         with tempfile.TemporaryDirectory() as d:
             fit.f.setup(d)

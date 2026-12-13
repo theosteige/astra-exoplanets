@@ -1,0 +1,24 @@
+{
+  "sequence": {
+    "url": "https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt",
+    "sha256": "1de2edeec17bb3346e0e4e70b999de5ee29947df38474e64cddb7cfacc164b7f",
+    "observed": "2026-12-13T22:48:36.278141+00:00"
+  },
+  "version": "2022.04.16",
+  "credit": "Pecaut & Mamajek (2013), updated table by Eric Mamajek",
+  "foreground": {
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/DUST/nph-dust?locstr=286.073115744%20-32.354282196%20equ%20J2000",
+    "sha256": "dc56b8bbabbbb4eae4e8126c0089cf571b037970bbf851c15d6e3697957cbce0",
+    "observed": "2026-12-13T22:48:20.996369+00:00"
+  },
+  "map_pixel_E_BV": {
+    "SandF": 0.0947,
+    "SFD": 0.1101
+  },
+  "gaia": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=50000&QUERY=SELECT%20TOP%2010000%20%2A%20FROM%20gaiadr4.gaia_source%20WHERE%201%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.073163148%2C-32.354252708%2C0.034722222%29%29%20AND%20phot_g_mean_mag%3C22.5",
+    "sha256": "a44df92faf0629b0d77100067841aa71f5aaec8ea939036a8f1291b3e0cb4683",
+    "observed": "2026-12-13T19:48:15.835329+00:00",
+    "format": "uncompressed CSV"
+  }
+}

@@ -1,6 +1,6 @@
 """Regenerate the vector figures in the discovery note from packaged products."""
 from pathlib import Path
-import json,sys
+import argparse,json
 import numpy as np,pandas as pd
 import matplotlib as mpl
 mpl.use('Agg')
@@ -20,7 +20,9 @@ mpl.rcParams.update({'font.family':'DejaVu Sans','axes.labelcolor':dim,'text.col
     'xtick.major.size':2.8,'ytick.major.size':2.8,'xtick.major.pad':3,'ytick.major.pad':3,
     'axes.axisbelow':True,'svg.fonttype':'path','svg.hashsalt':'tess425','axes.unicode_minus':True})
 def finish(fig,tag):
-    fig.savefig(F/(tag+'.svg'),format='svg',metadata={'Date':None,'Creator':'TOI-2215 archival analysis'})
+    out=output/(tag+'.svg')
+    fig.savefig(out,format='svg',metadata={'Date':None,'Creator':'TOI-2215 archival analysis'})
+    out.write_text('\n'.join(line.rstrip() for line in out.read_text().splitlines())+'\n')
     plt.close(fig)
 def axis(ax,way='y'):
     ax.grid(True,axis=way,lw=.58,color=grid)
@@ -127,5 +129,48 @@ def location():
     b.text(.715,.94,'Target',transform=b.transAxes,color=teal,va='center',size=8.1,weight='bold')
     b.text(.04,.078,'Neighbor',transform=b.transAxes,color=rust,va='center',size=8.1,weight='bold')
     finish(fig,'location')
+def contrasts():
+    # The two plotted quantities are flux ratios relative to different
+    # primary stars. Curves in the left panel are profiled, not marginal.
+    fits=pd.read_csv(C/'lco/zs_joint.csv')
+    fits=fits[(fits.geometry=='adjusted')&(fits.omit=='none')].set_index('mode')
+    model=pd.read_csv(C/'colours/dwarfs.csv').set_index(['star','case'])
+    fig,(a,b)=plt.subplots(1,2,figsize=(7.1,2.42),gridspec_kw={'width_ratios':[1.03,1.]})
+    fig.subplots_adjust(left=.082,right=.984,top=.852,bottom=.245,wspace=.44)
+    axis(a)
+    a.axvspan(0,model.loc[('ref_neighbor','broad'),'max_z'],color=pale,zorder=-3)
+    x=np.linspace(0,1760,71)
+    for i in [1,3,2]:
+        r=fits.loc[i]
+        a.plot(x,r.north_at_zero+x*r.slope,lw=1.65 if i==2 else .84,
+               color=teal if i==2 else dim,ls='-' if i==2 else '--')
+        a.scatter(r.other,r.north,s=31 if i==2 else 16,edgecolor=white,lw=.5,
+                  color=teal if i==2 else dim,zorder=5)
+    a.axhline(1704.1,color=rust,lw=1.)
+    a.text(30,1770,'1,704 ppm required',color=rust,fontsize=8.2,va='bottom')
+    a.set(ylim=(0,2130),xlim=(0,1760),xticks=[0,500,1000,1500],
+          xlabel='Reference neighbor (ppm)',yticks=[0,500,1000,1500,2000])
+    headline(a,'Northern source','red flux, ppm')
+    axis(b,'x')
+    b.axvline(1284,lw=1.15,color=rust,zorder=3)
+    b.axvspan(1284-131,1284+135,color=gold,zorder=-4)
+    for i,(key,tag) in enumerate([('mean','Mean'),('broad','Broad'),('severe','Severe')]):
+        value=model.loc[('north',key),'max_binary_eclipse']
+        b.barh(i,value,height=.48,color=teal if i<2 else dim)
+        b.text(value-45,i,f'{value:,.0f}',va='center',ha='right',size=8.4,color=white,weight='bold')
+    b.set(yticks=[0,1,2],yticklabels=['Mean','Broad','Severe'],ylim=(2.55,-.63),xlim=(0,1590),
+          xticks=[0,500,1000,1500],xlabel='Maximum eclipse depth (ppm)')
+    headline(b,'Dwarf pairs','TESS band')
+    finish(fig,'contrasts')
 if __name__=='__main__':
-    for k in sys.argv[1:] or ['folded','epochs','location','phase']:globals()[k]()
+    choices=dict(folded=folded,epochs=epochs,location=location,phase=phase,contrasts=contrasts)
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--out',type=Path,default=D/'reproduced')
+    p.add_argument('panels',nargs='*',help=', '.join(choices))
+    a=p.parse_args()
+    output=a.out
+    output.mkdir(parents=True,exist_ok=True)
+    for key in a.panels or choices:
+        if key not in choices:p.error('unknown panel '+key)
+        choices[key]()
+        print('Wrote',key+'.svg')

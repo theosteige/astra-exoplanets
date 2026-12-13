@@ -57,10 +57,15 @@ def numbers(draft=False):
     if draft:out['verdict']='Combined tests still in progress.'
     else:
         count=sum(a['pass_mean']=='False'for a in extra)
-        allok=out['whole']['faileach']==0
-        if allok:out['verdict']='Every run passes both thresholds, including all ten Joint C trials.'
+        if out['physical']['faileach']:
+            raise ValueError('An ordinary stress test misses a limit. Review the text.')
+        if out['whole']['faileach']==0:
+            out['verdict']='Both thresholds also hold in all ten extreme Joint C trials.'
         else:
-            out['verdict']=f"In Joint C, {count} of the two aperture means miss a limit. Single-run maxima are {out['whole']['high']} and {out['whole']['near']} over the whole panel."
+            desc=['Both means pass in Joint C, but some runs exceed a limit.',
+                  'One aperture mean exceeds a limit in Joint C.',
+                  'Both aperture means exceed a limit in Joint C.'][count]
+            out['verdict']=f"{desc} The full panel peaks at {out['whole']['high']} and {out['whole']['near']}, respectively."
     (D/'evidence.json').write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\n')
     print(json.dumps({k:v for k,v in out.items()if k not in ['table','outer','core']}))
 def build(draft=False):

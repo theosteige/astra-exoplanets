@@ -66,12 +66,21 @@ def verify(where=HERE/'validation',verbose=True):
     d=pd.read_csv(where/'branches.csv.gz',dtype={'ID':str},float_precision='round_trip')
     cfg=pd.read_csv(where/'cases.csv')
     saved=pd.read_csv(where/'summary.csv')
+    # A missing group, a substituted seed or a changed replicate can leave
+    # a plausible mean. Check the integration table and every summary field.
+    actual=pd.read_csv(where/'integrations.csv',float_precision='round_trip')
+    require(cfg.config.is_unique and set(d.config)==set(cfg.config),'missing/extra configuration')
+    require((d.N==d.config.map(cfg.set_index('config').N)).all(),'wrong sample count')
+    require(not d.duplicated(['config','trial','ID','scenario']).any(),'duplicate scenario')
     r,s=rebuild(d,cfg)
+    require(not actual.duplicated(['config','seed']).any(),'duplicate run')
+    pd.testing.assert_frame_equal(r,actual,check_dtype=False,check_exact=False,
+                                  rtol=1.e-8,atol=4.e-14,check_like=True)
     require(len(cfg)==len(saved)==len(s) and s.config.is_unique,"inconsistent configuration counts")
     require((s.runs==s.planned).all(),"incomplete run")
     require((s.config==saved.config).all(),"configuration mismatch")
-    for x in ["FPP","NFPP","FPP_max","NFPP_max","nf25","wide","STP"]:
-        require(np.allclose(s[x],saved[x],rtol=1.e-8,atol=4.e-14),x+' mean mismatch')
+    pd.testing.assert_frame_equal(s,saved,check_dtype=False,check_exact=False,
+                                  rtol=1.e-8,atol=4.e-14,check_like=True)
     if verbose:
         print(f"Recomputed {len(d):,} branch probabilities, {len(r)} integrations in {len(s)} configurations")
         print("Rows that miss a cutoff on the run mean, including withheld imaging tests")
