@@ -1,0 +1,401 @@
+{
+  "utc": "2026-12-13T23:17:22.112770+00:00",
+  "times": "BKJD = BJD_TDB - 2454833. The btjd key is a generic day field.",
+  "files": {
+    "src/kepler_catalogs.py": "eba8b221c90e79f2c36b3cea5868709f1223177e026fe9efcda914a1af98a07d",
+    "src/kepler_design.py": "aa53b3db45c4b0aa1585cb719353bff9d1500f8a82455893bf24d0b803cceed6",
+    "src/kepler_get.py": "a7be1abb385daa02820612a64480c11fc248068a23bfe8b04ab565b2fa5a2edc",
+    "src/kepler_search.py": "f9b7fad86d267d196fe6d0d4d7995ed039f3af3c1e98c1d85082c05ec72cbdeb",
+    "src/kepler_review.py": "950c39d321456348dcbaab4f9dc9d560ca733866a087699f4f133bb95d6b14f0",
+    "src/kepler_test.py": "7bd9f13b0658a25897fffe2f1521fcc447917e4b5a30dce97e83833063349db7",
+    "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "src/cut_compare.py": "aedb93b4f41a271b0f21410b3ef1b5a798941caed2936f5822351023a264fa7f",
+    "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+    "src/local_clock.py": "1e3722ffd0753b1286a8cc5c76b25113dd52fb0ca18dddd2f0de31efc169cc49",
+    "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "src/mixed_search.py": "602940925432faff27d3c016832db776146d224a535d7c542b9b7df78098172c",
+    "src/sequences.cpp": "b850418f010031c13cba65f9fbf2a7622e883b476caa60e88b9dd63d5de5a28a",
+    "kepler/allocation.json": "40fc23d0ea178ca199bd585d90603ee3c7f44977c52fb6ad6ba4a376177d75f8",
+    "kepler/test.md": "3a3ed9d8194cc39e8d6162b36a0b79105bbda73a821bd233cb3fb4be05acf6b9",
+    "kepler/first/7304449/dip/input.json": "2776efc4f9ef51196dcc955deeb09b254c3d9b56eacd5b629219caaf7a90b49d",
+    "kepler/first/7304449/dip/primary.json": "c459467493b0737ba4dbef5136f4e84307289596e865b77494a26759536f1546",
+    "kepler/first/7304449/dip/sap.json": "01bd536b875a6c3035eab0a9c32be9a29934c3fe58f08e7b4169a3433e639921",
+    "kepler/first/7304449/dip/short.json": "9377c3a532ade4793974dfb4cd69a406f72c6605f8fdc3bfd73b3a66c2c00f69",
+    "kepler/first/7304449/dip/draws.csv": "292c49e5263352b20eff9c55fd9da30b077860f782175460c6fd18d526688c36",
+    "kepler/first/7304449/dip/events.csv": "cd5e8fb6f2f53c1f6e9006ebdeb55f4a6a6d7f0823495b2751e460157a00c2de",
+    "kepler/first/7304449/bright/input.json": "8c9e5ac0a8b8ff9cc592e1ab4df807e8bb924b9979376597b1fc5dfa86054a44",
+    "kepler/first/7304449/bright/primary.json": "97180fb082200548a587d63bf70caa6393727b93eb1355486ae854fa5ad30763",
+    "kepler/first/7304449/bright/draws.csv": "94d8abaecb1b6f603a9a0b6e99ca5c565dbc4001c6102f68a87320bd14c94a76",
+    "kepler/first/7304449/bright/events.csv": "724b339026c7c18818ca79fcfb5ea374dffc1f81150a6b95aa23887725f19070"
+  },
+  "targets": [
+    {
+      "KIC": 7304449,
+      "train": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        10,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 808.8375447941598,
+          "period": 33.74621674339268,
+          "hours": 3.3155566560762777,
+          "ingress": 0.18220936474387098,
+          "depth_ppm": 370.33797668935904,
+          "draws": "kepler/first/7304449/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 625.8406706770783,
+          "period": 29.12953229464385,
+          "hours": 1.1393680610695962,
+          "ingress": 0.1868401538051959,
+          "depth_ppm": -442.90406034054996,
+          "draws": "kepler/first/7304449/bright/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "Kepler-1650 b",
+          "sign": 1,
+          "btjd": 131.822823,
+          "period": 1.538180949,
+          "hours": 1.2635,
+          "depth_ppm": 841.0,
+          "draws": null,
+          "mask_koi": false
+        }
+      ]
+    },
+    {
+      "KIC": 6444896,
+      "train": [
+        6,
+        7,
+        8,
+        12,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        9,
+        13,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-1649 c",
+          "sign": 1,
+          "btjd": 148.20374,
+          "period": 19.5352551,
+          "hours": 1.013,
+          "depth_ppm": 1732.0,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 8120608,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        7,
+        9,
+        12
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-186 f",
+          "sign": 1,
+          "btjd": 176.82285,
+          "period": 129.945392,
+          "hours": 5.786,
+          "depth_ppm": 500.1,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10027247,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        12,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        6,
+        9,
+        13
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-1229 b",
+          "sign": 1,
+          "btjd": 189.26162,
+          "period": 86.829519,
+          "hours": 7.464,
+          "depth_ppm": 751.0,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 4138008,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        6,
+        9,
+        12,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-442 b",
+          "sign": 1,
+          "btjd": 230.4383,
+          "period": 112.303136,
+          "hours": 5.869,
+          "depth_ppm": 502.1,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 6497146,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        6,
+        9,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-438 b",
+          "sign": 1,
+          "btjd": 135.36477,
+          "period": 35.2330694,
+          "hours": 3.674,
+          "depth_ppm": 352.8,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 6106282,
+      "train": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        10,
+        11,
+        14,
+        15,
+        16
+      ],
+      "test": [
+        2,
+        7,
+        12
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-440 b",
+          "sign": 1,
+          "btjd": 215.5204,
+          "period": 101.1107014,
+          "hours": 8.029,
+          "depth_ppm": 878.1,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10604335,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        9,
+        11,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-283 c",
+          "sign": 1,
+          "btjd": 173.27975,
+          "period": 92.7495777,
+          "hours": 5.506,
+          "depth_ppm": 1105.1,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11415243,
+      "train": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        2,
+        5,
+        11,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-1544 b",
+          "sign": 1,
+          "btjd": 211.43982,
+          "period": 168.81133,
+          "hours": 6.582,
+          "depth_ppm": 614.4,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 9002278,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        11,
+        14,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "Kepler-62 f",
+          "sign": 1,
+          "btjd": 589.71975,
+          "period": 267.282521,
+          "hours": 7.788,
+          "depth_ppm": 471.9,
+          "draws": null,
+          "mask_koi": true
+        }
+      ]
+    }
+  ]
+}
