@@ -1,0 +1,3 @@
+# GJ 283 B discovery extension
+
+Sectors 108–111 belong to the discovery group. The available catalogue reductions returned no usable light curves. Before requesting image data we will use 11 by 11 pixel TESSCut stamps, a 1.55 pixel circular aperture with background estimated outside 3.6 pixels, and a 2.35 pixel sensitivity check. Select quality-zero exposures. Check the primary signed dimming and brightening forecasts in triggers.json with no timing adjustments. Report the additional likelihoods marginalized over the fitted native-cadence period uncertainty as a diagnostic. Only sector 61 is reserved. No other sector or alternate aperture constitutes a held-out confirmation in this design.
