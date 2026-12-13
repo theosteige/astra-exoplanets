@@ -48,7 +48,8 @@ def download(r,seq):
                     break
                 except Exception as exc:
                     errors.append((sec,lab,url.split('/')[2],type(exc).__name__,str(exc).split(' for url:')[0][:110]))
-                    if getattr(getattr(exc,'response',None),'status_code',0)==404:break
+                    # A mirrored 404 is not proof of an empty visit at the archive.
+                    if url==link:break
             if records and records[-1]['SECTOR']==sec:break
     obs=np.vstack(parts)if parts else np.empty((0,4),'d')
     header=dict(tic=int(r.tic),allowed=sorted(seq),records=records,errors=errors)

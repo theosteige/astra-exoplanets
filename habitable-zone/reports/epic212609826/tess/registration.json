@@ -1,0 +1,238 @@
+{
+  "epic": 212609826,
+  "tic": 178927572,
+  "gaia": "3623596635563322112",
+  "utc": "2026-12-13T23:43:25.998578+00:00",
+  "time_standard": "BJD_TDB minus 2457000. Posterior epoch_bkjd minus 2167 plus cycle times period_d.",
+  "prediction_levels": [
+    0.025,
+    0.16,
+    0.5,
+    0.84,
+    0.975
+  ],
+  "jobs": [
+    {
+      "tic": 178927572,
+      "sector": 46,
+      "camera": 4,
+      "ccd": 3,
+      "col": 1730.63291603529,
+      "row": 301.46025276026046,
+      "midpoint": 2568.067205000203,
+      "edge": 301.46025276026046,
+      "ra": 199.67306520267613,
+      "dec": -10.367395119107435,
+      "role": "reserved",
+      "label": "EPIC 212609826"
+    },
+    {
+      "tic": 178927572,
+      "sector": 91,
+      "camera": 1,
+      "ccd": 1,
+      "col": 1716.8767033045435,
+      "row": 593.3597635083979,
+      "midpoint": 3788.5,
+      "edge": 376.1232966954565,
+      "ra": 199.6730261702394,
+      "dec": -10.367393846235032,
+      "role": "reserved",
+      "label": "EPIC 212609826"
+    }
+  ],
+  "windows": [
+    {
+      "sector": 46,
+      "file_count": 3707,
+      "filename_start_utc_jd_minus_2457000": [
+        2551.561759259086,
+        2578.693692129571
+      ],
+      "events": [
+        {
+          "cycle": 130,
+          "filename_dates_within_0p03d": 9,
+          "predicted_btjd": {
+            "all": [
+              2554.0744226217716,
+              2554.08339028061,
+              2554.091362694002,
+              2554.098875219464,
+              2554.1061929749358
+            ],
+            "guard1": [
+              2554.0743084580395,
+              2554.084425014372,
+              2554.0937028269364,
+              2554.102370545217,
+              2554.110546088246
+            ],
+            "guard2": [
+              2554.062635595809,
+              2554.0766698369193,
+              2554.0885756636603,
+              2554.0996633656864,
+              2554.1104721275233
+            ]
+          }
+        },
+        {
+          "cycle": 131,
+          "filename_dates_within_0p03d": 9,
+          "predicted_btjd": {
+            "all": [
+              2572.025439179526,
+              2572.0344755812866,
+              2572.0425210885637,
+              2572.05008281697,
+              2572.057474210619
+            ],
+            "guard1": [
+              2572.025335480269,
+              2572.0355246853755,
+              2572.044900036392,
+              2572.05366334586,
+              2572.061892603635
+            ],
+            "guard2": [
+              2572.0135687529328,
+              2572.0277266581843,
+              2572.0397275518035,
+              2572.05089799894,
+              2572.061798276321
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "sector": 91,
+      "file_count": 9983,
+      "filename_start_utc_jd_minus_2457000": [
+        3775.284351851791,
+        3802.754247684963
+      ],
+      "events": [
+        {
+          "cycle": 198,
+          "filename_dates_within_0p03d": 0,
+          "predicted_btjd": {
+            "all": [
+              3774.743417336152,
+              3774.7575847130756,
+              3774.7703206800734,
+              3774.782132546409,
+              3774.7940070828163
+            ],
+            "guard1": [
+              3774.7439226470156,
+              3774.7604687897306,
+              3774.7752040421437,
+              3774.789495827904,
+              3774.8023549541185
+            ],
+            "guard2": [
+              3774.726214832329,
+              3774.7488727490013,
+              3774.7678498272144,
+              3774.7848546716336,
+              3774.8024658939053
+            ]
+          }
+        },
+        {
+          "cycle": 199,
+          "filename_dates_within_0p03d": 26,
+          "predicted_btjd": {
+            "all": [
+              3792.6944347873073,
+              3792.708676157237,
+              3792.7214850521536,
+              3792.7333600367656,
+              3792.745310900275
+            ],
+            "guard1": [
+              3792.694936539225,
+              3792.711592390918,
+              3792.7264123875657,
+              3792.740772342522,
+              3792.753707435274
+            ],
+            "guard2": [
+              3792.6771483469456,
+              3792.6999320072387,
+              3792.719011791757,
+              3792.7361085618018,
+              3792.75380418596
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "withheld": [
+    "TESS S46 all target images",
+    "TESS S91 all target images",
+    "other external epoch photometry and spectroscopy reserved separately"
+  ],
+  "files": {
+    "src/astrometric_field.py": "d703967a325d34c62faaca31f54987e81e9dd5b344ce0f8bb02a485869a17e80",
+    "src/cut_train.py": "87b76ac77c4c92aaa06a878ee6d1ad12ebf6c95865cff4ddcf734e48fd7d3e82",
+    "src/ext_forecast.py": "8a8a8f7ed1ca94f534e1389e2aad733218c3af2e0fc5dabff145d87f4795eacb",
+    "src/ext_injection.py": "07320f69e6a158859766de889067f6b14e60a7211582926071d8ce7028a38ea8",
+    "src/ext_measure.py": "5a8f69c354f61ab0bf7d55c1bafd3fde69c1e78b728d431e67f3ca4858724f15",
+    "src/ext_score.py": "8689fe48f2f2bbd50a1df7871971275dc9191cbf93d832df9eb29960cd19b506",
+    "src/ext_tess_pixels.py": "544768a7b209bef3a5ed38da09c2000e1939a27049269b7e8db36e6c6a731130",
+    "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "src/footprint.py": "37e32ad7ac5ef0a3e8c2e5ca04170a9dcb6dd268f55a86874e4a82f37a364f1f",
+    "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "src/harmonics.py": "f06a1c63f049ecf66148ba3161ce8f7f36360ce925ef633929153a3d3a9f3caa",
+    "src/hybrid_design.py": "d01afe3de79a1410798614cf74d02fb4efe9c02b89e79f6d901ace822856223e",
+    "src/hybrid_ffi.py": "92f3a83834c56b96b74d329e6e8d035427fec48a9336a8c8d11cd183b61c68bc",
+    "src/k2_fields.py": "c95d2a99d3d16f22473ba5793d7e266ce5c10f8fc1fc3eae7ac64c3939aca5ba",
+    "src/known_fields.py": "f7a0b49b7db49d813218d11c9f235b71dfa33a53d8da6e6f4e54d7ed6ac032c8",
+    "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "src/mixed_search.py": "602940925432faff27d3c016832db776146d224a535d7c542b9b7df78098172c",
+    "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+    "src/public_records.py": "fd9c3a55785b2317130e5dc77b9faa4b3ba2abd7133a9539568c4062f6c35619",
+    "src/review.py": "6c28633c04e505d0bd391efec0050f4919c22a509e5cdde996bd97cb6fa41cad",
+    "src/select_stars.py": "3416fd6a3d9aaa0fbb7a86e0394e14b081987e97f8ac6596f737f6f793e2acd0",
+    "src/whiten.py": "5b0d25b19085d63cf5ac9ec7de45b4c67317c68858358c80a15fd21e997180b0",
+    "k2/findings/secondary/212609826/combined/posterior.csv": "0646b6bbfd7449af7ffef3540ab96a60ed80e32bcbb0373b35f4a7a4d8940764",
+    "k2/findings/secondary/212609826/combined/camera/guard1_posterior.csv": "2d28fdb939aadc026d22a6964369f5ab156ba0ce52401f922ecd15544aea03f6",
+    "k2/findings/secondary/212609826/combined/camera/guard2_posterior.csv": "3640bcad4753d24308fd11ef1bdc14ace45f7646c0b655cdd968c0a10a5ce591",
+    "reports/epic212609826/fields/152701771.csv": "fe7753eb6499546bf1e096aaf7fa363c5cb586401eb77c09a197dbd9f23a09f3",
+    "reports/epic212609826/fields/152701771.csv.meta": "92d5f145e3b3c9824c957fe77f1de9dfe6f8d6c0d5c8abcfe15c5effeb132752",
+    "reports/epic212609826/fields/178927572.csv": "642998a2a22daca8465378c0d5a74b9f13565fd17cc3f7e7051ce80458a19e9d",
+    "reports/epic212609826/fields/178927572.csv.meta": "09c640e53ab9b090a6c4baec4136561d775d547d51b514ba96c0f5ed7fe3153a",
+    "reports/epic212609826/fields/197221381.csv": "8db8e1c7f57aebf8aab2fe67e9f41d9b39295e231dd460507c9d0b86295c4adc",
+    "reports/epic212609826/fields/197221381.csv.meta": "a40881cb0394f6956c788975c8ca3699c11d6c73989c7218c83f9fb4ccfbb53c",
+    "reports/epic212609826/fields/220029715.csv": "5a67ad9f814d76f7b5ac9d8e45ef4082d619a495e2cef70a90b03501ba61435c",
+    "reports/epic212609826/fields/220029715.csv.meta": "215ae538003e206eec7b6505801f8195b8abf71342ef383ddd0d37babe4a2e0f",
+    "reports/epic212609826/fields/281837575.csv": "4e31b7c9d1aa6b37f2e337cbd0c7f83d8acbbf5c911d6ea8092138acc0e5275f",
+    "reports/epic212609826/fields/281837575.csv.meta": "6c5e978bd0bf8a72464d9766d2d7722910800412d0116c6fae48f2eff8b5b9e0",
+    "reports/epic212609826/fields/330621494.csv": "739e3db3fa5dadbc46bea9a28dfc2540079476be537e5c2f7ebf60171e8cfcb6",
+    "reports/epic212609826/fields/330621494.csv.meta": "ecdca6035852234525904fd69f5c551380f73a7a7d953c68c44971a1dcbd0f2a",
+    "reports/epic212609826/fields/443616612.csv": "ccbb1ea8b6a66477a2a9efcb2b3bcdd912e2cbcf6a23e179553f8b0039b8acba",
+    "reports/epic212609826/fields/443616612.csv.meta": "a96e901707bd41b1bd0c98c31e4e50f73939bf3331b5b8509545c52c270137ca",
+    "reports/epic212609826/fields.json": "ff9a3a9289fb1aa704a908c7375718f1fae19c3881b949424a07e0555ffde8e3",
+    "reports/epic212609826/catalogue_check.json": "289e91c7b23b475f6cb52bdac341340d748b0b8ca51671d7878c8011b83a430d",
+    "reports/epic212609826/public_repositories.json": "35fa2e28d22d42272906e0608f5d43c9d476bf8b904cce3f8d73db0deb31d598",
+    "k2/findings/secondary/212609826/c17/result.json": "82b26d45c35a7e1beca92434993d0a6e7ec7d63b41b1948e5da86b39b1bb1d4f",
+    "k2/findings/secondary/212609826/combined/camera/reset_stress.csv": "95225d240e87d71f46cddb1b0a1de602b472f07d418149bd580b2cc45d45fcf3",
+    "reports/epic212609826/tess/geometry.json": "15560f7b065985d3ef391210723c08fbaddc064f6a0254c695ad307884170c53",
+    "reports/epic212609826/tess/prf.json": "f11490ed60621c09d6bccf7b871d7e033c62da9f52df2918b6eeaac91f3ba33a",
+    "reports/epic212609826/tess/control_receipts.json": "e9098f5b24f8678d65ea7c95dce9d300ab3e439db667894f34e1e9e9d2098a01",
+    "reports/epic212609826/tess/control_photometry.json": "7e7d4f8c5e5618a8737d565318596ff9c8db19024e68bcefcf6006f13f637803",
+    "reports/epic212609826/tess/controls.csv": "c4996e5048ee6ddfbd0ee3c2c1811b448e9c3b9a94043cea7c9acb11512ac645",
+    "reports/epic212609826/tess/high.csv": "f7ce5e69fe86540ef6d4ff2cb7afbd5f65ede74e8fd9a33c7e1f526af5d94baf",
+    "reports/epic212609826/tess/controls.csv.meta": "30f9630900cfd8d0888c3eadaee57703e263e0fd093d8dae99e07d91a049c6ab",
+    "reports/epic212609826/tess/high.csv.meta": "0d22a4e0c3d611a184f04f8b3fe1956cc49028ee827abfed621078cc2f288bfa",
+    "reports/epic212609826/tess/ffi46.sh.meta": "0172fdd012c4cb65c8486d0b33c03a016261dbcc2bc056874ad97c0995190cc3",
+    "reports/epic212609826/tess/ffi91.sh.meta": "587747a7672b31d9d47479d6942b42ea979782ca7c4d27890681324bc6953d8f",
+    "reports/epic212609826/tess/protocol.md": "df74d13fa16c4e93ea1dddedae4288c3d194fc0d2af3e15ea25d68dec942c643",
+    "reports/epic212609826/tess/injection.csv": "92aa3082a21a743012ca556fed49689b38102d35eee0a24c565777082ebaf74b",
+    "reports/epic212609826/tess/benchmarks.json": "516bacefc87c7b88ecdbc4243fe4343e519e2e5a1ad11cdbb57a0016aa37e153"
+  }
+}
