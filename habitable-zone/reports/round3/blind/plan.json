@@ -1,0 +1,132 @@
+{
+  "utc": "2026-12-13T23:02:13.576903+00:00",
+  "folder": "round3",
+  "test": [
+    {
+      "tic": 365331306,
+      "clocks": {
+        "dip": {
+          "sign": 1,
+          "btjd": 1430.6369732440337,
+          "period": 24.720099634743686,
+          "hours": 1.9532847867250713,
+          "ingress": 0.1906592845120298,
+          "depth_ppm": 1356.2212383525507
+        },
+        "bright": {
+          "sign": -1,
+          "period": 29.031156156,
+          "btjd": 1421.6722222,
+          "hours": 1.2693333333273602,
+          "depth_ppm": 2209.6617687,
+          "rank": 1,
+          "score": 5.9372093232,
+          "z": 6.7319636182,
+          "kind": "multi"
+        }
+      },
+      "visits": [
+        {
+          "kind": "spoc2",
+          "sector": 42,
+          "file": "tess2021232031932-s0042-0000000365331306-0213-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "tic": 233609595,
+      "clocks": {
+        "dip": {
+          "sign": 1,
+          "btjd": 1816.4748236620555,
+          "period": 56.63149617477652,
+          "hours": 5.22591230501333,
+          "ingress": 0.1574553991345383,
+          "depth_ppm": 431.2675504812182
+        },
+        "bright": {
+          "sign": -1,
+          "period": 101.24618056,
+          "btjd": 1833.9138889,
+          "hours": 6.496000000089601,
+          "depth_ppm": 491.38074284,
+          "rank": 1,
+          "score": 5.8212112054,
+          "z": 6.4320902976,
+          "kind": "multi"
+        }
+      },
+      "visits": [
+        {
+          "kind": "spoc2",
+          "sector": 18,
+          "file": "tess2019306063752-s0018-0000000233609595-0162-s_lc.fits"
+        },
+        {
+          "kind": "spoc2",
+          "sector": 21,
+          "file": "tess2020020091053-s0021-0000000233609595-0167-s_lc.fits"
+        },
+        {
+          "kind": "spoc2",
+          "sector": 26,
+          "file": "tess2020160202036-s0026-0000000233609595-0188-s_lc.fits"
+        },
+        {
+          "kind": "spoc2",
+          "sector": 47,
+          "file": "tess2021364111932-s0047-0000000233609595-0218-s_lc.fits"
+        },
+        {
+          "kind": "spoc2",
+          "sector": 51,
+          "file": "tess2022112184951-s0051-0000000233609595-0223-s_lc.fits"
+        },
+        {
+          "kind": "spoc2",
+          "sector": 54,
+          "file": "tess2022190063128-s0054-0000000233609595-0227-s_lc.fits"
+        },
+        {
+          "kind": "qlp",
+          "sector": 57,
+          "url": "https://archive.stsci.edu/hlsps/qlp/s0057/0000/0002/3360/9595/hlsp_qlp_tess_ffi_s0057-0000000233609595_tess_v01_llc.fits",
+          "camera": 4,
+          "ccd": 1
+        },
+        {
+          "kind": "qlp",
+          "sector": 58,
+          "url": "https://archive.stsci.edu/hlsps/qlp/s0058/0000/0002/3360/9595/hlsp_qlp_tess_ffi_s0058-0000000233609595_tess_v01_llc.fits",
+          "camera": 4,
+          "ccd": 1
+        }
+      ]
+    }
+  ],
+  "phases": 384,
+  "sha256": {
+    "reports/round3/triggers.json": "5586f06a5d526a5f6a9e42e0bf74b3e7bb255b12655b0370ffd3ed4cd1330a48",
+    "reports/round3/catalogue_check.json": "44d13c51cafa64c2166096ab2f0dbbee2ff95dd26288f7dbf6bb6f209b93a663",
+    "reports/round3/diagnostic_replay.json": "ccb29f8620af31dd1ee75de44addb74de276c952fd3bfabfb46b4a8393590264",
+    "reports/round3/blind/method.md": "54b8526d5d972a4fde18b053933a6414c5967f18df1b720d5a850ce8a049964e",
+    "reports/discovery/nearby_samples.csv": "82dd1bb6eaf73ad1f79d7d9be54a76d78426c73f9f304d9cfcccca2c00054fdc",
+    "survey/hybrid/split.json": "3cdbbba35b8078ed885f2a49ad7a47324ba8752b5f59d8b89f4998b73f83aecb",
+    "survey/visits.csv.gz": "210ffdb166785afe985bf26fd8004009a7425310cf1d4da0af28f1245c4595df",
+    "survey/hybrid/visits.csv.gz": "1676257be235332228a91e1ac4aa440d570197665134cd3cd2de6f3eddb0e164",
+    "src/prediction.py": "b1a24c29d29abd61b3821c006c6838c75d2e3f77b833ccce60e5a20f9af25af0",
+    "src/local_clock.py": "1e3722ffd0753b1286a8cc5c76b25113dd52fb0ca18dddd2f0de31efc169cc49",
+    "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "src/cut_compare.py": "aedb93b4f41a271b0f21410b3ef1b5a798941caed2936f5822351023a264fa7f",
+    "src/hybrid_ffi.py": "92f3a83834c56b96b74d329e6e8d035427fec48a9336a8c8d11cd183b61c68bc",
+    "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+    "reports/round3/365331306/primary.json": "b76569510fcce1747a8b83bdfcb2ed474c4d914b9b687b17fe04739857e44b96",
+    "reports/round3/365331306/draws.csv": "45aedd7b52b44a96e831770f73491ef2c9383c1ea94b595721fa783fdd0b2e35",
+    "provenance/scix/tic365331306.json": "b6b71eebe44b20ce9cf2508da20a2880b48e940eec768c5978ee6ee3ac9686dd",
+    "reports/round3/233609595/primary.json": "751c36bc80fc3bc8366c9bd492e660011b7cc54a78e92f8c20b8437c7b872c6c",
+    "reports/round3/233609595/draws.csv": "dcad16b5bda3acdf480d7dcee9f5310ba1701cebcd68d950ae7dcd88a8d925fe",
+    "provenance/scix/tic233609595.json": "b397dcc9a3c07ed027007cc7e6440b6b3f385756de08418d5ff5d76d6a3e4908"
+  }
+}
