@@ -1,0 +1,37 @@
+# Raw measurements, intermediate matrices and source snapshots
+/cache/
+/scan/
+/refs/
+/downloads/
+/figwork/
+/temp/
+/data/
+/diagnostics/
+*.npz
+*.npy
+*.parquet
+*.pkl
+*.bin
+*.bz2
+*.tgz
+*.xz
+*.gz
+*.ipynb
+*.html
+*.sqlite*
+*.db
+# Only summary products and locked discovery inputs
+/survey/*
+!/survey/visits.csv.gz
+!/survey/stars.csv
+!/survey/automated.csv
+!/survey/sample.lock.json
+!/survey/controls.csv
+!/survey/summary.json
+!/survey/selected.csv
+!/survey/prior_visits.csv
+!/survey/retro_short.csv
+# Explicitly reviewed compact deliverables
+!/packages/**/*.npz
+!/packages/**/*.csv.gz
+!/provenance/*.csv.gz
