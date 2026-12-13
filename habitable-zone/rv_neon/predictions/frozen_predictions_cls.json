@@ -1,0 +1,277 @@
+{
+  "protocol_version": "rv_neon_blind_holdout_cls_v1",
+  "frozen_utc": "2026-12-13T22:28:25.661202+00:00",
+  "discovery_dataset": "CARMENES DR1 (GAVO TAP + CAB CRX)",
+  "holdout_rule": "Strictly disjoint Keck/HIRES + APF (CLS Rosenthal et al. 2021, cls6.parquet) with SVal activity vetting.",
+  "sign_convention": "v_pred(t) = a_cos * cos(2*pi*(t - t_ref_bjd)/P) + b_sin * sin(2*pi*(t - t_ref_bjd)/P), t in BJD TDB, v in m/s.",
+  "predictions": [
+    {
+      "carmenes_id": "J00184+440",
+      "star": "GQ And",
+      "ra_j2000": 4.6076,
+      "dec_j2000": 44.02725,
+      "mass_msun": 0.161,
+      "p_hz_in_opt": 9.380297536251032,
+      "p_hz_out_opt": 39.73380254484915,
+      "tier": "primary_clean",
+      "note": "GJ 15 B, 1.49 Me, N_carm=104, CLS 1326b n=30",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 1.4774585926056913,
+      "carmenes_p_crx": 0.031003483655341727,
+      "carmenes_r_crx": -0.3764603895356375,
+      "n_carmenes_nights": 104,
+      "carmenes_bjd_min": 2457400.3205844793,
+      "carmenes_bjd_max": 2458846.309148764,
+      "carmenes_bjd_mean": 2458061.527955139,
+      "carmenes_span_days": 1445.9885642845184,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.06564511692770755,
+      "sigma_freq_dinv": 8.144864467872351e-05,
+      "period_pred_d": 15.23342552807487,
+      "sigma_period_d": 0.018900748770732598,
+      "a_cos_ms": -1.1718165563270544,
+      "b_sin_ms": 0.534196619256058,
+      "K_pred_ms": 1.28783542027186,
+      "se_K_ms": 0.27196274187725594,
+      "cov_ab": [
+        [
+          0.07141894015916354,
+          -0.004085712230836872
+        ],
+        [
+          -0.004085712230836862,
+          0.06828415232255547
+        ]
+      ],
+      "phi_rad": 2.713867540676146,
+      "t_rv_max_bjd": 2458006.5797039326,
+      "sigma_jit0_ms": 1.6888461318859638,
+      "sigma_jit1_ms": 1.426480127187583,
+      "dlnl_carmenes": 9.899577767047077
+    },
+    {
+      "carmenes_id": "J16167+672N",
+      "star": "EW Dra",
+      "ra_j2000": 244.18881,
+      "dec_j2000": 67.25624,
+      "mass_msun": 0.452,
+      "p_hz_in_opt": 28.6700378287272,
+      "p_hz_out_opt": 119.22779659002074,
+      "tier": "primary_clean",
+      "note": "GJ 617 B, 5.56 Me, N_carm=98, CLS 147379b n=39",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 5.577910180276657,
+      "carmenes_p_crx": 0.07426363747004763,
+      "carmenes_r_crx": -0.0723151580385078,
+      "n_carmenes_nights": 98,
+      "carmenes_bjd_min": 2457397.705299019,
+      "carmenes_bjd_max": 2459032.435089938,
+      "carmenes_bjd_mean": 2458297.2219929197,
+      "carmenes_span_days": 1634.7297909189947,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.02363220957633513,
+      "sigma_freq_dinv": 5.783285800625197e-05,
+      "period_pred_d": 42.31512913635389,
+      "sigma_period_d": 0.10355378945646948,
+      "a_cos_ms": 1.1891258158904652,
+      "b_sin_ms": 1.2674848708625155,
+      "K_pred_ms": 1.737969534797009,
+      "se_K_ms": 0.3375983375659296,
+      "cov_ab": [
+        [
+          0.10528489390509285,
+          0.002643044304248657
+        ],
+        [
+          0.0026430443042486907,
+          0.11666010068407394
+        ]
+      ],
+      "phi_rad": 0.817284573638664,
+      "t_rv_max_bjd": 2458005.5041353363,
+      "sigma_jit0_ms": 2.149433168814488,
+      "sigma_jit1_ms": 1.7684897565478952,
+      "dlnl_carmenes": 11.558863433781028
+    },
+    {
+      "carmenes_id": "J18346+401",
+      "star": "LP 229-17",
+      "ra_j2000": 278.65272,
+      "dec_j2000": 40.124,
+      "mass_msun": 0.409,
+      "p_hz_in_opt": 23.631079520310546,
+      "p_hz_out_opt": 99.15074785229831,
+      "tier": "primary_clean",
+      "note": "GJ 4063, 3.43 Me, N_carm=75, CLS gl4063 n=19",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 3.45202728702667,
+      "carmenes_p_crx": 0.028523599464388014,
+      "carmenes_r_crx": 0.2189816649229056,
+      "n_carmenes_nights": 75,
+      "carmenes_bjd_min": 2457474.661814291,
+      "carmenes_bjd_max": 2459178.3005173625,
+      "carmenes_bjd_mean": 2458279.4004042638,
+      "carmenes_span_days": 1703.6387030715123,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.03207263373748125,
+      "sigma_freq_dinv": 7.40847487786539e-05,
+      "period_pred_d": 31.179229251489982,
+      "sigma_period_d": 0.07202106896226775,
+      "a_cos_ms": -0.7166470223112223,
+      "b_sin_ms": -1.0520085515948485,
+      "K_pred_ms": 1.2729119950790913,
+      "se_K_ms": 0.28951404638684125,
+      "cov_ab": [
+        [
+          0.11918832568877119,
+          -0.005070463781720672
+        ],
+        [
+          -0.005070463781720676,
+          0.0743128669338369
+        ]
+      ],
+      "phi_rad": -2.1688053003475916,
+      "t_rv_max_bjd": 2457989.23767574,
+      "sigma_jit0_ms": 1.5579909873588578,
+      "sigma_jit1_ms": 1.2443360423119396,
+      "dlnl_carmenes": 8.894351346584756
+    },
+    {
+      "carmenes_id": "J16167+672S",
+      "star": "HD 147379",
+      "ra_j2000": 244.17811,
+      "dec_j2000": 67.23884,
+      "mass_msun": 0.645,
+      "p_hz_in_opt": 57.00755932971217,
+      "p_hz_out_opt": 228.9759711712566,
+      "tier": "primary_clean",
+      "note": "GJ 617 A, 8.16 Me, N_carm=177, CLS 147379a n=90",
+      "known_periods_subtracted": [
+        86.58
+      ],
+      "msini_pred_me": 8.159668830847009,
+      "carmenes_p_crx": 0.28353691560292293,
+      "carmenes_r_crx": 0.2303415296156234,
+      "n_carmenes_nights": 177,
+      "carmenes_bjd_min": 2457397.692135427,
+      "carmenes_bjd_max": 2459032.4120936,
+      "carmenes_bjd_mean": 2458097.52055198,
+      "carmenes_span_days": 1634.7199581726454,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.016706255788628416,
+      "sigma_freq_dinv": 8.239225951083684e-05,
+      "period_pred_d": 59.857816895194325,
+      "sigma_period_d": 0.29520802541153407,
+      "a_cos_ms": 1.5334590683349096,
+      "b_sin_ms": -0.9172370634025693,
+      "K_pred_ms": 1.7868465364260966,
+      "se_K_ms": 0.41896845876787775,
+      "cov_ab": [
+        [
+          0.16547531286236497,
+          -0.00852289139143677
+        ],
+        [
+          -0.008522891391436827,
+          0.1751525998186661
+        ]
+      ],
+      "phi_rad": -0.5390573858337179,
+      "t_rv_max_bjd": 2457994.8645795533,
+      "sigma_jit0_ms": 3.5665558249754223,
+      "sigma_jit1_ms": 3.353886504851498,
+      "dlnl_carmenes": 8.71476833324374
+    },
+    {
+      "carmenes_id": "J07274+052",
+      "star": "Luyten's Star",
+      "ra_j2000": 111.85208,
+      "dec_j2000": 5.22579,
+      "mass_msun": 0.281,
+      "p_hz_in_opt": 15.88466680598867,
+      "p_hz_out_opt": 66.99201732822918,
+      "tier": "positive_control",
+      "note": "Known planet GJ 273 b (18.650 d) \u2014 CLS check",
+      "known_periods_subtracted": [
+        4.7234
+      ],
+      "msini_pred_me": 2.8038580596122658,
+      "carmenes_p_crx": 0.43295068521011887,
+      "carmenes_r_crx": -0.2545747057740796,
+      "n_carmenes_nights": 196,
+      "carmenes_bjd_min": 2457395.5802868675,
+      "carmenes_bjd_max": 2459209.459414066,
+      "carmenes_bjd_mean": 2457945.930712007,
+      "carmenes_span_days": 1813.8791271983646,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.05356711916532312,
+      "sigma_freq_dinv": 8.527268802604592e-05,
+      "period_pred_d": 18.668168376083848,
+      "sigma_period_d": 0.029717575310303543,
+      "a_cos_ms": 1.1711234026735622,
+      "b_sin_ms": -1.0538526163074982,
+      "K_pred_ms": 1.5754794067800002,
+      "se_K_ms": 0.2887953124092483,
+      "cov_ab": [
+        [
+          0.07882084434288585,
+          0.0004939661937273286
+        ],
+        [
+          0.0004939661937272956,
+          0.09015895324567509
+        ]
+      ],
+      "phi_rad": -0.7327403486305668,
+      "t_rv_max_bjd": 2457997.8229322336,
+      "sigma_jit0_ms": 2.7098341994242916,
+      "sigma_jit1_ms": 2.4669523857162874,
+      "dlnl_carmenes": 13.8724966504235
+    },
+    {
+      "carmenes_id": "J13299+102",
+      "star": "BD+11 2576",
+      "ra_j2000": 202.49911,
+      "dec_j2000": 10.37716,
+      "mass_msun": 0.481,
+      "p_hz_in_opt": 35.525801625458364,
+      "p_hz_out_opt": 145.5974706200069,
+      "tier": "positive_control",
+      "note": "Known planet GJ 514 b (140.43 d) \u2014 CLS check",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 4.642122934092315,
+      "carmenes_p_crx": 0.8748858936093628,
+      "carmenes_r_crx": -0.11337625057702962,
+      "n_carmenes_nights": 249,
+      "carmenes_bjd_min": 2457397.75608182,
+      "carmenes_bjd_max": 2459183.7486799723,
+      "carmenes_bjd_mean": 2458398.4907491473,
+      "carmenes_span_days": 1785.9925981522538,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.007101037360815313,
+      "sigma_freq_dinv": 7.015540219960001e-05,
+      "period_pred_d": 140.82449495592908,
+      "sigma_period_d": 1.3912895512571155,
+      "a_cos_ms": -0.8535260649096953,
+      "b_sin_ms": -0.36790563088322703,
+      "K_pred_ms": 0.9294413896076582,
+      "se_K_ms": 0.23170081627923542,
+      "cov_ab": [
+        [
+          0.05042815915806926,
+          0.0036951259655552795
+        ],
+        [
+          0.003695125965555255,
+          0.05407063300431158
+        ]
+      ],
+      "phi_rad": -2.734615480576471,
+      "t_rv_max_bjd": 2457938.7092970964,
+      "sigma_jit0_ms": 2.0568515676868744,
+      "sigma_jit1_ms": 1.9518841845139026,
+      "dlnl_carmenes": 7.817263971586044
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "protocol_version": "rv_neon_blind_holdout_v1",
+  "frozen_utc": "2026-12-13T22:22:38.521516+00:00",
+  "discovery_dataset": "CARMENES DR1 (GAVO TAP carmenes.rvs + CAB SERVAL+RACOON, 2016-2020)",
+  "holdout_rule": "Strictly disjoint spectrographs (DACE HARPS/ESPRESSO/HARPS-N/SOPHIE/CORALIE and/or ESO Phase 3 NIRPS/HARPS/ESPRESSO). No CARMENES exposures in holdout.",
+  "sign_convention": "v_pred(t) = a_cos * cos(2*pi*(t - t_ref_bjd)/P) + b_sin * sin(2*pi*(t - t_ref_bjd)/P), with t in BJD (TDB) and v in m/s. Note DACE rjd = BJD - 2400000.0 (verify against positive controls).",
+  "primary_test_definition": {
+    "test_1_fixed_phase": "Project holdout RVs (after instrument offsets, linear trend, and known_periods_subtracted) onto frozen unit template u(t) = (a_cos/K)*cos + (b_sin/K)*sin at exact frozen P. Report K_hold, se_K, signed z_fixed = K_hold/se_K, one-sided p_fixed, and exact Student-t dlnL_fixed.",
+    "test_2_prior_freq_marg": "Integrate holdout predictive log-likelihood over Gaussian frequency prior N(freq_pred, sigma_freq^2) across +-3 sigma_f (61 points) with fixed discovery (a_cos, b_sin) phase propagated analytically from t_ref_bjd (no free phase retiming), plus report free-phase K_free, dphi_deg at f_best.",
+    "test_3_holdout_ccf_veto": "Check holdout CCF FWHM, BIS, contrast, R'HK, Halpha, Na D periodogram power at frozen P and re-evaluate z_fixed after linearly detrending holdout RVs against available CCF indicators.",
+    "confirmation_criteria": "A candidate is considered archivally confirmed ONLY if: (a) z_fixed >= 3.0 (or prior-integrated dlnL >= 4.5 with K_hold consistent within 2 sigma of K_pred and |dphi| < 45 deg), (b) no significant holdout CCF/activity peak at P and signal survives CCF detrending, (c) positive controls pass with correct phase sign."
+  },
+  "predictions": [
+    {
+      "carmenes_id": "J05421+124",
+      "star": "V1352 Ori",
+      "ra_j2000": 85.53862,
+      "dec_j2000": 12.48933,
+      "mass_msun": 0.228,
+      "p_hz_in_opt": 12.580616014311039,
+      "p_hz_out_opt": 53.289963423162824,
+      "tier": "primary_clean",
+      "note": "M4.0V, 2.26 Me, p_crx=0.85, DACE=129 HARPS",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 2.269190876630187,
+      "n_carmenes_nights": 49,
+      "carmenes_bjd_min": 2457400.4541951614,
+      "carmenes_bjd_max": 2459078.6749398243,
+      "carmenes_bjd_mean": 2458047.5648756707,
+      "carmenes_span_days": 1678.2207446629182,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.07558976439264005,
+      "sigma_freq_dinv": 6.015430937066099e-05,
+      "period_pred_d": 13.22930436461801,
+      "sigma_period_d": 0.010527876014723393,
+      "a_cos_ms": -1.6439411840616727,
+      "b_sin_ms": 0.011526653387921084,
+      "K_pred_ms": 1.643981593690276,
+      "se_K_ms": 0.3278357855544848,
+      "cov_ab": [
+        [
+          0.10735018634047024,
+          -0.009054400626722659
+        ],
+        [
+          -0.009054400626722666,
+          0.090071361029876
+        ]
+      ],
+      "phi_rad": 3.134581171298194,
+      "t_rv_max_bjd": 2458006.599889442,
+      "sigma_jit0_ms": 1.3700760736611386,
+      "sigma_jit1_ms": 0.8719799802765972,
+      "dlnl_carmenes": 10.149247954973873
+    },
+    {
+      "carmenes_id": "J12479+097",
+      "star": "Wolf 437",
+      "ra_j2000": 191.98594,
+      "dec_j2000": 9.7514,
+      "mass_msun": 0.309,
+      "p_hz_in_opt": 17.775799487773323,
+      "p_hz_out_opt": 74.80307708258107,
+      "tier": "primary_clean",
+      "note": "GJ 486, 2.42 Me, p_crx=0.042, DACE=65 ESPRESSO+HARPS",
+      "known_periods_subtracted": [
+        1.46712127
+      ],
+      "msini_pred_me": 2.422886655856001,
+      "n_carmenes_nights": 69,
+      "carmenes_bjd_min": 2457400.7408134,
+      "carmenes_bjd_max": 2459013.4340188666,
+      "carmenes_bjd_mean": 2458437.406427763,
+      "carmenes_span_days": 1612.693205466494,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.03265405665104564,
+      "sigma_freq_dinv": 7.729099102599091e-05,
+      "period_pred_d": 30.624066427225305,
+      "sigma_period_d": 0.07248607634574634,
+      "a_cos_ms": -1.06557714249571,
+      "b_sin_ms": 0.1963379674046666,
+      "K_pred_ms": 1.083514302653139,
+      "se_K_ms": 0.2489700976564323,
+      "cov_ab": [
+        [
+          0.0638696497103623,
+          0.006756841616536276
+        ],
+        [
+          0.00675684161653627,
+          0.07984842319729828
+        ]
+      ],
+      "phi_rad": 2.959381283089576,
+      "t_rv_max_bjd": 2458014.423940178,
+      "sigma_jit0_ms": 1.293771781238636,
+      "sigma_jit1_ms": 0.9747918155211108,
+      "dlnl_carmenes": 8.000307877770581
+    },
+    {
+      "carmenes_id": "J03133+047",
+      "star": "CD Cet",
+      "ra_j2000": 48.34549,
+      "dec_j2000": 4.77482,
+      "mass_msun": 0.161,
+      "p_hz_in_opt": 8.492854542884828,
+      "p_hz_out_opt": 36.260703007509186,
+      "tier": "primary_clean",
+      "note": "1.37 Me, p_crx=0.53, DACE=26 ESPRESSO+HARPS",
+      "known_periods_subtracted": [
+        2.2907
+      ],
+      "msini_pred_me": 1.3693339366670259,
+      "n_carmenes_nights": 102,
+      "carmenes_bjd_min": 2457621.678882268,
+      "carmenes_bjd_max": 2458804.5211665346,
+      "carmenes_bjd_mean": 2458500.2742347345,
+      "carmenes_span_days": 1182.842284266837,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.07847443396851664,
+      "sigma_freq_dinv": 0.00011436734752851412,
+      "period_pred_d": 12.743003669210186,
+      "sigma_period_d": 0.018571443659961707,
+      "a_cos_ms": 0.27723195483810187,
+      "b_sin_ms": -1.236057489458242,
+      "K_pred_ms": 1.2667658323578068,
+      "se_K_ms": 0.3175615965551064,
+      "cov_ab": [
+        [
+          0.08771499921751456,
+          0.0009525549431032965
+        ],
+        [
+          0.0009525549431032622,
+          0.10193317975665808
+        ]
+      ],
+      "phi_rad": -1.3501603784590583,
+      "t_rv_max_bjd": 2457997.2617235025,
+      "sigma_jit0_ms": 1.7580683967694941,
+      "sigma_jit1_ms": 1.5416009150592513,
+      "dlnl_carmenes": 7.459812420575133
+    },
+    {
+      "carmenes_id": "J23351-023",
+      "star": "GJ 1286",
+      "ra_j2000": 353.79359,
+      "dec_j2000": -2.38906,
+      "mass_msun": 0.114,
+      "p_hz_in_opt": 6.054785403953442,
+      "p_hz_out_opt": 25.979940690409546,
+      "tier": "primary_clean",
+      "note": "0.87 Me, p_crx=0.53, DACE=12 ESPRESSO",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 0.8679814523593022,
+      "n_carmenes_nights": 71,
+      "carmenes_bjd_min": 2457591.6610385138,
+      "carmenes_bjd_max": 2458865.2739846436,
+      "carmenes_bjd_mean": 2458564.872175338,
+      "carmenes_span_days": 1273.6129461298697,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.1336086093349646,
+      "sigma_freq_dinv": 0.00011142448736652878,
+      "period_pred_d": 7.484547627413302,
+      "sigma_period_d": 0.006241827429429379,
+      "a_cos_ms": -0.35332492657819553,
+      "b_sin_ms": 1.154048858792431,
+      "K_pred_ms": 1.2069247168823742,
+      "se_K_ms": 0.28378150696354826,
+      "cov_ab": [
+        [
+          0.11315231725492166,
+          0.009157676710339166
+        ],
+        [
+          0.009157676710339202,
+          0.08308173406823312
+        ]
+      ],
+      "phi_rad": 1.867895924450932,
+      "t_rv_max_bjd": 2458002.225042765,
+      "sigma_jit0_ms": 0.7748980535484048,
+      "sigma_jit1_ms": 0.0,
+      "dlnl_carmenes": 8.366325786608144
+    },
+    {
+      "carmenes_id": "J01048-181",
+      "star": "GJ 1028",
+      "ra_j2000": 16.22418,
+      "dec_j2000": -18.12462,
+      "mass_msun": 0.137,
+      "p_hz_in_opt": 7.5263847130283335,
+      "p_hz_out_opt": 32.13430766078748,
+      "tier": "primary_clean",
+      "note": "3.03 Me, p_crx=0.88, ESO=42 NIRPS (no DACE)",
+      "known_periods_subtracted": [
+        1.43263
+      ],
+      "msini_pred_me": 3.0080742097246334,
+      "n_carmenes_nights": 45,
+      "carmenes_bjd_min": 2457613.6743567223,
+      "carmenes_bjd_max": 2459183.357991947,
+      "carmenes_bjd_mean": 2458552.5466197273,
+      "carmenes_span_days": 1569.6836352245882,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.05474371015896181,
+      "sigma_freq_dinv": 6.620494433588636e-05,
+      "period_pred_d": 18.266938742300336,
+      "sigma_period_d": 0.02209133540838502,
+      "a_cos_ms": 2.33748034731105,
+      "b_sin_ms": 1.445658114642413,
+      "K_pred_ms": 2.7484071311392064,
+      "se_K_ms": 0.5348820460671537,
+      "cov_ab": [
+        [
+          0.2821310542802628,
+          0.007052602367903745
+        ],
+        [
+          0.007052602367903823,
+          0.273665247759105
+        ]
+      ],
+      "phi_rad": 0.5538887596556676,
+      "t_rv_max_bjd": 2458001.610306166,
+      "sigma_jit0_ms": 2.376206825310828,
+      "sigma_jit1_ms": 1.5044705027676746,
+      "dlnl_carmenes": 10.218095200700176
+    },
+    {
+      "carmenes_id": "J19169+051N",
+      "star": "V1428 Aql",
+      "ra_j2000": 289.23024,
+      "dec_j2000": 5.1689,
+      "mass_msun": 0.477,
+      "p_hz_in_opt": 30.289601514183122,
+      "p_hz_out_opt": 125.91603387196862,
+      "tier": "primary_clean",
+      "note": "GJ 752 A, 4.76 Me, p_crx=0.17, DACE=159 HARPS",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 4.763046094274847,
+      "n_carmenes_nights": 109,
+      "carmenes_bjd_min": 2457495.6924639274,
+      "carmenes_bjd_max": 2458082.2756696404,
+      "carmenes_bjd_mean": 2457894.870602011,
+      "carmenes_span_days": 586.5832057129592,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.028702563029517635,
+      "sigma_freq_dinv": 0.00021321979152222627,
+      "period_pred_d": 34.84009420941268,
+      "sigma_period_d": 0.25881304106208725,
+      "a_cos_ms": 1.273004895355039,
+      "b_sin_ms": 0.8443921271726281,
+      "K_pred_ms": 1.527592723218139,
+      "se_K_ms": 0.3736259683863636,
+      "cov_ab": [
+        [
+          0.13901739100856297,
+          0.0005728601645451938
+        ],
+        [
+          0.0005728601645452288,
+          0.13918499963512249
+        ]
+      ],
+      "phi_rad": 0.5856725646143222,
+      "t_rv_max_bjd": 2458003.247538681,
+      "sigma_jit0_ms": 2.547712673180364,
+      "sigma_jit1_ms": 2.3030803966990994,
+      "dlnl_carmenes": 7.753884842700472
+    },
+    {
+      "carmenes_id": "J14342-125",
+      "star": "HN Lib",
+      "ra_j2000": 218.57005,
+      "dec_j2000": -12.51956,
+      "mass_msun": 0.291,
+      "p_hz_in_opt": 16.00086483753756,
+      "p_hz_out_opt": 67.63002347857501,
+      "tier": "primary_clean",
+      "note": "4.67 Me (note Prot~96d -> Prot/2~48d caution), DACE=15 HARPS+ESPRESSO, ESO=31H/47N",
+      "known_periods_subtracted": [
+        36.116
+      ],
+      "msini_pred_me": 4.741524408616797,
+      "n_carmenes_nights": 85,
+      "carmenes_bjd_min": 2457415.7531323633,
+      "carmenes_bjd_max": 2459214.7676918996,
+      "carmenes_bjd_mean": 2458393.3552379124,
+      "carmenes_span_days": 1799.014559536241,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.01897158883191337,
+      "sigma_freq_dinv": 5.504602568580024e-05,
+      "period_pred_d": 52.71039810423435,
+      "sigma_period_d": 0.15293911088108963,
+      "a_cos_ms": -1.6313065650555933,
+      "b_sin_ms": 0.8545025195112397,
+      "K_pred_ms": 1.8415579450683965,
+      "se_K_ms": 0.39069039368557235,
+      "cov_ab": [
+        [
+          0.14157221836893177,
+          -0.01650684979085197
+        ],
+        [
+          -0.016506849790852,
+          0.12994689628333683
+        ]
+      ],
+      "phi_rad": 2.6590752196144116,
+      "t_rv_max_bjd": 2458022.3073021984,
+      "sigma_jit0_ms": 2.244233102330634,
+      "sigma_jit1_ms": 1.9152324704820853,
+      "dlnl_carmenes": 9.96004131334928
+    },
+    {
+      "carmenes_id": "J21019-063",
+      "star": "Wolf 906",
+      "ra_j2000": 315.49434,
+      "dec_j2000": -6.31874,
+      "mass_msun": 0.452,
+      "p_hz_in_opt": 28.623030732397854,
+      "p_hz_out_opt": 119.05004492790428,
+      "tier": "primary_clean",
+      "note": "GJ 816, 7.60 Me, p_crx=0.40, DACE=19 HARPS",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 7.5969854343680945,
+      "n_carmenes_nights": 64,
+      "carmenes_bjd_min": 2457569.6141478787,
+      "carmenes_bjd_max": 2459186.28621401,
+      "carmenes_bjd_mean": 2458869.340341803,
+      "carmenes_span_days": 1616.672066131141,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.021122593171607376,
+      "sigma_freq_dinv": 5.946221655265123e-05,
+      "period_pred_d": 47.34267198518895,
+      "sigma_period_d": 0.1332743660256852,
+      "a_cos_ms": 2.028595137934835,
+      "b_sin_ms": 1.0410541251023948,
+      "K_pred_ms": 2.2801298044290297,
+      "se_K_ms": 0.5721137148624778,
+      "cov_ab": [
+        [
+          0.3453634247538725,
+          -0.0029141949069400475
+        ],
+        [
+          -0.0029141949069399855,
+          0.27013745164994424
+        ]
+      ],
+      "phi_rad": 0.47414360388454313,
+      "t_rv_max_bjd": 2458003.5725868354,
+      "sigma_jit0_ms": 3.0215662544321873,
+      "sigma_jit1_ms": 2.6626581355984515,
+      "dlnl_carmenes": 7.37287115209557
+    },
+    {
+      "carmenes_id": "J07287-032",
+      "star": "GJ 1097",
+      "ra_j2000": 112.18933,
+      "dec_j2000": -3.29814,
+      "mass_msun": 0.371,
+      "p_hz_in_opt": 22.758328200541836,
+      "p_hz_out_opt": 95.05916898473755,
+      "tier": "primary_clean",
+      "note": "7.63 Me, p_crx=0.61, DACE=10 HARPS",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 7.637235458119586,
+      "n_carmenes_nights": 25,
+      "carmenes_bjd_min": 2457400.5235769125,
+      "carmenes_bjd_max": 2459178.6376745175,
+      "carmenes_bjd_mean": 2458296.577206528,
+      "carmenes_span_days": 1778.1140976049937,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.038858309534549836,
+      "sigma_freq_dinv": 4.7829159216858426e-05,
+      "period_pred_d": 25.73452144414251,
+      "sigma_period_d": 0.031675606537313786,
+      "a_cos_ms": 2.3774748224929505,
+      "b_sin_ms": 2.1476653224244444,
+      "K_pred_ms": 3.203880907389096,
+      "se_K_ms": 0.5578371755541472,
+      "cov_ab": [
+        [
+          0.31367087803019705,
+          0.03596188379181897
+        ],
+        [
+          0.03596188379181912,
+          0.22851276025022094
+        ]
+      ],
+      "phi_rad": 0.7346566992720716,
+      "t_rv_max_bjd": 2458003.0089894948,
+      "sigma_jit0_ms": 2.238751442838463,
+      "sigma_jit1_ms": 1.101170903154075,
+      "dlnl_carmenes": 10.452780391937772
+    },
+    {
+      "carmenes_id": "J01433+043",
+      "star": "GJ 70",
+      "ra_j2000": 25.83408,
+      "dec_j2000": 4.32166,
+      "mass_msun": 0.397,
+      "p_hz_in_opt": 24.978950084342447,
+      "p_hz_out_opt": 104.05593615080446,
+      "tier": "primary_clean",
+      "note": "7.28 Me, p_crx=0.88, DACE=10 HARPS",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 7.345835296030811,
+      "n_carmenes_nights": 20,
+      "carmenes_bjd_min": 2457400.3463088884,
+      "carmenes_bjd_max": 2459196.4027807587,
+      "carmenes_bjd_mean": 2458555.397724641,
+      "carmenes_span_days": 1796.0564718702808,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.022906480783980575,
+      "sigma_freq_dinv": 5.379183700632622e-05,
+      "period_pred_d": 43.65576752843415,
+      "sigma_period_d": 0.10251788362522611,
+      "a_cos_ms": 1.6993611188544075,
+      "b_sin_ms": -1.7922288042383765,
+      "K_pred_ms": 2.4698000524365984,
+      "se_K_ms": 0.4966952281038344,
+      "cov_ab": [
+        [
+          0.19831527852494138,
+          0.026258442650342734
+        ],
+        [
+          0.026258442650343033,
+          0.34000764748184137
+        ]
+      ],
+      "phi_rad": -0.8119894291605021,
+      "t_rv_max_bjd": 2457994.358272115,
+      "sigma_jit0_ms": 1.9624352938590899,
+      "sigma_jit1_ms": 0.8245672852245304,
+      "dlnl_carmenes": 8.664623693431949
+    },
+    {
+      "carmenes_id": "J05033-173",
+      "star": "LP 776-46",
+      "ra_j2000": 75.83369,
+      "dec_j2000": -17.37353,
+      "mass_msun": 0.259,
+      "p_hz_in_opt": 15.970396755720097,
+      "p_hz_out_opt": 66.93905861956694,
+      "tier": "primary_clean",
+      "note": "9.03 Me, p_crx=0.42, DACE=10 HARPS",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 9.053289652464784,
+      "n_carmenes_nights": 47,
+      "carmenes_bjd_min": 2457654.674959229,
+      "carmenes_bjd_max": 2459215.4502660115,
+      "carmenes_bjd_mean": 2458630.615329242,
+      "carmenes_span_days": 1560.7753067826852,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.01965013358020039,
+      "sigma_freq_dinv": 7.537423270421034e-05,
+      "period_pred_d": 50.89023929117748,
+      "sigma_period_d": 0.19520542814890332,
+      "a_cos_ms": -3.523806124622521,
+      "b_sin_ms": 1.5383031306536457,
+      "K_pred_ms": 3.844942928796993,
+      "se_K_ms": 0.9267435061863122,
+      "cov_ab": [
+        [
+          0.8113968499098032,
+          -0.08722932580472924
+        ],
+        [
+          -0.08722932580472895,
+          0.7082412417166242
+        ]
+      ],
+      "phi_rad": 2.7299833073839,
+      "t_rv_max_bjd": 2458022.1113172667,
+      "sigma_jit0_ms": 4.514970329309686,
+      "sigma_jit1_ms": 3.765714614975807,
+      "dlnl_carmenes": 7.216426992580523
+    },
+    {
+      "carmenes_id": "J16554-083N",
+      "star": "GJ 643",
+      "ra_j2000": 253.85509,
+      "dec_j2000": -8.32258,
+      "mass_msun": 0.205,
+      "p_hz_in_opt": 12.31226468958327,
+      "p_hz_out_opt": 51.84977153183307,
+      "tier": "secondary_caution",
+      "note": "3.05 Me, CRX caution p=0.0013, DACE=33 HARPS + ESO=55H/90N",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 2.975421997960194,
+      "n_carmenes_nights": 29,
+      "carmenes_bjd_min": 2457476.6731000906,
+      "carmenes_bjd_max": 2459071.399780343,
+      "carmenes_bjd_mean": 2458262.5883318544,
+      "carmenes_span_days": 1594.7266802522354,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.04533562380815842,
+      "sigma_freq_dinv": 5.794308188805867e-05,
+      "period_pred_d": 22.057709059691906,
+      "sigma_period_d": 0.028191773597669154,
+      "a_cos_ms": -0.9987050805818178,
+      "b_sin_ms": -1.6765098981862265,
+      "K_pred_ms": 1.9514346713882909,
+      "se_K_ms": 0.3767192731889501,
+      "cov_ab": [
+        [
+          0.16079089101588415,
+          -0.006729345554553745
+        ],
+        [
+          -0.006729345554553737,
+          0.14323729459317194
+        ]
+      ],
+      "phi_rad": -2.1080516445944757,
+      "t_rv_max_bjd": 2457992.599487746,
+      "sigma_jit0_ms": 1.345833581618397,
+      "sigma_jit1_ms": 0.0,
+      "dlnl_carmenes": 10.516795968648715
+    },
+    {
+      "carmenes_id": "J13299+102",
+      "star": "BD+11 2576",
+      "ra_j2000": 202.49911,
+      "dec_j2000": 10.37716,
+      "mass_msun": 0.481,
+      "p_hz_in_opt": 35.525801625458364,
+      "p_hz_out_opt": 145.5974706200069,
+      "tier": "secondary_caution",
+      "note": "GJ 514, 3.21 Me, caution: near P_b/3=46.8d of eccentric GJ 514 b, DACE=178",
+      "known_periods_subtracted": [
+        140.43
+      ],
+      "msini_pred_me": 3.209795382833916,
+      "n_carmenes_nights": 249,
+      "carmenes_bjd_min": 2457397.75608182,
+      "carmenes_bjd_max": 2459183.7486799723,
+      "carmenes_bjd_mean": 2458398.4907491473,
+      "carmenes_span_days": 1785.9925981522538,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.020915078278246263,
+      "sigma_freq_dinv": 6.998986390016879e-05,
+      "period_pred_d": 47.812395760435585,
+      "sigma_period_d": 0.1599985918051505,
+      "a_cos_ms": -0.920444370736401,
+      "b_sin_ms": -0.03772202127539373,
+      "K_pred_ms": 0.921217015968241,
+      "se_K_ms": 0.22116131661267052,
+      "cov_ab": [
+        [
+          0.04906511186278611,
+          -0.0018152294493981916
+        ],
+        [
+          -0.0018152294493981552,
+          0.0465313608298542
+        ]
+      ],
+      "phi_rad": -3.1006331725331533,
+      "t_rv_max_bjd": 2457976.405486532,
+      "sigma_jit0_ms": 1.9520214593030991,
+      "sigma_jit1_ms": 1.8299089212687687,
+      "dlnl_carmenes": 8.305377377125069
+    },
+    {
+      "carmenes_id": "J13457+148",
+      "star": "HD 119850",
+      "ra_j2000": 206.4324,
+      "dec_j2000": 14.89152,
+      "mass_msun": 0.489,
+      "p_hz_in_opt": 32.11472136054722,
+      "p_hz_out_opt": 133.055646786553,
+      "tier": "secondary_caution",
+      "note": "GJ 526, 5.43 Me, caution: low CCF z=0.27 & Stefanov+2025 negative prior art, DACE=111",
+      "known_periods_subtracted": [],
+      "msini_pred_me": 5.433678353903233,
+      "n_carmenes_nights": 185,
+      "carmenes_bjd_min": 2457397.7485375176,
+      "carmenes_bjd_max": 2458213.633415222,
+      "carmenes_bjd_mean": 2457872.329459196,
+      "carmenes_span_days": 815.8848777045496,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.029484804847252216,
+      "sigma_freq_dinv": 0.0001220876013559119,
+      "period_pred_d": 33.915774758576816,
+      "sigma_period_d": 0.14043489892007577,
+      "a_cos_ms": -0.813828632973057,
+      "b_sin_ms": 1.5260356292723278,
+      "K_pred_ms": 1.7294802067833515,
+      "se_K_ms": 0.2925057594982011,
+      "cov_ab": [
+        [
+          0.07805988422608519,
+          -0.004343239705153359
+        ],
+        [
+          -0.004343239705153379,
+          0.08306011398701929
+        ]
+      ],
+      "phi_rad": 2.060724554214409,
+      "t_rv_max_bjd": 2458011.12350924,
+      "sigma_jit0_ms": 2.4369519653374696,
+      "sigma_jit1_ms": 2.1622248796091035,
+      "dlnl_carmenes": 16.205328196668063
+    },
+    {
+      "carmenes_id": "J17378+185",
+      "star": "BD+18 3421",
+      "ra_j2000": 264.47228,
+      "dec_j2000": 18.59171,
+      "mass_msun": 0.428,
+      "p_hz_in_opt": 29.36468354100571,
+      "p_hz_out_opt": 121.2711742511105,
+      "tier": "secondary_vetoed_crx",
+      "note": "GJ 686, 8.60 Me, vetoed by CRX p=5.8e-5, DACE=20 HARPS",
+      "known_periods_subtracted": [
+        15.53
+      ],
+      "msini_pred_me": 8.640435161882904,
+      "n_carmenes_nights": 97,
+      "carmenes_bjd_min": 2457440.735513914,
+      "carmenes_bjd_max": 2458500.757931863,
+      "carmenes_bjd_mean": 2458187.502699917,
+      "carmenes_span_days": 1060.022417949047,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.008221961614621048,
+      "sigma_freq_dinv": 7.774320218555988e-05,
+      "period_pred_d": 121.62547660423371,
+      "sigma_period_d": 1.1500362640641972,
+      "a_cos_ms": -1.0381270471513575,
+      "b_sin_ms": -1.6667742703933006,
+      "K_pred_ms": 1.963630371142267,
+      "se_K_ms": 0.3175699444494232,
+      "cov_ab": [
+        [
+          0.10311296122233196,
+          0.008947675471842128
+        ],
+        [
+          0.008947675471842163,
+          0.08882720171992402
+        ]
+      ],
+      "phi_rad": -2.127838005584944,
+      "t_rv_max_bjd": 2457958.8108102954,
+      "sigma_jit0_ms": 1.8637411826626962,
+      "sigma_jit1_ms": 1.2335852929979132,
+      "dlnl_carmenes": 15.851291665168617
+    },
+    {
+      "carmenes_id": "J02002+130",
+      "star": "TZ Ari",
+      "ra_j2000": 30.05398,
+      "dec_j2000": 13.05194,
+      "mass_msun": 0.144,
+      "p_hz_in_opt": 7.9936861495141605,
+      "p_hz_out_opt": 34.0563001996603,
+      "tier": "secondary_vetoed_crx",
+      "note": "6.11 Me, vetoed by CRX-RV r=-0.59, DACE=28 HARPS+ESPRESSO",
+      "known_periods_subtracted": [
+        771.36
+      ],
+      "msini_pred_me": 6.147356018184852,
+      "n_carmenes_nights": 90,
+      "carmenes_bjd_min": 2457419.3858781722,
+      "carmenes_bjd_max": 2458817.4174280344,
+      "carmenes_bjd_mean": 2458405.088762616,
+      "carmenes_span_days": 1398.0315498621203,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.06856334270046437,
+      "sigma_freq_dinv": 0.00010569166342498415,
+      "period_pred_d": 14.58505318751367,
+      "sigma_period_d": 0.022483129786490804,
+      "a_cos_ms": 4.576748068619944,
+      "b_sin_ms": -3.654049948820498,
+      "K_pred_ms": 5.856509533168325,
+      "se_K_ms": 1.4715877026092152,
+      "cov_ab": [
+        [
+          2.2002017894050696,
+          0.05056199023156511
+        ],
+        [
+          0.050561990231565074,
+          2.2379000894785266
+        ]
+      ],
+      "phi_rad": -0.6737611401629643,
+      "t_rv_max_bjd": 2457998.4360095104,
+      "sigma_jit0_ms": 10.429277087065236,
+      "sigma_jit1_ms": 9.596814214862272,
+      "dlnl_carmenes": 7.309691582600408
+    },
+    {
+      "carmenes_id": "J07274+052",
+      "star": "Luyten's Star",
+      "ra_j2000": 111.85208,
+      "dec_j2000": 5.22579,
+      "mass_msun": 0.281,
+      "p_hz_in_opt": 15.88466680598867,
+      "p_hz_out_opt": 66.99201732822918,
+      "tier": "positive_control",
+      "note": "Known planet GJ 273 b (P=18.650 d, 2.89 Me) \u2014 tests sign/epoch/pipeline",
+      "known_periods_subtracted": [
+        4.7234
+      ],
+      "msini_pred_me": 2.8038580596122658,
+      "n_carmenes_nights": 196,
+      "carmenes_bjd_min": 2457395.5802868675,
+      "carmenes_bjd_max": 2459209.459414066,
+      "carmenes_bjd_mean": 2457945.930712007,
+      "carmenes_span_days": 1813.8791271983646,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.05356711916532312,
+      "sigma_freq_dinv": 8.527268802604592e-05,
+      "period_pred_d": 18.668168376083848,
+      "sigma_period_d": 0.029717575310303543,
+      "a_cos_ms": 1.1711234026735622,
+      "b_sin_ms": -1.0538526163074982,
+      "K_pred_ms": 1.5754794067800002,
+      "se_K_ms": 0.2887953124092483,
+      "cov_ab": [
+        [
+          0.07882084434288585,
+          0.0004939661937273286
+        ],
+        [
+          0.0004939661937272956,
+          0.09015895324567509
+        ]
+      ],
+      "phi_rad": -0.7327403486305668,
+      "t_rv_max_bjd": 2457997.8229322336,
+      "sigma_jit0_ms": 2.7098341994242916,
+      "sigma_jit1_ms": 2.4669523857162874,
+      "dlnl_carmenes": 13.8724966504235
+    },
+    {
+      "carmenes_id": "J16303-126",
+      "star": "V2306 Oph",
+      "ra_j2000": 247.57524,
+      "dec_j2000": -12.66259,
+      "mass_msun": 0.289,
+      "p_hz_in_opt": 17.038560931634763,
+      "p_hz_out_opt": 71.59537741725505,
+      "tier": "positive_control",
+      "note": "Known planet Wolf 1061 c (P=17.872 d, 3.41 Me) \u2014 tests sign/epoch/pipeline",
+      "known_periods_subtracted": [
+        4.8869,
+        217.21
+      ],
+      "msini_pred_me": 4.499843404740834,
+      "n_carmenes_nights": 83,
+      "carmenes_bjd_min": 2457473.6728965356,
+      "carmenes_bjd_max": 2458711.35519965,
+      "carmenes_bjd_mean": 2458037.9235440744,
+      "carmenes_span_days": 1237.6823031143285,
+      "t_ref_bjd": 2458000.0,
+      "freq_pred_dinv": 0.05586867524435427,
+      "sigma_freq_dinv": 7.659553965958984e-05,
+      "period_pred_d": 17.899117808436912,
+      "sigma_period_d": 0.02453955784652946,
+      "a_cos_ms": 2.4000047866710226,
+      "b_sin_ms": 0.7571779905498094,
+      "K_pred_ms": 2.516613098077825,
+      "se_K_ms": 0.4028689941382854,
+      "cov_ab": [
+        [
+          0.16557600402395375,
+          -0.004292750034734782
+        ],
+        [
+          -0.004292750034734774,
+          0.15663766323860154
+        ]
+      ],
+      "phi_rad": 0.3056067126588757,
+      "t_rv_max_bjd": 2458000.8705919506,
+      "sigma_jit0_ms": 2.7382592460947484,
+      "sigma_jit1_ms": 2.0513085834346163,
+      "dlnl_carmenes": 15.498642065890863
+    }
+  ]
+}
