@@ -32,7 +32,8 @@ def train_files(item,cache):
         data={}
         for key,rec in doc['sectors'].items():
             sec=int(key);hdr=rec['header'];cam=hdr['CAMERA'];ccd=hdr['CCD']
-            assert rec['url']==gt.url(g,sec,cam,ccd)
+            origin=gt.url(g,sec,cam,ccd)
+            assert rec['url']in (origin,origin.replace('https://archive.stsci.edu/hlsps/tglc/','https://stpubdata.s3.amazonaws.com/mast/hlsp/tglc/'))
             z=gt.sessions().get(rec['url'],timeout=(15,90));z.raise_for_status()
             if gt.sha_b(z.content)!=rec['sha256']:raise ValueError('TGLC version changed: '+rec['url'])
             arr,m=gt.parse(z.content,g,sec,cam,ccd)
@@ -90,13 +91,26 @@ def run(item,cache):
     print('Search',len(peaks),'selected period',fit['period'],'training events',len(events),'z',fit['z'],flush=True)
     later_files(g,d,item['later'],cache)
     secs=[int(q['sector'])for q in d['test']]
-    rows,empty=read_nonempty(g,secs);grid=phases(rows)
-    def folded(ep,p,dur,sgn=1):
+    result=item['results']['test']
+    excluded=result.get('diagnostic_excluded',result.get('predeclared_unusable',[]))
+    if excluded:
+        if 'diagnostic_excluded'in result:
+            assert result['protocol_status']=='not_evaluable' and excluded=={272316378:[69],284891295:[74]}[int(tic)]
+        else:assert result['predeclared_unusable']==excluded
+        for sec in excluded:
+            assert sec in secs
+            try:read_nonempty(g,[sec])
+            except ValueError as exc:assert str(exc)=='nonpositive baseline'
+            else:raise ValueError('Expected nonpositive baseline was not reproduced')
+        if 'diagnostic_excluded'in result:print('DIAGNOSTIC ONLY. The original test was unevaluable. Invalid median aperture normalization in',excluded,flush=True)
+        else:print('PREDECLARED. Invalid median aperture normalization in',excluded,flush=True)
+    rows,empty=read_nonempty(g,[sec for sec in secs if sec not in excluded]);grid=phases(rows)
+    def folded(ep,p,dur,sgn=1,minimum=1):
         w=r.windows(rows,ep,p,dur,sgn);assert w is not None
         visits=r.visits(w,[0.,0.,dur,.1]);stats=r.pack(visits)
         edge=4*dur/24;off=np.linspace(edge,p-edge,1024)
         a,b,n=grid(ep,p,dur,sgn,off/p)
-        use=(b>0)&(n>=(2 if sgn==-1 else 1))
+        use=(b>0)&(n>=(2 if sgn==-1 else minimum))
         q=a[use]/np.sqrt(b[use]);sc=max(1.,s.mad(q));prank=(1+int((q>=stats['z']).sum()))/(1+len(q))
         z=stats['z']/sc;drop=stats['drop']/sc
         consistent=all(r.pack(f)['z']>0 for _,f in visits.groupby('sec'))
@@ -104,6 +118,9 @@ def run(item,cache):
         return dict(n=len(visits),depth=stats['depth'],err=stats['err'],z=stats['z'],z_corr=z,p=prank,passed=passed)
     ep,p,dur=d['t0_btjd'],d['period_days'],d['duration_hours']
     trial=folded(ep,p,dur);ref=item['results']['test']
+    if 'covered_sector_requirement_met'in ref:
+        q=r.visits(r.windows(rows,ep,p,dur),[0.,0.,dur,.1])
+        assert bool(q.sec.nunique()>=2)==ref['covered_sector_requirement_met']
     for key,v in trial.items():check('primary '+key,v,ref[key],1.e-6)
     if 'opposite' in item['results']:
         ctrl=load(f'predictions/{g}.annex.json')['opposite']
@@ -122,6 +139,29 @@ def run(item,cache):
         for key in ('nphase','score','passed','covered_mass','adj','drop','dsec','p'):
             if key in old:check('clock '+key,metric[key],old[key])
         print('Timing-integrated result',metric.get('adj'),metric['passed'],flush=True)
+    if 'gaussian'in item['results']:
+        ancillary=item['results']['gaussian']
+        rows=[];omitted=[]
+        for sec in secs:
+            with np.load(Path('heldout')/f'{g}_s{sec:03d}.npz')as z:t,x,y,fl,qual,dt=[z[k]for k in ('t','x','y','flux','quality','dt')]
+            good=(qual==0)&np.isfinite(t)&np.isfinite(fl).all(axis=(1,2))
+            if not good.any():omitted.append(sec);continue
+            fl=fl[good].astype('d');t=t[good];ii,jj=np.indices(fl.shape[1:]);u=jj-x;v=ii-y
+            psf=np.exp(-.5*(u*u+v*v)/(.78*.78))
+            A=np.array([psf,np.ones_like(psf),u,v]).reshape(4,-1).T
+            weights=np.linalg.pinv(A)[0].reshape(psf.shape)
+            sample=np.einsum('ijk,jk->i',fl,weights);base=float(np.median(sample))
+            check('Gaussian baseline',base,ancillary['baselines'][str(sec)])
+            if base<=0:omitted.append(sec);continue
+            flux=1-sample/base
+            rows.append((sec,t,flux,float(dt),s.sigstep(flux)))
+        assert omitted==ancillary['omitted']
+        if ancillary['score']:
+            grid=phases(rows);companion=folded(ep,p,dur,minimum=2)
+            for key in ('z','depth','err','n','z_corr'):
+                check('Gaussian '+key,companion[key],ancillary['score']['adj' if key=='z_corr'else key])
+            label='Retrospective'if ancillary['calibration']else'Predeclared'
+            print(label,'Gaussian companion score',companion['z_corr'],'omitted',omitted,flush=True)
     print('REPRODUCED',tic,'n',trial['n'],'depth ppm',round(trial['depth']*1.e6,2),'noise-adjusted score',round(trial['z_corr'],4),'passed',trial['passed'],'empty',empty,flush=True)
 def main():
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('tic',nargs='*',help='TIC identifiers, or all. Defaults to TOI-715 b.')

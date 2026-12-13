@@ -1,0 +1,582 @@
+{
+  "kind": "exploratory ranked signal",
+  "control": "",
+  "utc": "2026-12-13T23:34:31.739553+00:00",
+  "hashes": {
+    "PLAN.md": "92915225977c4a41289d169e77e10a2f9154e3e73662664635b0d7842b0d2aed",
+    "cohort.py": "ed189fb1da748ae9092e5373b6db978baebcb1147777b2b9511ed3baeb59f965",
+    "cohort.csv": "f76e2af760e5505a60a10600c36d67dca1794f8055e02da3313590f7c952ab05",
+    "sectors.csv.gz": "731dccd5b7acc79fb7f3205132e76fe886841771ed2ae5e103ece65fdafeaa25",
+    "gettrain.py": "43afec0fe1b177be665c089b0ecf63f3f02ab3ba5a48b3f1631bd0c54d5bbf70",
+    "search.py": "589b5151252df6b0de88a7054e5503ed2adfd728408ce3892f6ad8f3047e84ad",
+    "matcher.cpp": "e2569fc9ea449db89b3e472e889875c53bb2ae645118cdb28d8dc8591abf8180",
+    "refine.py": "1f935df1f2e8fcaa064b9fd0458dcdbaa75400d7df745407364ed0f2eabb3150",
+    "profile_kernel.cpp": "70f97aaf570dca7cf1e4435f9b61fcbb6257dd852817e39a8c197044380b1b30",
+    "freeze.py": "2e46aabba7e43fea64c1263fb2d69ca19c95e3f453460a8a1a0af9d0ad5dfbd5",
+    "train/4628749515476145792.json": "5ee4fe8504c5e63b6b178b0de2fb91e2531b92ffcf58b7d8d7abd3aee5c1f7fb",
+    "train/4628749515476145792.npz": "4df6f3388086fbdeca362780ada4c75fe4743f3de9435ccc6334118094a6184a",
+    "scores/4628749515476145792.combo.json": "83a7ececb7631073d2941e0008e28a8f7aa31b6846ca6f4c2d4cd7184558b3cf",
+    "profile/4628749515476145792.1.json": "e0f5206fa6b7eb63e64ce0eea4a5b6610afe451f4264e4f9d3c6c7736a775ea0",
+    "profile/4628749515476145792.1.csv": "9dc1207ede6878b41b731749b67ea1ff25509476183d4d0bbd3f8d7b455c717c",
+    "coverage/4628749515476145792.json": "849a89944e5d39000b0e0419889e00d034baf571f4ee521ec8d699c82d757f68",
+    "fast.py": "ae29df28c8c806b80d14da129a4c476631cb0cc615d65e17a50167d86476ba55",
+    "holdout.py": "0f3c6777223ab980fd2c53ebb9602846fc971bc487c00c51dc5bbc006299557f",
+    "extract.py": "122149551e58cccd91d912dc06b2c30a51e33b9d1abf51ad0beaf261a210298f"
+  },
+  "source_id": 4628749515476145792,
+  "tic": 33716289,
+  "ra": 60.8017212266,
+  "dec": -75.4372076833,
+  "pmra": 3.869341,
+  "pmdec": 56.018818,
+  "epoch": 2016.0,
+  "train_sectors": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    12,
+    13,
+    27,
+    28,
+    29,
+    32,
+    33,
+    35,
+    36,
+    39
+  ],
+  "test": [
+    {
+      "sectorName": "tess-s0061-4-4",
+      "sector": "0061",
+      "camera": "4",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0062-4-4",
+      "sector": "0062",
+      "camera": "4",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0063-4-4",
+      "sector": "0063",
+      "camera": "4",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0064-4-1",
+      "sector": "0064",
+      "camera": "4",
+      "ccd": "1"
+    },
+    {
+      "sectorName": "tess-s0065-4-1",
+      "sector": "0065",
+      "camera": "4",
+      "ccd": "1"
+    },
+    {
+      "sectorName": "tess-s0066-4-1",
+      "sector": "0066",
+      "camera": "4",
+      "ccd": "1"
+    },
+    {
+      "sectorName": "tess-s0067-3-4",
+      "sector": "0067",
+      "camera": "3",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0068-3-3",
+      "sector": "0068",
+      "camera": "3",
+      "ccd": "3"
+    },
+    {
+      "sectorName": "tess-s0069-4-2",
+      "sector": "0069",
+      "camera": "4",
+      "ccd": "2"
+    },
+    {
+      "sectorName": "tess-s0087-4-3",
+      "sector": "0087",
+      "camera": "4",
+      "ccd": "3"
+    },
+    {
+      "sectorName": "tess-s0088-4-4",
+      "sector": "0088",
+      "camera": "4",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0089-4-4",
+      "sector": "0089",
+      "camera": "4",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0090-4-4",
+      "sector": "0090",
+      "camera": "4",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0093-4-1",
+      "sector": "0093",
+      "camera": "4",
+      "ccd": "1"
+    },
+    {
+      "sectorName": "tess-s0094-3-4",
+      "sector": "0094",
+      "camera": "3",
+      "ccd": "4"
+    },
+    {
+      "sectorName": "tess-s0095-3-3",
+      "sector": "0095",
+      "camera": "3",
+      "ccd": "3"
+    },
+    {
+      "sectorName": "tess-s0096-4-2",
+      "sector": "0096",
+      "camera": "4",
+      "ccd": "2"
+    },
+    {
+      "sectorName": "tess-s0098-4-3",
+      "sector": "0098",
+      "camera": "4",
+      "ccd": "3"
+    }
+  ],
+  "period_days": 17.404537054945113,
+  "t0_btjd": 1916.8827992300344,
+  "duration_hours": 2.0516744015157333,
+  "depth_fraction": 0.007640940862731749,
+  "predictions": [
+    {
+      "cycle": 47,
+      "btjd": 2734.896040812455
+    },
+    {
+      "cycle": 48,
+      "btjd": 2752.3005778673996
+    },
+    {
+      "cycle": 49,
+      "btjd": 2769.705114922345
+    },
+    {
+      "cycle": 50,
+      "btjd": 2787.10965197729
+    },
+    {
+      "cycle": 51,
+      "btjd": 2804.514189032235
+    },
+    {
+      "cycle": 52,
+      "btjd": 2821.9187260871804
+    },
+    {
+      "cycle": 53,
+      "btjd": 2839.323263142125
+    },
+    {
+      "cycle": 54,
+      "btjd": 2856.7278001970703
+    },
+    {
+      "cycle": 55,
+      "btjd": 2874.1323372520155
+    },
+    {
+      "cycle": 56,
+      "btjd": 2891.5368743069607
+    },
+    {
+      "cycle": 57,
+      "btjd": 2908.941411361906
+    },
+    {
+      "cycle": 58,
+      "btjd": 2926.3459484168507
+    },
+    {
+      "cycle": 59,
+      "btjd": 2943.7504854717963
+    },
+    {
+      "cycle": 60,
+      "btjd": 2961.155022526741
+    },
+    {
+      "cycle": 61,
+      "btjd": 2978.5595595816862
+    },
+    {
+      "cycle": 62,
+      "btjd": 2995.9640966366314
+    },
+    {
+      "cycle": 63,
+      "btjd": 3013.368633691576
+    },
+    {
+      "cycle": 64,
+      "btjd": 3030.773170746522
+    },
+    {
+      "cycle": 65,
+      "btjd": 3048.1777078014666
+    },
+    {
+      "cycle": 66,
+      "btjd": 3065.5822448564118
+    },
+    {
+      "cycle": 67,
+      "btjd": 3082.986781911357
+    },
+    {
+      "cycle": 68,
+      "btjd": 3100.391318966302
+    },
+    {
+      "cycle": 69,
+      "btjd": 3117.7958560212473
+    },
+    {
+      "cycle": 70,
+      "btjd": 3135.200393076192
+    },
+    {
+      "cycle": 71,
+      "btjd": 3152.6049301311373
+    },
+    {
+      "cycle": 72,
+      "btjd": 3170.0094671860825
+    },
+    {
+      "cycle": 73,
+      "btjd": 3187.4140042410277
+    },
+    {
+      "cycle": 74,
+      "btjd": 3204.818541295973
+    },
+    {
+      "cycle": 75,
+      "btjd": 3222.2230783509176
+    },
+    {
+      "cycle": 76,
+      "btjd": 3239.6276154058633
+    },
+    {
+      "cycle": 77,
+      "btjd": 3257.032152460808
+    },
+    {
+      "cycle": 78,
+      "btjd": 3274.436689515753
+    },
+    {
+      "cycle": 79,
+      "btjd": 3291.8412265706984
+    },
+    {
+      "cycle": 80,
+      "btjd": 3309.245763625643
+    },
+    {
+      "cycle": 81,
+      "btjd": 3326.6503006805888
+    },
+    {
+      "cycle": 82,
+      "btjd": 3344.0548377355335
+    },
+    {
+      "cycle": 83,
+      "btjd": 3361.4593747904787
+    },
+    {
+      "cycle": 84,
+      "btjd": 3378.863911845424
+    },
+    {
+      "cycle": 85,
+      "btjd": 3396.2684489003686
+    },
+    {
+      "cycle": 86,
+      "btjd": 3413.6729859553143
+    },
+    {
+      "cycle": 87,
+      "btjd": 3431.077523010259
+    },
+    {
+      "cycle": 88,
+      "btjd": 3448.482060065204
+    },
+    {
+      "cycle": 89,
+      "btjd": 3465.8865971201494
+    },
+    {
+      "cycle": 90,
+      "btjd": 3483.2911341750946
+    },
+    {
+      "cycle": 91,
+      "btjd": 3500.69567123004
+    },
+    {
+      "cycle": 92,
+      "btjd": 3518.1002082849845
+    },
+    {
+      "cycle": 93,
+      "btjd": 3535.50474533993
+    },
+    {
+      "cycle": 94,
+      "btjd": 3552.909282394875
+    },
+    {
+      "cycle": 95,
+      "btjd": 3570.31381944982
+    },
+    {
+      "cycle": 96,
+      "btjd": 3587.7183565047653
+    },
+    {
+      "cycle": 97,
+      "btjd": 3605.12289355971
+    },
+    {
+      "cycle": 98,
+      "btjd": 3622.5274306146557
+    },
+    {
+      "cycle": 99,
+      "btjd": 3639.9319676696005
+    },
+    {
+      "cycle": 100,
+      "btjd": 3657.3365047245456
+    },
+    {
+      "cycle": 101,
+      "btjd": 3674.741041779491
+    },
+    {
+      "cycle": 102,
+      "btjd": 3692.1455788344356
+    },
+    {
+      "cycle": 103,
+      "btjd": 3709.5501158893812
+    },
+    {
+      "cycle": 104,
+      "btjd": 3726.954652944326
+    },
+    {
+      "cycle": 105,
+      "btjd": 3744.359189999271
+    },
+    {
+      "cycle": 106,
+      "btjd": 3761.7637270542164
+    },
+    {
+      "cycle": 107,
+      "btjd": 3779.1682641091616
+    },
+    {
+      "cycle": 108,
+      "btjd": 3796.5728011641067
+    },
+    {
+      "cycle": 109,
+      "btjd": 3813.9773382190515
+    },
+    {
+      "cycle": 110,
+      "btjd": 3831.3818752739967
+    },
+    {
+      "cycle": 111,
+      "btjd": 3848.786412328942
+    },
+    {
+      "cycle": 112,
+      "btjd": 3866.190949383887
+    },
+    {
+      "cycle": 113,
+      "btjd": 3883.5954864388323
+    },
+    {
+      "cycle": 114,
+      "btjd": 3901.000023493777
+    },
+    {
+      "cycle": 115,
+      "btjd": 3918.4045605487227
+    },
+    {
+      "cycle": 116,
+      "btjd": 3935.8090976036674
+    },
+    {
+      "cycle": 117,
+      "btjd": 3953.2136346586126
+    },
+    {
+      "cycle": 118,
+      "btjd": 3970.618171713558
+    },
+    {
+      "cycle": 119,
+      "btjd": 3988.022708768503
+    },
+    {
+      "cycle": 120,
+      "btjd": 4005.4272458234477
+    },
+    {
+      "cycle": 121,
+      "btjd": 4022.831782878393
+    },
+    {
+      "cycle": 122,
+      "btjd": 4040.236319933338
+    },
+    {
+      "cycle": 123,
+      "btjd": 4057.6408569882833
+    },
+    {
+      "cycle": 124,
+      "btjd": 4075.0453940432285
+    },
+    {
+      "cycle": 125,
+      "btjd": 4092.4499310981737
+    },
+    {
+      "cycle": 126,
+      "btjd": 4109.854468153118
+    },
+    {
+      "cycle": 127,
+      "btjd": 4127.259005208063
+    },
+    {
+      "cycle": 128,
+      "btjd": 4144.663542263009
+    },
+    {
+      "cycle": 129,
+      "btjd": 4162.0680793179545
+    },
+    {
+      "cycle": 130,
+      "btjd": 4179.472616372899
+    },
+    {
+      "cycle": 131,
+      "btjd": 4196.877153427844
+    },
+    {
+      "cycle": 132,
+      "btjd": 4214.281690482789
+    },
+    {
+      "cycle": 133,
+      "btjd": 4231.686227537734
+    },
+    {
+      "cycle": 134,
+      "btjd": 4249.09076459268
+    },
+    {
+      "cycle": 135,
+      "btjd": 4266.495301647625
+    },
+    {
+      "cycle": 136,
+      "btjd": 4283.8998387025695
+    },
+    {
+      "cycle": 137,
+      "btjd": 4301.304375757514
+    },
+    {
+      "cycle": 138,
+      "btjd": 4318.70891281246
+    },
+    {
+      "cycle": 139,
+      "btjd": 4336.1134498674055
+    },
+    {
+      "cycle": 140,
+      "btjd": 4353.51798692235
+    },
+    {
+      "cycle": 141,
+      "btjd": 4370.922523977295
+    },
+    {
+      "cycle": 142,
+      "btjd": 4388.32706103224
+    },
+    {
+      "cycle": 143,
+      "btjd": 4405.731598087185
+    },
+    {
+      "cycle": 144,
+      "btjd": 4423.136135142131
+    },
+    {
+      "cycle": 145,
+      "btjd": 4440.540672197076
+    },
+    {
+      "cycle": 146,
+      "btjd": 4457.9452092520205
+    },
+    {
+      "cycle": 147,
+      "btjd": 4475.349746306966
+    },
+    {
+      "cycle": 148,
+      "btjd": 4492.754283361911
+    },
+    {
+      "cycle": 149,
+      "btjd": 4510.1588204168565
+    }
+  ],
+  "test_method": "Primary fixed-template test on quality-zero TESSCut SPOC full-frame pixels. Nine-by-nine cutout, Gaussian spatial weight (sigma=0.85 pixel, radius=2.6) at predicted position, subtract outer median at r>=3.6 pixels. Correct TDB times to star. Fit 10% ingress trapezoid with exposure integration at fixed P, epoch and duration, marginalizing a local intercept and slope independently over \u00b13.45 durations. A fixed weighted common dimming is tested vs 1024 off-transit phase shifts. No period retuning. Neighbouring apertures and image stacks diagnose systematics only.",
+  "success_rule": "At least two covered test transits in aggregate, common depth positive with z>=5 after inflating by off-phase robust scatter, drop-strongest-event z>=2.5, one-sided off-phase exceedance p<0.002, no comparable opposite-direction event, direction consistent across informative sectors. Report incomplete coverage and non-detections. This only tests photometric recovery. Selection trials, source localization, prior reports and astrophysical validation are separate."
+}
