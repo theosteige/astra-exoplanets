@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-14T07:21:11.809123+00:00",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 25000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,pmra_error,pmdec_error,phot_g_mean_mag,phot_rp_mean_mag,bp_rp,ruwe,ipd_frac_multi_peak,teff,tentative_parallax_bias,ipd_gof_harmonic_amplitude,astrometric_excess_noise,unreliable_astrometry,unreliable_g_photometry,logg,ag FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',134.4441387,21.4532667,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',132.7075792,21.7890340,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',134.3760405,21.8181666,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',127.3200444,21.9250926,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',127.3049590,22.6272069,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',130.8483836,23.5963762,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',132.6260140,23.6344294,0.0183333333))"
+  },
+  "sha256": "ed5bcfefcd0647448d0a35d91a175571f0f6bb3afcf69a0232a3d6e783d0b590",
+  "bytes": 12063,
+  "requested": 7,
+  "received": 48,
+  "with_match": 7
+}
