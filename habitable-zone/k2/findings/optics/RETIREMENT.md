@@ -1,0 +1,9 @@
+# EPIC 212563850 withdrawn from the novelty search
+
+**Disposition on 14 December 2026.** The Campaign 6 dimming near BKJD 2459.24 had already been publicly proposed as a separate planet. No Campaign 17 target photometry, pixel data or companion data had been opened here before this decision. The [registration](c17/registration.json) and [seal](c17/seal.json) are preserved. There is no blind recovery outcome and no orbit inference for this target. Do not run the C17 recovery or alias stage as part of reproducing the novelty search.
+
+- [JKD, 15 March 2016](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ff3/#56e7abbcfc726e7891000ac3) discussed a second transit at BKJD 2459.22, separately from the shorter-period signal.
+- [ajamyajax, 16 March 2016](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ff3/#56e8a461325db05dc800054a) identified the nearby EPIC 212563954 as sharing the possible transits. [zoo3hans, 7 June 2016](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ff3/#57568543c832d90091001353) included the second event in a candidate compilation.
+- [shutcheon, 25 June 2017](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/subjects/8732444) described a separate candidate near BKJD 2459.24 with a 5.4-hour duration. The [comment](https://talk.zooniverse.org/comments/631153) identifies EPIC 212563850 and distinguishes the previously known 14.31-day clock. The timing and duration agree with our [Campaign 6 fit](single/shape_stress.csv).
+
+The overlap stands even though the orbital period was uncertain in those posts. The [discussion receipts](../citizen/receipts.json) reproduce the prior-report matches. The 36 comparison stars also listed in a [separate preregistered experiment](../isolated/212621588/c17/protocol.md) remain eligible there. No outcome from these controls can restore novelty here.
