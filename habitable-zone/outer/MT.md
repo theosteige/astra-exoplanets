@@ -1,0 +1,30 @@
+# TESS search for companions in the MEarth sample
+
+## Outcome
+
+No new signal recovered in the registered test. Of 30 dimmings, 23 failed and 7 had insufficient coverage. Of 113 sign-reversed brightenings, 50 failed and 63 had insufficient coverage. All four retrospective controls were recovered, including LHS 1140 b and c, LHS 3844 b and the large LP 261-75 b companion. The strongest positive dimming on a reserved exposure set had stacked z = 2.80, alternative aperture z = 2.98, and zero events above z = 3 (MS02886, TIC 287201692, 15.22943 days). No statistical validation, mass detection, source localization or public novelty claim follows.
+
+## Sequence and independence
+
+- Allocation `mt/assignment.json`, SHA-256 `58d496756da17767c85e96282f55b0b54c59a9a4eab7e01ee32f8af3844febf5`, was verified at remote commit `73d1ffe7d37dc4868cadc26d8feb8fa407fa803b` at 01:15:54 UTC on 14 December 2026 before discovery retrieval. The parent 191-star sample is described separately in ME.md. After observing geometry and footprint exclusions, 71 hosts occupy 70 fields. Both TICs of one close pair were assigned a common role by field and sector. Of the 71, 18 had older, already opened TESS sectors serving as exploration only. The reserve excluded these and neighboring survey footprints. Eight calibration sectors were already open.
+- Discovery used 331 two-minute TESS sectors plus the eight calibration sectors. The sources table contains 5,283,079 quality-selected points, with 4,340,964 contributing to the initial search including its one search control. A signed kernel supplied 6,942 peaks. Integer cycles spanning candidate event pairs yielded 800,464 tested aliases and 15,935 first-pass matches. Only 31 dimming and 1,738 brightening ephemerides survived further shape and aperture screens. These ephemerides are strongly correlated. The large brightening count warns of flares and other non-Gaussian variability. The LHS 1140 b search control first favored a 39.85-day alias. Cycle enumeration also found the true 24.737-day period. The four final controls use published ephemerides.
+- We removed aliases within a relative 0.002 of the simple period ratios specified in the forecast lock and kept at most four hypotheses of each sign per star. The resulting 143 forecasts on 39 hosts include 24 dimming depth proxies at or below 1.6 Earth radii. The proxy assumes the adopted stellar radius and no contaminating flux. Habitable-zone intervals and size proxies are selection criteria only.
+- Forecast `mt/forecast_lock.json`, SHA-256 `923787d30cc44a6a38ea3dcf7d69ac2d9c976067a85fc3412650fc57b83b7d77`, was verified at remote commit `143a10469e4134a2ee78ab7514f959cbf3783fac` at 01:25:41 UTC before opening any of 100 selected visits. The test used 50 two-minute, 26 QLP, 10 TESS-SPOC full-frame, 12 TESSCut and 2 TARS visits on 36 TICs. All were obtained. Together they supplied 1,152,482 quality-selected readings before known-event masks. Other reserves remain outside this test. TARS lacks the alternate aperture statistic. Cutout apertures alone cannot locate the source. The [QLP timing warning](https://archive.stsci.edu/hlsp/qlp) motivated excluding QLP sectors 99–104.
+- The decision required at least two events each at z ≥ 3, a stack at z ≥ 7, alternate aperture z ≥ 4, leave-one-out z ≥ 2.8, consistency tests and both Bonferroni and rotation maximum probabilities ≤ 0.01. The registered family covers these 143 and 226 earlier forecasts, with 65,535 synchronized rotations. It does not correct every search choice across the larger project. All forecasts, including those without power, remain in `mt/test/outcomes.csv`. Signed event estimates, control recoveries and rotation maxima are in `mt/test`.
+
+## Teegarden's Star
+
+MS00890 was an exploratory 12.954903-day period with four dimmings in sectors 43 and 71 at about 1,236 ppm, corresponding to a nominal 0.46 Earth radii. [Dreizler et al.](https://arxiv.org/abs/2402.00923) already analyzed the three TESS sectors and report a null transit search. Their published note about a trend in sector 70 was known before that test. The first forecast in sector 70 fell in a 2.48-day gap. The second had 34 in-window points, but usable coverage ended 44 minutes after the predicted center. Neither had both required baselines. The registered result is insufficient.
+
+A separate post hoc comparison in `mt/posthoc` used just the earlier reference window. For the second epoch the contrast was 1,450 ppm with an empirical scale of 413 ppm in corrected flux, and 401 ppm with a scale of 431 ppm in the raw aperture. Other one-sided windows give z = 2.85–3.74 and 0.64–1.22 respectively. The scales use overlapping shifts. They are descriptive. Edge selection, correction dependence and the post hoc design preclude treating this as independent confirmation.
+
+## Reproduction
+
+Use the environment recorded in `mt/verified.json`, including a C++ compiler and the listed Python packages. From this directory run
+
+```sh
+python -B mt_replay.py --part audit
+python -B mt_replay.py
+```
+
+The default command stages frozen rosters and metadata in a temporary subdirectory, obtains only the approved products, checks their signatures, repeats the complete exploration and test, then compares the forecasts, signed outcomes, rotation distributions and post hoc diagnostics. Re-querying today's mutable catalogs is outside this replay. Network availability and free disk are required. If the separate authorized observation cache is available, use `python -B mt_replay.py --local /path/to/cache-root` with a directory containing `mt/input` and `mt/held`. The local mode is the one verified end to end. Cached observations and bulk intermediate tables are excluded from this compact evidence set. The complete intermediate CSV digests are in `mt/discovery_tables.json`. TESSCut can regenerate dates and container bytes, so extracted time and flux digests must match for these products. Other sources require the archive content digest. Running `mt_package.py` in the original experiment directory reassembles the compact release and exercises it in isolation.
