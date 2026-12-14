@@ -1,0 +1,97 @@
+{
+  "generated_utc": "2026-12-14T03:46:26.504312+00:00",
+  "target": {
+    "epic": "211410771",
+    "tic": "443965408",
+    "gaia_dr2_dr3_dr4": "602102879587825536",
+    "twomass": "2MASS J08400985+1148136",
+    "simbad_main_id": "LP 485-39",
+    "simbad_oid": 4002366,
+    "other_aliases": [
+      "NLTT 20009",
+      "LSPM J0840+1148",
+      "PM I08401+1148",
+      "USNO-B1.0 1018-00173404",
+      "AP J08400985+1148136",
+      "LAMOST J084009.85+114813.5",
+      "UCAC4 510-047878",
+      "APASS 41723581",
+      "SDSS DR9 1237670595477045332",
+      "WISE J084009.73+114812.8",
+      "Sp0840+1148",
+      "ATO J130.0403+11.8034"
+    ]
+  },
+  "evaluated_hypothesis": {
+    "campaigns": [
+      "C5",
+      "C18"
+    ],
+    "period_d": 35.21527764,
+    "epoch_bkjd": 2329.472774,
+    "epoch_btjd": 162.472774,
+    "depth_ppm": 380.0,
+    "c5_epochs_bkjd": [
+      2329.472774,
+      2364.688052
+    ],
+    "c18_epochs_bkjd": [
+      3421.146381,
+      3456.361658
+    ]
+  },
+  "policy": "Strictly C16-blind, no arxiv.org, no MAST, no light curves/flux/images/spectra/RV/Gaia epochs, no validation claims.",
+  "prior_art_verdict": {
+    "k2_prior_art_matching_hypothesis": false,
+    "c16_publication_prior_disclosure_encountered": false,
+    "unrelated_tess_prior_records_found": [
+      {
+        "type": "rejected_tess_spoc_tce",
+        "source": "ExoMiner++ (Valizadegan et al. 2025, J/AJ/170/287 & Zenodo 10.5281/zenodo.15466293)",
+        "uid": "443965408-1-S1-46",
+        "period_d": 47.36786652,
+        "epoch_btjd": 1499.003,
+        "duration_hr": 1.488,
+        "depth_ppm": 6269.547,
+        "n_transits": 2,
+        "exominer_plusplus_escore": 0.00704,
+        "exominer_plusplus_label": "FP",
+        "compatible_with_k2_hypothesis": false
+      },
+      {
+        "type": "forum_single_event",
+        "source": "Zooniverse Planet Hunters TESS (discussion_id=2293422, Subject 71602205, Sector 45)",
+        "posted_utc": "2022-01-05T19:42:28Z",
+        "users": [
+          "plphy",
+          "spalfrenb"
+        ],
+        "reported_day_s45": 15.6,
+        "estimated_btjd": 2541.1027,
+        "identified_as": "Transit #2 (N=22, offset 9.6 min) of rejected TESS SPOC TCE 443965408-1-S1-46",
+        "compatible_with_k2_hypothesis": false
+      }
+    ],
+    "stellar_rotation_context_non_transit": {
+      "reinhold_hekker_2020_c5_prot_d": 29.53,
+      "reinhold_hekker_2020_c5_e_prot_d": 6.56,
+      "gaia_dr4_vari_rotation_period_d": 37.439884,
+      "gaia_dr4_vari_class": "SOLARLIKE (prob=0.9974)"
+    },
+    "k2_go_proposals_c5_c18_only": {
+      "C5": [
+        "GO5006",
+        "GO5011",
+        "GO5020",
+        "GO5060",
+        "GO5097"
+      ],
+      "C18": [
+        "GO18063",
+        "GO18067",
+        "GO18068"
+      ]
+    }
+  },
+  "c16_hygiene_audit_findings": []
+}
