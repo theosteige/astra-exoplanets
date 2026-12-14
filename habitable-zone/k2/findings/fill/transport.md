@@ -1,0 +1,7 @@
+# TESSCut public staging redirect
+
+After remote verification of the historical image-header adapter, the first five TGLC discovery requests succeeded. MAST returned three HTTP 303 replies with zero body for the first 7×7 TESSCut request. The frozen fetch function prohibits redirects. It stopped before opening a TESSCut science file or scoring a target or control. Two checks of the same URL without following it recorded the public archive destination format. This packet preserves all five original receipts plus the failed request ledger and probes.
+
+Only the three registered TESSCut sector 91 URLs may follow a single 303 to the HTTPS stpubdata public staged-cutouts path. The exact RA, declination and image size in the staged basename must match the original URL. The request cannot carry a query or follow another redirect. The returned archive goes through the original URL allocation, size, ZIP membership, FITS, detector, WCS, time, count, coordinate and data-column checks. No original script or exposure split changes. The successful second request log is stored separately from the initial failure.
+
+Use `python transport_fill.py TRANSPORT COMPATIBILITY REGISTRATION --check ROOT` with the SHA-256 of transport.json, compatibility.json and registration.json. Replace --check by --restore only with the separate authorization file. Only this online restoration command supersedes the earlier adapter. Keep its --offline and controls commands and the original native and injection analyses.

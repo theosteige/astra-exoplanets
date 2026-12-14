@@ -1,0 +1,28 @@
+Verified d6e58789713c5f184be3f575c0e30de0a9abd3a97d83c2f256205476b055304f 245 inputs
+pixel control 152701771 46
+pixel control 152701771 91
+pixel control 197221381 46
+pixel control 330621494 46
+pixel control 443616612 46
+211407372 366399453 7 TGLC 1093 1072
+211407372 366399453 34 TGLC 3489 3317
+211407372 366399453 45 TGLC 3450 3048
+211407372 366399453 46 TGLC 3707 2833
+212459441 308212583 46 TGLC 3707 3395
+Traceback (most recent call last):
+  File "compat_fill.py", line 85, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "compat_fill.py", line 78, in main
+    if stage in ('--restore','--offline'):a.restore(root)
+                                          ^^^^^^^^^^^^^^^
+  File "fill_access.py", line 280, in restore
+    _,m=science(r.tid,r.sector)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "fill_access.py", line 256, in science
+    b,acquired=fetch(r.url,name,r.method)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "fill_access.py", line 149, in fetch
+    if 'raw_sha256'not in history[-1]:raise RuntimeError('Unavailable '+tag)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Unavailable 715179_91
