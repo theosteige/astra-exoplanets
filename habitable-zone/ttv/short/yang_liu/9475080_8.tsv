@@ -1,0 +1,35 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T05:55:37 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T05:55:37	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F241%2F29%2Ftable2&-out=KIC%2CQ%2CBegin%2CEnd%2ClogE&-out.max=3000&KIC=9475080&Begin=735.35341518..802.35481965&End=735.35341518..802.35481965	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_22410029
+#Name: J/ApJS/241/29
+#Title: Flare catalog through LC data of Kepler DR25 (Yang+, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/241/29	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/241/29	    IVOID of underlying data collection
+#INFO	creator=Yang H.	    First author or institution
+#INFO	cites=bibcode:2019ApJS..241...29Y	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/241/29	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22410029	    Dataset identifier that can be used for citation
+#INFO	publication_date=2020-09-28	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_241_29_table2:
+#Name: J/ApJS/241/29/table2
+#Title: Parameters of flares
+#Column	KIC	(I9)	[892376/12835232] Kepler Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	Q	(A3)	Kepler observation quarter (Q1 to Q17) (1)	[ucd=meta.code;obs]
+#Column	Begin	(F9.4)	[131.63/1590.84] Flare beginning time	[ucd=time.epoch]
+#Column	End	(F9.4)	[131.67/1590.88] Flare ending time	[ucd=time.epoch]
+#Column	logE	(F7.4)	[29.3/38.6] log flare energy in ergs	[ucd=phys.energy]
