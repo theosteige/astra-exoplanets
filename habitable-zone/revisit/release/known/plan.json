@@ -1,0 +1,885 @@
+{
+ "files": {
+  "revisit/PIXELS.md": "18555cbb027e000a802c1ed9324e9eb30c74c6298df69738ee9cf080f9879fa0",
+  "revisit/PLAN.md": "f550aea375846700c6e309c558fa43dca1f17f11c648b5bd5be4a9eb683524cc",
+  "revisit/allocation.csv.gz": "31e2684c338c49216c3540b973b81c25719c2bc255215877e249653df62bc274",
+  "revisit/archive_inventory.json": "fbe1790856e5c808f6b2aa2f023342003300a2333e7f7d87de00cd9b108e0a47",
+  "revisit/catalogue.json": "9146aead8cc731bed8b898fd1f822202d3e83d00a9992e17ef73cdb3685c1490",
+  "revisit/checks.csv.gz": "f9c3758c4f2292ff94012f812b1c83ed1663972204454ce20fffd3742d6286b8",
+  "revisit/controls.csv": "7c065b0f01ba996b6e4eb9e764f20820ba598ab2f071c0d0ef9af41413a98ad2",
+  "revisit/controls_recovered.csv": "0a900317de4fa541c3a501c221d123f3bb42d083dd50aeb9beeceb5386390285",
+  "revisit/discovery.csv.gz": "c7e41eb6245fe8ecb293d20fb7363444e959fa012d0cb3d57410be86e103b645",
+  "revisit/fields/150428135.csv.gz": "613e3963aa92acf81fbd818d7d7097a1d0b46f25318b4958d13f9ad3e769206c",
+  "revisit/fields/150428135.json": "572c17d919351630b52b8d2a8bc74033a7e1b8ab4c912416395ea9302d793e17",
+  "revisit/fields/198485881.csv.gz": "55ebd67680ef6ce49faed0944f37c7d15d16a693c94d429562c9ca820381ed47",
+  "revisit/fields/198485881.json": "455ba3376889e3f7a3fb375a1e5e2092d768ff59a7615adcc1e9de60ef2debe1",
+  "revisit/fields/235678745.csv.gz": "f2d79d2bcbd5ef48ade41a18ae1e33305072fc7952ff37407e8a43e7317433b5",
+  "revisit/fields/235678745.json": "d9c24ccd59e48d4ac3fec824638317bdca03003728ff0349cdd3619998b18cf5",
+  "revisit/fields/271971130.csv.gz": "649a91510239980fb3de4a2c24d43785d39c70e99846093317cd3e1962fe8aab",
+  "revisit/fields/271971130.json": "95b8bb5c474a52834841e3e432567de6343e3e11bb49be83b7860b898ea439ee",
+  "revisit/fields/420112589.csv.gz": "e3303e7b3abb8e9e6f3a449e8dd499ed0839cfe5f41e7be7394295e88e3a24b3",
+  "revisit/fields/420112589.json": "d5215ccf580d80553023c878468ec9a77f84734b5ce8df188f2e24ed0287ced1",
+  "revisit/fields/44898913.csv.gz": "2f9c9fafafb7b2ada71a8b4673a7d1fadadf3a5f654fd8eab074bffca2639053",
+  "revisit/fields/44898913.json": "0fe3e9736d2f8885671e6f1b2b413d65d340c5601071ae346cac17cd833a631d",
+  "revisit/fields/52005579.csv.gz": "16c77f478244471a8a363a155cf9bb3a0db435b80b36b53beb194c6b14a41918",
+  "revisit/fields/52005579.json": "c377b4e394901e8097e367fa1a9b688670baad8393106d05399470221d97426b",
+  "revisit/guards.csv": "4669b30b5bc6cf03e49b25ae5b6be6bd478be81ade19fb61056e0e3048f54604",
+  "revisit/lock.json": "881164155abec67929d0bf7bb814f458e518112bdf6a8921785256919e86410a",
+  "revisit/paired_injections.csv": "6258325913c7011bf40e565f0d9dff3d9509b2abf541d15b97bc85f02495f6c5",
+  "revisit/prf/150428135_96.json": "b425fa67530710d29d11a6456f2d3f3ea66003bd0468a846e0f1c0cf98f5cd25",
+  "revisit/prf/150428135_97.json": "31463a80529ba8a89c5a4306c17191b59ecc3d97c16da5b6c6efea91d71a8d6a",
+  "revisit/prf/198485881_74.json": "c53441c07633d17de7100af6c5775bf6ca5664cc1eb00a76034c6dc408376cf3",
+  "revisit/prf/198485881_75.json": "525faf039f3ad0a6c5b30f2a0b1d04a371d9d9b3bbc3a6061b3d734e14de6ecb",
+  "revisit/prf/235678745_84.json": "03ca1064a5a30aff20884fb6b9baf10f8b7953de9e5c5542c43c6d00acd41bcd",
+  "revisit/prf/235678745_85.json": "13c2a0d27fca6abc482afc89b45587e6298db78cb595110e49e2aceed5d6f22a",
+  "revisit/prf/271971130_96.json": "27fa70e3fcae9edea255576413ae4c62a200002e0f3ad24a0fab95e3279bcf0c",
+  "revisit/prf/271971130_97.json": "a4861749efb236816e5dfdb1a0eb8af5db0415e3de05c5f807fa445902ae6dc1",
+  "revisit/prf/271971130_98.json": "74e2422b76828e121a4c6295df8b624f29c13317de0d04e3fe1965d5212b8dcb",
+  "revisit/prf/420112589_84.json": "81c6a7bfc654a22d8f8aaac99948143ef742ca51a098d42cfc594894a7f8bfb0",
+  "revisit/prf/420112589_85.json": "0d56e3d268c70a3ba7df48c065ebf06fc751d81e1eed616169eaac115d1f997d",
+  "revisit/prf/420112589_86.json": "5861722a001aa68321fb623ef71dc8fb877b0fc7e4997538bd2f1cb9f7b131cd",
+  "revisit/prf/44898913_107.json": "7cd07b6977899d8c6a32f5c28a9c50e426ed90b147350d66bc7dcb1ed21e60de",
+  "revisit/prf/44898913_108.json": "1d63cbe57544a1b1200dbf45b344ec1c1afb045ed46803603bca919b4e9fcfca",
+  "revisit/prf/52005579_70.json": "8dbbdb0abdbd04ce2a159ff3e882ddcabf495d14f34ce2c874602ee3d0aa6be0",
+  "revisit/prf/52005579_84.json": "5588d1893043dc7a8c3d0c0c008971a357c4b334e6ba07c7b548eeb425e5accf",
+  "revisit/reserve.csv.gz": "3716782bf3c06d08c199a5c26a78639e3a260c532ed95281d25481dc60d3ce63",
+  "src/cut_compare.py": "aedb93b4f41a271b0f21410b3ef1b5a798941caed2936f5822351023a264fa7f",
+  "src/cut_train.py": "87b76ac77c4c92aaa06a878ee6d1ad12ebf6c95865cff4ddcf734e48fd7d3e82",
+  "src/ext_forecast.py": "8a8a8f7ed1ca94f534e1389e2aad733218c3af2e0fc5dabff145d87f4795eacb",
+  "src/ext_measure.py": "5a8f69c354f61ab0bf7d55c1bafd3fde69c1e78b728d431e67f3ca4858724f15",
+  "src/ext_tess_pixels.py": "544768a7b209bef3a5ed38da09c2000e1939a27049269b7e8db36e6c6a731130",
+  "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+  "src/footprint.py": "37e32ad7ac5ef0a3e8c2e5ca04170a9dcb6dd268f55a86874e4a82f37a364f1f",
+  "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+  "src/harmonics.py": "f06a1c63f049ecf66148ba3161ce8f7f36360ce925ef633929153a3d3a9f3caa",
+  "src/hybrid_design.py": "d01afe3de79a1410798614cf74d02fb4efe9c02b89e79f6d901ace822856223e",
+  "src/hybrid_ffi.py": "92f3a83834c56b96b74d329e6e8d035427fec48a9336a8c8d11cd183b61c68bc",
+  "src/k2_fields.py": "c95d2a99d3d16f22473ba5793d7e266ce5c10f8fc1fc3eae7ac64c3939aca5ba",
+  "src/local_clock.py": "1e3722ffd0753b1286a8cc5c76b25113dd52fb0ca18dddd2f0de31efc169cc49",
+  "src/mix_fit.py": "9d45764765033b9c2827272fe76b23dc8c937e4f9bf6e38bad485873dcd60648",
+  "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+  "src/mixed_search.py": "602940925432faff27d3c016832db776146d224a535d7c542b9b7df78098172c",
+  "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+  "src/recovery.py": "df3326250ecb604c54b6f8a8865f5434bf49560c45e871d878eab3db01945ad2",
+  "src/review.py": "6c28633c04e505d0bd391efec0050f4919c22a509e5cdde996bd97cb6fa41cad",
+  "src/revisit_catalog.py": "d2bf60e9f010f0dbef0312d899979d3eae148a5d1fd502f8f98d610dd455d07d",
+  "src/revisit_data.py": "f37fe559b3d0b3b2c3662600ce5524f4644f93ace6d0501863f2308a25ce9d4a",
+  "src/revisit_design.py": "599a8bebc1c3963a3a64b6fed8a40a93fcc299b0f0fb1cdffaff854d73b5331e",
+  "src/revisit_field.py": "48c4a59f1435d2c2d7e2ffa269c8ec6c3db32d590fb0cfb366386a23b00b1eb2",
+  "src/revisit_fit.py": "4f91f9f2fd335c322525958e982059a9c1445e6e7e25d4b607538b443f85336e",
+  "src/revisit_inventory.py": "d5448b29d144fa93ff6fb528d4e1511bd721f9a193b6974abf03db649d9ee39f",
+  "src/revisit_lock.py": "de6be55ce8ef1022f7b23230410ced5427c6ddf5180234faa503152c613e4f09",
+  "src/revisit_photometry.py": "4f9281b9006bc558efe1490a6eb6717cb1b055beb6f872e127de225b889fae2c",
+  "src/revisit_pixels.py": "56164d5e0b32d64d07a7cd88db075a0e29793d0b70a27a57f9c8ef12fabfd1ea",
+  "src/revisit_prior.py": "5b2e75f4388dce180a0ddc45c959103150802e8b010b22831d6a4714334e6c50",
+  "src/revisit_receipts.py": "47e1ac3dc8228cc6296214857c70f1591bb2176d94d61585d124169f310e9d8f",
+  "src/revisit_release.py": "678341f5bae6c0e5d09154df9196bf9f46862b66c176e44c00236fae77673048",
+  "src/revisit_scan.py": "e21f60964b191a9bda69f08a2212f097ef231e9ec9198d03a801335c262f3df7",
+  "src/revisit_score.py": "1d49049a1ed3d68527b92587c67e0e7fc17ac06aa442255de799f51fd12f4bdf",
+  "src/select_stars.py": "3416fd6a3d9aaa0fbb7a86e0394e14b081987e97f8ac6596f737f6f793e2acd0",
+  "src/whiten.py": "5b0d25b19085d63cf5ac9ec7de45b4c67317c68858358c80a15fd21e997180b0"
+ },
+ "forecasts": [
+  {
+   "btjd": 2458.900535,
+   "depth_ppm": 1007.4848511752969,
+   "draws": null,
+   "hours": 1.04978,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3211.8273004000002,
+     "cycle": 59,
+     "sector": 70
+    },
+    {
+     "btjd": 3224.588771,
+     "cycle": 60,
+     "sector": 70
+    },
+    {
+     "btjd": 3237.3502416,
+     "cycle": 61,
+     "sector": 70
+    },
+    {
+     "btjd": 3581.9099478000003,
+     "cycle": 88,
+     "sector": 84
+    },
+    {
+     "btjd": 3594.6714184,
+     "cycle": 89,
+     "sector": 84
+    },
+    {
+     "btjd": 3607.4328890000006,
+     "cycle": 90,
+     "sector": 84
+    }
+   ],
+   "period": 12.7614706,
+   "planet": "Gliese 12 b",
+   "sign": 1,
+   "tag": "known",
+   "tic": 52005579
+  },
+  {
+   "btjd": 2458.900535,
+   "depth_ppm": 1007.4848511752969,
+   "draws": null,
+   "hours": 1.04978,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3211.8273004000002,
+     "cycle": 59,
+     "sector": 70
+    },
+    {
+     "btjd": 3224.588771,
+     "cycle": 60,
+     "sector": 70
+    },
+    {
+     "btjd": 3237.3502416,
+     "cycle": 61,
+     "sector": 70
+    },
+    {
+     "btjd": 3581.9099478000003,
+     "cycle": 88,
+     "sector": 84
+    },
+    {
+     "btjd": 3594.6714184,
+     "cycle": 89,
+     "sector": 84
+    },
+    {
+     "btjd": 3607.4328890000006,
+     "cycle": 90,
+     "sector": 84
+    }
+   ],
+   "period": 12.7614706,
+   "planet": "Gliese 12 b",
+   "sign": -1,
+   "tag": "inverted",
+   "tic": 52005579
+  },
+  {
+   "btjd": 1327.552087,
+   "depth_ppm": 3803.736497627085,
+   "draws": null,
+   "hours": 2.1841643,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3912.1384455999996,
+     "cycle": 134,
+     "sector": 96
+    },
+    {
+     "btjd": 3931.4264034999997,
+     "cycle": 135,
+     "sector": 96
+    },
+    {
+     "btjd": 3950.7143613999997,
+     "cycle": 136,
+     "sector": 97
+    },
+    {
+     "btjd": 3970.0023192999997,
+     "cycle": 137,
+     "sector": 97
+    },
+    {
+     "btjd": 4008.5782351,
+     "cycle": 139,
+     "sector": 98
+    },
+    {
+     "btjd": 4027.866193,
+     "cycle": 140,
+     "sector": 98
+    }
+   ],
+   "period": 19.2879579,
+   "planet": "TOI-715 b",
+   "sign": 1,
+   "tag": "known",
+   "tic": 271971130
+  },
+  {
+   "btjd": 1327.552087,
+   "depth_ppm": 3803.736497627085,
+   "draws": null,
+   "hours": 2.1841643,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3912.1384455999996,
+     "cycle": 134,
+     "sector": 96
+    },
+    {
+     "btjd": 3931.4264034999997,
+     "cycle": 135,
+     "sector": 96
+    },
+    {
+     "btjd": 3950.7143613999997,
+     "cycle": 136,
+     "sector": 97
+    },
+    {
+     "btjd": 3970.0023192999997,
+     "cycle": 137,
+     "sector": 97
+    },
+    {
+     "btjd": 4008.5782351,
+     "cycle": 139,
+     "sector": 98
+    },
+    {
+     "btjd": 4027.866193,
+     "cycle": 140,
+     "sector": 98
+    }
+   ],
+   "period": 19.2879579,
+   "planet": "TOI-715 b",
+   "sign": -1,
+   "tag": "inverted",
+   "tic": 271971130
+  },
+  {
+   "btjd": 3763.01612,
+   "depth_ppm": 621.0060710259504,
+   "draws": null,
+   "hours": 3.3029,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3912.7099479999997,
+     "cycle": 4,
+     "sector": 96
+    },
+    {
+     "btjd": 3950.1334049999996,
+     "cycle": 5,
+     "sector": 97
+    }
+   ],
+   "period": 37.423457,
+   "planet": "TOI-700 d",
+   "sign": 1,
+   "tag": "known",
+   "tic": 150428135
+  },
+  {
+   "btjd": 3763.01612,
+   "depth_ppm": 621.0060710259504,
+   "draws": null,
+   "hours": 3.3029,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3912.7099479999997,
+     "cycle": 4,
+     "sector": 96
+    },
+    {
+     "btjd": 3950.1334049999996,
+     "cycle": 5,
+     "sector": 97
+    }
+   ],
+   "period": 37.423457,
+   "planet": "TOI-700 d",
+   "sign": -1,
+   "tag": "inverted",
+   "tic": 150428135
+  },
+  {
+   "btjd": 1691.53976,
+   "depth_ppm": 3094.327260066421,
+   "draws": null,
+   "hours": 1.682165,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3583.1252926999996,
+     "cycle": 171,
+     "sector": 84
+    },
+    {
+     "btjd": 3594.1871964,
+     "cycle": 172,
+     "sector": 84
+    },
+    {
+     "btjd": 3605.2491001,
+     "cycle": 173,
+     "sector": 84
+    },
+    {
+     "btjd": 3616.3110038,
+     "cycle": 174,
+     "sector": 85
+    },
+    {
+     "btjd": 3627.3729075,
+     "cycle": 175,
+     "sector": 85
+    },
+    {
+     "btjd": 3638.4348112,
+     "cycle": 176,
+     "sector": 85
+    },
+    {
+     "btjd": 3638.4348112,
+     "cycle": 176,
+     "sector": 86
+    },
+    {
+     "btjd": 3649.4967149,
+     "cycle": 177,
+     "sector": 86
+    },
+    {
+     "btjd": 3660.5586186,
+     "cycle": 178,
+     "sector": 86
+    }
+   ],
+   "period": 11.0619037,
+   "planet": "TOI-1452 b",
+   "sign": 1,
+   "tag": "known",
+   "tic": 420112589
+  },
+  {
+   "btjd": 1691.53976,
+   "depth_ppm": 3094.327260066421,
+   "draws": null,
+   "hours": 1.682165,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3583.1252926999996,
+     "cycle": 171,
+     "sector": 84
+    },
+    {
+     "btjd": 3594.1871964,
+     "cycle": 172,
+     "sector": 84
+    },
+    {
+     "btjd": 3605.2491001,
+     "cycle": 173,
+     "sector": 84
+    },
+    {
+     "btjd": 3616.3110038,
+     "cycle": 174,
+     "sector": 85
+    },
+    {
+     "btjd": 3627.3729075,
+     "cycle": 175,
+     "sector": 85
+    },
+    {
+     "btjd": 3638.4348112,
+     "cycle": 176,
+     "sector": 85
+    },
+    {
+     "btjd": 3638.4348112,
+     "cycle": 176,
+     "sector": 86
+    },
+    {
+     "btjd": 3649.4967149,
+     "cycle": 177,
+     "sector": 86
+    },
+    {
+     "btjd": 3660.5586186,
+     "cycle": 178,
+     "sector": 86
+    }
+   ],
+   "period": 11.0619037,
+   "planet": "TOI-1452 b",
+   "sign": -1,
+   "tag": "inverted",
+   "tic": 420112589
+  },
+  {
+   "btjd": 1704.29023,
+   "depth_ppm": 692.9751966689203,
+   "draws": null,
+   "hours": 3.39834,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3591.8309867,
+     "cycle": 67,
+     "sector": 84
+    },
+    {
+     "btjd": 3620.0032368,
+     "cycle": 68,
+     "sector": 85
+    }
+   ],
+   "period": 28.1722501,
+   "planet": "TOI-2095 c",
+   "sign": 1,
+   "tag": "known",
+   "tic": 235678745
+  },
+  {
+   "btjd": 1704.29023,
+   "depth_ppm": 692.9751966689203,
+   "draws": null,
+   "hours": 3.39834,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3591.8309867,
+     "cycle": 67,
+     "sector": 84
+    },
+    {
+     "btjd": 3620.0032368,
+     "cycle": 68,
+     "sector": 85
+    }
+   ],
+   "period": 28.1722501,
+   "planet": "TOI-2095 c",
+   "sign": -1,
+   "tag": "inverted",
+   "tic": 235678745
+  },
+  {
+   "btjd": 2520.70598,
+   "depth_ppm": 6556.71375270275,
+   "draws": null,
+   "hours": 0.9593,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 4262.943358,
+     "cycle": 206,
+     "sector": 107
+    },
+    {
+     "btjd": 4271.400821,
+     "cycle": 207,
+     "sector": 107
+    },
+    {
+     "btjd": 4279.858284,
+     "cycle": 208,
+     "sector": 107
+    },
+    {
+     "btjd": 4288.315747000001,
+     "cycle": 209,
+     "sector": 107
+    },
+    {
+     "btjd": 4288.315747000001,
+     "cycle": 209,
+     "sector": 108
+    },
+    {
+     "btjd": 4296.77321,
+     "cycle": 210,
+     "sector": 108
+    },
+    {
+     "btjd": 4305.230673,
+     "cycle": 211,
+     "sector": 108
+    },
+    {
+     "btjd": 4313.688136000001,
+     "cycle": 212,
+     "sector": 108
+    }
+   ],
+   "period": 8.457463,
+   "planet": "LP 890-9 c",
+   "sign": 1,
+   "tag": "known",
+   "tic": 44898913
+  },
+  {
+   "btjd": 2520.70598,
+   "depth_ppm": 6556.71375270275,
+   "draws": null,
+   "hours": 0.9593,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 4262.943358,
+     "cycle": 206,
+     "sector": 107
+    },
+    {
+     "btjd": 4271.400821,
+     "cycle": 207,
+     "sector": 107
+    },
+    {
+     "btjd": 4279.858284,
+     "cycle": 208,
+     "sector": 107
+    },
+    {
+     "btjd": 4288.315747000001,
+     "cycle": 209,
+     "sector": 107
+    },
+    {
+     "btjd": 4288.315747000001,
+     "cycle": 209,
+     "sector": 108
+    },
+    {
+     "btjd": 4296.77321,
+     "cycle": 210,
+     "sector": 108
+    },
+    {
+     "btjd": 4305.230673,
+     "cycle": 211,
+     "sector": 108
+    },
+    {
+     "btjd": 4313.688136000001,
+     "cycle": 212,
+     "sector": 108
+    }
+   ],
+   "period": 8.457463,
+   "planet": "LP 890-9 c",
+   "sign": -1,
+   "tag": "inverted",
+   "tic": 44898913
+  },
+  {
+   "btjd": 2606.202888,
+   "depth_ppm": 3764.0949772139857,
+   "draws": null,
+   "hours": 3.3254029,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3309.9957759999998,
+     "cycle": 20,
+     "sector": 74
+    },
+    {
+     "btjd": 3345.1854203999997,
+     "cycle": 21,
+     "sector": 75
+    }
+   ],
+   "period": 35.1896444,
+   "planet": "TOI-2257 b",
+   "sign": 1,
+   "tag": "known",
+   "tic": 198485881
+  },
+  {
+   "btjd": 2606.202888,
+   "depth_ppm": 3764.0949772139857,
+   "draws": null,
+   "hours": 3.3254029,
+   "ingress": 0.16,
+   "nominal_windows": [
+    {
+     "btjd": 3309.9957759999998,
+     "cycle": 20,
+     "sector": 74
+    },
+    {
+     "btjd": 3345.1854203999997,
+     "cycle": 21,
+     "sector": 75
+    }
+   ],
+   "period": 35.1896444,
+   "planet": "TOI-2257 b",
+   "sign": -1,
+   "tag": "inverted",
+   "tic": 198485881
+  }
+ ],
+ "group": "calibration",
+ "jobs": [
+  {
+   "camera": 2,
+   "ccd": 3,
+   "col": 139.0488059991893,
+   "dec": 13.558372612982216,
+   "edge": 95.04880599918931,
+   "field": "16c77f478244471a8a363a155cf9bb3a0db435b80b36b53beb194c6b14a41918",
+   "midpoint": 3220.5,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=3.95937108&dec=13.55837261&x=15&y=15&units=px&sector=70",
+   "ra": 3.9593710780230196,
+   "role": "calibration",
+   "row": 1305.2900010477176,
+   "sector": 70,
+   "tic": 52005579
+  },
+  {
+   "camera": 1,
+   "ccd": 3,
+   "col": 147.9791853693588,
+   "dec": 13.558466944425609,
+   "edge": 103.97918536935879,
+   "field": "16c77f478244471a8a363a155cf9bb3a0db435b80b36b53beb194c6b14a41918",
+   "midpoint": 3597.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=3.95955312&dec=13.55846694&x=15&y=15&units=px&sector=84",
+   "ra": 3.9595531235720793,
+   "role": "calibration",
+   "row": 668.7630567296511,
+   "sector": 84,
+   "tic": 52005579
+  },
+  {
+   "camera": 4,
+   "ccd": 3,
+   "col": 254.42623203201745,
+   "dec": -73.57738080413877,
+   "edge": 210.42623203201745,
+   "field": "649a91510239980fb3de4a2c24d43785d39c70e99846093317cd3e1962fe8aab",
+   "midpoint": 3920.5,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=113.85315297&dec=-73.57738080&x=15&y=15&units=px&sector=96",
+   "ra": 113.85315296570123,
+   "role": "calibration",
+   "row": 1788.123698550198,
+   "sector": 96,
+   "tic": 271971130
+  },
+  {
+   "camera": 4,
+   "ccd": 3,
+   "col": 1150.7602682228928,
+   "dec": -73.5773804984653,
+   "edge": 567.2270914439089,
+   "field": "649a91510239980fb3de4a2c24d43785d39c70e99846093317cd3e1962fe8aab",
+   "midpoint": 3961.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=113.85316197&dec=-73.57738050&x=15&y=15&units=px&sector=97",
+   "ra": 113.85316196760486,
+   "role": "calibration",
+   "row": 567.2270914439089,
+   "sector": 97,
+   "tic": 271971130
+  },
+  {
+   "camera": 4,
+   "ccd": 4,
+   "col": 732.1734298038251,
+   "dec": -73.57738007580569,
+   "edge": 431.17295498111423,
+   "field": "649a91510239980fb3de4a2c24d43785d39c70e99846093317cd3e1962fe8aab",
+   "midpoint": 4017.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=113.85317441&dec=-73.57738008&x=15&y=15&units=px&sector=98",
+   "ra": 113.8531744146815,
+   "role": "calibration",
+   "row": 431.17295498111423,
+   "sector": 98,
+   "tic": 271971130
+  },
+  {
+   "camera": 4,
+   "ccd": 3,
+   "col": 1966.240817665651,
+   "dec": -65.57815794394813,
+   "edge": 126.7591823343489,
+   "field": "613e3963aa92acf81fbd818d7d7097a1d0b46f25318b4958d13f9ad3e769206c",
+   "midpoint": 3920.5,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=97.09501539&dec=-65.57815794&x=15&y=15&units=px&sector=96",
+   "ra": 97.0950153937595,
+   "role": "calibration",
+   "row": 1853.3494519921428,
+   "sector": 96,
+   "tic": 150428135
+  },
+  {
+   "camera": 4,
+   "ccd": 4,
+   "col": 277.65786529311765,
+   "dec": -65.57815296197694,
+   "edge": 233.65786529311765,
+   "field": "613e3963aa92acf81fbd818d7d7097a1d0b46f25318b4958d13f9ad3e769206c",
+   "midpoint": 3961.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=97.09500775&dec=-65.57815296&x=15&y=15&units=px&sector=97",
+   "ra": 97.09500774720358,
+   "role": "calibration",
+   "row": 1685.0429977761169,
+   "sector": 97,
+   "tic": 150428135
+  },
+  {
+   "camera": 4,
+   "ccd": 2,
+   "col": 1014.608063943932,
+   "dec": 73.19491719033691,
+   "edge": 432.6211025734382,
+   "field": "e3303e7b3abb8e9e6f3a449e8dd499ed0839cfe5f41e7be7394295e88e3a24b3",
+   "midpoint": 3597.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=290.17404363&dec=73.19491719&x=15&y=15&units=px&sector=84",
+   "ra": 290.17404362572427,
+   "role": "calibration",
+   "row": 432.6211025734382,
+   "sector": 84,
+   "tic": 420112589
+  },
+  {
+   "camera": 4,
+   "ccd": 2,
+   "col": 318.2779119471828,
+   "dec": 73.19491575377134,
+   "edge": 190.54333202414026,
+   "field": "e3303e7b3abb8e9e6f3a449e8dd499ed0839cfe5f41e7be7394295e88e3a24b3",
+   "midpoint": 3622.5,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=290.17404415&dec=73.19491575&x=15&y=15&units=px&sector=85",
+   "ra": 290.17404414890495,
+   "role": "calibration",
+   "row": 190.54333202414026,
+   "sector": 85,
+   "tic": 420112589
+  },
+  {
+   "camera": 4,
+   "ccd": 1,
+   "col": 1734.6463666956163,
+   "dec": 73.19491426086987,
+   "edge": 281.0472184667859,
+   "field": "e3303e7b3abb8e9e6f3a449e8dd499ed0839cfe5f41e7be7394295e88e3a24b3",
+   "midpoint": 3649.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=290.17404469&dec=73.19491426&x=15&y=15&units=px&sector=86",
+   "ra": 290.1740446926026,
+   "role": "calibration",
+   "row": 281.0472184667859,
+   "sector": 86,
+   "tic": 420112589
+  },
+  {
+   "camera": 4,
+   "ccd": 2,
+   "col": 1420.0593613645774,
+   "dec": 75.41845830069909,
+   "edge": 617.7456369535246,
+   "field": "f2d79d2bcbd5ef48ade41a18ae1e33305072fc7952ff37407e8a43e7317433b5",
+   "midpoint": 3597.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=285.63860767&dec=75.41845830&x=15&y=15&units=px&sector=84",
+   "ra": 285.63860767020793,
+   "role": "calibration",
+   "row": 617.7456369535246,
+   "sector": 84,
+   "tic": 235678745
+  },
+  {
+   "camera": 4,
+   "ccd": 2,
+   "col": 764.4121082959867,
+   "dec": 75.41845788567326,
+   "edge": 179.71178154344693,
+   "field": "f2d79d2bcbd5ef48ade41a18ae1e33305072fc7952ff37407e8a43e7317433b5",
+   "midpoint": 3622.5,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=285.63862334&dec=75.41845789&x=15&y=15&units=px&sector=85",
+   "ra": 285.6386233434088,
+   "role": "calibration",
+   "row": 179.71178154344693,
+   "sector": 85,
+   "tic": 235678745
+  },
+  {
+   "camera": 3,
+   "ccd": 4,
+   "col": 190.078787507391,
+   "dec": -28.316568157156436,
+   "edge": 146.078787507391,
+   "field": "2f9c9fafafb7b2ada71a8b4673a7d1fadadf3a5f654fd8eab074bffca2639053",
+   "midpoint": 4276.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=64.13167802&dec=-28.31656816&x=15&y=15&units=px&sector=107",
+   "ra": 64.13167802496493,
+   "role": "calibration",
+   "row": 1415.6475357605875,
+   "sector": 107,
+   "tic": 44898913
+  },
+  {
+   "camera": 2,
+   "ccd": 1,
+   "col": 1557.8564717887393,
+   "dec": -28.316573600640293,
+   "edge": 250.12147263768787,
+   "field": "2f9c9fafafb7b2ada71a8b4673a7d1fadadf3a5f654fd8eab074bffca2639053",
+   "midpoint": 4304.5,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=64.13168341&dec=-28.31657360&x=15&y=15&units=px&sector=108",
+   "ra": 64.13168340627621,
+   "role": "calibration",
+   "row": 250.12147263768787,
+   "sector": 108,
+   "tic": 44898913
+  },
+  {
+   "camera": 2,
+   "ccd": 4,
+   "col": 404.20461369985145,
+   "dec": 77.66179024027059,
+   "edge": 360.20461369985145,
+   "field": "55ebd67680ef6ce49faed0944f37c7d15d16a693c94d429562c9ca820381ed47",
+   "midpoint": 3326.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=194.73921409&dec=77.66179024&x=15&y=15&units=px&sector=74",
+   "ra": 194.7392140905497,
+   "role": "calibration",
+   "row": 1293.5218452588545,
+   "sector": 74,
+   "tic": 198485881
+  },
+  {
+   "camera": 2,
+   "ccd": 3,
+   "col": 703.4162638085629,
+   "dec": 77.66179088519125,
+   "edge": 513.4727211364714,
+   "field": "55ebd67680ef6ce49faed0944f37c7d15d16a693c94d429562c9ca820381ed47",
+   "midpoint": 3353.0,
+   "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=194.73921063&dec=77.66179089&x=15&y=15&units=px&sector=75",
+   "ra": 194.73921062773445,
+   "role": "calibration",
+   "row": 1535.5272788635286,
+   "sector": 75,
+   "tic": 198485881
+  }
+ ],
+ "lock": "881164155abec67929d0bf7bb814f458e518112bdf6a8921785256919e86410a",
+ "offset_divisions": 2048,
+ "selection": [
+  52005579,
+  271971130,
+  150428135,
+  420112589,
+  235678745,
+  44898913,
+  198485881
+ ],
+ "utc": "2026-12-14T06:16:27.383181+00:00"
+}
