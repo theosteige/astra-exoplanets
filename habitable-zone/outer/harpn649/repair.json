@@ -1,0 +1,137 @@
+{
+  "files": {
+    "GG_FIX.md": "34c67dcff95507a9278a3787cf882182c8a57ca4a873a748bf8219469a95a812",
+    "gg_check.py": "97867b8e506aab20189156ff3528ca3be1aab637d7ff8aa4bdc84258f23782b9",
+    "gg_repair.py": "30d3f4cf3c94f9a80f42d59ad964e26d998fb680845b913832dfd87bb5bbd050",
+    "harpn649/c2_issue.json": "ea06aa8bd2dc9137db6dfc9729e394779491fa26c10f9701411643b227345d21",
+    "harpn649/dates/bank.csv.gz": "643e77d63ca1676dfae4d3fbb181d0c080ee7060020ce2f81850a0d33965b34a",
+    "harpn649/dates/bank.json": "9a7e84c221b71120cc35adf2da3f0785c8263fc568125464cb9abefa18071bfe",
+    "harpn649/dates/cls.csv.gz": "f839eb2f96dfdd7a76925176519164efc79fe9c9118d41614b7e2a68fb7ad407",
+    "harpn649/dates/cls.json": "35d6052f3416c30e49156de91c371d930996396c7307f770ec62b623714e26ae",
+    "harpn649/dates/guard_C2.json": "131b587c385763a7ce8969c6a53c862ed5c9023a4fec52998505a428a104248d",
+    "harpn649/dates/har.csv.gz": "a941db112567a3ebe512ef61575b3055440ce18b16ba9cfbf22552eb5b76bdd6",
+    "harpn649/dates/har.json": "8ab222b19ac8c22f94486c34eb7c030aeb455c3b9246da4e11f3239100190385",
+    "harpn649/dates/p3.csv.gz": "8644b2fd610fb3d00ee89662f2e8b7e71c85a762db75a6ff1edb094dbdd44c8b",
+    "harpn649/dates/p3.json": "09cf88b081db0d6495c8a51b96448d4aaa49f3f9a252add4bae4917febffacf6",
+    "harpn649/dates/vis.csv.gz": "7406855258300e3305a41e2c8e70703e549a4075efc53944a662953077905389",
+    "harpn649/dates/vis.json": "d196fce756d6bd19e865fc6fbe6c1c3a0bc553bc26756de554a9aaa75c7e45fa",
+    "harpn649/time_lock.json": "d7598375313296aa79289f061b7f376d4a46fea09188d0cc849cacf8be6fc440"
+  },
+  "projection": {
+    "parent": "d7598375313296aa79289f061b7f376d4a46fea09188d0cc849cacf8be6fc440",
+    "repair": {
+      "columns": [
+        "target_catname",
+        "obs_start_mjd",
+        "date_night",
+        "file_rootname"
+      ],
+      "filter_missing": "obs_start_mjd",
+      "n": 8,
+      "table": "rv_coord/data/dace_harpn_meta.parquet",
+      "targets": [
+        "K00072",
+        "K00087"
+      ],
+      "valid_n": 2888
+    },
+    "repeat": {
+      "clock": "obs_start_mjd",
+      "columns": [
+        "target_catname",
+        "obs_start_mjd"
+      ],
+      "filters": {
+        "target_catname": [
+          "EP201367065",
+          "EP201713348",
+          "EP210894022",
+          "EP211682544",
+          "EP220709978",
+          "EP60021410",
+          "HD219134",
+          "K00069",
+          "K00070",
+          "K00072",
+          "K00082",
+          "K00084",
+          "K00087",
+          "K00245",
+          "K00365",
+          "K01925"
+        ]
+      },
+      "id": "guard_C2",
+      "n": 2896,
+      "path": "rv_coord/data/dace_harpn_meta.parquet"
+    },
+    "unchanged": [
+      {
+        "clock": "BJD",
+        "columns": [
+          "Target",
+          "BJD"
+        ],
+        "filters": {
+          "Target": [
+            "GJ1074",
+            "GJ119A",
+            "GJ150.1B",
+            "GJ15A",
+            "GJ16",
+            "GJ162",
+            "GJ2",
+            "GJ26",
+            "GJ3822",
+            "GJ3942",
+            "GJ399",
+            "GJ3997",
+            "GJ3998",
+            "GJ4057",
+            "GJ408",
+            "GJ412A",
+            "GJ4306",
+            "GJ450",
+            "GJ47",
+            "GJ49",
+            "GJ521A",
+            "GJ552",
+            "GJ625",
+            "GJ685",
+            "GJ686",
+            "GJ694.2",
+            "GJ720A",
+            "GJ740",
+            "GJ9404",
+            "GJ9440",
+            "GJ9689",
+            "V*BRPsc"
+          ]
+        },
+        "id": "guard_D",
+        "n": 3431,
+        "path": "rv_coord/data/hades_bjd_meta_only.parquet"
+      },
+      {
+        "clock": "BJD",
+        "columns": [
+          "recno",
+          "Target",
+          "BJD"
+        ],
+        "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "id": "gaps",
+        "n": 147,
+        "params": {
+          "-out": "recno,Target,BJD",
+          "-out.form": "TSV",
+          "-out.max": "148",
+          "-source": "J/A+A/677/A122/mjump",
+          "recno": "131..277"
+        }
+      }
+    ]
+  },
+  "scope": "Eight missing C2 calendar labels only. Remaining two timing projections identical to original. No measurements.",
+  "utc": "2026-12-14T12:39:22.476304+00:00"
+}
