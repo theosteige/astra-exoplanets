@@ -1,0 +1,709 @@
+{
+  "control_replay": [
+    {
+      "epic": 212154564,
+      "label": "K2-124 b",
+      "opposite_z": -34.70113418718119,
+      "phase_rank": 0.0006734006734006734,
+      "sha256": "3167ff7d13d400b06427c938fb57dd341ba52da000a6744562361a48ee28a083",
+      "z": 34.70113418718119
+    },
+    {
+      "epic": 212072539,
+      "label": "K2-343 b",
+      "opposite_z": -6.957953855584074,
+      "phase_rank": 0.0016207455429497568,
+      "sha256": "dc4d7f85b2db58c750aca4a9d3f18eae5aba36d7e51dda04690fc0f0fd91a922",
+      "z": 6.957953855584074
+    },
+    {
+      "epic": 212072539,
+      "label": "K2-343 c",
+      "opposite_z": -11.480539155094755,
+      "phase_rank": 0.0005640157924421884,
+      "sha256": "dc4d7f85b2db58c750aca4a9d3f18eae5aba36d7e51dda04690fc0f0fd91a922",
+      "z": 11.480539155094755
+    }
+  ],
+  "evidence": {
+    "211693763": {
+      "aliases": "TIC 21288219, 2MASS J08394810+1549548, APASS 43580697, EPIC 211693763, Gaia DR2 657776582140735488, Gaia DR3 657776582140735488, Gaia DR4 657776582140735488, SDSS DR9 1237667292111503686, UCAC4 530-048072, WISE J083948.06+154954.3",
+      "files": [
+        {
+          "fdesc": "Uncalibrated K2 photometry; Extracted EPIC211693763 from ExoFOP-K2 on 2021-09-08",
+          "fid": "750206",
+          "fname": "211693763L-ly20180321.csv",
+          "ftag": "182198",
+          "ftype": "Light_Curve"
+        },
+        {
+          "fdesc": "Uncalibrated K2 pixel-level image; Extracted EPIC211693763 from ExoFOP-K2 on 2021-09-08",
+          "fid": "775842",
+          "fname": "211693763I-ly20180321.fits",
+          "ftag": "182198",
+          "ftype": "Image"
+        },
+        {
+          "fdesc": "UKIRT WFCAM K-band image (typically 2x2 arcmin) - the red circle marks the expected position of the EPIC target; Extracted EPIC211693763 from ExoFOP-K2 on 2021-09-08",
+          "fid": "685253",
+          "fname": "211693763I-kc20160117.png",
+          "ftag": "138566",
+          "ftype": "Image"
+        },
+        {
+          "fdesc": "UKIRT WFCAM K-band image (typically 2x2 arcmin) - the red circle marks the expected position of the EPIC target; Extracted EPIC211693763 from ExoFOP-K2 on 2021-09-08",
+          "fid": "686355",
+          "fname": "211693763I-kc20160117.fits",
+          "ftag": "138566",
+          "ftype": "Image"
+        },
+        {
+          "fdesc": "Photometry from k2phot v1.0; Extracted EPIC211693763 from ExoFOP-K2 on 2021-09-08",
+          "fid": "430562",
+          "fname": "211693763P-ep20160806.csv",
+          "ftag": "114190",
+          "ftype": "Photometry"
+        },
+        {
+          "fdesc": "Photometry diagnostic plots from k2phot v1.0; Extracted EPIC211693763 from ExoFOP-K2 on 2021-09-08",
+          "fid": "373572",
+          "fname": "211693763P-ep20160806.pdf",
+          "ftag": "114191",
+          "ftype": "Photometry"
+        }
+      ],
+      "sources": {
+        "fop.raw": {
+          "sha256": "8b049f448f14b68d9eb17ca15ea4ac571f1b082bc2f60a5a074e8b093db6cc91",
+          "size": 15238,
+          "time": "2026-12-13T23:47:04.719426+00:00",
+          "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=21288219&json"
+        },
+        "fop_page.raw": {
+          "sha256": "52c878b6becfc5918b7a4dafcec53b5ffcde9197338131a998654d5dcaccc170",
+          "size": 91523,
+          "time": "2026-12-13T23:47:09.729370+00:00",
+          "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=21288219"
+        },
+        "gaia_60.csv": {
+          "sha256": "5a8d514fbd7bd0958909b23027c3c412b90f1eb9f6f3bbb941f633cc1b6f0443",
+          "size": 1601,
+          "time": "2026-12-13T23:56:56.441377+00:00",
+          "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cruwe%2Cphot_g_mean_mag%2Cbp_rp%2Cnon_single_star%2Cduplicated_source%2Cipd_frac_multi_peak%2Castrometric_excess_noise%2Cphot_variable_flag%2C+distance%28point%28%27ICRS%27%2Cra%2Cdec%29%2Cpoint%28%27ICRS%27%2C129.950439%2C15.831876%29%29%2A3600+as+sep_arcsec+from+gaiadr3.gaia_source+where+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C129.950439%2C15.831876%2C0.0166666667%29%29+order+by+sep_arcsec"
+        },
+        "k2.raw": {
+          "sha256": "d08375f2ea0d71f0a24e7defba71613c26ca314971438f2628724452d2598739",
+          "size": 32,
+          "time": "2026-12-13T23:46:59.815891+00:00",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cepic_hostname%2Cpl_orbper+from+k2pandc+where+epic_hostname%3D%27EPIC+211693763%27&format=csv"
+        },
+        "ps.raw": {
+          "sha256": "513c6278b08c78827a544f6b3226ee5bcba55367e6eb4cf906a7f6ccc7cc9f57",
+          "size": 25,
+          "time": "2026-12-13T23:46:55.820779+00:00",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+tic_id%3D%27TIC+21288219%27&format=csv"
+        },
+        "toi.raw": {
+          "sha256": "2707584854b0396dc4c6d91c72685efe499444f2804744577e645c442b026e38",
+          "size": 29,
+          "time": "2026-12-13T23:46:52.974845+00:00",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper%2Cpl_tranmid+from+toi+where+tid%3D21288219&format=csv"
+        }
+      }
+    },
+    "211840179": {
+      "aliases": "TIC 307677760, 2MASS J08375113+1753031, APASS 43579089, EPIC 211840179, Gaia DR2 659333662405460480, Gaia DR3 659333662405460480, Gaia DR4 659333662405460480, SDSS DR9 1237667253993209943, UCAC4 540-047361, WISE J083751.15+175302.0",
+      "files": [
+        {
+          "fdesc": "Uncalibrated K2 photometry; Extracted EPIC211840179 from ExoFOP-K2 on 2021-09-08",
+          "fid": "753339",
+          "fname": "211840179L-ly20180321.csv",
+          "ftag": "185331",
+          "ftype": "Light_Curve"
+        },
+        {
+          "fdesc": "Uncalibrated K2 pixel-level image; Extracted EPIC211840179 from ExoFOP-K2 on 2021-09-08",
+          "fid": "759274",
+          "fname": "211840179I-ly20180321.fits",
+          "ftag": "185331",
+          "ftype": "Image"
+        },
+        {
+          "fdesc": "UKIRT WFCAM K-band image (typically 2x2 arcmin) - the red circle marks the expected position of the EPIC target; Extracted EPIC211840179 from ExoFOP-K2 on 2021-09-08",
+          "fid": "693248",
+          "fname": "211840179I-kc20160122.fits",
+          "ftag": "142612",
+          "ftype": "Image"
+        },
+        {
+          "fdesc": "UKIRT WFCAM K-band image (typically 2x2 arcmin) - the red circle marks the expected position of the EPIC target; Extracted EPIC211840179 from ExoFOP-K2 on 2021-09-08",
+          "fid": "694033",
+          "fname": "211840179I-kc20160122.png",
+          "ftag": "142612",
+          "ftype": "Image"
+        },
+        {
+          "fdesc": "Photometry diagnostic plots from k2phot v1.0; Extracted EPIC211840179 from ExoFOP-K2 on 2021-09-08",
+          "fid": "458962",
+          "fname": "211840179P-ep20160806.pdf",
+          "ftag": "114191",
+          "ftype": "Photometry"
+        },
+        {
+          "fdesc": "Photometry from k2phot v1.0; Extracted EPIC211840179 from ExoFOP-K2 on 2021-09-08",
+          "fid": "337155",
+          "fname": "211840179P-ep20160806.csv",
+          "ftag": "114190",
+          "ftype": "Photometry"
+        },
+        {
+          "fdesc": "Stellar model fit to SED using the VO Analyzer (Spanish Virtual Observatory); Extracted EPIC211840179 from ExoFOP-K2 on 2021-09-08",
+          "fid": "300360",
+          "fname": "211840179P-mm20150908.png",
+          "ftag": "113781",
+          "ftype": "Photometry"
+        }
+      ],
+      "sources": {
+        "fop.raw": {
+          "sha256": "60f9ed3131b104a3cfe73de489a31a4f4a5cf561e37142f1c745856cfa6cf620",
+          "size": 17149,
+          "time": "2026-12-13T23:47:27.323395+00:00",
+          "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=307677760&json"
+        },
+        "fop_page.raw": {
+          "sha256": "a1e8242564281ebfa0db0e6d0b8040b03b51c7d9b7cd81b8e66ed0132921df82",
+          "size": 92633,
+          "time": "2026-12-13T23:47:30.375063+00:00",
+          "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=307677760"
+        },
+        "gaia_60.csv": {
+          "sha256": "e8d28739fd6a785dac86a28bf5586bcc7505d2af15dd1399d70752b71b1a5668",
+          "size": 1062,
+          "time": "2026-12-13T23:57:24.486302+00:00",
+          "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cruwe%2Cphot_g_mean_mag%2Cbp_rp%2Cnon_single_star%2Cduplicated_source%2Cipd_frac_multi_peak%2Castrometric_excess_noise%2Cphot_variable_flag%2C+distance%28point%28%27ICRS%27%2Cra%2Cdec%29%2Cpoint%28%27ICRS%27%2C129.463074%2C17.884214%29%29%2A3600+as+sep_arcsec+from+gaiadr3.gaia_source+where+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C129.463074%2C17.884214%2C0.0166666667%29%29+order+by+sep_arcsec"
+        },
+        "k2.raw": {
+          "sha256": "d08375f2ea0d71f0a24e7defba71613c26ca314971438f2628724452d2598739",
+          "size": 32,
+          "time": "2026-12-13T23:47:21.682997+00:00",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cepic_hostname%2Cpl_orbper+from+k2pandc+where+epic_hostname%3D%27EPIC+211840179%27&format=csv"
+        },
+        "ps.raw": {
+          "sha256": "513c6278b08c78827a544f6b3226ee5bcba55367e6eb4cf906a7f6ccc7cc9f57",
+          "size": 25,
+          "time": "2026-12-13T23:47:17.495809+00:00",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+tic_id%3D%27TIC+307677760%27&format=csv"
+        },
+        "toi.raw": {
+          "sha256": "2707584854b0396dc4c6d91c72685efe499444f2804744577e645c442b026e38",
+          "size": 29,
+          "time": "2026-12-13T23:47:12.995252+00:00",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper%2Cpl_tranmid+from+toi+where+tid%3D307677760&format=csv"
+        }
+      }
+    }
+  },
+  "forecasts": {
+    "211693763": {
+      "clock": {
+        "L": 0.0264250319,
+        "chi": 0.04660518730661951,
+        "depth": 932.2907003879133,
+        "dist": 99.0,
+        "dratio": 0.9508691466007637,
+        "drop": 4.369554593144093,
+        "duration": 0.14237730888133762,
+        "em": 0.219822256775424,
+        "epic": 211693763,
+        "epoch": 2331.151319367,
+        "estimate_dr": 0.9508691466007637,
+        "estimate_rp": 1.542101897415022,
+        "estimate_s": 0.9737132028393405,
+        "first": 2331.151319367,
+        "flags": "",
+        "flux": 0.9737132028393405,
+        "hz": "optimistic",
+        "k": 31.0,
+        "last": 3446.982795207,
+        "leverage": 0.38784597354663924,
+        "m": 0.46036,
+        "mag": 14.913,
+        "maxz": 3.179279216757338,
+        "mes": 5.398720080627012,
+        "mincov": 0.6701619994305136,
+        "minz": 3.050119648472187,
+        "n2": 3.0,
+        "nc": 2.0,
+        "nev": 3.0,
+        "opp": 5.5855646382073845,
+        "parity": 0.23376306724214943,
+        "period": 35.9945637367742,
+        "prior": "False",
+        "radius": 0.463029,
+        "rank": 5,
+        "rank_score": 4.9767622307590145,
+        "rms": 1.173158234601354,
+        "rp": 1.542101897415022,
+        "rv": 1.49199314235648,
+        "score": 4.95365977844302,
+        "sign": 1,
+        "stellar": "TIC",
+        "teff": 3420.0,
+        "test": 16,
+        "tid": "21288219"
+      },
+      "cycles": [
+        26,
+        27,
+        28
+      ],
+      "epic": 211693763,
+      "ess": 4494.520351002487,
+      "events": [
+        {
+          "campaign": 5,
+          "chi": 1.018562624441514,
+          "contrast": 397.12429635358495,
+          "cycle": 0,
+          "depth": 452.3768830234804,
+          "err": 329.03672279455577,
+          "n": 8,
+          "peakshare": 0.27655810660400826,
+          "red": 319.38390476189926,
+          "rejected": 0,
+          "support": 0.7937898127026943,
+          "tc": 2331.1631047342316,
+          "white": 459.9243010828194,
+          "z": 1.374852263240951
+        },
+        {
+          "campaign": 5,
+          "chi": 0.8732995315901607,
+          "contrast": 696.8455961247015,
+          "cycle": 1,
+          "depth": 945.4303411052862,
+          "err": 227.09021539035808,
+          "n": 7,
+          "peakshare": 0.2964324064685973,
+          "red": 0.0,
+          "rejected": 0,
+          "support": 0.6799397770006778,
+          "tc": 2367.1577618572915,
+          "white": 459.9243010828194,
+          "z": 4.163236797675906
+        },
+        {
+          "campaign": 18,
+          "chi": 1.1132282270318288,
+          "contrast": 338.7609241840602,
+          "cycle": 31,
+          "depth": 771.6575390941367,
+          "err": 322.97660572762584,
+          "n": 8,
+          "peakshare": 0.366122653946175,
+          "red": 273.6336510662694,
+          "rejected": 0,
+          "support": 0.7937890325253033,
+          "tc": 3446.997475549091,
+          "white": 513.7766623682198,
+          "z": 2.389205674372882
+        }
+      ],
+      "parameter_intervals": [
+        [
+          2331.128066957332,
+          2331.137240545727,
+          2331.1507586761372,
+          2331.1631047342316,
+          2331.1755205086283,
+          2331.189042977713,
+          2331.1968124523178
+        ],
+        [
+          35.99158060554671,
+          35.992804515514756,
+          35.99396663137911,
+          35.99465712305998,
+          35.99576532981883,
+          35.99692779928799,
+          35.99737798369054
+        ],
+        [
+          0.09459984627036347,
+          0.09939593337662182,
+          0.11920279027994227,
+          0.15334336732515855,
+          0.1891025365857108,
+          0.21318841350796508,
+          0.21888234773610027
+        ],
+        [
+          0.04135860796421766,
+          0.04830832947045565,
+          0.09587170765399933,
+          0.20627851963043214,
+          0.3113047770500183,
+          0.3519096212610602,
+          0.35705663272887467
+        ],
+        [
+          273.4389292706133,
+          374.38147737865813,
+          561.6074951656755,
+          734.8017169947987,
+          924.1153351732911,
+          1115.1960137674319,
+          1252.226590256123
+        ]
+      ],
+      "pdc_url": "https://archive.stsci.edu/missions/k2/lightcurves/c16/211600000/93000/ktwo211693763-c16_llc.fits",
+      "predictions_bkjd": {
+        "26": [
+          3266.94867780997,
+          3266.986752518413,
+          3267.0092418019067,
+          3267.023789522529,
+          3267.0499487866327,
+          3267.0774748256285,
+          3267.082213563582
+        ],
+        "27": [
+          3302.9403543799767,
+          3302.9792762038464,
+          3303.003640373861,
+          3303.0185164526583,
+          3303.0458377713567,
+          3303.0741180761675,
+          3303.078660296377
+        ],
+        "28": [
+          3338.9328075225417,
+          3338.971983568436,
+          3338.9976589416883,
+          3339.013180109331,
+          3339.041492138458,
+          3339.071560673495,
+          3339.0757218900067
+        ]
+      },
+      "quantiles": [
+        0.005,
+        0.025,
+        0.16,
+        0.5,
+        0.84,
+        0.975,
+        0.995
+      ],
+      "sff_url": "https://archive.stsci.edu/hlsps/k2sff/c16/211600000/93763/hlsp_k2sff_k2_lightcurve_211693763-c16_kepler_v1_llc-default-aper.txt",
+      "tid": "21288219"
+    },
+    "211840179": {
+      "clock": {
+        "L": 0.014338349,
+        "chi": 1.4911106934994456,
+        "depth": 952.0091816296755,
+        "dist": 99.0,
+        "dratio": 0.5506244438663996,
+        "drop": 4.75795147063962,
+        "duration": 0.07774015703411666,
+        "em": 0.21966288578162027,
+        "epic": 211840179,
+        "epoch": 2325.402628078,
+        "estimate_dr": 0.5506244438663996,
+        "estimate_rp": 1.1519269815386168,
+        "estimate_s": 0.3997478479964103,
+        "first": 2325.402628078,
+        "flags": "",
+        "flux": 0.3997478479964103,
+        "hz": "conservative",
+        "k": 21.0,
+        "last": 3433.871239958,
+        "leverage": 0.3941094924572584,
+        "m": 0.325279,
+        "mag": 14.71,
+        "maxz": 4.273680078562147,
+        "mes": 6.19627816935936,
+        "mincov": 1.0,
+        "minz": 2.884477121433562,
+        "n2": 3.0,
+        "nc": 2.0,
+        "nev": 3.0,
+        "opp": 6.089876818784619,
+        "parity": 1.2916808996893048,
+        "period": 52.784219613333335,
+        "prior": "False",
+        "radius": 0.342275,
+        "rank": 1,
+        "rank_score": 5.553120657898706,
+        "rms": 1.0714728736721155,
+        "rp": 1.1519269815386168,
+        "rv": 1.4917878466372523,
+        "score": 5.393853916826859,
+        "sign": 1,
+        "stellar": "TIC",
+        "teff": 3414.0,
+        "test": 16,
+        "tid": "307677760"
+      },
+      "cycles": [
+        18,
+        19
+      ],
+      "epic": 211840179,
+      "ess": 4588.692063156537,
+      "events": [
+        {
+          "campaign": 5,
+          "chi": 1.169256296959597,
+          "contrast": 437.49895089641956,
+          "cycle": 0,
+          "depth": 709.4894108235948,
+          "err": 217.2758662833,
+          "n": 4,
+          "peakshare": 0.5116104798894443,
+          "red": 0.0,
+          "rejected": 0,
+          "support": 0.7947108876162475,
+          "tc": 2325.3961988001897,
+          "white": 326.6233079160975,
+          "z": 3.2653852586578167
+        },
+        {
+          "campaign": 5,
+          "chi": 0.7847272553116238,
+          "contrast": 645.9196833592789,
+          "cycle": 1,
+          "depth": 763.176959007366,
+          "err": 427.35677672639184,
+          "n": 4,
+          "peakshare": 0.3964420858695269,
+          "red": 458.9753749684974,
+          "rejected": 0,
+          "support": 0.7947088533663953,
+          "tc": 2378.181014259437,
+          "white": 326.6233079160975,
+          "z": 1.7858075513705438
+        },
+        {
+          "campaign": 18,
+          "chi": 1.3937305833196054,
+          "contrast": 601.3528919790513,
+          "cycle": 21,
+          "depth": 738.348214099583,
+          "err": 236.52796661247515,
+          "n": 4,
+          "peakshare": 0.3334059462304416,
+          "red": 0.0,
+          "rejected": 0,
+          "support": 0.7947057445584753,
+          "tc": 3433.8773234443797,
+          "white": 359.27311474750763,
+          "z": 3.1216106267437063
+        }
+      ],
+      "parameter_intervals": [
+        [
+          2325.3698692866,
+          2325.378599003796,
+          2325.3880140898273,
+          2325.3961988001897,
+          2325.403340375906,
+          2325.410307723426,
+          2325.413990772677
+        ],
+        [
+          52.78325080731561,
+          52.78371123821753,
+          52.78420845787199,
+          52.784815459247135,
+          52.7854104931914,
+          52.786207140424985,
+          52.786856125539686
+        ],
+        [
+          0.051325769578540896,
+          0.052840198024932755,
+          0.06319109237299671,
+          0.0792684182069523,
+          0.09616675977079794,
+          0.11225917010865188,
+          0.11763082339475557
+        ],
+        [
+          0.04227884315401316,
+          0.048025392293930054,
+          0.09080381671190263,
+          0.20535540089011195,
+          0.31085128118991845,
+          0.3524209544211626,
+          0.358066904643178
+        ],
+        [
+          275.37517749478195,
+          358.5854724226478,
+          515.8551310679819,
+          682.1225619170827,
+          856.5022698997657,
+          1051.722210727103,
+          1153.7159334606656
+        ]
+      ],
+      "pdc_url": "https://archive.stsci.edu/missions/k2/lightcurves/c16/211800000/40000/ktwo211840179-c16_llc.fits",
+      "predictions_bkjd": {
+        "18": [
+          3275.501160715315,
+          3275.5075391043933,
+          3275.514005013255,
+          3275.522328910551,
+          3275.530856273596,
+          3275.5441259665185,
+          3275.5499115030966
+        ],
+        "19": [
+          3328.284724825521,
+          3328.2911953738226,
+          3328.2984664013106,
+          3328.3071382363996,
+          3328.3161694987148,
+          3328.3297775643914,
+          3328.336638336871
+        ]
+      },
+      "quantiles": [
+        0.005,
+        0.025,
+        0.16,
+        0.5,
+        0.84,
+        0.975,
+        0.995
+      ],
+      "sff_url": "https://archive.stsci.edu/hlsps/k2sff/c16/211800000/40179/hlsp_k2sff_k2_lightcurve_211840179-c16_kepler_v1_llc-default-aper.txt",
+      "tid": "307677760"
+    }
+  },
+  "inputs": {
+    "acquire.py": "f86574aa8c40344b0714b5fb09edca3bab35c6381096936f11653dc34524e47b",
+    "c16_pair.py": "594c3c8b82c2c0fdca79f8ba24460ed9e8db44561e27f6895ae0920e1ce30832",
+    "c16_score.py": "e344c9a48cb5fc6af916ec1d8444af5ebfaa9eefdc2ad77237e40f1b99ce7429",
+    "c5_resilience.py": "2b90f07af4c3670785736cd36c9bfe57a63bb85d250a57de436d93d30cc15c5d",
+    "c5_sensitivity.py": "b02ed1972fa85b207a232622714cf59e18acef1dc8fea9846efec6df80a1dd51",
+    "check_products.py": "b56ad7b28ae718ac0ce4472d43e0c3b8b93e22d125145a7ee347ecbbd0826202",
+    "clean_search.py": "b1eb7cbbbf33e28cdfc2734b97ce4ae67fd70732c12f3f05d61ae6dca1c4a317",
+    "compare.py": "3459d43d526e98f074e687fdbcae79961f260b860f866b7ca68891f1944ddbb2",
+    "control_protocol.md": "91531ab0703b7d66a502a3e00f9c795976cbdca5fd569f661cae279d19e8ed14",
+    "depth_stress.py": "c5eb4cd6149f7e41e68e38bdb1c049ccfeda4629cbeadb09ac7d17de67e417ea",
+    "design/history.csv": "8d933d78db35c724354530cd574d43657ed9c45a037cdfccc4cb1ec5041dfeb4",
+    "design/pdc.json": "b7d217b0278d435f2edab04c81c34ee1bd097e1185d2e799d2d3ba173e08ca4d",
+    "design/pdc_inputs.csv": "bd99b5144f6348f85edac8d150040055f5927dac0354cfb6ec65c3f7597da6b5",
+    "design/sample.csv": "ed249eaec98a2b32fa7f82760beaf0bbb5dae885d72f9810c75e1b26cc862694",
+    "design/split.json": "f6e8aa2b691fd69bbeb1df431d11111230fcf3826b5e1e9e338a6f5b4258346e",
+    "design/stellar.csv": "92bedcd1f79822109ade9603118dc6403f1aab0409132cab33a99af8bfe751e3",
+    "ensemble.py": "be2e0aad7b79b8537c5e31aafe1a1c649d88a76130b0aecf46aa0e300cbadffd",
+    "everest_prefix.py": "f74fee1efecf4efe963113b7559246772845802092c2d4ce2492446fbc2118da",
+    "findings/c16_pair/211693763_draws.csv": "1cf6c28e2f439a3dea4dd8af890f0da9cdb9495dbd62e0950df7967beecc0c45",
+    "findings/c16_pair/211840179_draws.csv": "41d31544ab54d1df573265a2737759b350240ab20a5095975e5d648a7fb1a6e2",
+    "findings/c16_pair/integer_aliases.csv": "7230425b1e0f3a2fbae7e6a5ac16efecf053de02db754846b153efbc0eb98217",
+    "findings/c16_pair/protocol.md": "269d521083a8e9ee7d72e2b3b2faeb88862ab8993542dd67497b97a630159a4d",
+    "findings/c5_resilience/events.csv": "b42d2f36dd12af79835a871b28349d3509447c912d9c517cccadfda921bd1abf",
+    "findings/c5_resilience/harmonics.csv": "77ad45d8978597cb69228cd425668443769e8897c82784c562a0b134aa66f65a",
+    "findings/c5_resilience/known_host.json": "01a8da6f64cb86c62d131416320e19eaa1357883fa14f941baf953d482f10c79",
+    "findings/c5_resilience/rotation.csv": "4f5625d60f1051ff9089838cce2f0722a63d00cf1c9a153165e309c55fc6961f",
+    "findings/c5_resilience/sideband_events.csv": "9d515e1c705153eee6ebe1042d64efa970a54322a088d03eb8b6cf1cc64ccb87",
+    "findings/c5_resilience/sidebands.csv": "569e82382f7eeedd46bbef48824d611f0c7607c4ca09060af2bd19337abf8693",
+    "findings/c5_resilience/sources.csv": "dcbf8824a63ce37c4fe34d9f2a38e2dad44cb171d39f0914b29511c938fdac71",
+    "findings/c5_resilience/summary.csv": "50fe202c901a0d5ea1dd36438811f8851026f5cb247570615842da80f47974a9",
+    "findings/c5_resilience/tests.csv": "f07a931cb2e6e7f2591e14a5b3910458f2d41abc2a1b800af8b7041050d9bdd9",
+    "findings/controls/211331236_004.csv": "fd1c0d1340ac902871e63037c01c2a89732f171ca98bc0ee8c1a0a73a3b46799",
+    "findings/controls/211579112_003.csv": "8af2786f95f8f4e01f8745626c3c6e71bf8d62848acaebd51a7d71723c21aff5",
+    "findings/controls/211916756_005.csv": "b316fa9207edd054e33b09112230f954d20d585402debdc143390db439fbeba9",
+    "findings/controls/212072539_001.csv": "fe9219f9c0d2b9c4fed43f2411d055821408f71c0f3305f2f4a93a5e8b72d110",
+    "findings/controls/212072539_002.csv": "e3f2ae96a80fe6179fc41412b5e1ae22c88e56616a9fe54c1785de9907bde234",
+    "findings/controls/212154564_000.csv": "b002f19b5dd18ca023d325f1887e097fb5aa8897dd1719daf41829426855801b",
+    "findings/controls/predictions.json": "d2d4af6a4340192da2a0805a438b6464dd29a1a9b32a79f219f6975f96cfb0fe",
+    "findings/controls/results.json": "68559c96eb4384691b958371d39e9fb995a4907bacc75bb65c4feacb60586a33",
+    "findings/controls/seal.json": "f5b4039694300182c19a4ceefe1901ea9a2f402750e516b98340c4475d56f66d",
+    "findings/identifier_hits.csv": "a259175719a554178f46c5cc046ab7f88e28ccfcb913d58cce78199bc2d4e08d",
+    "findings/pairs.csv": "3ccd5b7d50c306930b05c4f587526f1d14e4040af7ac12433ce37df937c9f341",
+    "findings/pdc_triage/events.csv": "ded314384b054e32a5132e01ef79c59fbfe0a1889eac0b57dd0f118da6cdd5f6",
+    "findings/pdc_triage/everest.csv": "1deba71dae4b4fb3d211069e93e8ff0eab7b4956dd1ae9d69d8c033183663375",
+    "findings/pdc_triage/reduction.csv": "626c30f73871cc351543d0b11baa71298f6eb7875c8a188a6a13a62ccb38e9ac",
+    "findings/pdc_triage/trials.json": "9b53c5041b47315360b725f495bf98f6befdd7bc5e0ba2a294b3c1c8aaa1d4c3",
+    "findings/positive.csv": "870ccc715634967978a4a69d37989d78b904f0b6525d0a9684bea9c00e4d0569",
+    "heldout.py": "eb5f279db5fa2b13e776d22fb930fd040eacb3d35ba8318621d2f93868b04bc1",
+    "joint.py": "1440c0ae3a37360be289315869c00a264a749abb6e28bd18acb74413d25d4610",
+    "pdc.py": "b7ba318e874a111cfc47d9eeec172601d562e7d4d4477051a554b7756d178969",
+    "pdc_everest.py": "ffbf343bfe71213991de727f42957a96d05ef55ed46b2b7db8b6540071acca62",
+    "pdc_plan.py": "36f5d035abc9b3f5a8bbcbe18904c11077a41d5dd5d2a81bd224108d15e6ad5b",
+    "pdc_triage.py": "ed785b10e220f804ab3470ba21e8c2e7e2359b05c5ab44929a58de31286f5800",
+    "prep.py": "562e31090528f6bf05245d1c3b7add561cf38e0eca89890bad2a6049040b9550",
+    "rank_k2.py": "9fa5d5ac047e8bb01d8d7593ee12be36aa50091fe080e184cc65c56cdd42e660",
+    "register_c16_pair.py": "e5b93d5ff3ac68edc3c4c664387eebd05bb0f95b7bc7f61f790e7fedd2066fde",
+    "requirements_212609826.txt": "e63058d59ee6a02e97b1e642095203fc47858e00b41af9f4fbe62188735b4430",
+    "scan_pdc.py": "b5e62883a2455607899d66a2fa4cc380f6a4d64eaef311f388ee823db22f13a9",
+    "seal.py": "071d7fd456627e07b268a9f8610c1eaeef35bc36f9266a553fd99768af2a71af",
+    "search.py": "c8a4cebeb75cf2b6adcf3cc0fb34e8d6d9109a6436513fd01f8971faddc55152",
+    "sequence_k2.cpp": "ecc30c02d957b70f14265db663a63b2e671bee0e09986ea396416829825df025",
+    "shortlist.py": "f43346e6c46948098ed0858ab0bf296437eb3a82c51259aeec9f65df3b6a7a56",
+    "verify_c16_pair.py": "4acb32ad84a68e01b45264338090e31905bea4f98cf3f5036d7683d6bdbef45f",
+    "verify_controls.py": "8c698e73cff776a95a49a5620d42588a7619687826752c77594659648c6142e1"
+  },
+  "split": "f6e8aa2b691fd69bbeb1df431d11111230fcf3826b5e1e9e338a6f5b4258346e",
+  "synthetic": [
+    {
+      "epic": 211840179,
+      "expected_z": 4.532432158610019,
+      "injected_sign": 0,
+      "phase_rank": 0.8864559280197468,
+      "reverse_z": 1.1551239678087197,
+      "z": -1.1551239678087197
+    },
+    {
+      "epic": 211840179,
+      "expected_z": 4.525970456646281,
+      "injected_sign": 1,
+      "phase_rank": 0.02046341269209332,
+      "reverse_z": -2.09510366993627,
+      "z": 2.09510366993627
+    },
+    {
+      "epic": 211840179,
+      "expected_z": 4.53257276745786,
+      "injected_sign": -1,
+      "phase_rank": 0.9998407516522017,
+      "reverse_z": 4.438978306872389,
+      "z": -4.438978306872389
+    },
+    {
+      "epic": 211693763,
+      "expected_z": 5.7652430746569046,
+      "injected_sign": 0,
+      "phase_rank": 0.2914491240283095,
+      "reverse_z": -0.5253344105028962,
+      "z": 0.5253344105028962
+    },
+    {
+      "epic": 211693763,
+      "expected_z": 5.751457311915705,
+      "injected_sign": 1,
+      "phase_rank": 0.00011602274045712959,
+      "reverse_z": -4.037084865912938,
+      "z": 4.037084865912938
+    },
+    {
+      "epic": 211693763,
+      "expected_z": 5.766055561069023,
+      "injected_sign": -1,
+      "phase_rank": 0.9881656804733728,
+      "reverse_z": 2.9908052009829564,
+      "z": -2.9908052009829564
+    }
+  ],
+  "test": 16,
+  "training": [
+    5,
+    18
+  ]
+}
