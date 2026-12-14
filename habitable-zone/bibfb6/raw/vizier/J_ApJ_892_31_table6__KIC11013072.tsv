@@ -1,0 +1,41 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:51:08 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:51:09	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F892%2F31%2Ftable6&-c=281.91684+%2B48.550259&-c.rs=5&-out=2MASS%2CGaia%2CTeff%2C%5BFe%2FH%5D%2CSpT%2CTeffA%2C%5BM%2FH%5DA%2CSafe&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=281.916840+48.550259,rs=5.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_18920031
+#Name: J/ApJ/892/31
+#Title: Teff and metallicities of M dwarfs in APOGEE DR14 (Birky+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apj/892/31	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/892/31	    IVOID of underlying data collection
+#INFO	creator=Birky J.	    First author or institution
+#INFO	cites=bibcode:2020ApJ...892...31B	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/892/31	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.18920031	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-06-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_892_31_table6:
+#Name: J/ApJ/892/31/table6
+#Title: Test results for 14828 sources
+#Column	_r	(F5.3)	Distance from center (281.916840+48.550259)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	2MASS	(A18)	APOGEE 2MASS designation (2MHHMMSSss+DDMMSSs; J2000) (APOGEE_ID)	[ucd=meta.id;meta.main]
+#Column	Gaia	(I19)	Gaia DR2 identification number (GAIA_ID)	[ucd=meta.id.cross]
+#Column	Teff	(I4)	[2485/4158] Mann-trained Cannon effective temperature	[ucd=phys.temperature.effective]
+#Column	[Fe/H]	(F5.2)	[-0.63/1.42] Mann-trained Cannon [Fe/H] (FE_H)	[ucd=phys.abund.Fe]
+#Column	SpT	(F4.1)	[-1.7/8.9] West-trained Cannon spectral subtype ( M0-M9 )	[ucd=src.spType]
+#Column	TeffA	(I5)	[2500/7998]? ASPCAP pipeline effective temperature (TEFF_APOGEE)	[ucd=phys.temperature.effective]
+#Column	[M/H]A	(F8.2)	[-2.5/0.75]? ASPCAP pipeline [M/H] (M_H_APOGEE)	[ucd=phys.abund.Z]
+#Column	Safe	(I1)	[0/1] 0=Full test sample; 1=Sources from selections 1-5 in Section 5.3 (5875 sources)	[ucd=meta.code]

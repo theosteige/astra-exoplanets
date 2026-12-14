@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:39:15 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:39:18">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=I%2F358%2Fveb&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_1358" name="I/358" type="results">
+  <DESCRIPTION>Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/i/358">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/i/358">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Gaia collaboration">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2022yCat.1358....0G">    Bibcode of the dataset  </INFO>
+  <INFO name="journal" value="yCat">    Journal name  </INFO>
+  <INFO name="original_date" value="2022">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/I/358">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.1358">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2023-12-19">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="H_2016.000" system="ICRS" epoch="2016.000"/>
+  <TIMESYS ID="time_1" refposition="UNKNOWN" timeorigin="2455197.500000" timescale="UNKNOWN"/>
+  <TABLE ID="I_358_veb" name="I/358/veb">
+    <DESCRIPTION>Properties of the eclipsing binaries resulting from the variability analysis (vari_eclipsing_binary)</DESCRIPTION>
+<!-- Properties of the eclipsing binaries resulting from the variability analysis (vari_eclipsing_binary) (\originalcolumnnames) -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: I/358/veb -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=I/358/veb&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Source" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Unique source identifier (source_id)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3*&amp;Source=${Source}"/>
+    </FIELD>
+    <FIELD name="SolID" ucd="stat.error" datatype="long" width="18"><!-- ucd="ID_VERSION" -->
+      <DESCRIPTION>Solution Identifier (solution_id)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rank" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Number between 0 (worst) and 1 (best) (global_ranking)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="TimeRef" ucd="stat.error" ref="time_1" datatype="double" width="18" precision="13" unit="d"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>Reference time used for the geometric model fit, JD-2455197.5 (reference_time)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Freq" ucd="src.orbital" datatype="double" width="22" precision="19" unit="d**-1"><!-- ucd="OBS_FREQUENCY" -->
+      <DESCRIPTION>Frequency of geometric model of the eclipsing binary light curve (frequency)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Freq" ucd="stat.error;src.orbital" datatype="double" width="14" precision="E7" unit="d**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Uncertainty of frequency (frequency_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="magModRef" ucd="stat.error" datatype="double" width="10" precision="7" unit="mag"><!-- ucd="MODEL_MAG_VALUE" -->
+      <DESCRIPTION>Magnitude reference level of geometric model (geom_model_reference_level)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_magModRef" ucd="stat.error;phot.mag;em.opt" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Uncertainty of geom Model Reference Level (geom_model_reference_level_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PhaseGauss1" ucd="stat.error" datatype="double" width="13" precision="E6"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>? Phase of the Gaussian 1 component (geom_model_gaussian1_phase)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_PhaseGauss1" ucd="stat.error;time.phase" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Gaussian1 Phase (geom_model_gaussian1_phase_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="sigPhaseGauss1" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="STAT_STDEV" -->
+      <DESCRIPTION>? Standard deviation [phase] of Gaussian 1 component (geom_model_gaussian1_sigma)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_sigPhaseGauss1" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Gaussian1 Sigma (geom_model_gaussian1_sigma_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DepthGauss1" ucd="src.var.amplitude" datatype="double" width="14" precision="E7" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>? Magnitude depth of Gaussian 1 component (geom_model_gaussian1_depth)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DepthGauss1" ucd="stat.error" datatype="double" width="14" precision="E7" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Gaussian1 Depth (geom_model_gaussian1_depth_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PhaseGauss2" ucd="stat.error" datatype="double" width="13" precision="E6"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>? Phase of Gaussian 2 component (geom_model_gaussian2_phase)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_PhaseGauss2" ucd="stat.error;time.phase" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Gaussian2 Phase (geom_model_gaussian2_phase_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="sigPhaseGauss2" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="STAT_STDEV" -->
+      <DESCRIPTION>? Standard deviation [phase] of Gaussian 2 component (geom_model_gaussian2_sigma)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_sigPhaseGauss2" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Gaussian2 Sigma (geom_model_gaussian2_sigma_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DepthGauss2" ucd="src.var.amplitude" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>? Magnitude depth of Gaussian2 component (geom_model_gaussian2_depth)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DepthGauss2" ucd="stat.error" datatype="double" width="14" precision="E7" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Gaussian2 Depth (geom_model_gaussian2_depth_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="AmpCHP" ucd="src.var.amplitude" datatype="double" width="14" precision="E7" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>? Amplitude of the cosine component with half the period of the geometric model (geom_model_cosine_half_period_amplitude)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_AmpCHP" ucd="stat.error" datatype="double" width="14" precision="E7" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Cosine Half Period Amplitude (geom_model_cosine_half_period_amplitude_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PhaseCHP" ucd="stat.error" datatype="double" width="13" precision="10"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>? Reference phase of the cosine component with half the period of the geometric model (geom_model_cosine_half_period_phase)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_PhaseCHP" ucd="stat.error;time.phase" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Uncertainty of geom Model Cosine Half Period Phase (geom_model_cosine_half_period_phase_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ModelType" ucd="meta.code.class" datatype="char" arraysize="41*"><!-- ucd="MODEL_ID" -->
+      <DESCRIPTION>Type of geometrical model of the light curve (model_type) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nparam" ucd="stat.fit.param" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[4/9] Number of free parameters of the geometric model (num_model_parameters)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="rchi2" ucd="stat.fit.chi2" datatype="double" width="15" precision="9"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>Reduced Chi2 of the geometrical model fit (reduced_chi2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PhaseE1" ucd="stat.error" datatype="double" width="13" precision="E6"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>? Primary eclipse: phase at geometrically deepest point (derived_primary_ecl_phase)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_PhaseE1" ucd="stat.error;time.phase" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Primary eclipse: uncertainty of derived Primary Ecl Phase (derived_primary_ecl_phase_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DurE1" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>? Primary eclipse: duration [phase fraction] (derived_primary_ecl_duration)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DurE1" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Primary eclipse: uncertainty of derived Primary Ecl Duration (derived_primary_ecl_duration_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DepthE1" ucd="src.var.amplitude" datatype="double" width="13" precision="10" unit="mag"><!-- ucd="VAR_PRIM-MIN" -->
+      <DESCRIPTION>? Primary eclipse: depth (derived_primary_ecl_depth)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DepthE1" ucd="stat.error" datatype="double" width="14" precision="E7" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Primary eclipse: uncertainty of derived Primary Ecl Depth (derived_primary_ecl_depth_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PhaseE2" ucd="stat.error" datatype="double" width="13" precision="E6"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>? Secondary eclipse: phase at geometrically second deepest point (derived_secondary_ecl_phase)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_PhaseE2" ucd="stat.error;time.phase" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Secondary eclipse: uncertainty of derived Secondary Ecl Phase (derived_secondary_ecl_phase_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DurE2" ucd="stat.error" datatype="double" width="13" precision="E6"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>? Secondary eclipse: duration [phase fraction] (derived_secondary_ecl_duration)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DurE2" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Secondary eclipse: uncertainty of derived Secondary Ecl Duration (derived_secondary_ecl_duration_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DepthE2" ucd="src.var.amplitude" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>? Secondary eclipse: depth (derived_secondary_ecl_depth)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DepthE2" ucd="stat.error" datatype="double" width="14" precision="E7" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Secondary eclipse: uncertainty of derived Secondary Ecl Depth (derived_secondary_ecl_depth_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0 (ra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0 (dec)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

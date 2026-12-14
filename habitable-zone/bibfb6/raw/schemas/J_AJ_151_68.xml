@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:38:27 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:38:30">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F151%2F68&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51510068" name="J/AJ/151/68" type="results">
+  <DESCRIPTION>Kepler Mission. VII. Eclipsing binaries in DR3 (Kirk+, 2016)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/151/68">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/151/68">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Kirk B.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2016AJ....151...68K">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2016">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/151/68">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51510068">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2024-06-14">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000_2000.000" system="eq_FK5" equinox="J2000" epoch="2000.000"/>
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TIMESYS ID="time_1" refposition="BARYCENTER" timeorigin="0.000000" timescale="UNKNOWN"/>
+  <TABLE ID="J_AJ_151_68_catalog" name="J/AJ/151/68/catalog">
+    <DESCRIPTION>Kepler Eclipsing Binary Catalog - Third Revision (downloaded on https://keplerebs.villanova.edu/ - 2016 Aug 18)</DESCRIPTION>
+<!-- Kepler Eclipsing Binary Catalog - Third Revision (downloaded on https://keplerebs.villanova.edu/ - 2016 Aug 18)\vizContent{timeSerie}\vizContent{timeSerie/data} -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/catalog -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/catalog&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a binary studied in version 1 of the Catalog (paper I ; Prsa et al. 2011, Cat. J/AJ/141/83)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="V2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a binary studied in version 2 of the Catalog (paper II; Slawson et al. 2011, Cat. J/AJ/142/160)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="V3b" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a binary in the third revision (Beta) of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="PapIV" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a binary studied in paper IV (Conroy et al. 2014, Cat. J/AJ/147/45)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1026032/12785282] Kepler Input Catalog number</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="HB" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a HearBeat star (table 1)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="DV" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a system that exhibit eclipse Depth Variation (table 8)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table8&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="12" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.07/1087.3]Period of the eclipsing binary signal</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="10" precision="7" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.0147]? Period error</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BJD0" ucd="time.epoch" ref="time_1" datatype="double" width="12" precision="6" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[5487.3/56903.9]? Time of eclipse BJD_0_ (Barycentric Julian Date-2400000) (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_BJD0" ucd="stat.error" datatype="double" width="9" precision="6" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.003/2.5]? BJD_0_ error</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Morph" ucd="src.morph" datatype="float" width="5" precision="2"><!-- ucd="MORPH_TYPE" -->
+      <DESCRIPTION>[0/1]? Morphology value (between 0-1) (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GLON" ucd="pos.galactic.lon" datatype="float" width="7" precision="4" unit="deg"><!-- ucd="POS_GAL_LON" -->
+      <DESCRIPTION>? Kepler galactic longitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GLAT" ucd="pos.galactic.lat" datatype="float" width="7" precision="4" unit="deg"><!-- ucd="POS_GAL_LAT" -->
+      <DESCRIPTION>? Kepler galactic latitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Kpmag" ucd="phot.mag;em.opt" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="PHOT_MAG_EYE" -->
+      <DESCRIPTION>[-1/19.742]? Kepler magnitude of the target</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="int" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>? Kepler effective temperature</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="SC" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Short-Cadence data? (True or False)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="LC" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>VizieR added column, not part of original data</DESCRIPTION>
+<!-- \vizContent{timeSerie}Data summary from the on-line version of the catalog (https://keplerebs.villanova.edu/) -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/https://keplerebs.villanova.edu/overview/?k=${KIC}" value="\VimgJ/AJ/151/68/icons/${KIC}.gif${LC}"/>
+    </FIELD>
+    <FIELD name="TS" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>VizieR added column, not part of original data</DESCRIPTION>
+<!-- \vizContent{timeSerie/data}Download the observations from https://keplerebs.villanova.edu/ (TSV document) -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/https://keplerebs.villanova.edu/data/?k=${KIC}.00&amp;cadence=lc&amp;data=data"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table1" name="J/AJ/151/68/table1">
+    <DESCRIPTION>The heartbeat stars in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1573836/12255108] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="REF" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a REFlection effect binary (table 3)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="TP" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a system with Tidally induced Pulsation (table 2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="DV" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a system that exhibit eclipse Depth Variation (table 8)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table8&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="10" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.9/671.8] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table2" name="J/AJ/151/68/table2">
+    <DESCRIPTION>The systems with tidally induced pulsations in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1573836/12255108] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="10" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.9/671.8] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table3" name="J/AJ/151/68/table3">
+    <DESCRIPTION>The reflection effect systems in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1722276/12216706] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="HB" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a HearBeat star (table 1)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="TP" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a system with Tidally induced Pulsation (table 2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="DV" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a system that exhibit eclipse Depth Variation (table 8)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table8&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.1/670.7] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="10" precision="7" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.01] Period error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BJD0" ucd="time.epoch" datatype="double" width="12" precision="6" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_BJD0" ucd="stat.error" datatype="double" width="9" precision="6" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.003/0.43]? BJD_0_ error (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table4" name="J/AJ/151/68/table4">
+    <DESCRIPTION>The occultation pairs in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table4 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1722276/12216706] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="CBP" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a CircumBinary Planet (table 5)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table5&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.1/670.7] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="10" precision="7" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.01] Period error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BJD0" ucd="time.epoch" datatype="double" width="12" precision="6" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_BJD0" ucd="stat.error" datatype="double" width="9" precision="6" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.003/0.43] BJD_0_ error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table5" name="J/AJ/151/68/table5">
+    <DESCRIPTION>The circumbinary planets in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table5 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table5&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[4862625/12644769] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="OCC" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates an OCCultation pair (table 4)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table4&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Kepler" ucd="meta.id" datatype="char" arraysize="12"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Kepler identifier</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="8" precision="5" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[7.4/41.1] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="8" precision="5" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Period error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.ref;pos.frame" datatype="char" arraysize="45*"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Citation</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table6" name="J/AJ/151/68/table6">
+    <DESCRIPTION>The systems exhibiting multiple ephemerides in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table6 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table6&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1722276/12216706] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="DV" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a system that exhibit eclipse Depth Variation (table 8)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table8&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.1/670.7] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="10" precision="7" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.01] Period error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BJD0" ucd="time.epoch" datatype="double" width="12" precision="6" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_BJD0" ucd="stat.error" datatype="double" width="9" precision="6" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.003/0.43] BJD_0_ error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table7" name="J/AJ/151/68/table7">
+    <DESCRIPTION>Properties of the extraneous events found in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table7 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table7&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[6543674/7670485] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Depth" ucd="phot.mag;stat.min" datatype="float" width="6" precision="3" unit="%"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>[0.6/0.975] Event depth</DESCRIPTION>
+    </FIELD>
+    <FIELD name="W" ucd="time.interval" datatype="float" width="4" precision="1" unit="d"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>[0.2/2] Event width</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Time0" ucd="time.epoch" datatype="float" width="7" precision="1" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[55023/56303.7] Start time (Time-240000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Time1" ucd="time.epoch" datatype="float" width="7" precision="1" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[55025/56303.9] End time (Time-240000)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table8" name="J/AJ/151/68/table8">
+    <DESCRIPTION>The systems exhibiting eclipse depth variations in the Kepler sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table8 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table8&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="V3" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a star in the third revision of the Kepler eclipsing binary catalog</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1722276/12216706] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="M" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>2 indicates a system exhibiting Multiple ephemeride (table 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="REF" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>1 indicates a REFlection effect binary (table 3)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="HB" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a HeartBeat star (table 1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table1&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.1/670.7] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="10" precision="7" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.01] Period error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BJD0" ucd="time.epoch" datatype="double" width="12" precision="6" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_BJD0" ucd="stat.error" datatype="double" width="9" precision="6" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.003/0.43]? BJD_0_ error</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_151_68_table9" name="J/AJ/151/68/table9">
+    <DESCRIPTION>The systems with no repeating events (long) in the Kepler sample</DESCRIPTION>
+<!-- The systems with no repeating events (long) in the Kepler sample\vizContent{timeSerie} -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/151/68/table9 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/151/68/table9&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[2162635/11038446] Kepler Input Catalog number (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Depth" ucd="phot.mag;stat.min" datatype="float" width="7" precision="4" unit="%"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>[0.6/0.9988] Event depth</DESCRIPTION>
+    </FIELD>
+    <FIELD name="W" ucd="time.interval" datatype="float" width="5" precision="2" unit="d"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>[0.2/35] Event width</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BJD0" ucd="time.epoch" datatype="int" width="5" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[54969/56222] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="8" precision="4" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="LC" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>VizieR added column, not part of original data</DESCRIPTION>
+<!-- \vizContent{timeSerie}Data summary from the on-line version of the catalog (https://keplerebs.villanova.edu/) -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/https://keplerebs.villanova.edu/overview/?k=${KIC}"/>
+    </FIELD>
+    <FIELD name="TS" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>VizieR added column, not part of original data</DESCRIPTION>
+<!-- \vizContent{timeSerie/data}Download the observations from https://keplerebs.villanova.edu/ (TSV document) -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/https://keplerebs.villanova.edu/data/?k=${KIC}.00&amp;cadence=lc&amp;data=data"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

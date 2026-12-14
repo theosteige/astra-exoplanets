@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:41:53 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:41:53">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJ%2F892%2F31&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_18920031" name="J/ApJ/892/31" type="results">
+  <DESCRIPTION>Teff and metallicities of M dwarfs in APOGEE DR14 (Birky+, 2020)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apj/892/31">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apj/892/31">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Birky J.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2020ApJ...892...31B">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2020">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/892/31">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.18920031">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2023-06-14">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJ_892_31_table6" name="J/ApJ/892/31/table6">
+    <DESCRIPTION>Test results for 14828 sources</DESCRIPTION>
+<!-- Test sample results for 14828 sources (\originalcolumnnames) -->
+
+    <!-- RowName: ${2MASS} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/892/31/table6 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/892/31/table6&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Csp" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display spectral type data from the Cannon results (Table 5)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="2MASS" ucd="meta.id;meta.main" datatype="char" arraysize="18"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>APOGEE 2MASS designation (2MHHMMSSss+DDMMSSs; J2000) (APOGEE_ID)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=III/284/allstars&amp;ID=${2MASS}"/>
+    </FIELD>
+    <FIELD name="C" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display temperature and metallicity data from the Cannon results (Table 2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Gaia" ucd="meta.id.cross" datatype="long" width="19"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>Gaia DR2 identification number (GAIA_ID)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2&amp;Source=${Gaia}"/>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2485/4158] Mann-trained Cannon effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]" ucd="phys.abund.Fe" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.63/1.42] Mann-trained Cannon [Fe/H] (FE_H)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SpT" ucd="src.spType" datatype="float" width="4" precision="1"><!-- ucd="SPECT_TYPE_MK" -->
+      <DESCRIPTION>[-1.7/8.9] West-trained Cannon spectral subtype ( M0-M9 )</DESCRIPTION>
+    </FIELD>
+    <FIELD name="TeffA" ucd="phys.temperature.effective" datatype="short" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2500/7998]? ASPCAP pipeline effective temperature (TEFF_APOGEE)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="[M/H]A" ucd="phys.abund.Z" datatype="float" width="8" precision="2"><!-- ucd="PHYS_ABUND_Z" -->
+      <DESCRIPTION>[-2.5/0.75]? ASPCAP pipeline [M/H] (M_H_APOGEE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Chi2M" ucd="stat.fit.chi2" datatype="int" width="7"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[3696/6648141] Chi-squared fit of Mann-trained Cannon model (CHI_MANN)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Chi2W" ucd="stat.fit.chi2" datatype="int" width="7"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[3666/5606271] Chi-squared fit of West-trained Cannon model (CHI_WEST)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Jmag" ucd="phot.mag;em.IR.J" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_J" -->
+      <DESCRIPTION>[3.89/16.65] APOGEE J band photometry (J_MAG)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Hmag" ucd="phot.mag;em.IR.H" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_H" -->
+      <DESCRIPTION>[3.29/15.52] APOGEE H band photometry (H_MAG)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Kmag" ucd="phot.mag;em.IR.K" datatype="float" width="9" precision="3" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>[2.96/15.34]? APOGEE K band photometry (K_MAG)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Gmag" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-1.6/17.24] Gaia DR2 G band photometry (G_MAG)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BPmag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>[6.8/22.9] Gaia DR2 BP band photometry (BP_MAG)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RPmag" ucd="phot.mag;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>[6.8/22.9] Gaia DR2 RP band photometry (RP_MAG)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="JMag" ucd="phys.magAbs" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_ABS-MAG_BAND" -->
+      <DESCRIPTION>[-4.11/12.13] APOGEE J band absolute magnitude (J_ABS)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="HMag" ucd="phys.magAbs" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_ABS-MAG_BAND" -->
+      <DESCRIPTION>[-4.98/11.24] APOGEE H band absolute magnitude (H_ABS)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KMag" ucd="phys.magAbs" datatype="float" width="10" precision="3" unit="mag"><!-- ucd="PHOT_ABS-MAG_BAND" -->
+      <DESCRIPTION>[-5.22/10.8]? APOGEE K band absolute magnitude (K_ABS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GMag" ucd="phys.magAbs" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_ABS-MAG_BAND" -->
+      <DESCRIPTION>[-1.55/17.24] Gaia DR2 G band absolute magnitude (G_ABS)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BP-RP" ucd="phot.color;em.opt.B;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>[1.007/5.64] Gaia DR2 BP-RP color (BP_RP)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>APOGEE radial ascension angle (J2000) (RA)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>[-32.6/87.6] APOGEE declination angle (J2000) (DEC)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" ref="J2000" datatype="double" width="8" precision="2" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>[-1574/2892] Gaia DR2 radial ascension proper motion</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA" ucd="stat.error;pos.pm;pos.eq.ra" datatype="float" width="5" precision="2" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/4.3] Gaia DR2 radial ascension proper motion uncertainty (PMRA_ERR)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" ref="J2000" datatype="double" width="8" precision="2" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>[-1157/542]? Gaia DR2 declination proper motion (PMDEC)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_pmDE" ucd="stat.error;pos.pm;pos.eq.dec" datatype="float" width="5" precision="2" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/5] Gaia DR2 declination proper motion uncertainty (PMDEC_ERR)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plx" ucd="pos.parallax.trig" datatype="float" width="6" precision="2" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>[0.05/297] Gaia DR2 parallax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_plx" ucd="stat.error;pos.parallax" datatype="float" width="5" precision="2" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/3] Gaia DR2 parallax uncertainty (PLX_ERR)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist" ucd="pos.distance" datatype="double" width="8" precision="5" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>[0.003/22.3] Distance (1/parallax)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RVA" ucd="spect.dopplerVeloc" datatype="double" width="9" precision="3" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>[-1013/1513] APOGEE radial velocity (RV_APOGEE)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RVA" ucd="stat.error" datatype="float" width="6" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/63] APOGEE radial velocity uncertainty (RV_APOGEE_ERR)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RVG" ucd="phys.veloc;pos.heliocentric" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>[-211/110]? Gaia DR2 radial velocity (RV_GAIA)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_RVG" ucd="stat.error" datatype="float" width="6" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.1/17]? Gaia DR2 radial velocity uncertainty (RV_GAIA_ERR)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vx" ucd="phys.veloc;pos.cartesian.x;pos.galactocentric" datatype="double" width="10" precision="5" unit="km/s"><!-- ucd="VELOC_SPACE_X" -->
+      <DESCRIPTION>[-655/819] Cartesian x velocity in Galactocentric coordinates</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Vy" ucd="phys.veloc;pos.cartesian.y;pos.galactocentric" datatype="double" width="10" precision="5" unit="km/s"><!-- ucd="VELOC_SPACE_Y" -->
+      <DESCRIPTION>[-582/1219] Cartesian y velocity in Galactocentric coordinates</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Vz" ucd="phys.veloc;pos.cartesian.z;pos.galactocentric" datatype="double" width="10" precision="5" unit="km/s"><!-- ucd="VELOC_SPACE_Z" -->
+      <DESCRIPTION>[-866/1153] Cartesian z velocity in Galactocentric coordinates</DESCRIPTION>
+    </FIELD>
+    <FIELD name="X" ucd="pos.cartesian.x;pos.galactic" datatype="double" width="9" precision="5" unit="kpc"><!-- ucd="POS_GAL_X" -->
+      <DESCRIPTION>[-24/-5] Cartesian x position in Galactocentric coordinates</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Y" ucd="pos.cartesian.y;pos.galactic" datatype="double" width="8" precision="5" unit="kpc"><!-- ucd="POS_GAL_Y" -->
+      <DESCRIPTION>[-1.3/4.1] Cartesian y position in Galactocentric coordinates</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Z" ucd="pos.cartesian.z;pos.galactic" datatype="double" width="9" precision="5" unit="kpc"><!-- ucd="POS_GAL_Z" -->
+      <DESCRIPTION>[-16/1.2] Cartesian z position in Galactocentric coordinates</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SNR" ucd="stat.snr" datatype="short" width="4"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>[0/1737] Signal-to-noise ratio of the APOGEE spectrum</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Safe" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] 0=Full test sample; 1=Sources from selections 1-5 in Section 5.3 (5875 sources)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="2M" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the 2MASS data (II/246)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=2246&amp;2MASS=${2MASS$3-}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_892_31_table1" name="J/ApJ/892/31/table1">
+    <DESCRIPTION>Metallicities of APOGEE M dwarfs in wide binaries</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/892/31/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/892/31/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaM" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Mdwarf Gaia DR2 Identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2&amp;Source=${GaiaM}"/>
+    </FIELD>
+    <FIELD name="GaiaC" ucd="meta.id.assoc" datatype="long" width="19"><!-- ucd="ID_ASSOCIATED" -->
+      <DESCRIPTION>Companion Gaia DR2 Identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2&amp;Source=${GaiaC}"/>
+    </FIELD>
+    <FIELD name="[M/H]M" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_Z" -->
+      <DESCRIPTION>[-0.34/0.06] Mdwarf, [M/H], ASPCAP</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]M" ucd="phys.abund.Fe" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.25/0.2] Mdwarf, [Fe/H], Cannon</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]C" ucd="phys.abund.Fe" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.34/0.32] Companion, [Fe/H], Cannon</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Source" ucd="meta.bib" datatype="char" arraysize="15*"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Companion metallicity/spectral type source</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="short" width="5" unit="au"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[1043/16091] Separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SimbadName" ucd="meta.id" datatype="float" arraysize="*"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- Designation understandable by the {\bf\fg{FireBrick}Simbad} data-base -->
+
+      <VALUES null=" " />
+      <LINK href="$IMBAD_URL/sim-id?Ident=${SimbadName}"/>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions of the M dwarf from SIMBAD (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions of the M dwarf from SIMBAD (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_892_31_table2" name="J/ApJ/892/31/table2">
+    <DESCRIPTION>Cannon results for Temperature/Metallicity model</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/892/31/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/892/31/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="2MASS" ucd="meta.id;meta.main" datatype="char" arraysize="18"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>2MASS designation (2MHHMMSSss+DDMMSSs; J2000)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=III/284/allstars&amp;ID=${2MASS}"/>
+    </FIELD>
+    <FIELD name="S" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from the sample results (Table 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>[4.5/357.4] Right Ascension (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>[-13.82/68.4] Declination (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="TeffTr" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2859/4131] Training Effective temperature (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="TeffTest" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2804/4012] Tested Effective temperature (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teffl" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2878/3957] LOOCV Effective temperature (G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]Tr" ucd="phys.abund.Fe" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.48/0.49] Training Metallicity (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]Test" ucd="phys.abund.Fe" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.48/0.5] Tested Metallicity (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]l" ucd="phys.abund.Fe" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.42/0.36] LOOCV Metallicity (G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Chi2Test" ucd="meta.note" datatype="int" width="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[5743/379921] Test {chi}^2^</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Chi2l" ucd="meta.note" datatype="int" width="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[5743/379921] LOOCV {chi}^2^ (G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="2M" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the 2MASS data (II/246)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=2246&amp;2MASS=${2MASS$3-}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_892_31_table5" name="J/ApJ/892/31/table5">
+    <DESCRIPTION>Cannon results for Spectral Type model</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/892/31/table5 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/892/31/table5&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="2MASS" ucd="meta.id;meta.main" datatype="char" arraysize="18"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>2MASS designation (2MHHMMSSss+DDMMSSs; J2000)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=III/284/allstars&amp;ID=${2MASS}"/>
+    </FIELD>
+    <FIELD name="S" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from the sample results (Table 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>[47.9/352.5] Right Ascension (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>[-6.8/56.5] Declination (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SpTt" ucd="src.spType" datatype="unsignedByte" width="1"><!-- ucd="SPECT_TYPE_MK" -->
+      <DESCRIPTION>[0/9] Training Spectral type (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SpTtest" ucd="src.spType" datatype="float" width="4" precision="1"><!-- ucd="SPECT_TYPE_MK" -->
+      <DESCRIPTION>[-1.0/8.9] Test Spectral type (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SpTl" ucd="src.spType" datatype="float" width="4" precision="1"><!-- ucd="SPECT_TYPE_MK" -->
+      <DESCRIPTION>[-1.2/6.7] LOOCV Spectral type (1)(G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Chi2test" ucd="meta.note" datatype="int" width="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[7933/429256] Test {chi}^2^</DESCRIPTION>
+    </FIELD>
+    <FIELD name="2M" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the 2MASS data (II/246)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=2246&amp;2MASS=${2MASS$3-}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_892_31_table3" name="J/ApJ/892/31/table3">
+    <DESCRIPTION>Strong Teff-correlated atomic and molecular lines for all features with significance greater than 2{sigma}_jackknife_</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/892/31/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/892/31/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Sp" ucd="phys.atmol.ionStage" datatype="char" arraysize="4"><!-- ucd="AT_ION_ID" -->
+      <DESCRIPTION>Species</DESCRIPTION>
+    </FIELD>
+    <FIELD name="lambda" ucd="em.wl" datatype="double" width="9" precision="3" unit="0.1nm"><!-- ucd="SPECT_WAVELENGTH_MISC" -->
+      <DESCRIPTION>[15159/16935] Wavelength in Angstrom units</DESCRIPTION>
+    </FIELD>
+    <FIELD name="delta" ucd="phot.flux" datatype="float" width="6" precision="3"><!-- ucd="SPECT_FLUX_VALUE" -->
+      <DESCRIPTION>[-0.014/0.012] Derivative</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_delta" ucd="stat.error;pos.eq.dec" datatype="float" width="6" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/0.004] Derivative Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sig" ucd="stat.fit.goodness" datatype="float" width="6" precision="3"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[-5.81/5.14] Significance</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_892_31_table4" name="J/ApJ/892/31/table4">
+    <DESCRIPTION>Strong [Fe/H]-correlated atomic and molecular lines for all features with significance greater than 2{sigma}_jackknife_</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/892/31/table4 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/892/31/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Sp" ucd="phys.atmol.ionStage" datatype="char" arraysize="4"><!-- ucd="AT_ION_ID" -->
+      <DESCRIPTION>Species</DESCRIPTION>
+    </FIELD>
+    <FIELD name="lambda" ucd="em.wl" datatype="double" width="9" precision="3" unit="0.1nm"><!-- ucd="SPECT_WAVELENGTH_MISC" -->
+      <DESCRIPTION>[15159/16935] Wavelength in Angstrom units</DESCRIPTION>
+    </FIELD>
+    <FIELD name="delta" ucd="phot.flux" datatype="float" width="6" precision="3"><!-- ucd="SPECT_FLUX_VALUE" -->
+      <DESCRIPTION>[-0.014/0.012] Derivative</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_delta" ucd="stat.error;pos.eq.dec" datatype="float" width="6" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/0.004] Derivative Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sig" ucd="stat.fit.goodness" datatype="float" width="6" precision="3"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[-5.81/5.14] Significance</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

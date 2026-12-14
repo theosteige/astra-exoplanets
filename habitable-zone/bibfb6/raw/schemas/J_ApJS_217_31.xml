@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:38:36 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:38:36">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F217%2F31&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22170031" name="J/ApJS/217/31" type="results">
+  <DESCRIPTION>Kepler planetary candidates. VI. 4yr Q1-Q16 (Mullally+, 2015)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/217/31">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/217/31">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Mullally F.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2015ApJS..217...31M">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2015">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/217/31">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22170031">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2017-12-07">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJS_217_31_KOIs" name="J/ApJS/217/31/KOIs">
+    <DESCRIPTION>Kepler Objects of interest (KOIs) newly discovered (table2) and vetted (table3) in 16 quarters of data</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/217/31/KOIs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/217/31/KOIs&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="n_KOI" ucd="meta.note" datatype="char" arraysize="1"><!-- ucd="NOTE" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- {\bf n}new KOI, or {\bf v}etted one -->
+
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="double" width="8" precision="2"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1/6252] Kepler Object of Interest identifier</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id.parent" datatype="int" width="8"><!-- ucd="ID_PARENT" -->
+      <DESCRIPTION>Kepler Input Catalog identifier (V/133)</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="TCE" ucd="meta.id;obs" datatype="unsignedByte" width="1"><!-- ucd="OBS_ID" -->
+      <DESCRIPTION>[0/7] Order in which pipeline found the target event</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FP" ucd="meta.code" datatype="char" arraysize="2"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[FP PC] False Positive status (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="V-Shape" ucd="stat.fit.param" datatype="double" width="8" precision="3"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[-200/1]? The V-shape statistic (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Flag" ucd="meta.code.error" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Detection flag (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="14" precision="9" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.5/681.1] Orbital period of candidate</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="12" precision="9" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? The 1{sigma} uncertainty in Period</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Epoch" ucd="time.epoch" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>[121/590] Detection epoch (BKJD)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Epoch" ucd="stat.error;time.epoch" datatype="double" width="10" precision="7" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? The 1{sigma} uncertainty in Epoch</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Depth" ucd="src.var.amplitude" datatype="double" width="8" precision="1" unit="(10-6)"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[7.4/961488]? Transit depth (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Depth" ucd="stat.error;phys.absorption.opticalDepth" datatype="float" width="7" precision="1" unit="(10-6)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? The 1{sigma} uncertainty in Depth</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Rad" ucd="phys.size.radius" datatype="double" width="10" precision="3" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.3/109061]? Candidate planet radius (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E_Rad" ucd="stat.error;stat.max" datatype="double" width="8" precision="2" unit="(6.3781x10+6m)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Upper uncertainty in Rad (5)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Rad" ucd="stat.error" datatype="double" width="9" precision="3" unit="(6.3781x10+6m)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Lower uncertainty in Rad (5)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="P" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Results for this system in this paper and previous ones (Borucki et al. 2011; J/ApJ/728/117 and J/ApJ/736/19; Batalha et al. 2013: J/ApJS/204/24; Burke et al. 2014, J/ApJS/210/19 and Rowe et al. 2015, J/ApJS/217/16)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

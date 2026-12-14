@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:39:48 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:39:49">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FA%2BA%2F678%2FA24&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_36780024" name="J/A+A/678/A24" type="results">
+  <DESCRIPTION>New rotation periods of 67163 Kepler stars (Reinhold+, 2023)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/678/a24">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/678/a24">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Reinhold T.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2023A&amp;A...678A..24R">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2023">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/678/A24">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.36780024">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2024-11-06">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_A_A_678_A24_tablec1" name="J/A+A/678/A24/tablec1">
+    <DESCRIPTION>Periods measured with the ACF and the GPS methods, including a final rotation period</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/678/A24/tablec1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/678/A24/tablec1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>KIC number</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ProtACF" ucd="time.period" datatype="float" width="5" precision="2" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>ACF rotation period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="LPH" ucd="phys.size" datatype="float" width="5" precision="2"><!-- ucd="PHYS_SIZE_HEIGHT" -->
+      <DESCRIPTION>Local ACF peak height</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ProtGPS" ucd="time.period" datatype="float" width="5" precision="2" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>GPS rotation period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="hIP" ucd="stat.fit.param" datatype="float" width="5" precision="2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Inflection point peak height</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SNR" ucd="stat.snr" datatype="float" width="7" precision="1"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>Signal-to-noise ratio</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rvar6h" ucd="stat.fit.param" datatype="float" width="7" precision="3" unit="%"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Median 6-hours smoothed variability range</DESCRIPTION>
+    </FIELD>
+    <FIELD name="points" ucd="phot.mag;arith.zp" datatype="float" width="4" precision="1"><!-- ucd="PHOT_ZP" -->
+      <DESCRIPTION>Point metric</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ProtFin" ucd="time.period" datatype="float" width="5" precision="2" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>Final rotation period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Method" ucd="meta.note" datatype="char" arraysize="3"><!-- ucd="REDUCT_METHOD" -->
+      <DESCRIPTION>ACF or GPS method used</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ProtMcQ14" ucd="time.period" datatype="float" width="5" precision="2" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>McQuillan et al. (2014ApJS..211...24M, Cat. J/ApJS/211/24) rotation period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ProtS21" ucd="time.period" datatype="float" width="6" precision="2" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>Santos et al (2021ApJS..255...17S, Cat. J/ApJS/255/17) rotation period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from KIC (Cat. V/133) catalog (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from KIC (Cat. V/133) catalog (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_678_A24_tableb1" name="J/A+A/678/A24/tableb1">
+    <DESCRIPTION>Up to 8 bad quarters removed from the analysis</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/678/A24/tableb1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/678/A24/tableb1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>KIC number</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Quarter1" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>Bad quarter removed</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Quarter2" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>? Bad quarter removed</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Quarter3" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>? Bad quarter removed</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Quarter4" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>? Bad quarter removed</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Quarter5" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>? Bad quarter removed</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Quarter6" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>? Bad quarter removed</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Quarter7" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>? Bad quarter removed</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Quarter8" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>? Bad quarter removed</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

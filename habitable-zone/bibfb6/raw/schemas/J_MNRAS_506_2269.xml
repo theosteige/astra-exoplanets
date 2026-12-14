@@ -1,0 +1,1497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:40:16 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:40:17">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FMNRAS%2F506%2F2269&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_75062269" name="J/MNRAS/506/2269" type="results">
+  <DESCRIPTION>Validation of Gaia EDR3 parallaxes (El-Badry+, 2021)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/mnras/506/2269">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/mnras/506/2269">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="El-Badry K.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2021MNRAS.506.2269E">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="MNRA">    Journal name  </INFO>
+  <INFO name="original_date" value="2021">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/506/2269">    Dataset landing page  </INFO>
+  <INFO name="publication_date" value="2026-08-07">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="H_2016.000" system="ICRS" epoch="2016.000"/>
+  <TIMESYS ID="time_1" refposition="UNKNOWN" timeorigin="0.000000" timescale="UNKNOWN"/>
+  <TABLE ID="J_MNRAS_506_2269_catalog" name="J/MNRAS/506/2269/catalog">
+    <DESCRIPTION>*Full binary catalogue</DESCRIPTION>
+<!-- *Full binary catalogue (\originalcolumnnames) -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/MNRAS/506/2269/catalog -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/MNRAS/506/2269/catalog&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="SolID1" ucd="meta.id;stat.fit" datatype="long" width="19"><!-- ucd="FIT_ID" -->
+      <DESCRIPTION>Solution Identifier (solution_id1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SolID2" ucd="meta.id;stat.fit" datatype="long" width="19"><!-- ucd="FIT_ID" -->
+      <DESCRIPTION>Solution Identifier (solution_id2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Source1" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Unique source identifier from Gaia EDR3 (I/350) (source_id1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3,I/350/gaiaedr3&amp;Source=${Source1}"/>
+    </FIELD>
+    <FIELD name="Source2" ucd="meta.id.assoc" datatype="long" width="19"><!-- ucd="ID_ASSOCIATED" -->
+      <DESCRIPTION>Unique source identifier from Gaia EDR3 (I/350) (source_id2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3,I/350/gaiaedr3&amp;Source=${Source2}"/>
+    </FIELD>
+    <FIELD name="RandomI1" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_SET" -->
+      <DESCRIPTION>Random index used to select subsets (random_index1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RandomI2" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_SET" -->
+      <DESCRIPTION>Random index used to select subsets (random_index2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="refEpoch1" ucd="meta.ref;pos.frame" ref="time_1" datatype="float" width="6" precision="1" unit="yr"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>[2016] Reference epoch (ref_epoch1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="refEpoch2" ucd="meta.ref;pos.frame" ref="time_1" datatype="float" width="6" precision="1" unit="yr"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>[2016] Reference epoch (ref_epoch2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0 (ra1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RA2deg" ucd="pos.eq.ra" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0 (ra2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RA_ICRS" ucd="stat.error;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of right ascension (ra_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RA2deg" ucd="stat.error;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of right ascension (ra_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0 (dec1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE2deg" ucd="pos.eq.dec" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0 (dec2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_DE_ICRS" ucd="stat.error;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of declination (dec_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_DE2deg" ucd="stat.error;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of declination (dec_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Plx1" ucd="pos.parallax.trig" datatype="double" width="20" precision="16" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax (parallax1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Plx2" ucd="pos.parallax.trig" datatype="double" width="20" precision="16" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax (parallax2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Plx1" ucd="stat.error" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of parallax (parallax_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Plx2" ucd="stat.error" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of parallax (parallax_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RPlx1" ucd="stat.fit.omc" datatype="double" width="13" precision="7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>Parallax divided by its standard error (parallax_over_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RPlx2" ucd="stat.fit.omc" datatype="double" width="13" precision="7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>Parallax divided by its standard error (parallax_over_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PM1" ucd="pos.pm" datatype="double" width="15" precision="10" unit="mas/yr"><!-- ucd="POS_EQ_PM" -->
+      <DESCRIPTION>Total proper motion (pm1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PM2" ucd="pos.pm" datatype="double" width="15" precision="10" unit="mas/yr"><!-- ucd="POS_EQ_PM" -->
+      <DESCRIPTION>Total proper motion (pm2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA1" ucd="pos.pm;pos.eq.ra" ref="H_2016.000" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>Proper motion in right ascension direction (pmra1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA2" ucd="pos.pm;pos.eq.ra" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>Proper motion in right ascension direction (pmra2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA1" ucd="stat.error;pos.pm;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in right ascension direction (pmra_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA2" ucd="stat.error;pos.pm;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in right ascension direction (pmra_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE1" ucd="pos.pm;pos.eq.dec" ref="H_2016.000" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>Proper motion in declination direction (pmdec1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE2" ucd="pos.pm;pos.eq.dec" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>Proper motion in declination direction (pmdec2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE1" ucd="stat.error;pos.pm;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in declination direction (pmdec_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE2" ucd="stat.error;pos.pm;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in declination direction (pmdec_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RADEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and declination (ra_dec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RADEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and declination (ra_dec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAplxcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and parallax (ra_parallax_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAplxcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and parallax (ra_parallax_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmRAcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and proper motion in right ascension (ra_pmra_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmRAcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and proper motion in right ascension (ra_pmra_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and proper motion in declination (ra_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between right ascension and proper motion in declination (ra_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEplxcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between declination and parallax (dec_parallax_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEplxcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between declination and parallax (dec_parallax_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmRAcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between declination and proper motion in right ascension (dec_pmra_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmRAcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between declination and proper motion in right ascension (dec_pmra_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between declination and proper motion in declination (dec_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between declination and proper motion in declination (dec_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmRAcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between parallax and proper motion in right ascension (parallax_pmra_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmRAcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between parallax and proper motion in right ascension (parallax_pmra_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between parallax and proper motion in declination (parallax_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between parallax and proper motion in declination (parallax_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRApmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between proper motion in right ascension and proper motion in declination (pmra_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRApmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>[-1/1] Correlation between proper motion in right ascension and proper motion in declination (pmra_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAL1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[63/1498] Total number of observations AL (astrometric_n_obs_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAL2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[67/1445] Total number of observations AL (astrometric_n_obs_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAC1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/1479] Total number of observations AC (astrometric_n_obs_ac1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAC2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/1268] Total number of observations AC (astrometric_n_obs_ac2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NgAL1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[55/1498] Number of good observations AL (astrometric_n_good_obs_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NgAL2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[60/1439] Number of good observations AL (astrometric_n_good_obs_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NbAL1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/224] Number of bad observations AL (astrometric_n_bad_obs_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NbAL2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/210] Number of bad observations AL (astrometric_n_bad_obs_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gofAL1" ucd="stat.fit.goodness" datatype="double" width="16" precision="E9"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>Goodness of fit statistic of model wrt along-scan observations (astrometric_gof_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gofAL2" ucd="stat.fit.goodness" datatype="double" width="16" precision="E9"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>Goodness of fit statistic of model wrt along-scan observations (astrometric_gof_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="chi2AL1" ucd="stat.fit.chi2" datatype="double" width="14" precision="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>AL chi-square value (astrometric_chi2_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="chi2AL2" ucd="stat.fit.chi2" datatype="double" width="14" precision="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>AL chi-square value (astrometric_chi2_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="epsi1" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="mas"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Excess noise of the source (astrometric_excess_noise1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="epsi2" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="mas"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Excess noise of the source (astrometric_excess_noise2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="sepsi1" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Significance of excess noise (astrometric_excess_noise_sig1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="sepsi2" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Significance of excess noise (astrometric_excess_noise_sig2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Solved1" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Which parameters have been solved for? (astrometric_params_solved1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Solved2" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Which parameters have been solved for? (astrometric_params_solved2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="APF1" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Primary or secondary (astrometric_primary_flag1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="APF2" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Primary or secondary (astrometric_primary_flag2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="nueff1" ucd="em.freq" datatype="double" width="13" precision="E6" unit="um**-1"><!-- ucd="SPECT_LINE_FREQUENCY" -->
+      <DESCRIPTION>? Effective wavenumber of the source used in the astrometric solution (nu_eff_used_in_astrometry1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="nueff2" ucd="em.freq" datatype="double" width="13" precision="E6" unit="um**-1"><!-- ucd="SPECT_LINE_FREQUENCY" -->
+      <DESCRIPTION>? Effective wavenumber of the source used in the astrometric solution (nu_eff_used_in_astrometry2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pscol1" ucd="stat.fit.param" datatype="double" width="15" precision="E8" unit="um**-1"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Astrometrically estimated pseudocolour of the source (pseudocolour1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pscol2" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="um**-1"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Astrometrically estimated pseudocolour of the source (pseudocolour2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_pscol1" ucd="stat.error" datatype="double" width="16" precision="E9" unit="um**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Standard error of the pseudocolour of the source (pseudocolour_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_pscol2" ucd="stat.error" datatype="double" width="16" precision="E9" unit="um**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Standard error of the pseudocolour of the source (pseudocolour_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RApscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between right ascension and pseudocolour (ra_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RApscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between right ascension and pseudocolour (ra_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DEpscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between declination and pseudocolour (dec_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DEpscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between declination and pseudocolour (dec_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PlxpscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between parallax and pseudocolour (parallax_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PlxpscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between parallax and pseudocolour (parallax_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmRApscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in right ascension and pseudocolour (pmra_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmRApscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in right ascension and pseudocolour (pmra_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmDEpscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in declination and pseudocolour (pmdec_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmDEpscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in declination and pseudocolour (pmdec_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="MatchObsA1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[9/172] Matched FOV transits used in the AGIS solution (astrometric_matched_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObsA2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[9/165] Matched FOV transits used in the AGIS solution (astrometric_matched_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nper1" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[9/33] Number of visibility periods used in Astrometric solution (visibility_periods_used1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nper2" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[9/33] Number of visibility periods used in Astrometric solution (visibility_periods_used2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="amax1" ucd="phys.angSize.smajAxis" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="EXTENSION_FWHM_MAJ" -->
+      <DESCRIPTION>The longest semi-major axis of the 5-d error ellipsoid (astrometric_sigma5d_max1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="amax2" ucd="phys.angSize.smajAxis" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="EXTENSION_FWHM_MAJ" -->
+      <DESCRIPTION>The longest semi-major axis of the 5-d error ellipsoid (astrometric_sigma5d_max2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObs1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[10/313] The number of transits matched to this source (matched_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObs2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[9/269] The number of transits matched to this source (matched_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NewMatchObs1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/313] The number of transits newly incorporated into an existing source in the current cycle (new_matched_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NewMatchObs2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/260] The number of transits newly incorporated into an existing source in the current cycle (new_matched_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObsrm1" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/72] The number of transits removed from an existing source in the current cycle (matched_transits_removed1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObsrm2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/117] The number of transits removed from an existing source in the current cycle (matched_transits_removed2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofha1" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Amplitude of the IPD GoF versus position angle of scan (ipd_gof_harmonic_amplitude1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofha2" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Amplitude of the IPD GoF versus position angle of scan (ipd_gof_harmonic_amplitude2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofhp1" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Phase of the IPD GoF versus position angle of scan (ipd_gof_harmonic_phase1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofhp2" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Phase of the IPD GoF versus position angle of scan (ipd_gof_harmonic_phase2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfmp1" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of successful-IPD windows with more than one peak (ipd_frac_multi_peak1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfmp2" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of successful-IPD windows with more than one peak (ipd_frac_multi_peak2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfow1" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of transits with truncated windows or multiple gate (ipd_frac_odd_win1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfow2" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of transits with truncated windows or multiple gate (ipd_frac_odd_win2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RUWE1" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised unit weight error (ruwe1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RUWE2" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised unit weight error (ruwe2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SDSk11" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k11)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk12" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k12)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk21" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k21)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk22" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k22)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk31" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k31)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk32" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k32)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk41" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k41)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk42" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of n directions across the source (scascan_direction_strength_k42)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk11" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k11)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk12" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k12)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk21" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k21)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk22" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k22)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk31" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k31)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk32" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k32)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk41" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k41)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk42" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k42)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dup1" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Source with multiple source identifiers (duplicated_source1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dup2" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Source with multiple source identifiers (duplicated_source2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_Gmag1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/2349] Number of observations contributing to G photometry (phot_g_n_obs1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_Gmag2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/2289] Number of observations contributing to G photometry (phot_g_n_obs2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FG1" ucd="phot.flux.density;em.opt" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_OPTICAL" -->
+      <DESCRIPTION>G-band mean flux (phot_g_mean_flux1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FG2" ucd="phot.flux.density;em.opt" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_OPTICAL" -->
+      <DESCRIPTION>G-band mean flux (phot_g_mean_flux2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_FG1" ucd="stat.error" datatype="double" width="14" precision="E7"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on G-band mean flux (phot_g_mean_flux_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_FG2" ucd="stat.error" datatype="double" width="15" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on G-band mean flux (phot_g_mean_flux_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RFG1" ucd="stat.fit.omc" datatype="double" width="13" precision="7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>G-band mean flux divided by its error (phot_g_mean_flux_over_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RFG2" ucd="stat.fit.omc" datatype="double" width="12" precision="6"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>G-band mean flux divided by its error (phot_g_mean_flux_over_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gmag1" ucd="phot.mag;em.opt" datatype="double" width="10" precision="7" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>G-band mean magnitude (phot_g_mean_mag1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gmag2" ucd="phot.mag;em.opt" datatype="double" width="10" precision="7" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>G-band mean magnitude (phot_g_mean_mag2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_BPmag1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/261] Number of observations contributing to BP photometry (phot_bp_n_obs1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_BPmag2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/251] Number of observations contributing to BP photometry (phot_bp_n_obs2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FBP1" ucd="phot.flux.density;em.opt.B" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_B" -->
+      <DESCRIPTION>? Integrated BP mean flux (phot_bp_mean_flux1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="FBP2" ucd="phot.flux.density;em.opt.B" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_B" -->
+      <DESCRIPTION>? Integrated BP mean flux (phot_bp_mean_flux2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FBP1" ucd="stat.error" datatype="double" width="16" precision="E9"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated BP mean flux (phot_bp_mean_flux_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FBP2" ucd="stat.error" datatype="double" width="16" precision="E9"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated BP mean flux (phot_bp_mean_flux_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFBP1" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated BP mean flux divided by its error (phot_bp_mean_flux_over_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFBP2" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated BP mean flux divided by its error (phot_bp_mean_flux_over_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BPmag1" ucd="phot.mag;em.opt.B" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>? Integrated BP mean magnitude (phot_bp_mean_mag1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BPmag2" ucd="phot.mag;em.opt.B" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>? Integrated BP mean magnitude (phot_bp_mean_mag2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="o_RPmag1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/260] Number of observations contributing to RP photometry (phot_rp_n_obs1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_RPmag2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/254] Number of observations contributing to RP photometry (phot_rp_n_obs2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FRP1" ucd="phot.flux.density;em.opt.R" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_R" -->
+      <DESCRIPTION>? Integrated RP mean flux (phot_rp_mean_flux1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="FRP2" ucd="phot.flux.density;em.opt.R" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_R" -->
+      <DESCRIPTION>? Integrated RP mean flux (phot_rp_mean_flux2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FRP1" ucd="stat.error" datatype="double" width="15" precision="E8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated RP mean flux (phot_rp_mean_flux_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FRP2" ucd="stat.error" datatype="double" width="16" precision="E9"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated RP mean flux (phot_rp_mean_flux_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFRP1" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated RP mean flux divided by its error (phot_rp_mean_flux_over_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFRP2" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated RP mean flux divided by its error (phot_rp_mean_flux_over_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RPmag1" ucd="phot.mag;em.opt.R" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>? Integrated RP mean magnitude (phot_rp_mean_mag1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RPmag2" ucd="phot.mag;em.opt.R" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>? Integrated RP mean magnitude (phot_rp_mean_mag2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="NBPcont1" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of BP contaminated transits (phot_bp_n_contaminated_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NBPcont2" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of BP contaminated transits (phot_bp_n_contaminated_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NBPblend1" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of BP blended transits (phot_bp_n_blended_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NBPblend2" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of BP blended transits (phot_bp_n_blended_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPcont1" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of RP contaminated transits (phot_rp_n_contaminated_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPcont2" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of RP contaminated transits (phot_rp_n_contaminated_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPblend1" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of RP blended transits (phot_rp_n_blended_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPblend2" ucd="meta.number" datatype="short" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/16959] Number of RP blended transits (phot_rp_n_blended_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mode1" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/2] Photometry processing mode (phot_proc_mode1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mode2" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/2] Photometry processing mode (phot_proc_mode2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E(BP/RP)1" ucd="arith.factor" datatype="double" width="14" precision="E7"><!-- ucd="DATA_SCALE-FACTOR" -->
+      <DESCRIPTION>? Excess factor (phot_bp_rp_excess_factor1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E(BP/RP)2" ucd="arith.factor" datatype="double" width="14" precision="E7"><!-- ucd="DATA_SCALE-FACTOR" -->
+      <DESCRIPTION>? Excess factor (phot_bp_rp_excess_factor2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-RP1" ucd="phot.color;em.opt.B;em.opt.R" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>? BP-RP colour (bp_rp1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-RP2" ucd="phot.color;em.opt.B;em.opt.R" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>? BP-RP colour (bp_rp2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-G1" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? BP-G colour (bp_g1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-G2" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? BP-G colour (bp_g2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="G-RP1" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? G-RP colour (rp1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="G-RP2" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? G-RP colour (rp2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RV1" ucd="spect.dopplerVeloc" datatype="double" width="16" precision="E9" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>? Radial velocity from Gaia DR2 (dr2_radial_velocity1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RV2" ucd="spect.dopplerVeloc" datatype="double" width="16" precision="E9" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>? Radial velocity from Gaia DR2 (dr2_radial_velocity2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2RV1" ucd="stat.error" datatype="double" width="15" precision="E8" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Radial velocity error from Gaia DR2 (dr2_radial_velocity_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2RV2" ucd="stat.error" datatype="double" width="15" precision="E8" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Radial velocity error from Gaia DR2 (dr2_radial_velocity_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="o_dr2RV1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/196] Number of transits used to compute radial velocity in Gaia DR2 (dr2_rv_nb_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_dr2RV2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/147] Number of transits used to compute radial velocity in Gaia DR2 (dr2_rv_nb_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="dr2RVtempTeff1" ucd="phys.temperature.effective" datatype="float" width="8" precision="E1" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>? Teff of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_teff1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtempTeff2" ucd="phys.temperature.effective" datatype="float" width="8" precision="E1" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>? Teff of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_teff2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemplogg1" ucd="phys.gravity" datatype="float" width="8" precision="E1" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>? Logg of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_logg1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemplogg2" ucd="phys.gravity" datatype="float" width="8" precision="E1" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>? Logg of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_logg2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemp[Fe/H]1" ucd="phys.abund.Fe" datatype="float" width="8" precision="E1"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>? Template's [Fe/H] used to compute radial velocity in Gaia DR2 (dr2_rv_template_fe_h1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemp[Fe/H]2" ucd="phys.abund.Fe" datatype="float" width="8" precision="E1"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>? Template's [Fe/H] used to compute radial velocity in Gaia DR2 (dr2_rv_template_fe_h2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GLON1" ucd="pos.galactic.lon" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_GAL_LON" -->
+      <DESCRIPTION>Galactic longitude (l1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLON2" ucd="pos.galactic.lon" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_GAL_LON" -->
+      <DESCRIPTION>Galactic longitude (l2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLAT1" ucd="pos.galactic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_GAL_LAT" -->
+      <DESCRIPTION>Galactic latitude (b1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLAT2" ucd="pos.galactic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_GAL_LAT" -->
+      <DESCRIPTION>Galactic latitude (b2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELON1" ucd="pos.ecliptic.lon" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LON" -->
+      <DESCRIPTION>Ecliptic longitude (ecl_lon1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELON2" ucd="pos.ecliptic.lon" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LON" -->
+      <DESCRIPTION>Ecliptic longitude (ecl_lon2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELAT1" ucd="pos.ecliptic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LAT" -->
+      <DESCRIPTION>Ecliptic latitude (ecl_lat1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELAT2" ucd="pos.ecliptic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LAT" -->
+      <DESCRIPTION>Ecliptic latitude (ecl_lat2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="theta" ucd="pos.angDistance" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Angular separation (pairdistance)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="sepAU" ucd="pos.distance;src.orbital" datatype="double" width="22" precision="15" unit="AU"><!-- ucd="ORBIT_DISTANCE" -->
+      <DESCRIPTION>Projected separation (sep_AU)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BinType" ucd="meta.code" datatype="char" arraysize="4"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Binary type (binary_type) (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=75062269&amp;notid=3&amp;-out.emph=${BinType}"/>
+    </FIELD>
+    <FIELD name="Sigma18" ucd="stat.fit.param" datatype="double" width="19" precision="14"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Sigma 18 (Sigma18)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R" ucd="stat.fit.param" datatype="double" width="25" precision="E18"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>R chance align (R_chance_align) (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="dr2Source1" ucd="meta.id" datatype="long" width="19"><!-- ucd="ID_MAIN:1" -->
+      <DESCRIPTION>Source identifier from Gaia DR2 (I/345) (dr2_source_id1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2&amp;Source=${dr2Source1}"/>
+    </FIELD>
+    <FIELD name="dr2Source2" ucd="meta.id" datatype="long" width="19"><!-- ucd="ID_MAIN:1" -->
+      <DESCRIPTION>Source identifier from Gaia DR2 (I/345) (dr2_source_id2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2&amp;Source=${dr2Source2}"/>
+    </FIELD>
+    <FIELD name="dr2plx1" ucd="pos.parallax.trig" datatype="double" width="25" precision="E18" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>? Parallax from Gaia DR2 (dr2_parallax1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2plx2" ucd="pos.parallax.trig" datatype="double" width="25" precision="E18" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>? Parallax from Gaia DR2 (dr2_parallax2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2plx1" ucd="stat.error" datatype="double" width="21" precision="18" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? dr2plx1 uncertainty (dr2_parallax_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2plx2" ucd="stat.error" datatype="double" width="21" precision="18" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? dr2plx2 uncertainty (dr2_parallax_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2pmRA1" ucd="pos.pm;pos.eq.ra" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>? Proper motion in right ascension from Gaia DR2 (dr2_pmra1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2pmRA2" ucd="pos.pm;pos.eq.ra" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>? Proper motion in right ascension from Gaia DR2 (dr2_pmra2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2pmDE1" ucd="pos.pm;pos.eq.dec" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>? Proper motion in declination from Gaia DR2 (dr2_pmdec1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2pmDE2" ucd="pos.pm;pos.eq.dec" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>? Proper motion in declination from Gaia DR2 (dr2_pmdec2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2pmRA1" ucd="stat.error" datatype="double" width="21" precision="18" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? dr2pmRA1 uncertainty (dr2_pmra_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2pmRA2" ucd="stat.error" datatype="double" width="21" precision="18" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? dr2pmRA2 uncertainty (dr2_pmra_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2pmDE1" ucd="stat.error" datatype="double" width="21" precision="18" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? dr2pmDE1 uncertainty (dr2_pmdec_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2pmDE2" ucd="stat.error" datatype="double" width="21" precision="18" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? dr2pmDE2 uncertainty (dr2_pmdec_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RUWE1" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised unit weight error from Gaia DR2 (dr2_ruwe1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="dr2RUWE2" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised unit weight error from Gaia DR2 (dr2_ruwe2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_RA.icrs" ucd="pos.eq.ra" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Right Ascension (ICRS, epoch 2000) computed by CDS -->
+
+    </FIELD>
+    <FIELD name="_DE.icrs" ucd="pos.eq.dec" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Declination (ICRS, epoch 2000) computed by CDS -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_MNRAS_506_2269_shift" name="J/MNRAS/506/2269/shift">
+    <DESCRIPTION>*Shifted chance alignment catalogue</DESCRIPTION>
+<!-- *Shifted chance alignment catalogue (\originalcolumnnames) -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/MNRAS/506/2269/shift -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/MNRAS/506/2269/shift&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="SolID1" ucd="meta.id;stat.fit" datatype="long" width="19"><!-- ucd="FIT_ID" -->
+      <DESCRIPTION>Solution Identifier (solution_id1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SolID2" ucd="meta.id;stat.fit" datatype="long" width="19"><!-- ucd="FIT_ID" -->
+      <DESCRIPTION>Solution Identifier (solution_id2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Source1" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Unique source identifier from Gaia EDR3 (I/350) (source_id1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3,I/350/gaiaedr3&amp;Source=${Source1}"/>
+    </FIELD>
+    <FIELD name="Source2" ucd="meta.id.assoc" datatype="long" width="19"><!-- ucd="ID_ASSOCIATED" -->
+      <DESCRIPTION>Unique source identifier from Gaia EDR3 (I/350) (source_id2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3,I/350/gaiaedr3&amp;Source=${Source2}"/>
+    </FIELD>
+    <FIELD name="RandomI1" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_SET" -->
+      <DESCRIPTION>Random index used to select subsets (random_index1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RandomI2" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_SET" -->
+      <DESCRIPTION>Random index used to select subsets (random_index2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="refEpoch1" ucd="meta.ref;pos.frame" datatype="float" width="6" precision="1" unit="yr"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>[2016] Reference epoch (ref_epoch1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="refEpoch2" ucd="meta.ref;pos.frame" datatype="float" width="6" precision="1" unit="yr"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>[2016] Reference epoch (ref_epoch2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0 (ra1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RA2deg" ucd="pos.eq.ra" datatype="double" width="22" precision="18" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0 (ra2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RA_ICRS" ucd="stat.error;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of right ascension (ra_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RA2deg" ucd="stat.error;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of right ascension (ra_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0 (dec1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE2deg" ucd="pos.eq.dec" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0 (dec2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_DE_ICRS" ucd="stat.error;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of declination (dec_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_DE2deg" ucd="stat.error;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of declination (dec_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Plx1" ucd="pos.parallax.trig" datatype="double" width="19" precision="16" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax (parallax1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Plx2" ucd="pos.parallax.trig" datatype="double" width="19" precision="16" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax (parallax2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Plx1" ucd="stat.error" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of parallax (parallax_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Plx2" ucd="stat.error" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of parallax (parallax_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RPlx1" ucd="stat.fit.omc" datatype="double" width="12" precision="7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>Parallax divided by its standard error (parallax_over_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RPlx2" ucd="stat.fit.omc" datatype="double" width="12" precision="7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>Parallax divided by its standard error (parallax_over_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PM1" ucd="pos.pm" datatype="double" width="13" precision="9" unit="mas/yr"><!-- ucd="POS_EQ_PM" -->
+      <DESCRIPTION>Total proper motion (pm1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PM2" ucd="pos.pm" datatype="double" width="14" precision="10" unit="mas/yr"><!-- ucd="POS_EQ_PM" -->
+      <DESCRIPTION>Total proper motion (pm2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA1" ucd="pos.pm;pos.eq.ra" ref="H_2016.000" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>Proper motion in right ascension direction (pmra1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA2" ucd="pos.pm;pos.eq.ra" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>Proper motion in right ascension direction (pmra2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA1" ucd="stat.error;pos.pm;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in right ascension direction (pmra_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA2" ucd="stat.error;pos.pm;pos.eq.ra" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in right ascension direction (pmra_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE1" ucd="pos.pm;pos.eq.dec" ref="H_2016.000" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>Proper motion in declination direction (pmdec1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE2" ucd="pos.pm;pos.eq.dec" datatype="double" width="25" precision="E18" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>Proper motion in declination direction (pmdec2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE1" ucd="stat.error;pos.pm;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in declination direction (pmdec_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE2" ucd="stat.error;pos.pm;pos.eq.dec" datatype="double" width="13" precision="10" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Standard error of proper motion in declination direction (pmdec_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RADEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and declination (ra_dec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RADEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and declination (ra_dec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAplxcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and parallax (ra_parallax_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAplxcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and parallax (ra_parallax_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmRAcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and proper motion in right ascension (ra_pmra_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmRAcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and proper motion in right ascension (ra_pmra_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and proper motion in declination (ra_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RApmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between right ascension and proper motion in declination (ra_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEplxcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between declination and parallax (dec_parallax_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEplxcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between declination and parallax (dec_parallax_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmRAcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between declination and proper motion in right ascension (dec_pmra_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmRAcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between declination and proper motion in right ascension (dec_pmra_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between declination and proper motion in declination (dec_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEpmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between declination and proper motion in declination (dec_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmRAcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between parallax and proper motion in right ascension (parallax_pmra_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmRAcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between parallax and proper motion in right ascension (parallax_pmra_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between parallax and proper motion in declination (parallax_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plxpmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between parallax and proper motion in declination (parallax_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRApmDEcor1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between proper motion in right ascension and proper motion in declination (pmra_pmdec_corr1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRApmDEcor2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>Correlation between proper motion in right ascension and proper motion in declination (pmra_pmdec_corr2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAL1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Total number of observations AL (astrometric_n_obs_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAL2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Total number of observations AL (astrometric_n_obs_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAC1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Total number of observations AC (astrometric_n_obs_ac1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAC2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Total number of observations AC (astrometric_n_obs_ac2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NgAL1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of good observations AL (astrometric_n_good_obs_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NgAL2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of good observations AL (astrometric_n_good_obs_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NbAL1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of bad observations AL (astrometric_n_bad_obs_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NbAL2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of bad observations AL (astrometric_n_bad_obs_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gofAL1" ucd="stat.fit.goodness" datatype="double" width="16" precision="E9"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>Goodness of fit statistic of model wrt along-scan observations (astrometric_gof_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gofAL2" ucd="stat.fit.goodness" datatype="double" width="16" precision="E9"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>Goodness of fit statistic of model wrt along-scan observations (astrometric_gof_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="chi2AL1" ucd="stat.fit.chi2" datatype="double" width="14" precision="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>AL chi-square value (astrometric_chi2_al1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="chi2AL2" ucd="stat.fit.chi2" datatype="double" width="14" precision="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>AL chi-square value (astrometric_chi2_al2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="epsi1" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="mas"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Excess noise of the source (astrometric_excess_noise1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="epsi2" ucd="stat.fit.param" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Excess noise of the source (astrometric_excess_noise2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="sepsi1" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Significance of excess noise (astrometric_excess_noise_sig1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="sepsi2" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Significance of excess noise (astrometric_excess_noise_sig2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Solved1" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Which parameters have been solved for? (astrometric_params_solved1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Solved2" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Which parameters have been solved for? (astrometric_params_solved2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="APF1" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Primary or secondary (astrometric_primary_flag1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="APF2" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Primary or secondary (astrometric_primary_flag2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="nueff1" ucd="em.freq" datatype="double" width="13" precision="E6" unit="um**-1"><!-- ucd="SPECT_LINE_FREQUENCY" -->
+      <DESCRIPTION>? Effective wavenumber of the source used in the astrometric solution (nu_eff_used_in_astrometry1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="nueff2" ucd="em.freq" datatype="double" width="13" precision="E6" unit="um**-1"><!-- ucd="SPECT_LINE_FREQUENCY" -->
+      <DESCRIPTION>? Effective wavenumber of the source used in the astrometric solution (nu_eff_used_in_astrometry2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pscol1" ucd="stat.fit.param" datatype="double" width="15" precision="E8" unit="um**-1"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Astrometrically estimated pseudocolour of the source (pseudocolour1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pscol2" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="um**-1"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Astrometrically estimated pseudocolour of the source (pseudocolour2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_pscol1" ucd="stat.error" datatype="double" width="16" precision="E9" unit="um**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Standard error of the pseudocolour of the source (pseudocolour_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_pscol2" ucd="stat.error" datatype="double" width="16" precision="E9" unit="um**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Standard error of the pseudocolour of the source (pseudocolour_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RApscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between right ascension and pseudocolour (ra_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RApscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between right ascension and pseudocolour (ra_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DEpscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between declination and pseudocolour (dec_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DEpscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between declination and pseudocolour (dec_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PlxpscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between parallax and pseudocolour (parallax_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PlxpscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between parallax and pseudocolour (parallax_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmRApscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in right ascension and pseudocolour (pmra_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmRApscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in right ascension and pseudocolour (pmra_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmDEpscolCorr1" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in declination and pseudocolour (pmdec_pseudocolour_corr1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmDEpscolCorr2" ucd="stat.correlation" datatype="double" width="16" precision="E9"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Correlation between proper motion in declination and pseudocolour (pmdec_pseudocolour_corr2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="MatchObsA1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Matched FOV transits used in the AGIS solution (astrometric_matched_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObsA2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Matched FOV transits used in the AGIS solution (astrometric_matched_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nper1" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of visibility periods used in Astrometric solution (visibility_periods_used1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nper2" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of visibility periods used in Astrometric solution (visibility_periods_used2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="amax1" ucd="phys.angSize.smajAxis" datatype="double" width="13" precision="10" unit="mas"><!-- ucd="EXTENSION_FWHM_MAJ" -->
+      <DESCRIPTION>The longest semi-major axis of the 5-d error ellipsoid (astrometric_sigma5d_max1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="amax2" ucd="phys.angSize.smajAxis" datatype="double" width="12" precision="9" unit="mas"><!-- ucd="EXTENSION_FWHM_MAJ" -->
+      <DESCRIPTION>The longest semi-major axis of the 5-d error ellipsoid (astrometric_sigma5d_max2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObs1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>The number of transits matched to this source (matched_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObs2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>The number of transits matched to this source (matched_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NewMatchObs1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>The number of transits newly incorporated into an existing source in the current cycle (new_matched_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NewMatchObs2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>The number of transits newly incorporated into an existing source in the current cycle (new_matched_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObsrm1" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>The number of transits removed from an existing source in the current cycle (matched_transits_removed1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MatchObsrm2" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>The number of transits removed from an existing source in the current cycle (matched_transits_removed2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofha1" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Amplitude of the IPD GoF versus position angle of scan (ipd_gof_harmonic_amplitude1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofha2" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Amplitude of the IPD GoF versus position angle of scan (ipd_gof_harmonic_amplitude2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofhp1" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Phase of the IPD GoF versus position angle of scan (ipd_gof_harmonic_phase1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDgofhp2" ucd="stat.fit.param" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Phase of the IPD GoF versus position angle of scan (ipd_gof_harmonic_phase2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfmp1" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of successful-IPD windows with more than one peak (ipd_frac_multi_peak1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfmp2" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of successful-IPD windows with more than one peak (ipd_frac_multi_peak2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfow1" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of transits with truncated windows or multiple gate (ipd_frac_odd_win1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfow2" ucd="stat.fit.param" datatype="short" width="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Percent of transits with truncated windows or multiple gate (ipd_frac_odd_win2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RUWE1" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised unit weight error (ruwe1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RUWE2" ucd="stat.error" datatype="double" width="11" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised unit weight error (ruwe2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SDSk11" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k11)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk12" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k12)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk21" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k21)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk22" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k22)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk31" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k31)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk32" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k32)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk41" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k41)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDSk42" ucd="stat.fit.param" datatype="double" width="16" precision="E9"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Degree of concentration of scan directions across the source (scan_direction_strength_k42)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk11" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k11)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk12" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k12)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk21" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k21)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk22" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k22)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk31" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k31)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk32" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k32)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk41" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k41)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SDMk42" ucd="pos.posAng" datatype="double" width="16" precision="E9" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>? Mean position angle of scan directions across the source (scan_direction_mean_k42)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dup1" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Source with multiple source identifiers (duplicated_source1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dup2" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Source with multiple source identifiers (duplicated_source2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_Gmag1" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations contributing to G photometry (phot_g_n_obs1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_Gmag2" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations contributing to G photometry (phot_g_n_obs2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FG1" ucd="phot.flux.density;em.opt" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_OPTICAL" -->
+      <DESCRIPTION>G-band mean flux (phot_g_mean_flux1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FG2" ucd="phot.flux.density;em.opt" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_OPTICAL" -->
+      <DESCRIPTION>G-band mean flux (phot_g_mean_flux2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_FG1" ucd="stat.error" datatype="double" width="16" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on G-band mean flux (phot_g_mean_flux_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_FG2" ucd="stat.error" datatype="double" width="15" precision="8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on G-band mean flux (phot_g_mean_flux_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RFG1" ucd="stat.fit.omc" datatype="double" width="12" precision="6"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>G-band mean flux divided by its error (phot_g_mean_flux_over_error1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RFG2" ucd="stat.fit.omc" datatype="double" width="12" precision="6"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>G-band mean flux divided by its error (phot_g_mean_flux_over_error2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gmag1" ucd="phot.mag;em.opt" datatype="double" width="10" precision="7" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>G-band mean magnitude (phot_g_mean_mag1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gmag2" ucd="phot.mag;em.opt" datatype="double" width="10" precision="7" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>G-band mean magnitude (phot_g_mean_mag2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_BPmag1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations contributing to BP photometry (phot_bp_n_obs1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_BPmag2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations contributing to BP photometry (phot_bp_n_obs2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FBP1" ucd="phot.flux.density;em.opt.B" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_B" -->
+      <DESCRIPTION>? Integrated BP mean flux (phot_bp_mean_flux1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="FBP2" ucd="phot.flux.density;em.opt.B" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_B" -->
+      <DESCRIPTION>? Integrated BP mean flux (phot_bp_mean_flux2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FBP1" ucd="stat.error" datatype="double" width="15" precision="E8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated BP mean flux (phot_bp_mean_flux_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FBP2" ucd="stat.error" datatype="double" width="15" precision="E8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated BP mean flux (phot_bp_mean_flux_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFBP1" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated BP mean flux divided by its error (phot_bp_mean_flux_over_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFBP2" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated BP mean flux divided by its error (phot_bp_mean_flux_over_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BPmag1" ucd="phot.mag;em.opt.B" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>? Integrated BP mean magnitude (phot_bp_mean_mag1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BPmag2" ucd="phot.mag;em.opt.B" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>? Integrated BP mean magnitude (phot_bp_mean_mag2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="o_RPmag1" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations contributing to RP photometry (phot_rp_n_obs1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_RPmag2" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations contributing to RP photometry (phot_rp_n_obs2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FRP1" ucd="phot.flux.density;em.opt.R" datatype="double" width="23" precision="E16"><!-- ucd="PHOT_FLUX_R" -->
+      <DESCRIPTION>? Integrated RP mean flux (phot_rp_mean_flux1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="FRP2" ucd="phot.flux.density;em.opt.R" datatype="double" width="22" precision="E15"><!-- ucd="PHOT_FLUX_R" -->
+      <DESCRIPTION>? Integrated RP mean flux (phot_rp_mean_flux2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FRP1" ucd="stat.error" datatype="double" width="15" precision="E8"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated RP mean flux (phot_rp_mean_flux_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FRP2" ucd="stat.error" datatype="double" width="16" precision="E9"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on the integrated RP mean flux (phot_rp_mean_flux_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFRP1" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated RP mean flux divided by its error (phot_rp_mean_flux_over_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFRP2" ucd="stat.fit.omc" datatype="double" width="14" precision="E7"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Integrated RP mean flux divided by its error (phot_rp_mean_flux_over_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RPmag1" ucd="phot.mag;em.opt.R" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>? Integrated RP mean magnitude (phot_rp_mean_mag1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RPmag2" ucd="phot.mag;em.opt.R" datatype="double" width="13" precision="E6" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>? Integrated RP mean magnitude (phot_rp_mean_mag2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="NBPcont1" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of BP contaminated transits (phot_bp_n_contaminated_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NBPcont2" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of BP contaminated transits (phot_bp_n_contaminated_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NBPblend1" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of BP blended transits (phot_bp_n_blended_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NBPblend2" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of BP blended transits (phot_bp_n_blended_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPcont1" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of RP contaminated transits (phot_rp_n_contaminated_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPcont2" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of RP contaminated transits (phot_rp_n_contaminated_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPblend1" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of RP blended transits (phot_rp_n_blended_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NRPblend2" ucd="meta.number" datatype="int" width="5"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of RP blended transits (phot_rp_n_blended_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mode1" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Photometry processing mode (phot_proc_mode1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mode2" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Photometry processing mode (phot_proc_mode2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E(BP/RP)1" ucd="arith.factor" datatype="double" width="14" precision="E7"><!-- ucd="DATA_SCALE-FACTOR" -->
+      <DESCRIPTION>? BP/RP excess factor (phot_bp_rp_excess_factor1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E(BP/RP)2" ucd="arith.factor" datatype="double" width="14" precision="E7"><!-- ucd="DATA_SCALE-FACTOR" -->
+      <DESCRIPTION>? BP/RP excess factor (phot_bp_rp_excess_factor2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-RP1" ucd="phot.color;em.opt.B;em.opt.R" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>? BP-RP colour (bp_rp1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-RP2" ucd="phot.color;em.opt.B;em.opt.R" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>? BP-RP colour (bp_rp2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-G1" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? BP-G colour (bp_g1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-G2" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? BP-G colour (bp_g2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="G-RP1" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? G-RP colour (g_rp1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="G-RP2" ucd="phot.color;em.opt;em.opt" datatype="double" width="16" precision="E9" unit="mag"><!-- ucd="PHOT_CI_OPT" -->
+      <DESCRIPTION>? G-RP colour (g_rp2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RV1" ucd="spect.dopplerVeloc" datatype="double" width="16" precision="E9" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>? Radial velocity from Gaia DR2 (dr2_radial_velocity1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RV2" ucd="spect.dopplerVeloc" datatype="double" width="14" precision="E7" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>? Radial velocity from Gaia DR2 (dr2_radial_velocity2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2RV1" ucd="stat.error" datatype="double" width="15" precision="E8" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Radial velocity error from Gaia DR2 (dr2_radial_velocity_error1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_dr2RV2" ucd="stat.error" datatype="double" width="14" precision="E7" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Radial velocity error from Gaia DR2 (dr2_radial_velocity_error2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="o_dr2RV1" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of transits used to compute radial velocity in Gaia DR2 (dr2_rv_nb_transits1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="o_dr2RV2" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of transits used to compute radial velocity in Gaia DR2 (dr2_rv_nb_transits2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="dr2RVtempTeff1" ucd="phys.temperature.effective" datatype="float" width="8" precision="E1" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>? Teff of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_teff1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtempTeff2" ucd="phys.temperature.effective" datatype="float" width="8" precision="E1" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>? Teff of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_teff2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemplogg1" ucd="phys.gravity" datatype="float" width="8" precision="E1" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>? Logg of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_logg1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemplogg2" ucd="phys.gravity" datatype="float" width="8" precision="E1" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>? Logg of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_logg2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemp[Fe/H]1" ucd="phys.abund.Fe" datatype="float" width="8" precision="E1"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>? Fe/H of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_fe_h1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dr2RVtemp[Fe/H]2" ucd="phys.abund.Fe" datatype="float" width="8" precision="E1"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>? Fe/H of the template used to compute radial velocity in Gaia DR2 (dr2_rv_template_fe_h2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GLON1" ucd="pos.galactic.lon" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_GAL_LON" -->
+      <DESCRIPTION>Galactic longitude (l1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLON2" ucd="pos.galactic.lon" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_GAL_LON" -->
+      <DESCRIPTION>Galactic longitude (l2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLAT1" ucd="pos.galactic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_GAL_LAT" -->
+      <DESCRIPTION>Galactic latitude (b1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLAT2" ucd="pos.galactic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_GAL_LAT" -->
+      <DESCRIPTION>Galactic latitude (b2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELON1" ucd="pos.ecliptic.lon" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LON" -->
+      <DESCRIPTION>Ecliptic longitude (ecl_lon1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELON2" ucd="pos.ecliptic.lon" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LON" -->
+      <DESCRIPTION>Ecliptic longitude (ecl_lon2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELAT1" ucd="pos.ecliptic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LAT" -->
+      <DESCRIPTION>Ecliptic latitude (ecl_lat1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ELAT2" ucd="pos.ecliptic.lat" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_EC_LAT" -->
+      <DESCRIPTION>Ecliptic latitude (ecl_lat2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="theta" ucd="pos.angDistance" datatype="double" width="25" precision="E18" unit="deg"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Angular separation (pairdistance)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="sepAU" ucd="pos.distance;src.orbital" datatype="double" width="21" precision="14" unit="AU"><!-- ucd="ORBIT_DISTANCE" -->
+      <DESCRIPTION>Projected separation (sep_AU)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BinType" ucd="meta.code" datatype="char" arraysize="4"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Binary type (binary_type) (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=75062269&amp;notid=5&amp;-out.emph=${BinType}"/>
+    </FIELD>
+    <FIELD name="Sigma18" ucd="stat.fit.param" datatype="double" width="19" precision="14"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Sigma 18 (Sigma18)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R" ucd="stat.fit.param" datatype="double" width="25" precision="E18"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>R chance align (R_chance_align) (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_RA.icrs" ucd="pos.eq.ra" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Right Ascension (ICRS, epoch 2000) computed by CDS -->
+
+    </FIELD>
+    <FIELD name="_DE.icrs" ucd="pos.eq.dec" datatype="double" width="23" precision="19" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Declination (ICRS, epoch 2000) computed by CDS -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

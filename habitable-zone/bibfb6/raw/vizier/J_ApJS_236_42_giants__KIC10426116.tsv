@@ -1,0 +1,37 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:51:25 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:51:26	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F236%2F42%2Fgiants&-c=298.96622+%2B47.551289&-c.rs=10&-out=KIC%2CKpmag%2Cnumax%2CDelnu&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=298.966220+47.551289,rs=10.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22360042
+#Name: J/ApJS/236/42
+#Title: Asteroseismology of ~16000 Kepler red giants (Yu+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/236/42	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/236/42	    IVOID of underlying data collection
+#INFO	creator=Yu J.	    First author or institution
+#INFO	cites=bibcode:2018ApJS..236...42Y	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/236/42	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22360042	    Dataset identifier that can be used for citation
+#INFO	publication_date=2018-12-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_236_42_giants:
+#Name: J/ApJS/236/42/giants
+#Title: Red giant stars global oscillation parameters and fundamental properties (tables 1 and 2)
+#Column	_r	(F6.3)	Distance from center (298.9662200+47.5512890)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I8)	[757137/12934574] Kepler Input Catalog ID	[ucd=meta.id;meta.main]
+#Column	Kpmag	(F6.3)	[6/17] Kepler apparent magnitude	[ucd=phot.mag;em.opt]
+#Column	numax	(F6.2)	[3.9/273.2] Frequency of maximum oscillation power	[ucd=em.freq;stat.max]
+#Column	Delnu	(F6.3)	[0.7/19.3] Mean frequency separation of acoustic modes	[ucd=em.freq;src.var]

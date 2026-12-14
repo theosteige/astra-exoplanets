@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:42:09 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:42:10">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F156%2F264&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51560264" name="J/AJ/156/264" type="results">
+  <DESCRIPTION>California-Kepler Survey. VII. Planet radius gap (Fulton+, 2018)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/156/264">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/156/264">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Fulton B.J.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2018AJ....156..264F">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2018">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/156/264">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51560264">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2026-05-22">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000_2000.000" system="eq_FK5" equinox="J2000" epoch="2000.000"/>
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_AJ_156_264_table2" name="J/AJ/156/264/table2">
+    <DESCRIPTION>Stellar properties</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/156/264/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/156/264/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="char" arraysize="6"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest identifier (K0NNNN)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/156/264/table[34]&amp;KOI=${KOI}.*"/>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[4618/6656] Effective temperature (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Teff" ucd="stat.error;stat.max" datatype="short" width="2" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[60] Upper uncertainty in Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;stat.min" datatype="short" width="2" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[60] Lower uncertainty in Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]" ucd="phys.abund.Z" datatype="float" width="5" precision="2" unit="log(Sun)"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.61/0.47] Metallicity (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_[Fe/H]" ucd="stat.error;stat.max" datatype="float" width="5" precision="2" unit="log(Sun)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.04] Upper uncertainty in [Fe/H]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_[Fe/H]" ucd="stat.error;stat.min" datatype="float" width="5" precision="2" unit="log(Sun)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.04] Lower uncertainty in [Fe/H]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ksmag" ucd="phot.mag;em.IR.K" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>[6.491/14.487] 2MASS K_s_ band magitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Ksmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.011/0.119]? Uncertainty in Ksmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="plx" ucd="pos.parallax.trig" datatype="float" width="6" precision="3" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>[0.302/15.668] Gaia DR2 trigonometric parallax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_plx" ucd="stat.error;pos.parallax" datatype="float" width="6" precision="3" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.011/0.294] Uncertainty in plx</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R" ucd="phys.size.radius" datatype="float" width="6" precision="3" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.48/10.48] Stellar radius from direct integration</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_R" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.017/0.68] Upper uncertainty in R</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_R" ucd="stat.error;stat.min" datatype="float" width="6" precision="3" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.016/0.615] Lower uncertainty in R</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Miso" ucd="phys.mass" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0/2.292] Stellar mass from isochrone fit</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Miso" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.176] Upper uncertainty in Miso</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Miso" ucd="stat.error;stat.min" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.258] Lower uncertainty in Miso</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Riso" ucd="phys.size.radius" datatype="float" width="6" precision="3" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0/10.072] Stellar radius from isochrone fit</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Riso" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.713] Upper uncertainty in Riso</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Riso" ucd="stat.error;stat.min" datatype="float" width="6" precision="3" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.579] Lower uncertainty in Riso</DESCRIPTION>
+    </FIELD>
+    <FIELD name="rhoiso" ucd="phys.density" datatype="float" width="5" precision="2" unit="g.cm**-3"><!-- ucd="PHYS_DENSITY_MASS_VOL" -->
+      <DESCRIPTION>[0/2.57] Stellar density from isochrone fit</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_rhoiso" ucd="stat.error;stat.max" datatype="float" width="5" precision="2" unit="g.cm**-3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.24] Upper uncertainty in rhoiso</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_rhoiso" ucd="stat.error;stat.min" datatype="float" width="5" precision="2" unit="g.cm**-3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.24] Lpper uncertainty in rhoiso</DESCRIPTION>
+    </FIELD>
+    <FIELD name="logAiso" ucd="time.age" datatype="float" width="5" precision="2" unit="log(yr)"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>[8.66/10.14]? Log stellar age from isochrone fit</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E_logAiso" ucd="stat.error;stat.max" datatype="float" width="5" precision="2" unit="log(yr)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.64]? Upper uncertainty in logAiso</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_logAiso" ucd="stat.error;stat.min" datatype="float" width="5" precision="2" unit="log(yr)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.8]? Lower uncertainty in logAiso</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="plxspec" ucd="pos.parallax.spect" datatype="float" width="6" precision="3" unit="arcsec"><!-- ucd="POS_PARLX_SPEC" -->
+      <DESCRIPTION>[0.236/16.105] Spectroscopic parallax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_plxspec" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/1.456] Upper uncertainty in plxspec</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_plxspec" ucd="stat.error;stat.min" datatype="float" width="6" precision="3" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.025/3.654] Lower uncertainty in plxspec</DESCRIPTION>
+    </FIELD>
+    <FIELD name="r8" ucd="phot.flux;arith.ratio" datatype="float" width="6" precision="3"><!-- ucd="SPECT_FLUX_RATIO" -->
+      <DESCRIPTION>[1/5.109] Ratio of cumulative flux and target flux (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RCF" ucd="instr.param" datatype="float" width="7" precision="4"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[0/1.4072]? Average radius correction factor</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_156_264_table3" name="J/AJ/156/264/table3">
+    <DESCRIPTION>CKS planet parameters</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/156/264/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/156/264/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="char" arraysize="9"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest identifier (K0NNNN.NN)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Star" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display stellar properties from Table 2</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/156/264/table2&amp;KOI=${KOI$1-6}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="14" precision="9" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.299697768/1693.6636225] Kepler period (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Per" ucd="stat.error;stat.max" datatype="double" width="12" precision="9" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.1416]? Upper uncertainty in Per</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error;stat.min" datatype="double" width="12" precision="9" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.1416]? Lower uncertainty in Per</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Rp/R*" ucd="phys.size;arith.ratio" datatype="double" width="9" precision="6"><!-- ucd="PHYS_SIZE_RATIO" -->
+      <DESCRIPTION>[0.003223/96.986549]? Planet-to-star radius ratio (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E_Rp/R*" ucd="stat.error;stat.max" datatype="double" width="9" precision="6"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/57.55668]? Upper uncertainty in Rp/R*</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Rp/R*" ucd="stat.error;stat.min" datatype="double" width="9" precision="6"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[7e-06/69.87985]? Lower uncertainty in Rp/R*</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Rp" ucd="phys.size.radius" datatype="double" width="9" precision="3" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.276/30653.495]? Planet radius (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E_Rp" ucd="stat.error;stat.max" datatype="double" width="9" precision="3" unit="(6.3781x10+6m)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.022/12973.748]? Upper uncertainty in Rp</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Rp" ucd="stat.error;stat.min" datatype="double" width="9" precision="3" unit="(6.3781x10+6m)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.022/12973.748]? Lower uncertainty in Rp</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="a" ucd="phys.size.smajAxis" datatype="double" width="8" precision="5" unit="AU"><!-- ucd="ORBIT_SIZE_SMAJ" -->
+      <DESCRIPTION>[0.00797/2.7177]? Semi-major axis (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E_a" ucd="stat.error;stat.max" datatype="float" width="8" precision="5" unit="AU"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[3e-05/0.0548]? Upper uncertinty in a</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_a" ucd="stat.error;stat.min" datatype="float" width="8" precision="5" unit="AU"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[3e-05/0.0548]? Lower uncertinty in a</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Sinc" ucd="phot.flux.density" datatype="float" width="7" precision="1"><!-- ucd="PHOT_FLUX_UNDEF" -->
+      <DESCRIPTION>[0.1/72599.2]? Incident stellar flux (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E_Sinc" ucd="stat.error;stat.max" datatype="float" width="6" precision="1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/8785.5]? Upper uncertainty in Sinc</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Sinc" ucd="stat.error;stat.min" datatype="float" width="6" precision="1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/8785.5]? Lower uncertainty in Sinc</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SimbadName" ucd="meta.id" datatype="char" arraysize="11"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- Designation understandable by the {\bf\fg{FireBrick}Simbad} data-base -->
+
+      <LINK href="$IMBAD_URL/sim-id?Ident=${SimbadName}"/>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_156_264_table4" name="J/AJ/156/264/table4">
+    <DESCRIPTION>Planet detection statistics</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/156/264/table4 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/156/264/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="char" arraysize="9"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest identfier (K0NNNN.NN)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/156/264/table[34]&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="S/N" ucd="stat.snr" datatype="float" width="7" precision="2"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>[4.19/4012.61] Signal-to-noise ratio in i band image</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Pdet" ucd="stat.fit.goodness" datatype="float" width="6" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Detection probability</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ptr" ucd="stat.fit.goodness" datatype="float" width="7" precision="4"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0.0016/0.3251] Transit probability</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Weight" ucd="stat.weight;phys.atmol.weight" datatype="double" width="10" precision="2"><!-- ucd="WEIGHT" -->
+      <DESCRIPTION>[3.28/7117158.76] Weight, 1/w_i_ (1)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

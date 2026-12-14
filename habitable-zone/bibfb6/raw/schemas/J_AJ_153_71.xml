@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:40:22 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:40:23">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F153%2F71&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51530071" name="J/AJ/153/71" type="results">
+  <DESCRIPTION>Kepler follow-up observation program. I. Imaging (Furlan+, 2017)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/153/71">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/153/71">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Furlan E.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2017AJ....153...71F">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2017">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/153/71">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51530071">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2017-09-04">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000_2000.000" system="eq_FK5" equinox="J2000" epoch="2000.000"/>
+  <TABLE ID="J_AJ_153_71_table1" name="J/AJ/153/71/table1">
+    <DESCRIPTION>High-resolution imaging observations of KOI host stars</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/153/71/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Fac" ucd="meta.id;instr.tel" datatype="char" arraysize="12*"><!-- ucd="TEL_ID" -->
+      <DESCRIPTION>Facility telescope</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Size" ucd="phys.size;instr.tel" datatype="float" width="4" precision="1" unit="m"><!-- ucd="TEL_SIZE" -->
+      <DESCRIPTION>Mirror size</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Tel" ucd="meta.code;instr.setup" datatype="char" arraysize="6*"><!-- ucd="TEL_ID" -->
+      <DESCRIPTION>Telescope short code used in other tables (G1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51530071&amp;notid=9&amp;-out.emph=${Tel}"/>
+    </FIELD>
+    <FIELD name="Inst" ucd="instr.setup" datatype="char" arraysize="8*"><!-- ucd="INST_ID" -->
+      <DESCRIPTION>Instrument used (G2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51530071&amp;notid=10&amp;-out.emph=${Inst}"/>
+    </FIELD>
+    <FIELD name="Band" ucd="instr.bandpass" datatype="char" arraysize="17*"><!-- ucd="OBS_BAND" -->
+      <DESCRIPTION>Bands/filters of the observations</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PSF" ucd="instr.det.psf" datatype="float" width="5" precision="2" unit="arcsec"><!-- ucd="INST_PSF" -->
+      <DESCRIPTION>? Typical width of the Point Spread Function (PSF)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Nkoi" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of KOI host stars observed at each facility</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.ref" datatype="char" arraysize="31*"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>References where the data are published (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51530071&amp;notid=1&amp;-out.emph=${Ref}"/>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_153_71_table2" name="J/AJ/153/71/table2">
+    <DESCRIPTION>Summary of KOI host stars observed with high-resolution imaging techniques</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/153/71/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1/7591] Kepler Object of Interest number of the star</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id" datatype="int" width="8"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[757450/12885212] Kepler Input Catalog identifier of the star</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=5133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Nc" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of companions around the primary star (table8)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Nobs" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations (table3)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="corr" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates planet correction factors (tables 9 and 10)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/companions&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="Ncp" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/6] Number of confirmed planets</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Npc" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/4] Number of planet candidates</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nfp" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/5] Number of false positives</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp" ucd="phys.size.radius" datatype="double" width="8" precision="1" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0/200346] Radius of the smallest planet in the system (R_p,min_) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Kmin" ucd="meta.id.assoc" datatype="float" width="7" precision="2"><!-- ucd="ID_ASSOCIATED" -->
+      <DESCRIPTION>[1.01/7591.01] KOI number of the smallest planet in system</DESCRIPTION>
+<!-- [1.01/7591.01] KOI number of the smallest planet in system \linkRole{NASA Exoplanet Archive; http://exoplanetarchive.ipac.caltech.edu} -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/https://exoplanetarchive.ipac.caltech.edu/cgi-bin/DisplayOverview/nph-DisplayOverview?objname=K${Kmin}&amp;type=KEPLER_CANDIDATE"/>
+    </FIELD>
+    <FIELD name="Teq" ucd="phys.temperature" datatype="short" width="5" unit="K"><!-- ucd="PHYS_TEMP_MISC" -->
+      <DESCRIPTION>[0/14225] Equilibrium temperature of the coolest planet in the system (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Kcool" ucd="meta.id.assoc" datatype="float" width="7" precision="2"><!-- ucd="ID_ASSOCIATED" -->
+      <DESCRIPTION>[1.01/7591.01] KOI number of the coolest planet in system</DESCRIPTION>
+<!-- [1.01/7591.01] KOI number of the coolest planet in system \linkRole{NASA Exoplanet Archive; http://exoplanetarchive.ipac.caltech.edu} -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/https://exoplanetarchive.ipac.caltech.edu/cgi-bin/DisplayOverview/nph-DisplayOverview?objname=K${Kcool}&amp;type=KEPLER_CANDIDATE"/>
+    </FIELD>
+    <FIELD name="Kpmag" ucd="phot.mag;em.opt" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_EYE" -->
+      <DESCRIPTION>[6.9/18.8] Kepler magnitude of the KOI host star</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Vmag" ucd="phot.mag;em.opt.V" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_V" -->
+      <DESCRIPTION>[7.5/19.6]? V band magnitude of KOI host</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ksmag" ucd="phot.mag;em.IR.K" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>[4.7/16.1]? Ks band magnitude of KOI host</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Tel" ucd="meta.code;instr.tel" datatype="char" arraysize="35*"><!-- ucd="TEL_ID" -->
+      <DESCRIPTION>Telescope code(s) (see also table1) (G1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51530071&amp;notid=9&amp;-out.emph=${Tel}"/>
+    </FIELD>
+    <FIELD name="OCat" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Other Kepler catalogs</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="A12" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of data in Adams et al. 2012 (Cat. J/AJ/144/42)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="H11" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of data in Howell et al. 2011 (Cat. J/AJ/142/19)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="B16" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of data in Baranec et al. 2016 (Cat. J/AJ/152/18)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="LB12" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of data in Lillo-Box 2012 (Cat. J/A+A/546/A10)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="LB14" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of data in Lillo-Box et al. 2014 (Cat. J/A+A/566/A103)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="K16" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of data in Kraus et al. 2016 (Cat. J/AJ/152/8)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position of the host star from SIMBAD database (right ascension part)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position of the host star from SIMBAD database (declination part)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_153_71_table3" name="J/AJ/153/71/table3">
+    <DESCRIPTION>Summary of high-resolution imaging observations of KOI host stars</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/153/71/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1/7591] Kepler Object of Interest number of the star</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/table2&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id" datatype="int" width="8"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[757450/12885212] Kepler Input Catalog identifier the star</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=5133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Nc" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of companions around the primary star (table8)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="corr" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates planet correction factors (tables 9 and 10)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/companions&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="Tel" ucd="meta.id;instr.tel" datatype="char" arraysize="6"><!-- ucd="TEL_ID" -->
+      <DESCRIPTION>Telescope where the images were taken (either CAHA, DCT, Gem, HST, Keck, LBT, Lick, MMT, Pal1.5, Pal5, or WIYN) (G1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51530071&amp;notid=9&amp;-out.emph=${Tel}"/>
+    </FIELD>
+    <FIELD name="Inst" ucd="instr.setup" datatype="char" arraysize="8*"><!-- ucd="INST_ID" -->
+      <DESCRIPTION>Instrument used (ARIES, AstraLux, DSSI, IRCAL, LMIRCam, NIRC2, NIRI, PHARO, Robo-AO, or WFC3) (G2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51530071&amp;notid=10&amp;-out.emph=${Inst}"/>
+    </FIELD>
+    <FIELD name="Flt" ucd="obs.param;obs" datatype="char" arraysize="8*"><!-- ucd="INST_FILTER_CODE" -->
+      <DESCRIPTION>Filter/band of the observation (447nm, 562nm, 692nm, 880nm, Br-gamma, F555W, F775W, H, J, K', Kcont, Ks, L', LP600, i', r', or z')</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PSF" ucd="instr.det.psf" datatype="float" width="5" precision="2" unit="arcsec"><!-- ucd="INST_PSF" -->
+      <DESCRIPTION>[0/1]? Typical width of the stellar Point Spread Function (PSF)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dmag" ucd="phot.mag;arith.diff" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0/9.01]? Typical sensitivity in magnitudes (usually 5{sigma}) at a certain separation from the primary star ({Delta}m) (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="float" width="5" precision="2" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0.03/1]? Separation from primary star for magnitude sensitivity Dmag (d_{Delta}m_)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Date" ucd="time.epoch;obs" datatype="char" arraysize="10" xtype="timestamp"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Observation date</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_153_71_table8" name="J/AJ/153/71/table8">
+    <DESCRIPTION>Relative photometry ({Delta}m), separations and position angles for companions to KOI host stars</DESCRIPTION>
+    <!-- RowName: ${KOI} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/table8&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1/7606] Kepler Object of Interest (KOI) number of the host star</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/table8&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="m_KOI" ucd="meta.code.multip" datatype="char" arraysize="1"><!-- ucd="CODE_MULT_INDEX" -->
+      <DESCRIPTION>[BCDEFGH] The identifier we assigned to each companion star ("B" for the first companion, "C" for the second companion, etc.) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nobs" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations (table3)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Img" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Indicates imaging summary (table2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="corr" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>planet radius correction factors (tables 9 and 10)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=51530071&amp;-out.all&amp;-corr=FK=KOI&amp;-out.max=9999&amp;KOI===${KOI}" value="${corr}"/>
+    </FIELD>
+    <FIELD name="KIC1" ucd="meta.id" datatype="int" width="8"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[1161345/12785320] Kepler Input Catalog (KIC) identifier of the primary star (KICID_prim_) (2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=5133/kic&amp;KIC=${KIC1}"/>
+    </FIELD>
+    <FIELD name="KIC2" ucd="meta.id" datatype="int" width="8"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[1161345/12785320] Kepler Input Catalog (KIC) identifier of the companion ("secondary") star (KICID_sec_) (2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=5133/kic&amp;KIC=${KIC2}"/>
+    </FIELD>
+    <FIELD name="f_KIC2" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Flag for blended KIC2 (blend) (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="float" width="6" precision="3" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0.016/4] Separation of the companion relative to the primary (d)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Sep" ucd="stat.error" datatype="float" width="6" precision="3" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.05/0.45] Uncertainty in Sep</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PA" ucd="pos.posAng" datatype="float" width="5" precision="1" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>Position angle (from North through East) of the companion relative to the primary</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_PA" ucd="stat.error" datatype="float" width="4" precision="1" unit="deg"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[1/7.1] Uncertainty in PA</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DUmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-1.9/4.4]? Magnitude difference in U-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DUmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.17]? Uncertainty in DUmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DBmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-1.6/6.6]? Magnitude difference in B-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DBmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.025/0.18]? Uncertainty in DBmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DVmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-1.32/6.3]? Magnitude difference in V-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DVmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.018/0.15]? Uncertainty in DVmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DF555W" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.16/11.61]? Magnitude difference in F555W band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DF555W" ucd="stat.error" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.023/1.1]? Uncertainty in DF555W</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DF775W" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.16/10]? Magnitude difference in F775W band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DF775W" ucd="stat.error" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.016/0.175]? Uncertainty in DF775W</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dimag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.01/9.3]? Magnitude difference i'-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Dimag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/1.6]? Uncertainty in Dimag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dzmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.084/5.71]? Magnitude difference in z'-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Dzmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.35]? Uncertainty in Dzmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DLP600" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-0.36/7.22]? Magnitude difference in LP600 band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DLP600" ucd="stat.error" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.66]? Uncertainty in DLP600</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="D562nm" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0/4.24]? Magnitude difference in 562nm band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_D562nm" ucd="stat.error" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.15/0.39]? Uncertainty in D562nm</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="D692nm" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.12/6.7]? Magnitude difference in 692nm band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_D692nm" ucd="stat.error" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.15/0.28]? Uncertainty in D692nm</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="D880nm" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.01/5.8]? Magnitude difference in 880nm band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_D880nm" ucd="stat.error" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.15/0.84]? Uncertainty in D880nm</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DJmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-2.51/9.29]? Magnitude difference in J-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DJmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.97]? Uncertainty in DJmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DHmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-2.1/7.39]? Magnitude difference in H-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DHmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.024/0.18]? Uncertainty in DHmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="DKmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-1.61/10.54]? Magnitude difference in K-band (4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DKmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.63]? Uncertainty in DKmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_153_71_companions" name="J/AJ/153/71/companions">
+    <DESCRIPTION>Planet radius correction factors assuming planets orbit the primary stars (table9), and assuming planets orbit the brightest companion stars (table10)</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/153/71/companions -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/companions&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Orbit" ucd="meta.code" datatype="char" arraysize="9"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Planets orbit the primary star (table9), or the brightest companion star (table10)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1/7606] Kepler Object of Interest number</DESCRIPTION>
+<!-- [1/7606] Kepler Object of Interest number \linkRole{relative photometry in table8 } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71&amp;-corr=PK=KOI&amp;KOI===${KOI}"/>
+    </FIELD>
+    <FIELD name="m_KOI" ucd="meta.code.multip" datatype="char" arraysize="1"><!-- ucd="CODE_MULT_INDEX" -->
+      <DESCRIPTION>[BCD] Companion identifier (B...; as defined in table8) of the star assumed to host the planets</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nc" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of companions around the primary star (table8)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Nobs" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of observations (table3)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Img" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates imaging summary (table2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/153/71/table2&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="HST" ucd="instr.param" datatype="double" width="8" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[1/8.43]? Planet radius correction factor from {Delta}m measurements in F555W,F775W bands (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_HST" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/2.16]? Uncertainty in HST</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="i'" ucd="instr.param" datatype="double" width="8" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[1/7.37]? Planet Radius Correction Factor from {Delta}m measurements in i' band (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_i'" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/5.1]? Uncertainty in i'</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="692nm" ucd="instr.param" datatype="double" width="8" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[1.001/5.33]? Planet Radius Correction Factor from {Delta}m measurements in 692nm band (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_692nm" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.0001/1.39]? Uncertainty in 692nm</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="LP600" ucd="instr.param" datatype="double" width="8" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[1/5.73]? Planet Radius Correction Factor from {Delta}m measurements in LP600 band (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_LP600" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1.53]? Uncertainty in LP600</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="J" ucd="instr.param" datatype="double" width="9" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[-46.27/10.51]? Planet Radius Correction Factor from {Delta}m measurements in J band (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_J" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/20.62]? Uncertainty in J</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="K" ucd="instr.param" datatype="double" width="8" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[1/49.26]? Planet Radius Correction Factor from {Delta}m measurements in K band (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_K" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/21.94]? Uncertainty in K</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="JK1" ucd="instr.param" datatype="double" width="8" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[1/6.6]? Planet Radius Correction Factor, J-K (dwarf) (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_JK1" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/77.72]? Uncertainty in JK1</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="JK2" ucd="instr.param" datatype="double" width="8" precision="5"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[-1.06/6.85]? Planet Radius Correction Factor, J-K (giant) (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_JK2" ucd="stat.error" datatype="float" width="9" precision="E2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/4.1]? Uncertainty in JK2</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Avg" ucd="instr.param" datatype="float" width="7" precision="4"><!-- ucd="INST_CORR-FACTOR" -->
+      <DESCRIPTION>[1/49.26]? Weighted average of the correction factors</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Avg" ucd="stat.error" datatype="float" width="7" precision="4"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.0001/22]? Uncertainty in Avg</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

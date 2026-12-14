@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:37:58 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:38:04">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=V%2F133%2Fkic&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+<INFO ID="Target" name="-c" value="299.707031+37.012426,rm=2.">
+Constraint -out.all=1</INFO>
+
+<RESOURCE ID="yCat_5133" name="V/133" type="results">
+  <DESCRIPTION>Kepler Input Catalog (Kepler Mission Team, 2009)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/v/133">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/v/133">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Kepler Mission Team">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2009yCat.5133....0K">    Bibcode of the dataset  </INFO>
+  <INFO name="journal" value="yCat">    Journal name  </INFO>
+  <INFO name="original_date" value="2009">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/V/133">    Dataset landing page  </INFO>
+  <INFO name="publication_date" value="2024-09-25">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="V_133_kic" name="V/133/kic">
+    <DESCRIPTION>the Kepler Input Catalog</DESCRIPTION>
+<!-- Sample of the Kepler Input Catalog -->
+
+    <!-- RowName: ${KIC}&-c=${$poseq}&-c.rs=0.004 -->
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1,13161029] KIC identifier (running number)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}&amp;-c=${+RAJ2000}${+DEJ2000}&amp;-c.eq=J2000.000&amp;-c.rs=0.004"/>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" ref="J2000" datatype="double" width="7" precision="1" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>? Proper motion along RA (with cos(Dec) factor)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" ref="J2000" datatype="double" width="7" precision="1" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>? Proper motion along Declination</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Plx" ucd="pos.parallax.trig" datatype="float" width="6" precision="2" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>? Trigonometric parallax</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="umag" ucd="phot.mag;em.opt.U" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_U" -->
+      <DESCRIPTION>? Estimated magnitude in SDSS-u band (2)</DESCRIPTION>
+<!-- ? Estimated magnitude in SDSS-u band (2) (uncalibrated or photographic values are {\fg{gray40}in gray}) -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>? Estimated magnitude in SDSS-g band (2)</DESCRIPTION>
+<!-- ? Estimated magnitude in SDSS-g band (2) (uncalibrated or photographic values are {\fg{gray40}in gray}) -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rmag" ucd="phot.mag;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>? Estimated magnitude in SDSS-r band (2)</DESCRIPTION>
+<!-- ? Estimated magnitude in SDSS-r band (2) (uncalibrated or photographic values are {\fg{gray40}in gray}) -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="imag" ucd="phot.mag;em.opt.I" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>? Estimated magnitude in SDSS-i band (2)</DESCRIPTION>
+<!-- ? Estimated magnitude in SDSS-i band (2) (uncalibrated or photographic values are {\fg{gray40}in gray}) -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zmag" ucd="phot.mag;em.opt.I" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_Z" -->
+      <DESCRIPTION>? Estimated magnitude in SDSS-z band (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=5133&amp;notid=3&amp;-out.emph=${zmag}"/>
+    </FIELD>
+    <FIELD name="grmag" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_EYE" -->
+      <DESCRIPTION>? Estimated magnitude in GRed band (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=5133&amp;notid=3&amp;-out.emph=${grmag}"/>
+    </FIELD>
+    <FIELD name="d51mag" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>? Estimated magnitude in DDO-51 intermediate-band filter</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Jmag" ucd="phot.mag;em.IR.J" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_J" -->
+      <DESCRIPTION>? Magnitude in 2MASS J band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Hmag" ucd="phot.mag;em.IR.H" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_H" -->
+      <DESCRIPTION>? Magnitude in 2MASS H band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Kmag" ucd="phot.mag;em.IR.K" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>? Magnitude in 2MASS K band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="kepmag" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_EYE" -->
+      <DESCRIPTION>? Estimated magnitude in Kepler band</DESCRIPTION>
+<!-- ? Estimated magnitude in Kepler band (uncalibrated or values derived from photographic magnitudes are {\fg{gray40}in gray}) -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2Mkey" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? 2MASS Cntr identification (Cat. II/246)</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+    </FIELD>
+    <FIELD name="2Mname" ucd="meta.id" datatype="char" arraysize="18*"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>2MASS-PSC name (Jhhmmssff+ddmmssf)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=2246&amp;2MASS=${2Mname}"/>
+    </FIELD>
+    <FIELD name="SCP-ID" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>? Unique SCP processing identification number</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+    </FIELD>
+    <FIELD name="SCPkey" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>? Unique integer key to SCPKEY database</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+    </FIELD>
+    <FIELD name="catkey" ucd="meta.dataset" datatype="int" width="8"><!-- ucd="ID_DATABASE" -->
+      <DESCRIPTION>? Unique integer key to CATKEY database</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="alc" ucd="meta.id;meta.dataset" datatype="short" width="2"><!-- ucd="ID_CATALOG" -->
+      <DESCRIPTION>Alternative catalog identification (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="altID" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? Identification in alc (a running number, not the identification assigned in alc)</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+    </FIELD>
+    <FIELD name="sg" ucd="src.class.starGalaxy" datatype="unsignedByte" width="1"><!-- ucd="CLASS_STAR/GALAXY" -->
+      <DESCRIPTION>[0,1] flags galaxy(1)/star(0) class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="v" ucd="meta.code;src.var" datatype="unsignedByte" width="1"><!-- ucd="CODE_VARIAB" -->
+      <DESCRIPTION>[0,1] flag variable (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="cq" ucd="meta.ref;pos.frame" datatype="char" arraysize="5*"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Origin of Kepler magnitude (2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=5133&amp;notid=3&amp;-out.emph=${cq}"/>
+    </FIELD>
+    <FIELD name="pq" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/8] number of optical band values (0/8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="aq" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0,6] Number of astrophysical parameters</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fv" ucd="meta.note" datatype="unsignedByte" width="1"><!-- ucd="NOTE" -->
+      <DESCRIPTION>[0,2] outside (0) or inside (1,2) Kepler field of view (2 = Kepler Target)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="int" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>? Estimated effective temperature</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="logg" ucd="arith.zp" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>? Estimated log(surface gravity)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="[Fe/H]" ucd="phys.abund.Z" datatype="float" width="6" precision="3" unit="log(Sun)"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>? Estimated metallicity (dex)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E(B-V)" ucd="phot.color.excess" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_COLOR_EXCESS" -->
+      <DESCRIPTION>? Estimated color excess</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Av" ucd="phys.absorption" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_EXTINCTION_ISM" -->
+      <DESCRIPTION>? Estimated absorption in the V band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="R*" ucd="phys.size.radius" datatype="double" width="7" precision="3" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>? Estimated star radius</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<INFO name="Warning" value="Missing '-c' argument (Target position and geometry)"/>
+<INFO name="Warning" value="Constraint added: -c=299.707031+37.012426"/>
+</RESOURCE>
+</VOTABLE>

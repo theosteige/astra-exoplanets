@@ -1,0 +1,37 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:21:15 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:21:16	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable3&SourceID1=2077257054367690496&-out=SourceID1%2CSourceID2%2CSep%2CmagDiff%2CprojSep%2Cbinary%2Cbound&-out.max=5	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_36490006
+#Name: J/A+A/649/A6
+#Title: Gaia Catalogue of Nearby Stars - GCNS (Gaia collaboration, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/649/a6	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/649/a6	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2021A&A...649A...6G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/649/A6	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36490006	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-12-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_649_A6_table3:
+#Name: J/A+A/649/A6/table3
+#Title: Resolved GCNS multiple systems
+#Column	SourceID1	(I19)	Gaia EDR3 source ID of primary (sourceID1)	[ucd=meta.id;meta.main]
+#Column	SourceID2	(I19)	Gaia EDR3 source ID of secondary (sourceID2)	[ucd=meta.id.part;meta.main]
+#Column	Sep	(F9.4)	Angular separation (separation)	[ucd=pos.angDistance]
+#Column	magDiff	(F7.4)	G magnitude difference (magDiff)	[ucd=phot.mag;arith.diff]
+#Column	projSep	(F11.4)	Projected separation (projSep)	[ucd=pos.angDistance]
+#Column	binary	(I1)	[0/1] binary (1) and multiple (0) flag (binary)	[ucd=meta.code]
+#Column	bound	(I1)	[0/1] Flag for formally bound systems (bound)	[ucd=meta.code]

@@ -1,0 +1,55 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:47:07 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:47:07	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F133%2Fkic&-c=289.27325+%2B40.123112&-c.rs=10&-out=KIC%2CRAJ2000%2CDEJ2000%2Ckepmag%2CTeff%2Clogg%2C%5BFe%2FH%5D%2CR%2A%2Cgmag%2Crmag%2CJmag%2CHmag%2CKmag%2Csg%2Cv%2Ccq%2Cpq%2Caq&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=289.273250+40.123112,rs=10.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_5133
+#Name: V/133
+#Title: Kepler Input Catalog (Kepler Mission Team, 2009)
+#INFO	ivoid=ivo://cds.vizier/v/133	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/133	    IVOID of underlying data collection
+#INFO	creator=Kepler Mission Team	    First author or institution
+#INFO	cites=bibcode:2009yCat.5133....0K	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2009	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/133	    Dataset landing page
+#INFO	publication_date=2024-09-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_133_kic:
+#Name: V/133/kic
+#Title: the Kepler Input Catalog
+#Column	_r	(F6.3)	Distance from center (289.273250+40.123112)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I8)	[1,13161029] KIC identifier (running number)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	kepmag	(F6.3)	? Estimated magnitude in Kepler band	[ucd=phot.mag;em.opt]
+#Column	Teff	(I5)	? Estimated effective temperature	[ucd=phys.temperature.effective]
+#Column	logg	(F6.3)	? Estimated log(surface gravity)	[ucd=arith.zp]
+#Column	[Fe/H]	(F6.3)	? Estimated metallicity (dex)	[ucd=phys.abund.Z]
+#Column	R*	(F7.3)	? Estimated star radius	[ucd=phys.size.radius]
+#Column	gmag	(F6.3)	? Estimated magnitude in SDSS-g band (2)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	? Estimated magnitude in SDSS-r band (2)	[ucd=phot.mag;em.opt.R]
+#Column	Jmag	(F6.3)	? Magnitude in 2MASS J band	[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)	? Magnitude in 2MASS H band	[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)	? Magnitude in 2MASS K band	[ucd=phot.mag;em.IR.K]
+#Column	sg	(I1)	[0,1] flags galaxy(1)/star(0) class	[ucd=src.class.starGalaxy]
+#Column	v	(I1)	[0,1] flag variable (1)	[ucd=meta.code;src.var]
+#Column	cq	(a5)	Origin of Kepler magnitude (2)	[ucd=meta.ref;pos.frame]
+#Column	pq	(I1)	[0/8] number of optical band values (0/8)	[ucd=meta.number]
+#Column	aq	(I1)	[0,6] Number of astrophysical parameters	[ucd=meta.number]
+_r	KIC	RAJ2000	DEJ2000	kepmag	Teff	logg	[Fe/H]	R*	gmag	rmag	Jmag	Hmag	Kmag	sg	v	cq	pq	aq
+arcsec	 	deg	deg	mag	K	[cm/s2]	[Sun]	solRad	mag	mag	mag	mag	mag	 	 	 	 	
+------	--------	----------	----------	------	-----	------	------	-------	------	------	------	------	------	-	-	-----	-	-
+ 0.000	 5002836	289.273250	+40.123112	13.713	     	      	      	       	14.718	13.685	 9.964	 9.440	 9.163	0	0	PHOTO	6	0
+

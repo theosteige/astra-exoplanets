@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:41:50 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:41:51">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FA%2BA%2F583%2FA65&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_35830065" name="J/A+A/583/A65" type="results">
+  <DESCRIPTION>Active Kepler stars differential rotation (Reinhold+, 2015)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/583/a65">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/583/a65">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Reinhold T.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2015A&amp;A...583A..65R">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2015">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/583/A65">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.35830065">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2018-05-29">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_A_A_583_A65_table2" name="J/A+A/583/A65/table2">
+    <DESCRIPTION>DR measurements</DESCRIPTION>
+    <!-- RowName: ${KIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/583/A65/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Unique Kepler input catalog number</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/583/A65/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="int" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rvar" ucd="src.var.amplitude" datatype="float" width="5" precision="2" unit="%"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Variability range</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Pmin" ucd="time.period;stat.min" datatype="float" width="6" precision="3" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>Minimum period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Pmax" ucd="time.period;stat.max" datatype="float" width="6" precision="3" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>Maximum period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="alpha" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Relative shear alpha</DESCRIPTION>
+    </FIELD>
+    <FIELD name="dOmega" ucd="stat.fit.param" datatype="float" width="6" precision="3" unit="rad/d"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Absolute shear dOmega</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Age" ucd="meta.ref.url" datatype="char" arraysize="1"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>indicates data in table4</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=35830065&amp;-out.all&amp;-corr=FK=KIC&amp;-out.max=9999&amp;KIC===${KIC}" value="${Age}"/>
+    </FIELD>
+    <FIELD name="kic" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the KIC (2009, Cat. V/133) data</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from V/133/kic</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from V/133/kic</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_583_A65_table4" name="J/A+A/583/A65/table4">
+    <DESCRIPTION>Period and age measurements</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/583/A65/table4 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/583/A65/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Unique Kepler input catalog number</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=35830065&amp;-corr=PK=KIC&amp;-out.max=9999&amp;KIC=${KIC}" value="${KIC}"/>
+    </FIELD>
+    <FIELD name="Rvar" ucd="src.var.amplitude" datatype="float" width="5" precision="2" unit="%"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Variability range</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="int" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="(B-V)0" ucd="phot.color;em.opt.B;em.opt.V" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_CI_B-V" -->
+      <DESCRIPTION>Deredenned B-V colour index, (B-V)-E(B-V)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_(B-V)0" ucd="stat.error" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>rms uncertainty on (B-V)0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="float" width="6" precision="3" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="float" width="6" precision="3" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Period uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="tB07" ucd="time.age" datatype="int" width="6" unit="Myr"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>? Age using B07 relation</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="e_tB07" ucd="stat.error" datatype="int" width="6" unit="Myr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? rms uncertainty on tB07</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="tMH08" ucd="time.age" datatype="int" width="6" unit="Myr"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>? Age using MH08 relation</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="e_tMH08" ucd="stat.error" datatype="int" width="6" unit="Myr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? rms uncertainty on tMH08</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="tM09" ucd="time.age" datatype="int" width="6" unit="Myr"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>? Age using M09 relation</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="e_tM09" ucd="stat.error" datatype="int" width="6" unit="Myr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? rms uncertainty on tM09</DESCRIPTION>
+      <VALUES null="-2147483648" />
+    </FIELD>
+    <FIELD name="Flag" ucd="meta.code.error" datatype="char" arraysize="6*"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Flags indicating stable periods and evolved stars (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=35830065&amp;notid=1&amp;-out.emph=${Flag}"/>
+    </FIELD>
+    <FIELD name="kic" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the KIC (2009, Cat. V/133) data</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from V/133/kic</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from V/133/kic</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

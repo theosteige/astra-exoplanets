@@ -1,0 +1,43 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:29:31 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:29:31	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvclassre&-c=281.06805+%2B46.974682&-c.rs=5&-out=Source%2CClassifier%2CClass%2CClassSc&-out.add=_r&-out.max=5	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=281.068050+46.974682,rs=5.	
+#Constraint -out.max=5
+
+#RESOURCE=yCat_1358
+#Name: I/358
+#Title: Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1358....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/358	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1358	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_358_vclassre:
+#Name: I/358/vclassre
+#Title: Variability classification results of all classifiers (vari_classifier_result)
+#Column	_r	(F5.3)	Distance from center (281.06805000000+46.97468200000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source	(I19)	Unique source identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	Classifier	(A12)	[nTransits:5+] Classifier name used to produce this result (classifier_name)	[ucd=meta.title]
+#Column	Class	(a26)	Name of best class (in vcclassd.dat table) (best_class_name)	[ucd=meta.code.class]
+#Column	ClassSc	(D14.7)	Score of the best class (best_class_score)	[ucd=meta.code.qual]
+_r	Source	Classifier	Class	ClassSc
+arcsec	 	 	 	
+-----	-------------------	------------	--------------------------	--------------
+0.381	2119212833229703936	nTransits:5+	SOLAR_LIKE                	 3.8764232e-01
+

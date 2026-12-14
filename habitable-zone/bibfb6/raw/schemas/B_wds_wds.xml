@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:40:20 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:40:21">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=B%2Fwds%2Fwds&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_102026" name="B/wds" type="results">
+  <DESCRIPTION>The Washington Visual Double Star Catalog (Mason+ 2001-) Supersedes {\bf I/237}</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/b/wds">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/b/wds">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Mason B.D.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2001AJ....122.3466M">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2001">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/B/wds">    Dataset landing page  </INFO>
+  <INFO name="publication_date" value="2026-10-19">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000_2000.000" system="eq_FK5" equinox="J2000" epoch="2000.000"/>
+  <TABLE ID="B_wds_wds" name="B/wds/wds">
+    <DESCRIPTION>The Washington Double Star Catalog (main part)</DESCRIPTION>
+    <!-- RowName: ${WDS} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=B/wds/wds&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="WDS" ucd="meta.id;meta.main" datatype="char" arraysize="10"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>WDS name (based on J2000 position)</DESCRIPTION>
+      <VALUES null=" " />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=B/wds/wds&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Disc" ucd="meta.id" datatype="char" arraysize="7"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Discoverer Code (1 to 4 letters) and Number (5)</DESCRIPTION>
+      <VALUES null=" " />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/nph-htx/A?%5cvRef%7b-source=B/wds/refs%5c%26%5csed%7bs/%20%5b0-9%5d//g%7d%7bDisc=${@1-3}%7d%5c%26-out.max=999%7d%7b${Disc}%7d"/>
+    </FIELD>
+    <FIELD name="Comp" ucd="meta.code.multip" datatype="char" arraysize="5"><!-- ucd="CODE_MULT_INDEX" -->
+      <DESCRIPTION>Components when more than 2 (1)</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="Obs1" ucd="time" datatype="short" width="4" unit="yr"><!-- ucd="?" -->
+      <DESCRIPTION>? Date of first satisfactory observation</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Obs2" ucd="time" datatype="short" width="4" unit="yr"><!-- ucd="?" -->
+      <DESCRIPTION>? Date of last satisfactory observation</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Nobs" ucd="meta.number" datatype="short" width="4"><!-- ucd="?" -->
+      <DESCRIPTION>Number of Observations (up to 9999)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pa1" ucd="pos.posAng" datatype="short" width="3" unit="deg"><!-- ucd="?" -->
+      <DESCRIPTION>? Position Angle at date Obs1 (2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="pa2" ucd="pos.posAng" datatype="short" width="3" unit="deg"><!-- ucd="?" -->
+      <DESCRIPTION>? Position Angle at date Obs2 (2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="sep1" ucd="pos.angDistance;src.orbital" datatype="float" width="5" precision="1" unit="arcsec"><!-- ucd="ORBIT_SEPARATION" -->
+      <DESCRIPTION>? Separation at date Obs1</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="sep2" ucd="pos.angDistance;src.orbital" datatype="float" width="6" precision="2" unit="arcsec"><!-- ucd="ORBIT_SEPARATION" -->
+      <DESCRIPTION>? Separation at date Obs12</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="mag1" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>? Magnitude of First Component</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="mag2" ucd="phot.mag;em.opt" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>? Magnitude of Second Component</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="SpType" ucd="src.spType" datatype="char" arraysize="10"><!-- ucd="?" -->
+      <DESCRIPTION>Spectral Type (Primary/Secondary)</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="pmRA1" ucd="pos.pm;pos.eq.ra" datatype="short" width="4" unit="mas/yr"><!-- ucd="?" -->
+      <DESCRIPTION>? Primary Proper Motion RA (6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="pmDE1" ucd="pos.pm;pos.eq.dec" datatype="short" width="4" unit="mas/yr"><!-- ucd="?" -->
+      <DESCRIPTION>? Primary Proper Motion Dec (6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="pmRA2" ucd="pos.pm;pos.eq.ra" ref="J2000_2000.000" datatype="short" width="4" unit="mas/yr"><!-- ucd="?" -->
+      <DESCRIPTION>? Secondary Proper Motion RA (6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="pmDE2" ucd="pos.pm;pos.eq.dec" ref="J2000_2000.000" datatype="short" width="4" unit="mas/yr"><!-- ucd="?" -->
+      <DESCRIPTION>? Secondary Proper Motion Dec (6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="DM" ucd="meta.id" datatype="char" arraysize="9"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Durchmusterung Number (3)</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="Notes" ucd="meta.note" datatype="char" arraysize="4"><!-- ucd="?" -->
+      <DESCRIPTION>[B-Z ] Notes about the binary (4)</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="n_RAh" ucd="meta.note" datatype="char" arraysize="1"><!-- ucd="?" -->
+      <DESCRIPTION>[!P] indicates a position derived from WDS name</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="char" arraysize="11" xtype="hms"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>? Right Ascension J2000 (Ep=J2000, hours)</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="char" arraysize="11" xtype="dms"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination J2000 (Ep=J2000, sign)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

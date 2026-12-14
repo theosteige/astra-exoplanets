@@ -1,0 +1,43 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:59:02 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:59:02	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F217%2F31%2FKOIs&-c=281.06805+%2B46.974682&-c.rs=30&-out=KOI%2CKIC%2CTCE%2CFP%2CV-Shape%2CFlag%2CPer%2Ce_Per%2CDepth%2CRad&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=281.068050+46.974682,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22170031
+#Name: J/ApJS/217/31
+#Title: Kepler planetary candidates. VI. 4yr Q1-Q16 (Mullally+, 2015)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/217/31	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/217/31	    IVOID of underlying data collection
+#INFO	creator=Mullally F.	    First author or institution
+#INFO	cites=bibcode:2015ApJS..217...31M	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/217/31	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22170031	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-12-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_217_31_KOIs:
+#Name: J/ApJS/217/31/KOIs
+#Title: Kepler Objects of interest (KOIs) newly discovered (table2) and vetted (table3) in 16 quarters of data
+#Column	_r	(F5.2)	Distance from center (281.06805+46.97468)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KOI	(F8.2)	[1/6252] Kepler Object of Interest identifier	[ucd=meta.id;meta.main]
+#Column	KIC	(I8)	Kepler Input Catalog identifier (V/133)	[ucd=meta.id.parent]
+#Column	TCE	(I1)	[0/7] Order in which pipeline found the target event	[ucd=meta.id;obs]
+#Column	FP	(A2)	[FP PC] False Positive status (1)	[ucd=meta.code]
+#Column	V-Shape	(F8.3)	[-200/1]? The V-shape statistic (2)	[ucd=stat.fit.param]
+#Column	Flag	(I1)	[0/1] Detection flag (3)	[ucd=meta.code.error]
+#Column	Per	(F14.9)	[0.5/681.1] Orbital period of candidate	[ucd=time.period]
+#Column	e_Per	(F12.9)	? The 1{sigma} uncertainty in Period	[ucd=stat.error]
+#Column	Depth	(F8.1)	[7.4/961488]? Transit depth (4)	[ucd=src.var.amplitude]
+#Column	Rad	(F10.3)	[0.3/109061]? Candidate planet radius (4)	[ucd=phys.size.radius]

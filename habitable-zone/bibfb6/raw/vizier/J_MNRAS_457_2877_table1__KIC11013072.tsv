@@ -1,0 +1,48 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:56:42 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:56:42	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F457%2F2877%2Ftable1&-c=281.91684+%2B48.550259&-c.rs=5&-out=KIC%2CPdwarf%2CTeff%2Ce_Teff%2C%5BFe%2FH%5D%2CR%2A%2Ce_R%2A%2CM%2A%2Ce_M%2A%2CDist&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=281.916840+48.550259,rs=5.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_74572877
+#Name: J/MNRAS/457/2877
+#Title: Kepler M dwarf stars revised properties (Gaidos+, 2016)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/457/2877	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/457/2877	    IVOID of underlying data collection
+#INFO	creator=Gaidos E.	    First author or institution
+#INFO	cites=bibcode:2016MNRAS.457.2877G	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/457/2877	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.74572877	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_457_2877_table1:
+#Name: J/MNRAS/457/2877/table1
+#Title: Kepler M dwarfs
+#Column	_r	(F4.2)	Distance from center (281.91684+48.55026)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I8)	KIC number	[ucd=meta.id;meta.main]
+#Column	Pdwarf	(F6.3)	Probability of dwarf	[ucd=stat.fit.goodness]
+#Column	Teff	(I4)	Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	rms uncertainty on Teff	[ucd=stat.error;phys.temperature.effective]
+#Column	[Fe/H]	(F5.2)	Metallicity	[ucd=phys.abund.Z]
+#Column	R*	(F5.2)	Stellar radius	[ucd=phys.size.radius]
+#Column	e_R*	(F5.2)	rms uncertainty on R*	[ucd=stat.error]
+#Column	M*	(F5.2)	Stellar mass	[ucd=phys.mass]
+#Column	e_M*	(F5.2)	rms uncertainty on M*	[ucd=stat.error]
+#Column	Dist	(I4)	Distance	[ucd=pos.distance;pos.heliocentric]
+_r	KIC	Pdwarf	Teff	e_Teff	[Fe/H]	R*	e_R*	M*	e_M*	Dist
+arcsec	 	 	K	K	[-]	Rsun	Rsun	Msun	Msun	pc
+----	--------	------	----	---	-----	-----	-----	-----	-----	----
+0.00	11013072	 1.000	3597	 58	-0.04	 0.45	 0.04	 0.47	 0.04	 197
+

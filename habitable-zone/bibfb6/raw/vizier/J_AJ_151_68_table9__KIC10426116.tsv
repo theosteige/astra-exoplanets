@@ -1,0 +1,36 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:57:41 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:57:41	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F151%2F68%2Ftable9&-c=298.96622+%2B47.551289&-c.rs=30&-out=KIC%2CDepth%2CW&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=298.966220+47.551289,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_51510068
+#Name: J/AJ/151/68
+#Title: Kepler Mission. VII. Eclipsing binaries in DR3 (Kirk+, 2016)
+#INFO	ivoid=ivo://cds.vizier/j/aj/151/68	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/151/68	    IVOID of underlying data collection
+#INFO	creator=Kirk B.	    First author or institution
+#INFO	cites=bibcode:2016AJ....151...68K	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/151/68	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51510068	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-06-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_151_68_table9:
+#Name: J/AJ/151/68/table9
+#Title: The systems with no repeating events (long) in the Kepler sample
+#Column	_r	(F4.1)	Distance from center (298.9662+47.5513)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(A8)	[2162635/11038446] Kepler Input Catalog number (1)	[ucd=meta.id;meta.main]
+#Column	Depth	(F7.4)	[0.6/0.9988] Event depth	[ucd=phot.mag;stat.min]
+#Column	W	(F5.2)	[0.2/35] Event width	[ucd=time.interval]

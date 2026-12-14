@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:39:33 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:39:33">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F156%2F241&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51560241" name="J/AJ/156/241" type="results">
+  <DESCRIPTION>A first catalog of variable stars measured by ATLAS (Heinze+, 2018)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/156/241">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/156/241">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Heinze A.N.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2018AJ....156..241H">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2018">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/156/241">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51560241">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2021-10-11">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_AJ_156_241_table4" name="J/AJ/156/241/table4">
+    <DESCRIPTION>*ATLAS catalog of candidate variable stars</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/156/241/table4 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/156/241/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ATOID" ucd="meta.id;meta.main" datatype="char" arraysize="17"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Official ATLAS name (ATO JDDD.dddd+DD.dddd)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-c-pts" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/366] Number of c-band points fourierperiod identified as good</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-o-pts" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/417] Number of o-band points fourierperiod identified as good</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-LSper" ucd="time.period" datatype="double" width="12" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.021735/14505.8] Original period from fourierperiod's Lomb-Scargle periodogram</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-origLogFAP" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41] PPFAP for fourierperiod's Lomb-Scargle periodogram (1) (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-origRMS" ucd="stat.error" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.00608/2.2687] rms scatter of median-subtracted input magnitudes that fourierperiod identified as good</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-magrms-c" ucd="stat.error" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/4.76449] rms scatter of median-subtracted c-band magnitudes that fourierperiod identified as good (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-magrms-o" ucd="stat.error" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/2.20223] rms scatter of median-subtracted o-band magnitudes that fourierperiod identified as good (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngfitper" ucd="time.period" datatype="double" width="11" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[5/1500] Final master period from the long-period Fourier fit (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngfitrms" ucd="stat.error" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.005034/1.62378] rms scatter from the final long-period fit</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngfitchi" ucd="stat.fit.chi2" datatype="double" width="11" precision="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.087306/4314.64] {Chi}^2^/N for the long-period Fourier fit</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-Nfourl" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/4] Number of Fourier terms used in the long-period fit (fp-lngfournum) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngmin-c" ucd="phot.mag;em.opt;stat.min" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-30/29.4918] Minimum brightness reached by the long-period fit to the c-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngmax-c" ucd="phot.mag;em.opt;stat.max" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[8.84805/50] Maximum brightness reached by the long-period fit to the c-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngmin-o" ucd="phot.mag;em.opt;stat.min" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-30/20.9016] Minimum brightness reached by the long-period fit to the o-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngmax-o" ucd="phot.mag;em.opt;stat.max" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[8.18799/50] Maximum brightness reached by the long-period fit to the o-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngfitrms-c" ucd="stat.error" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1.90675] rms scatter of residuals from the long-period fit to the c-band data (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngfitrms-o" ucd="stat.error" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1.58836] rms scatter of residuals from the long-period fit to the o-band data (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngfitchi-c" ucd="stat.fit.chi2" datatype="double" width="12" precision="E5"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0/5217.93] {Chi}^2^/N for the long-period Fourier fit to the c-band data</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngfitchi-o" ucd="stat.fit.chi2" datatype="double" width="12" precision="E5"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0/3313.04] {Chi}^2^/N for the long-period Fourier fit to the o-band data</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngconst-c" ucd="stat.fit.param" datatype="double" width="13" precision="6" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-13196.6/7064.02] Constant term in the long-period fit to the c-band data</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-lngconst-o" ucd="stat.fit.param" datatype="double" width="12" precision="6" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-7516.3/9822.24] Constant term in the long-period fit to the o-band data</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-sin1-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-8545.78/9203.88] Sine coefficient of the first Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-cos1-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-16962/9486.04] Cosine coefficient of the first Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-sin1-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-7889.02/5158.65] Sine coefficient of the first Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-cos1-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-8299.74/5514.23] Cosine coefficient of the first Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-PPFAPlong1" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41] PPFAP of residuals after subtraction of the best long-period Fourier fit with one term (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-sin2-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-4987.1/3878.38]? Sine coefficient of the second Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos2-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-7037.28/4419.9]? Cosine coefficient of the second Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin2-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-2728/2875.01]? Sine coefficient of the second Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos2-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-2322.39/2763.02]? Cosine coefficient of the second Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPlong2" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best long-period Fourier fit with two terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin3-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-6221.59/2566.56]? Sine coefficient of the third Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos3-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-3703.32/3052.83]? Cosine coefficient of the third Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin3-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-1031.2/1280.57]? Sine coefficient of the third Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos3-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-3164.26/1140.22]? Cosine coefficient of the third Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPlong3" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best long-period Fourier fit with three terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin4-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-2971.96/2222.28]? Sine coefficient of the fourth Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos4-c" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-2190.53/1883.03]? Cosine coefficient of the fourth Fourier term in the long-period fit to the c-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin4-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-948.079/1779.61]? Sine coefficient of the fourth Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos4-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-1138.85/2195.2]? Cosine coefficient of the fourth Fourier term in the long-period fit to the o-band data (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPlong4" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best long-period Fourier fit with four terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-hifreq-c" ucd="stat.fit.param" datatype="double" width="11" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/2961.99]? A measure of the relative power in the high-frequency vs low-frequency terms in the long-period Fourier fit to the c-band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-hifreq-o" ucd="stat.fit.param" datatype="double" width="11" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/1623.17]? A measure of the relative power in the high-frequency vs low-frequency terms in the long-period Fourier fit to the o-band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-timerev-c" ucd="stat.fit.param" datatype="double" width="13" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/128573]? A measure of the degree of invariance of the long-period Fourier fit to the c-band data with respect to the reversal (i.e., mirroring) of the time axis about the time of minimum light (large value=invariant)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-timerev-o" ucd="stat.fit.param" datatype="double" width="12" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/30660]? A measure of the degree of invariance of the long-period Fourier fit to the o-band data with respect to the reversal (i.e., mirroring) of the time axis about the time of minimum light (large value=invariant)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-phase180-c" ucd="stat.fit.param" datatype="double" width="11" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/1441.45]? A measure of the degree of invariance of the long-period Fourier fit to the c-band data with respect to a 180{deg} phase shift (large value=invariant)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-phase180-o" ucd="stat.fit.param" datatype="double" width="10" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/809.737]? A measure of the degree of invariance of the long-period Fourier fit to the o-band data with respect to a 180{deg} phase shift (large value=invariant)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-power-c" ucd="src.var.amplitude" datatype="short" width="5"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[1/32766] Highest amplitude Fourier term in the long-period fit to the c-band data (fp-powerterm-c) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-power-o" ucd="src.var.amplitude" datatype="int" width="11"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-2016320490/2071847958] Highest amplitude Fourier term in the long-period fit to the o-band data (fp-powerterm-o) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-domper-c" ucd="time.period" datatype="double" width="11" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.000153/1500] Period corresponding to fp-powerterm-c</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-domper-o" ucd="time.period" datatype="double" width="11" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[-0.000008/1499.992432]? Period corresponding to fp-powerterm-o</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="f_fp-domper-o" ucd="meta.code" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[I] I for infinity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-fit" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Was a short-period fit performed? (0=no, 1=yes) (fp-shortfit) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fp-period" ucd="time.period" datatype="double" width="9" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0/29.9995]? Final master period from the short-period Fourier fit (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-fitrms" ucd="stat.error" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1.57105]? rms scatter from the final short-period fit</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-fitchi" ucd="stat.fit.chi2" datatype="double" width="11" precision="6"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0/4959.91]? {Chi}^2^/N for the short-period Fourier fit</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-Nfours" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/6]? Number of Fourier terms used in the short-period fit (fp-fournum) (1)</DESCRIPTION>
+      <VALUES null="255" />
+    </FIELD>
+    <FIELD name="fp-alias" ucd="stat.fit.param" datatype="float" width="4" precision="1"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-3/3]? Diurnal alias j of the final period relative to fp-LSper (see Equation (4), Section 3.4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-mult" ucd="stat.fit.param" datatype="unsignedByte" width="1"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/6]? Multiplication factor f of the final period relative to fp-LSper (see Equation (4), Section 3.4) (fp-multfac)</DESCRIPTION>
+      <VALUES null="255" />
+    </FIELD>
+    <FIELD name="fp-phaseoff" ucd="obs.param;arith.diff" datatype="double" width="9" precision="6"><!-- ucd="OBS_DIFF" -->
+      <DESCRIPTION>[-5.975/2]? Offset of the final period relative to fp-LSper, in cycles over the full temporal span of our data</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-min-c" ucd="phot.mag;em.opt;stat.min" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-30/20.4622]? Minimum brightness reached by the short-period fit to the c-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-max-c" ucd="phot.mag;em.opt;stat.max" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[0/50]? Maximum brightness reached by the short-period fit to the c-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-min-o" ucd="phot.mag;em.opt;stat.min" datatype="double" width="10" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-30/19.4405]? Minimum brightness reached by the short-period fit to the o-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-max-o" ucd="phot.mag;em.opt;stat.max" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[0/50]? Maximum brightness reached by the short-period fit to the o-band photometry at any time corresponding to an actual measurement (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-fitrms-c" ucd="stat.error" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/2.1455]? rms scatter of residuals from the short-period fit to the c-band data (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-fitrms-o" ucd="stat.error" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1.82797]? rms scatter of residuals from the short-period fit to the o-band data (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-fitchi-c" ucd="stat.fit.chi2" datatype="double" width="12" precision="E5"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0/4920.98]? {Chi}^2^/N for the short-period Fourier fit to the c-band data</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-fitchi-o" ucd="stat.fit.chi2" datatype="double" width="12" precision="E5"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0/5625.9]? {Chi}^2^/N for the short-period Fourier fit to the o-band data</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-const-c" ucd="stat.fit.param" datatype="double" width="11" precision="6" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-940.908/4534.28]? Constant term in the short-period fit to the c-band data (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-const-o" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-942.724/4534.26]? Constant term in the short-period fit to the o-band data (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin1" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-2029.7/1303.39]? Sine coefficient of the first Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos1" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-1164.18/7578.69]? Cosine coefficient of the first Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPshort1" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best short-period Fourier fit with one term (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin2" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-2540.77/1245.46]? Sine coefficient of the second Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos2" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-634.503/4398.58]? Cosine coefficient of the second Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPshort2" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best short-period Fourier fit with two terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin3" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-1667.47/495.677]? Sine coefficient of the third Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos3" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-484.095/1663.08]? Cosine coefficient of the third Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPshort3" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best short-period Fourier fit with three terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin4" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-616.885/221.102]? Sine coefficient of the fourth Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos4" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-287.216/352.483]? Cosine coefficient of the fourth Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPshort4" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best short-period Fourier fit with four terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin5" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-173.413/83.6868]? Sine coefficient of the fifth Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos5" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-60.0101/82.5777]? Cosine coefficient of the fifth Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPshort5" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best short-period Fourier fit with five terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-sin6" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-32.4282/9.5854]? Sine coefficient of the sixth Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-cos6" ucd="stat.fit.param" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-55.3204/9.23645]? Cosine coefficient of the sixth Fourier term in the short-period fit (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-PPFAPshort6" ucd="stat.fit.goodness" datatype="double" width="12" precision="E5"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/41]? PPFAP of residuals after subtraction of the best short-period Fourier fit with six terms (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-hifreq" ucd="stat.fit.param" datatype="double" width="10" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/690.006]? A measure of the relative power in the high-frequency vs. low-frequency terms in the short-period Fourier fit</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-timerev" ucd="stat.fit.param" datatype="double" width="12" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/18088.5]? A measure of the degree of invariance of the short-period Fourier fit with respect to a reversal (i.e., mirroring) of the time axis about the time of minimum light (large value=invariant) (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-phase180" ucd="stat.fit.param" datatype="double" width="10" precision="6"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/344.646]? A measure of the degree of invariance of the short-period Fourier fit with respect to a 180{deg} phase shift (large value=invariant) (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="fp-power" ucd="src.var.amplitude" datatype="unsignedByte" width="1"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0/6]? Highest amplitude Fourier term in the short-period fit (fp-powerterm) (1)</DESCRIPTION>
+      <VALUES null="255" />
+    </FIELD>
+    <FIELD name="fp-domperiod" ucd="time.period" datatype="double" width="9" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0/29.9995]? Period corresponding to fp-powerterm</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="vf-Nc" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/372] Number of c-band observations</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-No" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/420] Number of o-band observations</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-c-med" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[9.501/19.995] Weighted median c magnitude (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-o-med" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[8.246/19.005] Weighted median o magnitude (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-per5" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-9.047/-0.009] 5th percentile of median-subtracted magnitudes (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-per10" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-6.935/-0.007] 10th percentile of median-subtracted magnitudes (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-per25" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-4.431/-0.002] 25th percentile of median-subtracted magnitudes (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-per75" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[0.003/5.136] 75th percentile of median-subtracted magnitudes (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-per90" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[0.007/6.197] 90th percentile of median-subtracted magnitudes (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-per95" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[0.009/6.282] 95th percentile of median-subtracted magnitudes (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-Hday" ucd="stat.fit.goodness" datatype="float" width="7" precision="3"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[-6.472/610.677] A statistic probing the significance of intranight variations (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-Hlong" ucd="stat.fit.goodness" datatype="double" width="8" precision="2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/23856] A statistic probing the significance of internight (long-term) variations (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-wsd" ucd="stat.stdev" datatype="float" width="6" precision="3"><!-- ucd="FIT_STDEV" -->
+      <DESCRIPTION>[0.007/3.899] Weighted standard deviation (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-iqr" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.008/6.173] Interquartile range (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-chin" ucd="meta.note" datatype="double" width="9" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.181/12738.3] Reduced {Chi}^2^={Chi}^2^/(N-1) (1) (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-roms" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0.281/83.186] Robust median statistic (1) (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-nxs" ucd="stat.variance" datatype="float" width="11" precision="E4"><!-- ucd="STAT_VAR" -->
+      <DESCRIPTION>[-0.03235/25.7368] Normalized excess variance (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-nppa" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0/0.363] Normalized peak-to-peak amplitude (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-inu" ucd="stat.fit.param" datatype="float" width="7" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.305/136.35] Inverse von Neumann ratio (1) (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-WS-I" ucd="src.var.index" datatype="double" width="9" precision="3"><!-- ucd="VAR_INDEX" -->
+      <DESCRIPTION>[-26.432/12705.5] Welch-Stetson I (1) (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-S-J" ucd="src.var.index" datatype="float" width="7" precision="3"><!-- ucd="VAR_INDEX" -->
+      <DESCRIPTION>[-5.725/124.856] Stetson J (1) (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="vf-S-K" ucd="src.var.index" datatype="float" width="6" precision="3"><!-- ucd="VAR_INDEX" -->
+      <DESCRIPTION>[0.088/0.968] Stetson K (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-Ndet" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/791] Number of detections at this location in the difference images (df-numdet)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-medmag" ucd="phot.mag;em.opt" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[0/29.16] Median magnitude of detections in the difference images (5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-meanmag" ucd="phot.mag;em.opt" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[0/29.16] Mean magnitude of detections in the difference images (5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-medsig" ucd="stat.snr" datatype="float" width="7" precision="2"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>[0/1000] Median S/N of detections in the difference images</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-meansig" ucd="stat.snr" datatype="float" width="7" precision="2"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>[0/1000] Mean S/N of detections in the difference images</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-r2sig" ucd="stat.snr" datatype="float" width="7" precision="2"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>[0/1000] S/N of the secondmost significant difference image detection</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-r1sig" ucd="stat.snr" datatype="float" width="7" precision="2"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>[0/1000] S/N of the most significant difference image detection</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-medchin" ucd="stat.fit.chi2" datatype="float" width="6" precision="2"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0/997.73] Median {Chi}^2^/N of PSF fits on the difference images</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-Nbright" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/632] Number of positive-going detections on the difference images (df-numbright)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-medPvar" ucd="stat.fit.goodness" datatype="float" width="5" precision="1"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/999] Median value of Pvr (probability of being a variable star) from vartest</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-meanPvar" ucd="stat.fit.goodness" datatype="float" width="5" precision="1"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/999] Mean value of Pvr</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-r2Pvar" ucd="stat.fit.goodness" datatype="short" width="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/999] Second highest value of Pvr</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-r1Pvar" ucd="stat.fit.goodness" datatype="short" width="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/999] Highest value of Pvr</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-medPscar" ucd="stat.fit.goodness" datatype="float" width="5" precision="1"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/999] Median value Psc (probability of being a star subtraction residual) from vartest</DESCRIPTION>
+    </FIELD>
+    <FIELD name="df-meanPscar" ucd="stat.fit.goodness" datatype="float" width="5" precision="1"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/999] Mean value Psc (probability of being a star subtraction residual) from vartest</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ps-dist" ucd="meta.id" datatype="float" width="4" precision="1" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0.6/60]? Angular distance to the nearest star in our Pan-STARRS reference catalog</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ps-dist0" ucd="meta.id" datatype="float" width="4" precision="1" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0.6/60]? Angular distance to the nearest star in our Pan-STARRS reference catalog that is at least equally bright</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ps-dist2" ucd="meta.id" datatype="float" width="4" precision="1" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[1.2/60]? Angular distance to the nearest star in our Pan-STARRS reference catalog that is at least two magnitudes brighter</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ps-dist4" ucd="meta.id" datatype="float" width="4" precision="1" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[1.9/60]? Angular distance to the nearest star in our Pan-STARRS reference catalog that is at least four magnitudes brighter</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ls-Npt" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[100/692] Number of photometric measurements input to lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Nuse" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[12/691] Number of photometric measurements lombscar identified as good</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-c-med" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[1.132/27.226] Median c-band magnitude calculated by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-o-med" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[-8.752/64.347] Median o-band magnitude calculated by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Pday" ucd="time.period" datatype="double" width="11" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.038263/3540.18] Period output by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-PPFAP" ucd="stat.fit.goodness" datatype="float" width="7" precision="3"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/114.048] PPFAP from Lomb-Scargle periodogram in lombscar (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Chin" ucd="stat.fit.chi2" datatype="float" width="6" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.008/37.232] {Chi}^2^/N for the Fourier+polynomial fit performed by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Cchin" ucd="stat.fit.chi2" datatype="double" width="8" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.055/1529.44] {Chi}^2^/N for the constant-magnitude fit performed by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Pchin" ucd="stat.fit.chi2" datatype="float" width="7" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.053/239.199] {Chi}^2^/N for the polynomial-only fit performed by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Xchin" ucd="stat.fit.chi2" datatype="double" width="8" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.172/1504.22] {Chi}^2^/N for the polynomial-only fit performed by lombscar, without outlier trimming</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Fraclo" ucd="stat.fit.param" datatype="float" width="7" precision="4"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/0.6763] Fraction of points with magnitudes more than 5{sigma} below the median</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Frachi" ucd="stat.fit.param" datatype="float" width="7" precision="4"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/0.6897] Fraction of points with magnitudes more than 5{sigma} above the median</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-txclo" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[-0.694/0.992] Fraction of low outliers with time difference less than 0.06 days</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-txchi" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[-0.694/0.992] Fraction of high outliers with time difference less than 0.06 days</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Chin-minus-1" ucd="stat.fit.chi2" datatype="double" width="9" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.013/40784.3] {Chi}^2^/N for the lombscar Fourier fit to j=-1 alias</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Chin-minus-h" ucd="stat.fit.chi2" datatype="double" width="10" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.016/216941] {Chi}^2^/N for the lombscar Fourier fit to j=-0.5 alias</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Chin-plus-h" ucd="stat.fit.chi2" datatype="float" width="6" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.013/86.651] {Chi}^2^/N for the lombscar Fourier fit to j=+0.5 alias</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Chin-plus-1" ucd="stat.fit.chi2" datatype="float" width="7" precision="3"><!-- ucd="FIT_CHI2" -->
+      <DESCRIPTION>[0.014/123.748] {Chi}^2^/N for the lombscar Fourier fit to j=+1 alias</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Ply1" ucd="stat.fit.param" datatype="float" width="7" precision="3" unit="mag/yr"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-26.434/16.03] Linear coefficient of the polynomial fit by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Ply2" ucd="stat.fit.param;meta.modelled" datatype="float" width="7" precision="3" unit="mag.yr**-2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-70.895/221.363] Quadratic coefficient of the polynomial fit by lombscar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-Phgap" ucd="time.interval" datatype="float" width="6" precision="3"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>[0.007/0.875] Biggest time gap with no points in the folded light curve (fraction of ls-Pday)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-D" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Period doubling (6)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-RMS" ucd="stat.error" datatype="double" width="11" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.003/1.233053e+06] rms of residuals from lombscar Fourier fit</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F0" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.742/0.858] Amplitude of lombscar constant Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F1cos" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.948/0.935] Amplitude of lombscar cos1 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F1sin" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.952/0.951] Amplitude of lombscar sin1 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F2cos" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.999/0.999] Amplitude of lombscar cos2 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F2sin" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.999/0.999] Amplitude of lombscar sin2 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F3cos" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.902/0.9] Amplitude of lombscar cos3 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F3sin" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.943/0.937] Amplitude of lombscar sin3 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F4cos" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.898/0.903] Amplitude of lombscar cos4 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ls-F4sin" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[-0.962/0.958] Amplitude of lombscar sin4 Fourier term divided by rms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Class" ucd="meta.code;src.var" datatype="char" arraysize="7"><!-- ucd="VAR_CLASS" -->
+      <DESCRIPTION>Final ATLAS variable classification (7)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51560241&amp;notid=8&amp;-out.emph=${Class}"/>
+    </FIELD>
+    <FIELD name="ddc" ucd="stat.fit.param" datatype="unsignedByte" width="1"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/1] Difference image statistic (1=probably variable independent of any other information) (ddcSTAT)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="prox" ucd="stat.fit.param" datatype="unsignedByte" width="1"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/1] Proximity statistic (1=variability detection probably not caused by blending) (proxSTAT)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(CBF)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the CBF category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(CBH)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the CBH category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(DBF)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the DBF category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(DBH)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the DBH category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(HARD)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is IRR, LPV, or "dubious"</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(MIRA)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the MIRA category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(MPULSE)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the MPULSE category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(MSINE)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the MSINE category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(NSINE)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the NSINE category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(PULSE)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the PULSE category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(SINE)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the SINE category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(IRR)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the IRR category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(LPV)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the LPV category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="P(dubious)" ucd="stat.fit.goodness" datatype="double" width="20" precision="17"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0/1] Machine classifier probability that this star is in the "dubious" category</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>[3.61/23.297] Pan-STARRS1 DR1 g-band magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_gmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.333] Uncertainty gmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="rmag" ucd="phot.mag;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>[4.12/21.866] Pan-STARRS1 DR1 r-band magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_rmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.333] Uncertainty on rmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="imag" ucd="phot.mag;em.opt.I" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>[4.49/20.516] Pan-STARRS1 DR1 i-band magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_imag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.333] Uncertainty on imag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="zmag" ucd="phot.mag;em.opt.I" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_Z" -->
+      <DESCRIPTION>[4.11/20.434]? Pan-STARRS1 DR1 z-band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_zmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.333]? Uncertainty on zmag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ymag" ucd="phot.mag;em.IR.J" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_Y" -->
+      <DESCRIPTION>[4.31/20.145]? Pan-STARRS1 DR1 Y-band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_ymag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.333]? Uncertainty on ymag</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="starID" ucd="meta.id" datatype="char" arraysize="13"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Old version of the ATLAS star identifier (historical interest only)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="objID" ucd="meta.id" datatype="long" width="18"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Object identifier, useful for linkage with the "detection" database</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SimbadName" ucd="meta.id" datatype="float" arraysize="*"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- Designation understandable by the {\bf\fg{FireBrick}Simbad} data-base -->
+
+      <VALUES null=" " />
+      <LINK href="$IMBAD_URL/sim-id?Ident=${SimbadName}"/>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

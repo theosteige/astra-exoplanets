@@ -1,0 +1,45 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:09:07 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:09:07	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F244%2F21%2Ftable5&-c=298.96622+%2B47.551289&-c.rs=5&-out=KIC%2CProt1%2CE_Prot1%2CProt2%2CE_Prot2%2CProt3%2CE_Prot3%2CFl1%2CFl2%2CFl3%2CFl4%2CFl5&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=298.966220+47.551289,rs=5.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22440021
+#Name: J/ApJS/244/21
+#Title: Surface rotation & activity of Kepler stars. I. (Santos+, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/244/21	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/244/21	    IVOID of underlying data collection
+#INFO	creator=Santos A.R.G.	    First author or institution
+#INFO	cites=bibcode:2019ApJS..244...21S	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/244/21	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22440021	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-05-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_244_21_table5:
+#Name: J/ApJS/244/21/table5
+#Title: *Stellar properties for stars whose KEPSEISMIC and PDC-MAP light curves show multiple signals (up to 3)
+#Column	_r	(F4.2)	Distance from center (298.96622+47.55129)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I8)	[892376/12646843] Kepler Input Catalog ID	[ucd=meta.id;meta.main]
+#Column	Prot1	(F6.2)	[0.5/70] Rotation period for signal 1	[ucd=time.period]
+#Column	E_Prot1	(F5.2)	[0.04/8.3] Uncertainty on Prot1	[ucd=stat.error;stat.max]
+#Column	Prot2	(F6.2)	[0.3/11.6]? Rotation period for signal 2	[ucd=time.period]
+#Column	E_Prot2	(F5.2)	[0.03/1.3]? Uncertainty on Prot2	[ucd=stat.error;stat.max]
+#Column	Prot3	(F7.1)	[15/26511]? Rotation period for signal 3	[ucd=time.period]
+#Column	E_Prot3	(F7.1)	[3.8/1983]? Uncertainty on Prot3	[ucd=stat.error;stat.max]
+#Column	Fl1	(I1)	[1/6]? CP/CB candidate flag (1)	[ucd=meta.code]
+#Column	Fl2	(I1)	[0/1]? GAIA binary flag (G2)	[ucd=meta.code]
+#Column	Fl3	(I1)	[0/0]? GAIA subgiant flag (G3)	[ucd=meta.code]
+#Column	Fl4	(I1)	[0/1]? KOI flag (G4)	[ucd=meta.code]
+#Column	Fl5	(I1)	[0/2]? FliPer Class flag (G5)	[ucd=meta.code]

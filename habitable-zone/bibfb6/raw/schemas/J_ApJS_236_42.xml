@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:38:24 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:38:24">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F236%2F42&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22360042" name="J/ApJS/236/42" type="results">
+  <DESCRIPTION>Asteroseismology of ~16000 Kepler red giants (Yu+, 2018)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/236/42">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/236/42">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Yu J.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2018ApJS..236...42Y">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2018">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/236/42">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22360042">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2018-12-03">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJS_236_42_giants" name="J/ApJS/236/42/giants">
+    <DESCRIPTION>Red giant stars global oscillation parameters and fundamental properties (tables 1 and 2)</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/236/42/giants -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/236/42/giants&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[757137/12934574] Kepler Input Catalog ID</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="Kpmag" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_EYE" -->
+      <DESCRIPTION>[6/17] Kepler apparent magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="QLen" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/19] Dataset length in quarters (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DLen" ucd="time.interval" datatype="float" width="7" precision="2" unit="d"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>[32.5/1319.1] Dataset length in days (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="numax" ucd="em.freq;stat.max" datatype="float" width="6" precision="2" unit="uHz"><!-- ucd="VAR_OSCILL" -->
+      <DESCRIPTION>[3.9/273.2] Frequency of maximum oscillation power</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_numax" ucd="stat.error" datatype="float" width="5" precision="2" unit="uHz"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.04/70.3] Uncertainty in numax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Delnu" ucd="em.freq;src.var" datatype="float" width="6" precision="3" unit="uHz"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>[0.7/19.3] Mean frequency separation of acoustic modes</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Delnu" ucd="stat.error" datatype="float" width="6" precision="3" unit="uHz"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.008/1.4] Uncertainty in Delnu</DESCRIPTION>
+    </FIELD>
+    <FIELD name="A" ucd="src.var.amplitude" datatype="float" width="5" precision="1" unit="(10-6)"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[10.7/745.2]? Oscillation amplitude per radial mode</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_A" ucd="stat.error" datatype="float" width="5" precision="1" unit="(10-6)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.7/129]? Uncertainty in A</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Width" ucd="src.var.amplitude" datatype="float" width="5" precision="1" unit="uHz"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[1.2/102]? Power excess width</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Width" ucd="stat.error;spect.line.width" datatype="float" width="4" precision="1" unit="uHz"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.2/47]? Uncertainty in Width</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Gran" ucd="src.var.amplitude" datatype="double" width="9" precision="1" unit="(10-6)2/uHz"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[2.7/1081447]? Granulation power at numax</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Gran" ucd="stat.error" datatype="double" width="8" precision="1" unit="(10-6)2/uHz"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[1/142416]? Uncertainty in Gran</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[3225/6356] Effective temperature (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="short" width="3" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[50/682] Uncertainty in Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="log(g)" ucd="phys.gravity" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>[1.4/3.4] Log surface gravity from this work</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_log(g)" ucd="stat.error" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.006/0.2] Uncertainty in log(g)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]" ucd="phys.abund.Z" datatype="float" width="5" precision="2" unit="log(Sun)"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-2.5/1] Metallicity (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_[Fe/H]" ucd="stat.error;phys.abund.Fe" datatype="float" width="5" precision="2" unit="log(Sun)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.1/1.6] Uncertainty in [Fe/H]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NoCorM" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.4/4.6] No {Delta}{nu} correction mass solution</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_NoCorM" ucd="stat.error" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.04/3] Uncertainty in NoCorM</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NoCorR" ucd="meta.number" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[3.5/48.4] No {Delta}{nu} correction radius solution</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_NoCorR" ucd="stat.error" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.06/10] Uncertainty in NoCorR</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RGBcorM" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.3/5.2] RGB {Delta}{nu} corrected mass solution</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RGBcorM" ucd="stat.error" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.03/3] Uncertainty in RGBcorM</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RGBcorR" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[3.2/48.7] RGB {Delta}{nu} corrected radius solution</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RGBcorR" ucd="stat.error" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.06/10] Uncertainty in RGBcorR</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ClcorM" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.4/5.3] Clump {Delta}{nu} corrected mass solution</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_ClcorM" ucd="stat.error" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.04/3] Uncertainty in ClcorM</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ClcorR" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[3.4/51.2] Clump {Delta}{nu} corrected radius solution</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_ClcorR" ucd="stat.error" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.06/10.2] Uncertainty in ClcorR</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Phase" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/2]? Evolutionary phase (3)</DESCRIPTION>
+      <VALUES null="255" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22360042&amp;notid=3&amp;-out.emph=${Phase}"/>
+    </FIELD>
+    <FIELD name="M17" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Mathur+, 2017, J/ApJS/229/30</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/229/30/catalog&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from Mathur+, 2017, J/ApJS/229/30 (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from Mathur+, 2017, J/ApJS/229/30 (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

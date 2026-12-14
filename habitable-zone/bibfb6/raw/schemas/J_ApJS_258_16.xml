@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:39:06 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:39:06">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F258%2F16&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22580016" name="J/ApJS/258/16" type="results">
+  <DESCRIPTION>TESS Eclipsing Binary stars. I. Sectors 1-26 (Prsa+, 2022)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/258/16">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/258/16">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Prsa A.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2022ApJS..258...16P">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2022">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/258/16">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22580016">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2022-12-16">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TIMESYS ID="time_1" refposition="BARYCENTER" timeorigin="0.000000" timescale="UNKNOWN"/>
+  <TABLE ID="J_ApJS_258_16_tess-ebs" name="J/ApJS/258/16/tess-ebs">
+    <DESCRIPTION>The Eclipsing Binary stars (TESS-EBs) catalog</DESCRIPTION>
+<!-- The Eclipsing Binary stars (TESS-EBs) catalog (\originalcolumnnames) -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/258/16/tess-ebs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/258/16/tess-ebs&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id;meta.main" datatype="char" arraysize="10"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[91961/2046417955] TESS input catalog (TIC) identification number (tess_id)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/38/tic,IV/39/tic82&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="m_TIC" ucd="meta.code.multip" datatype="unsignedByte" width="1"><!-- ucd="CODE_MULT_INDEX" -->
+      <DESCRIPTION>[1/2] Enumerates distinct ephemerides associated with a single TIC (signal_id) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Date" ucd="time.epoch;meta.table" datatype="char" arraysize="19" unit="s"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Date and time the target was ingested into the catalog (UT) (date_added)</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="UpDate" ucd="time.epoch" datatype="char" arraysize="19" unit="s"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Date and time of last modification of any target parameters (UT) (date_modified)</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="14" precision="10" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (J2000) (ra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="14" precision="10" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>[-87.67/87.56] Declination (J2000) (dec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" ref="J2000" datatype="double" width="9" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>[-1114/419]? Proper motion in right ascension from TIC</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" ref="J2000" datatype="double" width="8" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>[-991/1200]? Proper motion in declination from TIC (pmdec)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Tmag" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[2.28/17.66] TESS magnitude from TIC</DESCRIPTION>
+    </FIELD>
+    <FIELD name="BJD0" ucd="time.epoch" ref="time_1" datatype="double" width="11" precision="6" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[1322/2142]? Barycentric Julian Date of the first primary eclipse; BJD0-2457000</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_BJD0" ucd="stat.error" datatype="double" width="13" precision="E6" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/12.73]? BJD0 uncertainty (bjd0_uncert)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Per" ucd="meta.id" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.048/314.7]? Binary star orbital period (period)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="double" width="14" precision="E7" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/7.22]? Per uncertainty (period_uncert)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Morph" ucd="src.morph.param" datatype="float" width="6" precision="3"><!-- ucd="MORPH_PARAM" -->
+      <DESCRIPTION>[-1/1.08] Morphology coefficient (morph_coeff) (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Wp-pf" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.0005/0.41]? Primary eclipse width estimate from the polychain fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dp-pf" ucd="phys.absorption.opticalDepth" datatype="double" width="9" precision="3"><!-- ucd="VAR_PRIM-MIN" -->
+      <DESCRIPTION>[0.00013/27772]? Primary eclipse depth estimate from the polychain fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Phip-pf" ucd="time.phase" datatype="float" width="10" precision="E3"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>[-0.5/1.5]? Phase estimate of the primary eclipse from the polychain fit to the phased lightcurve</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ws-pf" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.0019/0.41]? Secondary eclipse width estimate from the polychain fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ds-pf" ucd="phys.absorption.opticalDepth" datatype="float" width="6" precision="3"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>[0.00028/16.95]? Secondary eclipse depth estimate from the polychain fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Phis-pf" ucd="time.phase" datatype="float" width="6" precision="3"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>[-0.171/1.39]? Phase estimate of the secondary eclipse from the polychain fit to the phased lightcurve</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Wp-2g" ucd="src.var.amplitude" datatype="float" width="10" precision="E3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[2.5e-5/0.41]? Primary eclipse width estimate from the 2-gaussian fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dp-2g" ucd="phys.absorption.opticalDepth" datatype="float" width="6" precision="3"><!-- ucd="VAR_PRIM-MIN" -->
+      <DESCRIPTION>[0.00034/34.45]? Primary eclipse depth estimate from the 2-gaussian fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Phip-2g" ucd="time.phase" datatype="float" width="10" precision="E3"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>[1e-7/1]? Phase estimate of the primary eclipse from the 2-gaussian fit to the phased lightcurve</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ws-2g" ucd="src.var.amplitude" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.00014/0.41]? Secondary eclipse width estimate from the 2-gaussian fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ds-2g" ucd="phys.absorption.opticalDepth" datatype="float" width="6" precision="3"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>[0.00035/17.91]? Secondary eclipse depth estimate from the 2-gaussian fit to the phased lightcurve, in phase units</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Phis-2g" ucd="time.phase" datatype="float" width="10" precision="E3"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>[6.3e-7/1]? Phase estimate of the secondary eclipse from the 2-gaussian fit to the phased lightcurve</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Sectors" ucd="meta.id;obs" datatype="char" arraysize="72*"><!-- ucd="OBS_ID" -->
+      <DESCRIPTION>List of sectors (among 1-26) that the target has been observed in (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="TESSebs" ucd="meta.ref.url" datatype="char" arraysize="7*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from the TESS EB live database (http://tessebs.villanova.edu/)</DESCRIPTION>
+      <LINK href="http://tessebs.villanova.edu/${TIC}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:39:31 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:39:32">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=II%2F366&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_2366" name="II/366" type="results">
+  <DESCRIPTION>ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/ii/366">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/ii/366">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Jayasinghe T.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2018MNRAS.477.3145J">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="MNRA">    Journal name  </INFO>
+  <INFO name="original_date" value="2018">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/II/366">    Dataset landing page  </INFO>
+  <INFO name="publication_date" value="2024-09-11">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TIMESYS ID="time_1" refposition="HELIOCENTER" timeorigin="0.000000" timescale="UNKNOWN"/>
+  <TABLE ID="II_366_catv2021" name="II/366/catv2021">
+    <DESCRIPTION>ASAS-SN catalog of variable stars (from the ASAS-SN Variable Stars Database (AVSD); http://asas-sn.osu.edu/variables on 10-Sep-2024) (08-Oct-2021 version)</DESCRIPTION>
+<!-- ASAS-SN catalog of variable stars (from the ASAS-SN Variable Stars Database (AVSD); http://asas-sn.osu.edu/variables on 10-Sep-2024) (08-Oct-2021 version) (\originalcolumnnames) -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=II/366/catv2021&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ID" ucd="meta.id" datatype="char" arraysize="19*"><!-- ucd="ID_IDENTIFIER" -->
+      <DESCRIPTION>Internal identifier (source_id)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=II/366/catv2021&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ASASSN-V" ucd="meta.id;meta.main" datatype="char" arraysize="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>ASAS-SN identifier (JHHMMSS.ss+DDMMSS.s) (asassn_name)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="OName" ucd="meta.id" datatype="char" arraysize="30*"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Other name (other_names)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLON" ucd="pos.galactic.lon" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_GAL_LON" -->
+      <DESCRIPTION>[0.00017/360] Galactic longitude (l)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GLAT" ucd="pos.galactic.lat" datatype="float" width="11" precision="E4" unit="deg"><!-- ucd="POS_GAL_LAT" -->
+      <DESCRIPTION>[-89.86/89.9] Galactic latitude (b)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Vmag" ucd="phot.mag;em.opt.V" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_JHN_V" -->
+      <DESCRIPTION>[1.64/18.89] Mean Johnson V-band magnitude (mean_vmag)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Amp" ucd="phot.mag" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0/11.31] Amplitude (amplitude)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="float" width="11" precision="E4" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.03/1923]? Period (period)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Type" ucd="meta.note" datatype="char" arraysize="8*"><!-- ucd="VAR_CLASS" -->
+      <DESCRIPTION>Variability type (variable_type) (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=2366&amp;notid=1&amp;-out.emph=${Type}"/>
+    </FIELD>
+    <FIELD name="Prob" ucd="meta.code.class;stat.probability" datatype="float" width="6" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[0.19/1]? Classification probability (class_probability)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="LKSL" ucd="stat.fit.param" datatype="float" width="5" precision="2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/1.53] LKSL statistic (lksl_statistic)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RFR" ucd="stat.fit.param" datatype="float" width="5" precision="2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/1] Random forest (RF) regression value (see Section 5 in Pap. II: 2019MNRAS.486.1907J) (rfr_score)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="HJD" ucd="time.epoch" ref="time_1" datatype="double" width="13" precision="5" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Heliocentric Julian Date (epoch_hjd)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GaiaDR2" ucd="meta.id.cross" datatype="long" width="19"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>? Gaia DR2 identifier; some IDs are still problematic (gdr2_id)</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2,I/347/gaia2dis&amp;Source=${GaiaDR2}"/>
+    </FIELD>
+    <FIELD name="Gmag" ucd="phot.mag;em.opt" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[1.7/22.6]? Gaia G-band mean magnitude (phot_g_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Gmag" ucd="stat.error;phot.mag" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/3]? Error on Gmag (e_phot_g_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BPmag" ucd="phot.mag;em.opt.B" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>[2.3/24.7]? Gaia BP-band mean magnitude (phot_bp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_BPmag" ucd="stat.error;phot.mag" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.0001/8]? Error on BPmag (e_phot_bp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RPmag" ucd="phot.mag;em.opt.R" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>[1.74/22.4]? Gaia RP-band mean magnitude (phot_rp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_RPmag" ucd="stat.error;phot.mag" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.0002/4.3]? Error on RPmag (e_phot_rp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-RP" ucd="phot.color;em.opt.B;em.opt.R" datatype="double" width="12" precision="E5" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>[-3.2/9]? BP-RP color index (bp_rp)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Plx" ucd="pos.parallax" datatype="double" width="8" precision="4" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>[-84.9/317]? Gaia DR2 parallax (parallax)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Plx" ucd="stat.error;pos.parallax" datatype="float" width="7" precision="4" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.007/4.4]? Parallax uncertainty (parallax_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="PlxErr" ucd="stat.error" datatype="double" width="10" precision="4"><!-- ucd="FIT_ERROR" -->
+      <DESCRIPTION>[-199.9/12907]? Parallax over error (parallax_over_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" ref="J2000" datatype="double" width="9" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>[-3259/4003]? Gaia proper motion in right ascension direction (pmRA*cosDE) (pmra)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_pmRA" ucd="stat.error;pos.pm;pos.eq.ra" datatype="float" width="6" precision="3" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.005/5]? Error on pmRA (pmra_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" ref="J2000" datatype="double" width="9" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>[-5818/1793]? Gaia proper motion in declination direction (pmdec)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_pmDE" ucd="stat.error;pos.pm;pos.eq.dec" datatype="float" width="6" precision="3" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.007/4.5]? Error on pmDE (pmdec_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vt" ucd="phys.veloc" datatype="double" width="12" precision="5" unit="km/s"><!-- ucd="VELOC_MICRO-TURB" -->
+      <DESCRIPTION>[0.003/418426]? Microturbulent velocity (vt)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist" ucd="pos.distance;pos.heliocentric" datatype="double" width="11" precision="5" unit="pc"><!-- ucd="POS_GAL_HC" -->
+      <DESCRIPTION>[1.3/62100]? Distance (dist)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="WISEA" ucd="meta.id.cross" datatype="char" arraysize="19"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>AllWISE identifier (JHHMMSS.ss+DDMMSS.s) (allwise_id)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=II/328/allwise&amp;AllWISE=${WISEA}"/>
+    </FIELD>
+    <FIELD name="Jmag" ucd="phot.mag;em.IR.J" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_J" -->
+      <DESCRIPTION>[-2.99/18.52]? 2MASS J-band magnitude (j_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Jmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.016/9.998]? Error on the J-band magnitude (e_j_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Hmag" ucd="phot.mag;em.IR.H" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_H" -->
+      <DESCRIPTION>[-4.1/18.1]? 2MASS H-band magnitude (h_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Hmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.014/9.998]? Error on the H-band magnitude (e_h_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ksmag" ucd="phot.mag;em.IR.K" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>[-4.4/17.5]? 2MASS Ks-band magnitude (k_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Ksmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.011/9.998]? Error on the Ks-band magnitude (e_k_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W1mag" ucd="phot.mag;em.IR.3-4um" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_IR_3.4" -->
+      <DESCRIPTION>[-2.4/19.5]? WISE W1 (3.4um) band magnitude (w1_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W1mag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.005/0.55]? Error on the W1mag (e_w1_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W2mag" ucd="phot.mag;em.IR.4-8um" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_IR_4.2" -->
+      <DESCRIPTION>[-2.83/18.5]? WISE W2 (4.6um) band magnitude (w2_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W2mag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.002/0.55]? Error on W2mag (e_w2_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W3mag" ucd="phot.flux.density;em.IR.8-15um" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_FLUX_IR_12" -->
+      <DESCRIPTION>[-7.7/14]? WISE W3 (12um) band magnitude (w3_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W3mag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.002/0.55]? Error on W3mag (e_w3_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W4mag" ucd="phot.flux.density;em.IR.15-30um" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_FLUX_IR_25" -->
+      <DESCRIPTION>[-6.1/14.3]? WISE W4 (22um) band magnitude (w4_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W4mag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/0.55]? Error on W4mag (e_w4_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="J-K" ucd="phot.color;em.IR.J;em.IR.K" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_J-K" -->
+      <DESCRIPTION>[-9.6/9.7]? J-K color index (j_k)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W1-W2" ucd="phot.color;em.IR;em.IR" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_CI_IR" -->
+      <DESCRIPTION>[-6.9/8]? W1-W2 color index (w1_w2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W3-W4" ucd="phot.color;em.IR;em.IR" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_CI_IR" -->
+      <DESCRIPTION>[-5.2/9.7]? W3-W4 color index (w3_w4)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="APASS" ucd="meta.id.cross" datatype="int" width="8"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>[542/61176398]? APASS identifier (apass_dr9_id)</DESCRIPTION>
+      <VALUES null="-2147483648" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=II/336/apass9&amp;-c=${+RAJ2000}${+DEJ2000}&amp;-c.eq=J2000.000,rs=3"/>
+    </FIELD>
+    <FIELD name="VmagA" ucd="phot.mag;em.opt.V" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_V" -->
+      <DESCRIPTION>[5.67/19.1]? APASS Johnson V-band magnitude (apass_vmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_VmagA" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/4.9]? Error on VmagA (e_apass_vmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BmagA" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_B" -->
+      <DESCRIPTION>[5.4/23]? APASS Johnson B-band magnitude (apass_bmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_BmagA" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/9.964]? Error on BmagA (e_apass_bmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="gpmag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>[6.2/19.4]? APASS g'-band AB magnitude, Sloan filter (apass_gpmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_gpmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/4.8]? Error on the g'-band magnitude (e_apass_gpmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rpmag" ucd="phot.mag;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>[5.4/18.4]? APASS r'-band AB magnitude, Sloan filter (apass_rpmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_rpmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/5.4]? Error on the r'-band magnitude (e_apass_rpmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ipmag" ucd="phot.mag;em.opt.I" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>[4.2/19]? APASS i'-band AB magnitude, Sloan filter (apass_ipmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_ipmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/7.1]? Error on the i'-band magnitude (e_apass_ipmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="B-V" ucd="phot.color;em.opt.B;em.opt.V" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_CI_B-V" -->
+      <DESCRIPTION>[-3.4/9.81]? B-V color index (b_v)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E(B-V)" ucd="phot.color.excess" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_COLOR_EXCESS" -->
+      <DESCRIPTION>[0.003/143.6] Reddening E(B-V) (e_b_v)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Xpos" ucd="pos.cartesian.x" datatype="double" width="12" precision="E5"><!-- ucd="POS_FRAME_X" -->
+      <DESCRIPTION>[-1/1]? (vector_x)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ypos" ucd="pos.cartesian.y" datatype="double" width="12" precision="E5"><!-- ucd="POS_FRAME_Y" -->
+      <DESCRIPTION>[-1/1]? (vector_y)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Zpos" ucd="meta.note" datatype="double" width="12" precision="E5"><!-- ucd="POS_FRAME_Z" -->
+      <DESCRIPTION>[-1/1]? (vector_z)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.ref;pos.frame" datatype="char" arraysize="3"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference (reference) (2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=2366&amp;notid=2&amp;-out.emph=${Ref}"/>
+    </FIELD>
+    <FIELD name="Perd" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Periodic ("false" or "true") (periodic)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Class?" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Classified ("false" or "true") (classified)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Disc" ucd="meta.code" datatype="char" arraysize="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>ASAS-SN discovery ("false" or "true") (asassn_discovery)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GaiaDR3" ucd="meta.id.cross" datatype="long" width="19"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>? Gaia EDR3 source ID (edr3_source_id)</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/350/gaiaedr3,I/355/gaiadr3&amp;Source=${GaiaDR3}"/>
+    </FIELD>
+    <FIELD name="GALEX" ucd="meta.id.cross" datatype="char" arraysize="16"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>GALEX identifier (JHHMMSS.s+DDMMSS) (galex_id)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=II/335/galex_ais&amp;-c=${+RAJ2000}${+DEJ2000}&amp;-c.eq=J2000.000,rs=3"/>
+    </FIELD>
+    <FIELD name="FUVmag" ucd="phot.mag;em.UV.100-200nm" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="PHOT_MAG_UV" -->
+      <DESCRIPTION>[10.63/23.41]? GALEX FUV magnitude (FUVmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_FUVmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.002/0.6]? FUVmag uncertainty (e_FUVmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="NUVmag" ucd="phot.mag;em.UV.200-300nm" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="PHOT_MAG_UV" -->
+      <DESCRIPTION>[10.76/23.76]? GALEX NUV magnitude (NUVmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_NUVmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/0.5]? NUVmag uncertainty (e_NUVmag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id.cross" datatype="long" width="11"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>? TIC identifier (tic_id)</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/39/tic82&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="pm" ucd="pos.pm" datatype="double" width="8" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PM" -->
+      <DESCRIPTION>[0.006/7062]? Gaia EDR3 total proper motion (pm)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RUWE" ucd="stat.error" datatype="float" width="6" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.39/84]? Gaia EDR3 Renormalised unit weight error (ruwe)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="URL" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the ASASSN online data (https://asas-sn.osu.edu/variables) for this object</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/https://asas-sn.osu.edu/variables/${ID}"/>
+    </FIELD>
+    <FIELD name="2M" ucd="meta.ref.url" datatype="char" arraysize="2"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the 2MASS data (Cutri+ 2003, II/246) within 2"</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

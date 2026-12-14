@@ -1,0 +1,46 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:26:14 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:26:16	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F241%2F29%2Ftable1&KIC=5002836&-out=KIC%2CNf%2CTeff%2Clogg%2CLum%2CProt%2Cr_Prot%2CNS%2CM17%2C_RA%2C_DE&-out.max=5	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_22410029
+#Name: J/ApJS/241/29
+#Title: Flare catalog through LC data of Kepler DR25 (Yang+, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/241/29	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/241/29	    IVOID of underlying data collection
+#INFO	creator=Yang H.	    First author or institution
+#INFO	cites=bibcode:2019ApJS..241...29Y	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/241/29	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22410029	    Dataset identifier that can be used for citation
+#INFO	publication_date=2020-09-28	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_241_29_table1:
+#Name: J/ApJS/241/29/table1
+#Title: Parameters of flaring stars -- from erratum published in 2020, ApJS, 250, 25
+#Column	KIC	(I9)	[892376/12835232] Kepler Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	Nf	(I3)	[1/491] Number of flares	[ucd=meta.number]
+#Column	Teff	(I5)	[2500/11287] Effective temperature	[ucd=phys.temperature.effective]
+#Column	logg	(F5.2)	[2.2/5.4] log surface gravity	[ucd=phys.gravity]
+#Column	Lum	(E8.1)	[1.57e-8/0.011] Flare to bolometric luminosity ratio	[ucd=phys.luminosity;arith.ratio]
+#Column	Prot	(F5.2)	[-1/61.3] Rotational period (1)	[ucd=time.period]
+#Column	r_Prot	(a9)	Reference code for Prot (2)	[ucd=meta.ref;pos.frame]
+#Column	NS	(A2)	Neighboring star code (p=neighboring star --152 occurrences--; np=no neighboring star)	[ucd=meta.code]
+#Column	M17	(A3)	Display the Kepler DR25 data from Mathur+, 2017, J/ApJS/229/30	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions of KIC stars from KIC catalog (V/133) (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions of KIC stars from KIC catalog (V/133) (declination part)	[ucd=pos.eq.dec;meta.main]
+KIC	Nf	Teff	logg	Lum	Prot	r_Prot	NS	M17	_RA	_DE
+ 	 	K	[cm/s2]	 	d	 	 	 	deg	deg
+---------	---	-----	-----	--------	-----	---------	--	---	---------	---------
+  5002836	 44	 2661	 5.28	 4.8e-07	-1.00	This_Work	np	M17	289.27325	+40.12311
+

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:41:57 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:41:57">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJ%2F952%2F131&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_19520131" name="J/ApJ/952/131" type="results">
+  <DESCRIPTION>Magnetic activity evol. of solar-like stars. I. (Mathur+, 2023)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apj/952/131">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apj/952/131">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Mathur S.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2023ApJ...952..131M">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2023">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/952/131">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier/ba-xr-43">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2026-07-02">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJ_952_131_table1" name="J/ApJ/952/131/table1">
+    <DESCRIPTION>*Input parameters for modeling (Teff, Lstar, [Fe/H]) and resulting stellar fundamental parameters (logg, Mstar, Rstar, Age, Equivalent Evolutionary Phase) from kiauhoku</DESCRIPTION>
+    <!-- RowName: ${KIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/952/131/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/952/131/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[757099/12984183] Kepler Input Catalog identifier</DESCRIPTION>
+<!-- [757099/12984183] Kepler Input Catalog identifier \linkRole{all data for this star (Tables 1 and 3)} -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/952/131&amp;-corr=PFK=KIC&amp;KIC===${KIC}"/>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2500/11735] Stellar effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[75/2017] Uncertainty on Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Lstar" ucd="phys.luminosity" datatype="float" width="8" precision="3" unit="solLum"><!-- ucd="PHYS_LUMINOSITY_GENERAL" -->
+      <DESCRIPTION>[-2.8/2.2]? Luminosity</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Lstar" ucd="stat.error;phys.luminosity" datatype="float" width="8" precision="3" unit="solLum"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.005/1.4]? Uncertainty on Lstar</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Fe/H" ucd="phys.abund.Z" datatype="float" width="6" precision="3" unit="log(Sun)"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-2.2/0.6] Metallicity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Fe/H" ucd="stat.error;phys.abund.Fe" datatype="float" width="6" precision="3" unit="log(Sun)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.1/0.8] Uncertainty on Fe/H</DESCRIPTION>
+    </FIELD>
+    <FIELD name="logg" ucd="phys.gravity" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>[1.6/5.4] Log, surface gravity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_logg" ucd="stat.error;stat.max;phys.gravity" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/1.5] Upper uncertainty on logg</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_logg" ucd="stat.error;stat.min;phys.gravity" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/1.5] Lower uncertainty on logg</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mstar" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.3/2] Mass</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Mstar" ucd="stat.error;stat.max;phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1.6] Upper uncertainty on Mstar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Mstar" ucd="stat.error;stat.min;phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1.2] Lower uncertainty on Mstar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rstar" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.3/7.5] Radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Rstar" ucd="stat.error;stat.max;phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/4] Upper uncertainty on Rstar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rstar" ucd="stat.error;stat.min;phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/5.5] Lower uncertainty on Rstar</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Age" ucd="time.age" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>[0.02/34.6] Age</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Age" ucd="stat.error;stat.max;time.age" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.0/17.71] Upper uncertainty on Age</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Age" ucd="stat.error;stat.min;time.age" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.0/12.65] Lower uncertainty on Age</DESCRIPTION>
+    </FIELD>
+    <FIELD name="EEP" ucd="time.age" datatype="float" width="5" precision="1"><!-- ucd="TIME_EVOLUTION" -->
+      <DESCRIPTION>[202.4/580.8] Equivalent Evolutionary Phase</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RUWE" ucd="stat.error" datatype="float" width="6" precision="1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.7/73.5]? Gaia DR3 RUWE</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="flSp" ucd="meta.code" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Flag, origin of the atmospheric parameters (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=19520131&amp;notid=2&amp;-out.emph=${flSp}"/>
+    </FIELD>
+    <FIELD name="flKOI" ucd="meta.code" datatype="short" width="4"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[-999/1]? Flag, KOI (2)</DESCRIPTION>
+      <VALUES null="-32768" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=19520131&amp;notid=3&amp;-out.emph=${flKOI}"/>
+    </FIELD>
+    <FIELD name="flBin" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/3]? Flag, potential binaries (3)</DESCRIPTION>
+      <VALUES null="255" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=19520131&amp;notid=4&amp;-out.emph=${flBin}"/>
+    </FIELD>
+    <FIELD name="flag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] flag (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="B20" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Berger+ 2020, J/AJ/159/280 if any</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="KCat" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from the KIC (V/133)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="SCat" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Santos+ 2019, J/ApJS/244/21 and 2021, J/ApJS/255/17</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/244/21/table3,J/ApJS/255/17/table1&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from KIC (Cat. V/133) catalog (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from KIC (Cat. V/133) catalog (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_952_131_table3" name="J/ApJ/952/131/table3">
+    <DESCRIPTION>Masses and ages computed with STAREVOL as described in Section 4.2.</DESCRIPTION>
+    <!-- RowName: ${KIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/952/131/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/952/131/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[757450/12984138] Kepler Input Catalog identifier</DESCRIPTION>
+<!-- [757450/12984138] Kepler Input Catalog identifier \linkRole{all data for this star (Tables 1 and 3)} -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/952/131&amp;-corr=PFK=KIC&amp;KIC===${KIC}"/>
+    </FIELD>
+    <FIELD name="Mstar" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.2/1.51]? Stellar mass</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Mstar" ucd="stat.error;phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.3]? Uncertainty in Mstar</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Age" ucd="time.age" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>[0.03/9.6]? Age</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E_Age" ucd="stat.error;stat.max;time.age" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/6.4]? Upper uncertainty on Age</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Age" ucd="stat.error;stat.min;time.age" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/3.8]? Lower uncertainty on Age</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="KCat" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from the KIC (V/133)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="SCat" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Santos+ 2019, J/ApJS/244/21 and 2021, J/ApJS/255/17</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/244/21/table3,J/ApJS/255/17/table1&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from KIC (Cat. V/133) catalog (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from KIC (Cat. V/133) catalog (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

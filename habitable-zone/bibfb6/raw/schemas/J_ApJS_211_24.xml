@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:39:39 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:39:39">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F211%2F24&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22110024" name="J/ApJS/211/24" type="results">
+  <DESCRIPTION>Rotation periods of Kepler MS stars (McQuillan+, 2014)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/211/24">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/211/24">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="McQuillan A.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2014ApJS..211...24M">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2014">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/211/24">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22110024">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2014-06-11">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJS_211_24_table1" name="J/ApJS/211/24/table1">
+    <DESCRIPTION>The rotation period measurements for the 34030 stars presented in this work</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/211/24/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/211/24/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Input Catalog identifier (Cat. V/133)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[3197/6499] Star effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="log(g)" ucd="phot.sb" datatype="float" width="5" precision="2" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>[3.5/5.4] Star surface gravity (log)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mass" ucd="phys.mass" datatype="float" width="7" precision="4" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.2/1.3] Star mass (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prot" ucd="time.period" datatype="float" width="6" precision="3" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.2/70]? Rotation period</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Prot" ucd="stat.error" datatype="float" width="6" precision="3" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/51]? Error in Prot</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="n_Prot" ucd="meta.note" datatype="char" arraysize="3"><!-- ucd="NOTE" -->
+      <DESCRIPTION>Period flag (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rper" ucd="phot.mag;arith.ratio" datatype="double" width="10" precision="2" unit="(10-6)"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[187/1520000]? Average variability amplitude within 1 period</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="LPH" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.01/1.82]? Local Peak Height of the autocorrelation function (ACF)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="w" ucd="stat.weight;phys.atmol.weight" datatype="float" width="7" precision="4"><!-- ucd="WEIGHT" -->
+      <DESCRIPTION>[0/1]? Assigned weight (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.bib" datatype="unsignedByte" width="1"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>? T_eff_ and log(g) source flag (3)</DESCRIPTION>
+      <VALUES null="255" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22110024&amp;notid=3&amp;-out.emph=${Ref}"/>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from Kepler Input Catalog (Cat. V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from Kepler Input Catalog (Cat. V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_211_24_table2" name="J/ApJS/211/24/table2">
+    <DESCRIPTION>Details of the 99000 stars with no significant period detection</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/211/24/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/211/24/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Input Catalog identifier (Cat. V/133)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[3197/6499] Star effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="log(g)" ucd="phot.sb" datatype="float" width="5" precision="2" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>[3.5/5.4] Star surface gravity (log)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mass" ucd="phys.mass" datatype="float" width="7" precision="4" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.2/1.3] Star mass (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prot" ucd="time.period" datatype="float" width="6" precision="3" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.2/70]? Rotation period</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Prot" ucd="stat.error" datatype="float" width="6" precision="3" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/51]? Error in Prot</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="LPH" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.01/1.82]? Local Peak Height of the autocorrelation function (ACF)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="w" ucd="stat.weight;phys.atmol.weight" datatype="float" width="7" precision="4"><!-- ucd="WEIGHT" -->
+      <DESCRIPTION>[0/1]? Assigned weight (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.bib" datatype="unsignedByte" width="1"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>? T_eff_ and log(g) source flag (3)</DESCRIPTION>
+      <VALUES null="255" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22110024&amp;notid=3&amp;-out.emph=${Ref}"/>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from Kepler Input Catalog (Cat. V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from Kepler Input Catalog (Cat. V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

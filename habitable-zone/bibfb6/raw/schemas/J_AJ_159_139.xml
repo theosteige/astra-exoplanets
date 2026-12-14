@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T13:22:01 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T13:22:06">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F159%2F139&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51590139" name="J/AJ/159/139" type="results">
+  <DESCRIPTION>Multiple M dwarf stars with Robo-AO and Gaia DR2 (Lamman+, 2020)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/159/139">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/159/139">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Lamman C.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2020AJ....159..139L">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2020">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/159/139">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51590139">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2020-10-01">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TIMESYS ID="time_1" refposition="UNKNOWN" timeorigin="0.000000" timescale="UNKNOWN"/>
+  <TABLE ID="J_AJ_159_139_table5" name="J/AJ/159/139/table5">
+    <DESCRIPTION>Cross-match between LSPM (I/298) and Gaia DR2 (I/345)</DESCRIPTION>
+    <!-- RowName: ${LSPM} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/159/139/table5 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/139/table5&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="LSPM" ucd="meta.id;meta.main" datatype="char" arraysize="11"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Star name from Lepine+, 2005, I/298</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/298/lspm_n&amp;LSPM=${LSPM}"/>
+    </FIELD>
+    <FIELD name="Gaia" ucd="meta.id.cross" datatype="long" width="19"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>? Gaia DR2 identifier</DESCRIPTION>
+      <VALUES null="-9223372036854775808" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2&amp;Source=${Gaia}"/>
+    </FIELD>
+    <FIELD name="Obs" ucd="time.epoch" ref="time_1" datatype="char" arraysize="10" xtype="timestamp"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>[2015/2017] Year of Robo-AO Observation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NAO" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/3] Number of potential companions resolved by Robo-AO</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/139/table3,table4&amp;LSPM=${LSPM}"/>
+    </FIELD>
+    <FIELD name="NGaia" ucd="meta.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/1] Number of potential companions resolved by Gaia DR2</DESCRIPTION>
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id.cross" datatype="int" width="10"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>[1027083/2053833655]? Closest star in the Tess Input Catalog (IV/38)</DESCRIPTION>
+      <VALUES null="-2147483648" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/38/tic&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="SimbadName" ucd="meta.id" datatype="float" arraysize="*"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- Designation understandable by the {\bf\fg{FireBrick}Simbad} data-base -->
+
+      <LINK href="$IMBAD_URL/sim-id?Ident=${SimbadName}"/>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_159_139_table3" name="J/AJ/159/139/table3">
+    <DESCRIPTION>Kitt Peak 2.1m/Robo-AO multiple stars</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/159/139/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/139/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="LSPM" ucd="meta.id.part;meta.main" datatype="char" arraysize="11"><!-- ucd="ID_MAIN:1" -->
+      <DESCRIPTION>Star name (JHHMM+DDMMW) from Lepine+, 2005, I/298</DESCRIPTION>
+<!-- Star name (JHHMM+DDMMW) from Lepine+, 2005, I/298 \linkRole{Gaia DR2 data (Table 5) } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/139&amp;-corr=PK=LSPM&amp;LSPM===${LSPM}"/>
+    </FIELD>
+    <FIELD name="m_LSPM" ucd="meta.id.part;meta.main" datatype="char" arraysize="1"><!-- ucd="ID_MAIN:2" -->
+      <DESCRIPTION>[B-D] Companion identifier</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="float" width="7" precision="4" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0.26/4.1] Angular Separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Sep" ucd="stat.error" datatype="float" width="5" precision="2" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.07] Angular Separation Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PA" ucd="pos.posAng" datatype="float" width="6" precision="2" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>[57/351] Position Angle E of N</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_PA" ucd="stat.error" datatype="float" width="4" precision="1" unit="deg"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[1/10] Position Angle Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dmag" ucd="phot.mag;arith.diff" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.08/6.8] Contrast ({Delta}mag)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Dmag" ucd="stat.error;phot.mag;arith.diff" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.005/0.5] Contrast Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sig" ucd="stat.fit.goodness;instr.saturation" datatype="float" width="5" precision="2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0.6/94] Detection Significance</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PSep" ucd="pos.distance;src.orbital" datatype="double" width="9" precision="5" unit="au"><!-- ucd="ORBIT_DISTANCE" -->
+      <DESCRIPTION>[6.5/312]? Projected Physical Separation</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_PSep" ucd="stat.error" datatype="float" width="7" precision="4" unit="au"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.08/9.5]? Projected Physical Separation Error</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="q" ucd="phys.mass" datatype="double" width="9" precision="6"><!-- ucd="PHYS_MASS_RATIO" -->
+      <DESCRIPTION>[0.16/0.98]? Mass Ratio</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_q" ucd="stat.error" datatype="float" width="8" precision="5"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.007/0.07]? Mass Ratio Error</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="sigma" ucd="stat.fit.param" datatype="double" width="9" precision="6"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[1.14/4.5]? Agreement between DR2 distances for each star ({sigma})</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="WDS" ucd="meta.id" datatype="char" arraysize="10"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Potential WDS (Washington Double Star Catalog; B/wds) identifier (JHHMMm+DDMM)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=B/wds/wds&amp;WDS=${WDS}"/>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_159_139_table4" name="J/AJ/159/139/table4">
+    <DESCRIPTION>Kitt Peak 2.1m/Robo-AO double stars</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/159/139/table4 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/139/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="LSPM" ucd="meta.id;meta.main" datatype="char" arraysize="11"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Star name (JHHMM+DDMMW) from Lepine+, 2005, I/298</DESCRIPTION>
+<!-- Star name (JHHMM+DDMMW) from Lepine+, 2005, I/298 \linkRole{Gaia DR2 data (Table 5) } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/139&amp;-corr=PK=LSPM&amp;LSPM===${LSPM}"/>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="float" width="7" precision="4" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0.09/4.1] Angular Separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Sep" ucd="stat.error" datatype="float" width="5" precision="2" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.07] Angular Separation Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PA" ucd="pos.posAng" datatype="float" width="6" precision="2" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>[1.26/360] Position Angle E of N</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_PA" ucd="stat.error" datatype="float" width="5" precision="1" unit="deg"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[1/359] Position Angle Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dmag" ucd="phot.mag;arith.diff" datatype="double" width="9" precision="6" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.01/6] Contrast ({Delta}mag)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Dmag" ucd="stat.error;phot.mag;arith.diff" datatype="double" width="8" precision="5" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.002/0.8] Contrast Error</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sig" ucd="stat.fit.goodness;instr.saturation" datatype="float" width="6" precision="2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[2.2/244]? Detection Significance</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="FT" ucd="meta.code" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[x] False Triple flag (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51590139&amp;notid=1&amp;-out.emph=${FT}"/>
+    </FIELD>
+    <FIELD name="PSep" ucd="pos.distance;src.orbital" datatype="double" width="9" precision="5" unit="au"><!-- ucd="ORBIT_DISTANCE" -->
+      <DESCRIPTION>[0.68/599]? Projected Physical Separation</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_PSep" ucd="stat.error" datatype="float" width="7" precision="4" unit="au"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.07/27]? Projected Physical Separation Error</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="q" ucd="phys.mass" datatype="double" width="9" precision="6"><!-- ucd="PHYS_MASS_RATIO" -->
+      <DESCRIPTION>[0.16/1]? Mass Ratio</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_q" ucd="stat.error" datatype="float" width="8" precision="5"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.004/0.2]? Mass Ratio Error</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="sigma" ucd="stat.fit.param" datatype="double" width="9" precision="6"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0.01/26]? Agreement between DR2 distances for each star ({sigma})</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="WDS" ucd="meta.id" datatype="char" arraysize="10"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Potential WDS (Washington Double Star Catalog; B/wds) identifier (JHHMMm+DDMM)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=B/wds/wds&amp;WDS=${WDS}"/>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

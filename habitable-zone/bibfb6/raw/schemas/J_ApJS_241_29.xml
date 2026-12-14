@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T13:25:55 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T13:25:58">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F241%2F29&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22410029" name="J/ApJS/241/29" type="results">
+  <DESCRIPTION>Flare catalog through LC data of Kepler DR25 (Yang+, 2019)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/241/29">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/241/29">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Yang H.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2019ApJS..241...29Y">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2019">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/241/29">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22410029">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2020-09-28">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJS_241_29_table1" name="J/ApJS/241/29/table1">
+    <DESCRIPTION>Parameters of flaring stars -- from erratum published in 2020, ApJS, 250, 25</DESCRIPTION>
+    <!-- RowName: ${KIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/241/29/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/241/29/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="9"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[892376/12835232] Kepler Input Catalog identifier</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="Nf" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/491] Number of flares</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/241/29/table2&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2500/11287] Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="logg" ucd="phys.gravity" datatype="float" width="5" precision="2" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>[2.2/5.4] log surface gravity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Lum" ucd="phys.luminosity;arith.ratio" datatype="float" width="8" precision="E1"><!-- ucd="PHYS_LUMINOSITY_RATIO" -->
+      <DESCRIPTION>[1.57e-8/0.011] Flare to bolometric luminosity ratio</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prot" ucd="time.period" datatype="float" width="5" precision="2" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[-1/61.3] Rotational period (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="r_Prot" ucd="meta.ref;pos.frame" datatype="char" arraysize="9*"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference code for Prot (2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22410029&amp;notid=2&amp;-out.emph=${r_Prot}"/>
+    </FIELD>
+    <FIELD name="NS" ucd="meta.code" datatype="char" arraysize="2"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Neighboring star code (p=neighboring star --152 occurrences--; np=no neighboring star)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="M17" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the Kepler DR25 data from Mathur+, 2017, J/ApJS/229/30</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/229/30/catalog&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions of KIC stars from KIC catalog (V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions of KIC stars from KIC catalog (V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_241_29_table2" name="J/ApJS/241/29/table2">
+    <DESCRIPTION>Parameters of flares</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/241/29/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/241/29/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="9"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[892376/12835232] Kepler Input Catalog identifier</DESCRIPTION>
+<!-- [892376/12835232] Kepler Input Catalog identifier \linkRole{flaring star parameters (Table 1)} -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/241/29&amp;-corr=PK=KIC&amp;KIC===${KIC}"/>
+    </FIELD>
+    <FIELD name="Q" ucd="meta.code;obs" datatype="char" arraysize="3"><!-- ucd="OBS_CODE" -->
+      <DESCRIPTION>Kepler observation quarter (Q1 to Q17) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Begin" ucd="time.epoch" datatype="double" width="9" precision="4" unit="d"><!-- ucd="TIME_MISC" -->
+      <DESCRIPTION>[131.63/1590.84] Flare beginning time</DESCRIPTION>
+    </FIELD>
+    <FIELD name="End" ucd="time.epoch" datatype="double" width="9" precision="4" unit="d"><!-- ucd="TIME_MISC" -->
+      <DESCRIPTION>[131.67/1590.88] Flare ending time</DESCRIPTION>
+    </FIELD>
+    <FIELD name="logE" ucd="phys.energy" datatype="float" width="7" precision="4" unit="log(1e-07J)"><!-- ucd="PHYS_ENERGY_GENERAL" -->
+      <DESCRIPTION>[29.3/38.6] log flare energy in ergs</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

@@ -1,0 +1,40 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:05:48 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:05:49	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18%2Ftable2&-c=281.91684+%2B48.550259&-c.rs=30&-out=ID%2CPer%2Cgmag%2Crmag%2CgAmp%2CrAmp%2CType&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=281.916840+48.550259,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22490018
+#Name: J/ApJS/249/18
+#Title: The ZTF catalog of periodic variable stars (Chen+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	creator=Chen X.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249...18C	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/249/18	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22490018	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-06-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_249_18_table2:
+#Name: J/ApJS/249/18/table2
+#Title: ZTF variables catalog
+#Column	_r	(F5.2)	Distance from center (281.91684+48.55026)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ID	(A22)	ZTF variables catalog identifier	[ucd=meta.id;meta.main]
+#Column	Per	(F11.7)	[0.03/973.5] Period	[ucd=time.period]
+#Column	gmag	(F6.3)	[11.7/22]? Mean Palomar/ZTF g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[11.2/21.4]? Mean Palomar/ZTF r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	gAmp	(F6.3)	[0.006/8.11]? Amplitude in g band	[ucd=phot.mag;arith.ratio]
+#Column	rAmp	(F6.3)	[0.01/7]? Amplitude in r band	[ucd=phot.mag;arith.ratio]
+#Column	Type	(a5)	Variable type (1)	[ucd=src.class]

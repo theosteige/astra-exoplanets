@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:38:34 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:38:34">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F224%2F12&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22240012" name="J/ApJS/224/12" type="results">
+  <DESCRIPTION>Kepler planetary candidates. VII. 48-month (Coughlin+, 2016)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/224/12">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/224/12">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Coughlin J.L.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2016ApJS..224...12C">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2016">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/224/12">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22240012">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2018-09-14">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJS_224_12_tce" name="J/ApJS/224/12/tce">
+    <DESCRIPTION>Robovetter parameters for 20367 Q1-Q17 DR24 threshold crossing events (TCEs) (tables 3 and 5)</DESCRIPTION>
+<!-- Robovetter parameters for 20367 Q1-Q17 DR24 threshold crossing events (TCEs) {\em (tables 3 and 5)} -->
+
+    <!-- RowName: ${KIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/224/12/tce -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/tce&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id.parent" datatype="int" width="8"><!-- ucd="ID_PARENT" -->
+      <DESCRIPTION>TCE Kepler Identifier</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="FP" ucd="meta.ref.url" datatype="char" arraysize="1"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>VizieR added column, not part of original data</DESCRIPTION>
+<!-- \uce{DATA_LINK}False positive (link to table 2) -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=22240012&amp;-out.all&amp;-corr=FK=KIC&amp;-out.max=9999&amp;KIC===${KIC}" value="${FP}"/>
+    </FIELD>
+    <FIELD name="P" ucd="meta.id" datatype="short" width="2"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[1/8] TCE Planet Number</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Period" ucd="time.period" datatype="double" width="10" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.4/727] Period of TCE in days (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Epoch" ucd="time.epoch" datatype="double" width="10" precision="6" unit="d"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>[131.5/655.1] Epoch of TCE in Barycentric Kepler Julian Date (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dur" ucd="time.duration" datatype="float" width="6" precision="3" unit="h"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>[0.5/77] Duration of TCE in hours (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SES-max" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Maximum Single Event Statistic (SES) of TCE</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MES" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Multiple Event Statistic (MES) of TCE</DESCRIPTION>
+    </FIELD>
+    <FIELD name="LPP-DV" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/0.07] LPP metric value for TCE computed using the DV detrending</DESCRIPTION>
+    </FIELD>
+    <FIELD name="LPP-ALT" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/0.4] LPP metric value for TCE computed using the ALT detrending</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Marshall" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Marshall metric value for TCE</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="S-oe-dv" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/33] Robovetter odd-even Statistic computed using the DV detrending</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-oe-alt" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/142] Robovetter odd-even Statistic computed using the ALT detrending</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pri-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/60390] Significance of primary event (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-sec-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of secondary event (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-ter-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of tertiary event (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pos-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/1033] Significance of positive event (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="F-red-dv" ucd="stat.fit.omc" datatype="float" width="9" precision="E2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>[0/292] Ratio of red noise to white noise (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa1-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/6.1] False alarm threshold when examining all TCEs (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa2-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>False alarm threshold when individual TCE (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pri-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/256500] Significance of primary event (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-sec-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of secondary event (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-ter-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of tertiary event (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pos-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/12680] Significance of positive event (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="F-red-alt" ucd="stat.fit.omc" datatype="float" width="9" precision="E2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>[0/4320] Ratio of red noise to white noise (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa1-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/6.5] False alarm threshold when examining all TCEs (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa2-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>False alarm threshold when individual TCE (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp" ucd="phys.size.radius" datatype="float" width="9" precision="E2" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[-286/3460] Radius of inferred planet as computed by the Kepler pipeline</DESCRIPTION>
+    </FIELD>
+    <FIELD name="A-dv" ucd="phys.albedo" datatype="float" width="9" precision="E2"><!-- ucd="PHYS_ALBEDO" -->
+      <DESCRIPTION>Albedo of inferred planet (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-pri-dv" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_PRIM-MIN" -->
+      <DESCRIPTION>Depth of primary event (5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-sec-dv" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>[0/1] Depth of secondary event (5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ph-sec-dv" ucd="time.phase" datatype="float" width="9" precision="E2"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>Phase of secondary event (5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="A-alt" ucd="phys.albedo" datatype="float" width="9" precision="E2"><!-- ucd="PHYS_ALBEDO" -->
+      <DESCRIPTION>Albedo of inferred planet (6)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-pri-alt" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_PRIM-MIN" -->
+      <DESCRIPTION>Depth of primary event (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-sec-alt" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>[0/44.6] Depth of secondary event (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ph-sec-alt" ucd="time.phase" datatype="float" width="9" precision="E2"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>Phase of secondary event (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Disposition flag (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="char" arraysize="7"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Disp" ucd="meta.code" datatype="char" arraysize="2"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Robovetter Disposition (PC=planet candidate; FP=false positive)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Not Transit-Like Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Significant Secondary Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="CFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Centroid Offset Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="EFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Ephemeris Match Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Note" ucd="meta.note" datatype="char" arraysize="304*"><!-- ucd="NOTE" -->
+      <DESCRIPTION>Mnemonic Robovetter flags (9)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/flags&amp;Flag=,${Note}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_224_12_table6" name="J/ApJS/224/12/table6">
+    <DESCRIPTION>Injected TCEs, Robovetter dispositions, and significant parameters</DESCRIPTION>
+<!-- Injected TCEs, Robovetter dispositions, and significant parameters (1.00e+99 values have been removed from VizieR) -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/224/12/table6 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/table6&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>TCE Kepler Input Catalog ID</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="Disp" ucd="meta.code" datatype="char" arraysize="2"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Robovetter Disposition (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="NFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Not Transit-Like Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Significant Secondary Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="CFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Centroid Offset Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="EFlag" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0] Ephemeris Match Robovetter flag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sky" ucd="meta.id" datatype="short" width="2"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[1/84] Skygroup ID of TCE</DESCRIPTION>
+    </FIELD>
+    <FIELD name="injPer" ucd="time.period" datatype="double" width="8" precision="4" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.5/500] Period of injected planet, days</DESCRIPTION>
+    </FIELD>
+    <FIELD name="injEpoch" ucd="time.epoch" datatype="double" width="10" precision="4" unit="d"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>Epoch of injected planet, Barycentric Kepler Julian Date</DESCRIPTION>
+    </FIELD>
+    <FIELD name="injDepth" ucd="src.var.amplitude" datatype="int" width="5" unit="(10-6)"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Depth of injected planet, parts per million</DESCRIPTION>
+    </FIELD>
+    <FIELD name="injDur" ucd="time.duration" datatype="float" width="5" precision="2" unit="h"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>[0.5/34.3] Duration of injected planet, hours</DESCRIPTION>
+    </FIELD>
+    <FIELD name="inj-b" ucd="src.impactParam" datatype="float" width="7" precision="4"><!-- ucd="PHYS_IMPACT-PAR" -->
+      <DESCRIPTION>Impact parameter of injected planet</DESCRIPTION>
+    </FIELD>
+    <FIELD name="inj-Rp/Rs" ucd="phys.size;arith.ratio" datatype="float" width="7" precision="4"><!-- ucd="PHYS_SIZE_RATIO" -->
+      <DESCRIPTION>[0.002/0.2] Radius ratio of injected planet</DESCRIPTION>
+    </FIELD>
+    <FIELD name="inj-a/Rs" ucd="phys.angSize.smajAxis;src.orbital" datatype="float" width="7" precision="3" unit="solRad"><!-- ucd="ORBIT_SIZE_SMAJ" -->
+      <DESCRIPTION>[1/912.4] Semi-major axis of injected planet, expressed in units of stellar radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Fi" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Whether or not injected planet was injected with 1: an offset relative to target or 0: not</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist" ucd="pos.angDistance" datatype="float" width="7" precision="4" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0/9] Distance from target at which planet was injected, if inj_Offset_flag==1 (inj-Off-dist)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MESexp" ucd="stat.fit.param" datatype="double" width="8" precision="4"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Expected Multiple Event Statistic (MES) value of injected planet</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp1" ucd="phys.size.radius" datatype="float" width="6" precision="3" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.1/17] Radius of inferred planet, in Earth radii (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rs" ucd="phys.size.radius" datatype="float" width="6" precision="3" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.1/6.3] Radius of host star, in solar radii (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2661/12583] Effective temperature of host star (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="a" ucd="phys.size.smajAxis" datatype="double" width="8" precision="5" unit="AU"><!-- ucd="ORBIT_SIZE_SMAJ" -->
+      <DESCRIPTION>Semi-major axis of inferred planet's orbit (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp/Rs" ucd="phys.size;arith.ratio" datatype="double" width="9" precision="6"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>Radius ratio of inferred planet to star (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="a/Rs" ucd="phys.angSize.smajAxis;src.orbital" datatype="float" width="7" precision="2"><!-- ucd="ORBIT_SIZE_SMAJ" -->
+      <DESCRIPTION>[1/1441] Semi-major axis of inferred planet, expressed in units of stellar radius (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SNR-DV" ucd="stat.snr" datatype="float" width="5" precision="1"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>Signal-to-noise ratio (SNR) of inferred planet (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teq" ucd="phys.temperature" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_MISC" -->
+      <DESCRIPTION>Equilibrium temperature of inferred planet (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Period" ucd="time.period" datatype="double" width="10" precision="6" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.5/500] Period of TCE (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Epoch" ucd="time.epoch" datatype="double" width="10" precision="6" unit="d"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>[131.5/613.1] Epoch of TCE, Barycentric Kepler Julian Date (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dur" ucd="time.duration" datatype="float" width="6" precision="3" unit="h"><!-- ucd="TIME_INTERVAL" -->
+      <DESCRIPTION>[0.6/39.1] Duration of TCE in hours (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SES-max" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>Maximum Single Event Statistic (SES) of TCE</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MES" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[7/622] Multiple Event Statistic (MES) of TCE</DESCRIPTION>
+    </FIELD>
+    <FIELD name="LPP-DV" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/0.01] LPP metric value for TCE (5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="LPP-ALT" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0/9] LPP metric value for TCE (6)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Marshall" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Marshall metric value for TCE</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="S-oe-dv" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/177] Rbovetter odd-even Statistic (5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-oe-alt" ucd="stat.fit.param" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[0/51] Robovetter odd-even Statistic (6)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pri-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/1167] Significance of primary event (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-sec-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of secondary event (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-ter-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of tertiary event (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pos-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/71] Significance of positive event (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="F-red-dv" ucd="stat.fit.omc" datatype="float" width="9" precision="E2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>[0/13] Ratio of red noise to white noise (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa1-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/5.8] False alarm threshold when examining all TCEs (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa2-dv" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>False alarm threshold when individual TCE (7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pri-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/1453] Significance of primary event (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-sec-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of secondary event (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-ter-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of tertiary event (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-pos-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>[0/294] Significance of positive event (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="F-red-alt" ucd="stat.fit.omc" datatype="float" width="9" precision="E2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>[0/95.2] Ratio of red noise to white noise (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa1-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>[0/6] False alarm threshold when examining all TCEs (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S-fa2-alt" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="FIT_GOODNESS" -->
+      <DESCRIPTION>False alarm threshold when individual TCE (8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp2" ucd="phys.size.radius" datatype="float" width="9" precision="E2" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0/18] Radius of inferred planet (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="A-dv" ucd="phys.albedo" datatype="float" width="9" precision="E2"><!-- ucd="PHYS_ALBEDO" -->
+      <DESCRIPTION>[0/360600] Albedo of inferred planet (9)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-pri-dv" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_PRIM-MIN" -->
+      <DESCRIPTION>[0/0.03] Depth of primary event (10)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-sec-dv" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>Depth of secondary event (10)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ph-sec-dv" ucd="time.phase" datatype="float" width="9" precision="E2"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>Phase of secondary event (10)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="A-alt" ucd="phys.albedo" datatype="float" width="9" precision="E2"><!-- ucd="PHYS_ALBEDO" -->
+      <DESCRIPTION>Albedo of inferred planet (11)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-pri-alt" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_PRIM-MIN" -->
+      <DESCRIPTION>[0/0.06] Depth of primary event (12)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="D-sec-alt" ucd="phys.absorption.opticalDepth" datatype="float" width="9" precision="E2"><!-- ucd="VAR_SEC-MIN" -->
+      <DESCRIPTION>Depth of secondary event (12)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ph-sec-alt" ucd="time.phase" datatype="float" width="9" precision="E2"><!-- ucd="TIME_PHASE" -->
+      <DESCRIPTION>Phase of secondary event (12)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Cent-Disp" ucd="meta.code" datatype="int" width="5"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/32772] Disposition flag (13)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Link to Robovetter parameters if any</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_224_12_table7" name="J/ApJS/224/12/table7">
+    <DESCRIPTION>Small planet candidates potentially in the habitable zone in the Q1-Q17 DR24 catalog (Rp&lt;2.0R_{Earth}_ and Sp&lt;2.0S_{Earth}_)</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/table7&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id.parent" datatype="int" width="8"><!-- ucd="ID_PARENT" -->
+      <DESCRIPTION>Kepler identification number of the star</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="char" arraysize="7"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest</DESCRIPTION>
+    </FIELD>
+    <FIELD name="f_KOI" ucd="meta.code" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Object Flag (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22240012&amp;notid=25&amp;-out.emph=${f_KOI}"/>
+    </FIELD>
+    <FIELD name="SNR" ucd="stat.snr" datatype="float" width="4" precision="1"><!-- ucd="INST_S/N" -->
+      <DESCRIPTION>[8/72.1] KOI Signal to Noise</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp1" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.5/2] Catalog Planet Radius relative to Earth</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S1" ucd="phot.flux;arith.ratio" datatype="float" width="5" precision="2" unit="Earth"><!-- ucd="PHOT_FLUX_REL" -->
+      <DESCRIPTION>[0.07/2] Catalog Planet Insolation Flux relative to Earth</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff1" ucd="phys.temperature.effective;meta.table" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2703/6553] Catalog Stellar Effective Temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R1" ucd="phys.size.radius;meta.table" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.1/1.2] Catalog Stellar Radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Name" ucd="meta.id" datatype="char" arraysize="11"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Confirmed Kepler Planet Name</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/table7&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Rp2" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="(6.3781x10+6m)"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[1.1/2.8]? Confirmed Planet Radius relative to Earth</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="S2" ucd="phot.flux;arith.ratio" datatype="float" width="5" precision="2" unit="Earth"><!-- ucd="PHOT_FLUX_REL" -->
+      <DESCRIPTION>[0.2/3]? Confirmed Planet Insolation Flux relative to Earth</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Teff2" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[3740/5757]? Confirmed Stellar Effective Temperature</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="R2" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.4/1.2]? Confirmed Stellar Radius</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="r_Name" ucd="meta.ref;pos.frame" datatype="char" arraysize="11"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference for Confirmed Values (2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22240012&amp;notid=26&amp;-out.emph=${r_Name}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position from exoplanet archive (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position from exoplanet archive (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_224_12_table1" name="J/ApJS/224/12/table1">
+    <DESCRIPTION>Contact eclipsing binaries excluded from the Q1-Q17 DR24 Kepler pipeline transit search</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/224/12/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Input Catalog ID</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position from KIC catalog (V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_224_12_table2" name="J/ApJS/224/12/table2">
+    <DESCRIPTION>The 1910 Q1-Q17 DR24 threshold crossing events (TCEs) identified as false positive (FPs) due to ephemeris matches</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/224/12/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>TCE Kepler Identifier, Child</DESCRIPTION>
+<!-- TCE Kepler Identifier, Child \linkRole{Robovetter data} -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12&amp;-corr=PK=KIC&amp;KIC===${KIC}"/>
+    </FIELD>
+    <FIELD name="P" ucd="meta.id" datatype="short" width="2"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[1/8] TCE Planet Number, Child</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Parent" ucd="meta.id" datatype="char" arraysize="16*"><!-- ucd="ID_PARENT" -->
+      <DESCRIPTION>Matched Parent identifier (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prat" ucd="stat.fit.omc" datatype="char" arraysize="4"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>Period ratio between child and parent</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist" ucd="meta.id.parent;pos.angDistance" datatype="float" width="7" precision="1" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[0.1/41462]? Distance between child and parent</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dRow" ucd="pos;arith.diff" datatype="short" width="4" unit="pix"><!-- ucd="POS_OFFSET" -->
+      <DESCRIPTION>? Pixel (Row) offset between child and parent</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="dCol" ucd="pos;arith.diff" datatype="short" width="4" unit="pix"><!-- ucd="POS_OFFSET" -->
+      <DESCRIPTION>? Pixel (Column) offset between child and parent</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Kpmag" ucd="phot.mag;em.opt" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_EYE" -->
+      <DESCRIPTION>[0/19.4]? Parent Kepler magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="dmag" ucd="meta.id.parent;phot.mag;arith.diff" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-8/16.4]? Magnitude difference between the child and parent</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Drat" ucd="stat.fit.omc" datatype="float" width="11" precision="E4"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>[0.01/623300]? Depth ratio of the child and parent</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Cont" ucd="meta.note" datatype="char" arraysize="11"><!-- ucd="NOTE" -->
+      <DESCRIPTION>Contamination Mechanism</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Flag" ucd="meta.code.error" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/2] Unique Matching Flag (2)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_224_12_flags" name="J/ApJS/224/12/flags">
+    <DESCRIPTION>Robovetter Mnemoic flag explanations</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/224/12/flags -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/224/12/flags&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Flag" ucd="meta.code.error" datatype="char" arraysize="52*"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Flag name</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Note" ucd="meta.note" datatype="char" arraysize="728*"><!-- ucd="NOTE" -->
+      <DESCRIPTION>Flag explanation</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

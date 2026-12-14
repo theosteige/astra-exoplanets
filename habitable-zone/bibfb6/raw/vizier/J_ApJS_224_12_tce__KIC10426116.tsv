@@ -1,0 +1,46 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:58:58 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:58:59	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F224%2F12%2Ftce&-c=298.96622+%2B47.551289&-c.rs=30&-out=KIC%2CFP%2CP%2CPeriod%2CDur%2CMES%2CKOI%2CDisp%2CNFlag%2CSFlag%2CCFlag%2CEFlag%2CNote&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=298.966220+47.551289,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22240012
+#Name: J/ApJS/224/12
+#Title: Kepler planetary candidates. VII. 48-month (Coughlin+, 2016)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/224/12	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/224/12	    IVOID of underlying data collection
+#INFO	creator=Coughlin J.L.	    First author or institution
+#INFO	cites=bibcode:2016ApJS..224...12C	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/224/12	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22240012	    Dataset identifier that can be used for citation
+#INFO	publication_date=2018-09-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_224_12_tce:
+#Name: J/ApJS/224/12/tce
+#Title: Robovetter parameters for 20367 Q1-Q17 DR24 threshold crossing events (TCEs) (tables 3 and 5)
+#Column	_r	(F5.2)	Distance from center (298.96622+47.55129)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I8)	TCE Kepler Identifier	[ucd=meta.id.parent]
+#Column	FP	(A1)	VizieR added column, not part of original data	[ucd=meta.ref.url]
+#Column	P	(I2)	[1/8] TCE Planet Number	[ucd=meta.id]
+#Column	Period	(F10.6)	[0.4/727] Period of TCE in days (1)	[ucd=time.period]
+#Column	Dur	(F6.3)	[0.5/77] Duration of TCE in hours (1)	[ucd=time.duration]
+#Column	MES	(E9.2)	Multiple Event Statistic (MES) of TCE	[ucd=stat.fit.param]
+#Column	KOI	(A7)	Kepler Object of Interest	[ucd=meta.id;meta.main]
+#Column	Disp	(A2)	Robovetter Disposition (PC=planet candidate; FP=false positive)	[ucd=meta.code]
+#Column	NFlag	(I1)	[0/1] Not Transit-Like Robovetter flag	[ucd=meta.code]
+#Column	SFlag	(I1)	[0/1] Significant Secondary Robovetter flag	[ucd=meta.code]
+#Column	CFlag	(I1)	[0/1] Centroid Offset Robovetter flag	[ucd=meta.code]
+#Column	EFlag	(I1)	[0/1] Ephemeris Match Robovetter flag	[ucd=meta.code]
+#Column	Note	(a304)	Mnemonic Robovetter flags (9)	[ucd=meta.note]

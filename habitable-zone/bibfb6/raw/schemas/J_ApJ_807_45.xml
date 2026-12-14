@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:41:48 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:41:48">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJ%2F807%2F45&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_18070045" name="J/ApJ/807/45" type="results">
+  <DESCRIPTION>Potentially habitable planets orbiting M dwarfs (Dressing+, 2015)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apj/807/45">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apj/807/45">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Dressing C.D.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2015ApJ...807...45D">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2015">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/807/45">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.18070045">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2017-12-07">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_ApJ_807_45_kic" name="J/ApJ/807/45/kic">
+    <DESCRIPTION>Star sample; table added by CDS</DESCRIPTION>
+    <!-- RowName: ${KIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/807/45/kic -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/807/45/kic&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1162635/12934814] Kepler Input Catalog Identification</DESCRIPTION>
+
+<!-- No link in: \Wlay{CKIC}{Original data from catalog {\bf KIC}}{VizieR-S?KIC ${*}}{${}} -->
+    </FIELD>
+    <FIELD name="Ip" ucd="meta.ref.url" datatype="char" arraysize="1"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the 2000 injected transit signals for this star</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=18070045&amp;-out.all&amp;-corr=FK=KIC&amp;-out.max=9999&amp;KIC===${KIC}" value="${Ip}"/>
+    </FIELD>
+    <FIELD name="Nc" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of planet candidates accepted</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from KIC catalog (V/133) (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from KIC catalog (V/133) (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_807_45_table3" name="J/ApJ/807/45/table3">
+    <DESCRIPTION>Injected planets (into 2543 KIC stars)</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/807/45/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/807/45/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[1162635/12934814] Kepler Input Catalog Identification</DESCRIPTION>
+<!-- [1162635/12934814] Kepler Input Catalog Identification \linkRole{star properties} -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/807/45&amp;-corr=PK=KIC&amp;KIC===${KIC}"/>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="float" width="7" precision="3" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.5/200] Orbital period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp" ucd="phys.size.radius" datatype="float" width="6" precision="3" unit="Earth"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.5/4] Planet Radius (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Fp" ucd="phot.flux;arith.ratio" datatype="float" width="7" precision="3" unit="Earth"><!-- ucd="PHOT_FLUX_REL" -->
+      <DESCRIPTION>[0.007/807] Insolation Flux received by planet (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="St" ucd="stat.likelihood" datatype="float" width="6" precision="3"><!-- ucd="STAT_LIKELIHOOD" -->
+      <DESCRIPTION>[0/1] Recovery status of injected planet (2)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJ_807_45_table9" name="J/ApJ/807/45/table9">
+    <DESCRIPTION>Candidates accepted by our pipeline</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJ/807/45/table9 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJ/807/45/table9&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id.parent" datatype="int" width="8"><!-- ucd="ID_PARENT" -->
+      <DESCRIPTION>[2161536/12506770] Kepler Input Catalog Identification</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="float" width="7" precision="2"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>[156.01/5692.01] Kepler Object of Interest</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="12" precision="8" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.4/236] Orbital period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Per" ucd="stat.error" datatype="float" width="8" precision="E1" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.003] Negative error on Per</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Per" ucd="stat.error;stat.max" datatype="float" width="8" precision="E1" unit="d"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.004] Positive error on Per</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rp" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="Earth"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.4/11] Planet Radius (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rp" ucd="stat.error" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.05/2.1] Negative error on Rp</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Rp" ucd="stat.error;stat.max" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.06/2.1] Positive error on Rp</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Fp" ucd="phot.flux;arith.ratio" datatype="float" width="6" precision="2" unit="Earth"><!-- ucd="PHOT_FLUX_REL" -->
+      <DESCRIPTION>[0.1/551] Insolation Flux received by planet (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Fp" ucd="stat.error" datatype="float" width="6" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.04/146] Negative error on Fp</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Fp" ucd="stat.error;stat.max" datatype="float" width="6" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.05/181] Positive error on Fp</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.bib" datatype="unsignedByte" width="1"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>[0/6]? Source of planet fit parameters (2)</DESCRIPTION>
+      <VALUES null="255" />
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=18070045&amp;notid=4&amp;-out.emph=${Ref}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

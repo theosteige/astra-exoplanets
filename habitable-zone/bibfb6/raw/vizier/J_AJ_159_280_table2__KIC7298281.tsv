@@ -1,0 +1,56 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:14:58 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:14:59	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable2&-out=KIC%2CMass%2CE_Mass%2Ce_Mass%2CTeff%2CE_Teff%2Ce_Teff%2Clogg%2CE_logg%2Ce_logg%2C%5BFe%2FH%5D%2CRad%2CE_Rad%2Ce_Rad%2Crho%2CLum%2CAge%2Cf_Age%2CDist%2CAvmag%2CGOF&-out.max=50&KIC=7298281	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_51590280
+#Name: J/AJ/159/280
+#Title: Gaia-Kepler stellar properties catalog.I. KIC stars (Berger+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/aj/159/280	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/159/280	    IVOID of underlying data collection
+#INFO	creator=Berger T.A.	    First author or institution
+#INFO	cites=bibcode:2020AJ....159..280B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/159/280	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51590280	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-02-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_159_280_table2:
+#Name: J/AJ/159/280/table2
+#Title: Gaia-Kepler Stellar output parameters
+#Column	KIC	(I8)	Kepler Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	Mass	(F6.3)	[0.1/4.99] Isochrone derived stellar mass	[ucd=phys.mass]
+#Column	E_Mass	(F6.3)	[0.001/2.2] Upper error on Mass	[ucd=stat.error;stat.max]
+#Column	e_Mass	(F6.3)	[-2.23/-0.001] Lower error on Mass	[ucd=stat.error;phys.mass]
+#Column	Teff	(F7.1)	[2475/19044] Isochrone derived effective temperature	[ucd=phys.temperature.effective]
+#Column	E_Teff	(F6.1)	[1.6/4960] Upper error on Teff	[ucd=stat.error;stat.max]
+#Column	e_Teff	(F7.1)	[-4051/-3.2] Lower error on Teff	[ucd=stat.error;phys.temperature.effective]
+#Column	logg	(F6.3)	[-0.85/5.24] Isochrone derived surface gravity	[ucd=phys.gravity]
+#Column	E_logg	(F6.3)	[0.002/4.07] Upper error on logg	[ucd=stat.error;stat.max]
+#Column	e_logg	(F6.3)	[-3.27/-0.001] Lower error on logg	[ucd=stat.error]
+#Column	[Fe/H]	(F6.3)	[-2.26/0.6] Isochrone derived surface metallicity	[ucd=phys.abund.Z]
+#Column	Rad	(F7.3)	[0.13/588] Isochrone derived stellar radius	[ucd=phys.size.radius]
+#Column	E_Rad	(F7.3)	[0.001/177] Upper error on Rad	[ucd=stat.error;stat.max]
+#Column	e_Rad	(F8.3)	[-112/-0.001] Lower error on Rad	[ucd=stat.error]
+#Column	rho	(F6.3)	[-8.08/1.65] Isochrone derived density	[ucd=phys.density]
+#Column	Lum	(F6.3)	[-2.87/4.1] Isochrone derived luminosity	[ucd=phys.luminosity]
+#Column	Age	(F5.2)	[0.1/19.5] Isochrone derived age	[ucd=time.age]
+#Column	f_Age	(A1)	[*] Age flag (1)	[ucd=meta.code]
+#Column	Dist	(F7.1)	[11.9/14475] Isochrone derived distance	[ucd=pos.distance]
+#Column	Avmag	(F6.3)	[0/3.26] Isochrone derived V-band extinction	[ucd=phys.absorption]
+#Column	GOF	(F7.4)	[0/1] Combined likelihood goodness-of-fit	[ucd=stat.likelihood]
+KIC	Mass	E_Mass	e_Mass	Teff	E_Teff	e_Teff	logg	E_logg	e_logg	[Fe/H]	Rad	E_Rad	e_Rad	rho	Lum	Age	f_Age	Dist	Avmag	GOF
+ 	Msun	Msun	Msun	K	K	K	[cm/s2]	[cm/s2]	[cm/s2]	[-]	Rsun	Rsun	Rsun	[-]	[Lsun]	Gyr	 	pc	mag	
+--------	------	------	------	-------	------	-------	------	------	------	------	-------	-------	--------	------	------	-----	-	-------	------	-------
+ 7298281	 0.301	 0.008	-0.008	 3421.6	  92.2	  -73.5	 4.886	 0.008	-0.008	 0.101	  0.327	  0.007	  -0.007	 0.932	-1.877	10.17	*	   79.6	 0.000	 1.0000
+

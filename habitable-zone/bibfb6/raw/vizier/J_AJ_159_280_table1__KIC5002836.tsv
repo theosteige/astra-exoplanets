@@ -1,0 +1,48 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:56:08 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:56:08	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable1&-c=289.27325+%2B40.123112&-c.rs=5&-out=KIC%2Cgmag%2CKsmag%2Cplx%2Ce_plx%2C%5BFe%2FH%5D%2CRUWE%2CNcomp%2CKsCorr%2CState&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=289.273250+40.123112,rs=5.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_51590280
+#Name: J/AJ/159/280
+#Title: Gaia-Kepler stellar properties catalog.I. KIC stars (Berger+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/aj/159/280	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/159/280	    IVOID of underlying data collection
+#INFO	creator=Berger T.A.	    First author or institution
+#INFO	cites=bibcode:2020AJ....159..280B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/159/280	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51590280	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-02-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_159_280_table1:
+#Name: J/AJ/159/280/table1
+#Title: Gaia-Kepler Stellar input parameters
+#Column	_r	(F5.3)	Distance from center (289.27325000+40.12311200)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I8)	Kepler Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	gmag	(F7.4)	[6.24/22.1] g band magnitude (1)	[ucd=phot.mag;em.opt.B]
+#Column	Ksmag	(F7.4)	[4.33/21.9] Ks band magnitude (2)	[ucd=phot.mag;em.IR.K]
+#Column	plx	(F7.4)	[0.001/83.6] Gaia DR2 Parallax	[ucd=pos.parallax.trig]
+#Column	e_plx	(F7.4)	[0.01/1.3] Uncertainty in Par	[ucd=stat.error;pos.parallax]
+#Column	[Fe/H]	(F6.3)	[-2.56/0.75]? Spectroscopic metallicity (3)	[ucd=phys.abund.Z]
+#Column	RUWE	(F7.4)	[0.63/73.5] Re-normalized unit-weight error (4)	[ucd=phot.mag]
+#Column	Ncomp	(I1)	[0/6]? Number, Gaia DR2 companions within 4"	[ucd=meta.number;phys.atmol.number]
+#Column	KsCorr	(a14)	Potential corrections compared to 2MASS Ks (5)	[ucd=phot.mag;em.IR.K]
+#Column	State	(A5)	[RGB clump] Evolutionary State (6)	[ucd=meta.code.class]
+_r	KIC	gmag	Ksmag	plx	e_plx	[Fe/H]	RUWE	Ncomp	KsCorr	State
+arcsec	 	mag	mag	mas	mas	[-]	 	 	 	
+-----	--------	-------	-------	-------	-------	------	-------	-	--------------	-----
+0.000	 5002836	14.7146	 9.1630	35.5349	 0.0250	-0.317	 0.9428	0	              	
+

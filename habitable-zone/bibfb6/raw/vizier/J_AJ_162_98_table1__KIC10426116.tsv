@@ -1,0 +1,41 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:11:32 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:11:33	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F162%2F98%2Ftable1&-c=298.96622+%2B47.551289&-c.rs=5&-out=KIC%2CTeff%2Clogg%2CDist%2CW1-W3%2CNFlare%2Cpval&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=298.966220+47.551289,rs=5.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_51620098
+#Name: J/AJ/162/98
+#Title: Sample of active stars with composite light curves (Bromley+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/aj/162/98	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/162/98	    IVOID of underlying data collection
+#INFO	creator=Bromley B.C.	    First author or institution
+#INFO	cites=bibcode:2021AJ....162...98B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/162/98	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51620098	    Dataset identifier that can be used for citation
+#INFO	publication_date=2022-03-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_AJ_162_98_table1:
+#Name: J/AJ/162/98/table1
+#Title: The complete active stars with composite light curves
+#Column	_r	(F4.2)	Distance from center (298.96622+47.55129)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	KIC	(A8)	Kepler Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	Teff	(I5)	[2661/11048]? Effective temperature (1)	[ucd=phys.temperature.effective]
+#Column	logg	(F6.3)	[-0.04/5.29]? log, surface gravity (1)	[ucd=phys.gravity]
+#Column	Dist	(E9.2)	[48.6/58820]? Gaia DR2 distance (2)	[ucd=pos.distance;src.orbital]
+#Column	W1-W3	(F6.3)	[-1.33/4.67]? WISE W1-W3 color	[ucd=phot.color;em.IR;em.IR]
+#Column	NFlare	(I3)	[10/250] Number of flares identified	[ucd=meta.number]
+#Column	pval	(E9.2)	[1.5e-6/1] p-value of no-flare hypothesis test	[ucd=stat.fit.goodness]

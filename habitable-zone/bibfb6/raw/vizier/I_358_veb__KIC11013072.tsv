@@ -1,0 +1,40 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:05:15 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:05:15	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb&-c=281.91684+%2B48.550259&-c.rs=30&-out=Source%2CRank%2CFreq%2Ce_Freq%2CDepthGauss1%2CDepthGauss2&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=281.916840+48.550259,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_1358
+#Name: I/358
+#Title: Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/358	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1358....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/358	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1358	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_358_veb:
+#Name: I/358/veb
+#Title: Properties of the eclipsing binaries resulting from the variability analysis (vari_eclipsing_binary)
+#Column	_r	(F6.3)	Distance from center (281.91684000000+48.55025900000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source	(I19)	Unique source identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	Rank	(F11.8)	[0/1] Number between 0 (worst) and 1 (best) (global_ranking)	[ucd=stat.error]
+#Column	Freq	(F22.19)	Frequency of geometric model of the eclipsing binary light curve (frequency)	[ucd=src.orbital]
+#Column	e_Freq	(D14.7)	Uncertainty of frequency (frequency_error)	[ucd=stat.error;src.orbital]
+#Column	DepthGauss1	(D14.7)	? Magnitude depth of Gaussian 1 component (geom_model_gaussian1_depth)	[ucd=src.var.amplitude]
+#Column	DepthGauss2	(D13.6)	? Magnitude depth of Gaussian2 component (geom_model_gaussian2_depth)	[ucd=src.var.amplitude]

@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:40:34 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:40:34">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F152%2F8&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51520008" name="J/AJ/152/8" type="results">
+  <DESCRIPTION>Impact of stellar multiplicity on planetary systems I. (Kraus+, 2016)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/152/8">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/152/8">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Kraus A.L.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2016AJ....152....8K">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2016">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/152/8">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51520008">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2017-10-13">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_AJ_152_8_table1" name="J/AJ/152/8/table1">
+    <DESCRIPTION>Kepler objects of interest</DESCRIPTION>
+    <!-- RowName: ${KOI} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Type" ucd="meta.code.class" datatype="char" arraysize="2"><!-- ucd="CLASS_CODE" -->
+      <DESCRIPTION>Candidate type (C=Candidate or confirmed planet host, FP=False Positive)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest number</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Prop" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of properties for this candidate binary system (table7)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="I/PSF" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Iml" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging detection limits (table4)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMl" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 NRM detection limits (table2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMc" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a Keck/NIRC2 NRM candidate companion (table3)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table3&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="char" arraysize="12" xtype="hms"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Hour of Right Ascension (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="char" arraysize="12" xtype="dms"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Degree of Declination (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Kpmag" ucd="phot.mag;em.opt" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_EYE" -->
+      <DESCRIPTION>[7.84/17.48] Kepler magnitude (m_Kp_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ksmag" ucd="phot.mag;em.IR.K" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>[6.49/13.56] 2MASS Ks band magnitude (m_Ks_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[3068/9071] Effective temperature (T_eff_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="short" width="3" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[58/317] Uncertainty in Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mass1" ucd="phys.mass" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.125/1.849] Primary mass (M_prim_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Mass1" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.021/0.403] Upper uncertainty in Mass1</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Mass1" ucd="stat.error" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.485] Lower uncertainty in Mass1</DESCRIPTION>
+    </FIELD>
+    <FIELD name="UDist" ucd="pos.distance;pos.heliocentric" datatype="float" width="6" precision="1" unit="pc"><!-- ucd="POS_GAL_HC" -->
+      <DESCRIPTION>[33.9/2761.6] Uncorrected distance (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_UDist" ucd="stat.error;stat.max" datatype="float" width="5" precision="1" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[1.1/993.9] Upper uncertainty in UDist</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_UDist" ucd="stat.error" datatype="float" width="5" precision="1" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[1.1/378.7] Lower uncertainty in UDist</DESCRIPTION>
+    </FIELD>
+    <FIELD name="CDist" ucd="pos.distance;pos.heliocentric" datatype="float" width="6" precision="1" unit="pc"><!-- ucd="POS_GAL_HC" -->
+      <DESCRIPTION>[33.9/2764.3] Corrected distance (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Kepler" ucd="meta.id" datatype="short" width="3"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>? Kepler number when available (for the hosts of confirmed planets)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="OName" ucd="meta.id" datatype="char" arraysize="8"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Other name</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.ref;pos.frame" datatype="char" arraysize="41*"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference by which the false positives have been rejected (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="V/133" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the data from the Kepler Input Catalog (cat. V/133) within 1.5''</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;-c=${+RAJ2000}${+DEJ2000}&amp;-c.eq=J2000.000,rs=1.5"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_152_8_table2" name="J/AJ/152/8/table2">
+    <DESCRIPTION>Keck/NIRC2 Non-Redundant aperture Masking (NRM) detection limits</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/152/8/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest number</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prop" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of properties for this candidate binary system (table7)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="I/PSF" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Iml" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging detection limits (table4)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="P" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Indicates stellar parameters (table1)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMc" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a Keck/NIRC2 NRM candidate companion (table3)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table3&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="MJD" ucd="time.epoch" datatype="double" width="8" precision="2" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Modified Julian Date of the observation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Date" ucd="time.epoch;obs" datatype="char" arraysize="10" xtype="timestamp"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>UT date of the observation</DESCRIPTION>
+      <VALUES null=" " />
+    </FIELD>
+    <FIELD name="Nf" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[3/18] Number of frames obtained (N_frames_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L15" ucd="phot.mag" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[0/4.12] Magnitude limit at 15mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L20" ucd="phot.mag" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[0.01/4.85] Magnitude limit at 20mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L30" ucd="phot.mag" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[0.33/5.78] Magnitude limit at 30mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L40-160" ucd="phot.mag" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[0.55/6] Magnitude limit between 40-160mas projected separation</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_152_8_table3" name="J/AJ/152/8/table3">
+    <DESCRIPTION>Keck/NIRC2 Non-Redundant aperture Masking (NRM) candidate companions</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/152/8/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Type" ucd="meta.code.class" datatype="char" arraysize="2"><!-- ucd="CLASS_CODE" -->
+      <DESCRIPTION>Candidate type (C=Candidate, FP=False Positive, or DD=Duplicate Detection)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest number</DESCRIPTION>
+<!-- Kepler Object of Interest number \linkRole{stellar parameters in table1 } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8&amp;-corr=PK=KOI&amp;KOI===${KOI}"/>
+    </FIELD>
+    <FIELD name="m_KOI" ucd="meta.code.multip" datatype="char" arraysize="3"><!-- ucd="CODE_MULT_INDEX" -->
+      <DESCRIPTION>KOI multiplicity (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prop" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of properties for this candidate binary system (table7)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="I/PSF" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Iml" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging detection limits (table4)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMl" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 NRM detection limits (table2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="MJD" ucd="time.epoch" datatype="double" width="8" precision="2" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Modified Julian Date of the observation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="dKmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0.001/5.39] Magnitude difference in K' band ({Delta}K')</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_dKmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.006/0.456] Error in dKmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="float" width="7" precision="3" unit="mas"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[16.089/208.52] Separation {rho}</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Sep" ucd="stat.error" datatype="float" width="6" precision="3" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.08/7.1] Error in Sep</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PA" ucd="pos.posAng" datatype="float" width="7" precision="3" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>[3.229/348.651] Position angle</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_PA" ucd="stat.error" datatype="float" width="6" precision="3" unit="deg"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.087/4.71] Error in PA</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_152_8_table4" name="J/AJ/152/8/table4">
+    <DESCRIPTION>Keck/NIRC2 imaging detection limits</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/152/8/table4 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Type" ucd="meta.code.class" datatype="char" arraysize="2"><!-- ucd="CLASS_CODE" -->
+      <DESCRIPTION>Candidate type (C=Candidate, FP=False Positive)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest number</DESCRIPTION>
+<!-- Kepler Object of Interest number \linkRole{stellar parameters in table1 } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8&amp;-corr=PK=KOI&amp;KOI===${KOI}"/>
+    </FIELD>
+    <FIELD name="Prop" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of properties for this candidate binary system (table7)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="I/PSF" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMl" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 NRM detection limits (table2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMc" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a Keck/NIRC2 NRM candidate companion (table3)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table3&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="MJD" ucd="time.epoch" datatype="double" width="8" precision="2" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Modified Julian Date of the observation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Filt" ucd="instr.setup;instr.filter" datatype="char" arraysize="2"><!-- ucd="INST_FILTER_CODE" -->
+      <DESCRIPTION>Filter used (K_c_ or K_p_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Inst" ucd="instr.setup" datatype="char" arraysize="3"><!-- ucd="INST_ID" -->
+      <DESCRIPTION>Instrument (coronagraph) used (C06)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nf" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/17] Number of frames obtained (N_fram_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Tint" ucd="time.epoch" datatype="float" width="6" precision="2" unit="s"><!-- ucd="TIME_EXPTIME" -->
+      <DESCRIPTION>[10/340] Integration time (t_int_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L150" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[2.9/6.9]? Magnitude limit at 150mas projected separation</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="L200" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[3.6/7.6]? Magnitude limit at 200mas projected separation</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="L250" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[3.8/7.7]? Magnitude limit at 250mas projected separation</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="L300" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[4/8]? Magnitude limit at 300mas projected separation</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="L400" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[4.6/8.8] Magnitude limit at 400mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L500" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[4.6/9] Magnitude limit at 500mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L700" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[3.7/10] Magnitude limit at 700mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L1000" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[4.6/10.7] Magnitude limit at 1000mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L1500" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[5/12.1] Magnitude limit at 1500mas projected separation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="L2000" ucd="phot.mag" datatype="float" width="4" precision="1" unit="mag"><!-- ucd="PHOT_MAG_LIMIT" -->
+      <DESCRIPTION>[4.9/12.7] Magnitude limit at 2000mas projected separation</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_152_8_companions" name="J/AJ/152/8/companions">
+    <DESCRIPTION>Keck/NIRC2 imaging (table5), and Keck/NIRC2 PSF-fitting (table6) candidate companions</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/152/8/companions -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/companions&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Gr" ucd="meta.id" datatype="char" arraysize="3"><!-- ucd="ID_GROUP" -->
+      <DESCRIPTION>Keck/NIRC2 group: imaging (Img), or Keck/NIRC2 PSF-fitting (PSF)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Type" ucd="meta.code.class" datatype="char" arraysize="2"><!-- ucd="CLASS_CODE" -->
+      <DESCRIPTION>Candidate type (C=Candidate, FP=False Positive, or DD=Duplicate Detection) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest number</DESCRIPTION>
+<!-- Kepler Object of Interest number \linkRole{stellar parameters in table1 } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8&amp;-corr=PK=KOI&amp;KOI===${KOI}"/>
+    </FIELD>
+    <FIELD name="m_KOI" ucd="meta.code.multip" datatype="char" arraysize="3"><!-- ucd="CODE_MULT_INDEX" -->
+      <DESCRIPTION>KOI multiplicity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prop" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of properties for this candidate binary system (table7)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Iml" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging detection limits (table4)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMl" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 NRM detection limits (table2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMc" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a Keck/NIRC2 NRM candidate companion (table3)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table3&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="MJD" ucd="time.epoch" datatype="double" width="8" precision="2" unit="d"><!-- ucd="TIME_DATE" -->
+      <DESCRIPTION>Modified Julian Date of the observation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Flt" ucd="instr.setup;instr.filter" datatype="char" arraysize="2"><!-- ucd="INST_FILTER_CODE" -->
+      <DESCRIPTION>[Kp] Filter used (Kp)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Inst" ucd="instr.setup" datatype="char" arraysize="3"><!-- ucd="INST_ID" -->
+      <DESCRIPTION>Instrument (coronagraph) used (C06)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nf" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[1/17] Number of frames obtained (N_frames_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="float" width="7" precision="2" unit="mas"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>[53.57/7949.4] Projected separation {rho}</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Sep" ucd="stat.error" datatype="float" width="5" precision="2" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.08/7.6] Uncertainty in Sep</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PA" ucd="pos.posAng" datatype="float" width="7" precision="3" unit="deg"><!-- ucd="POS_POS-ANG" -->
+      <DESCRIPTION>[0.372/359.425] Position angle</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_PA" ucd="stat.error" datatype="float" width="6" precision="3" unit="deg"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.005/1.616] Uncertainty in PA</DESCRIPTION>
+    </FIELD>
+    <FIELD name="dmag" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[-0.058/13.512] Magnitude difference between companions ({Delta}m)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_dmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/0.173] Uncertainty in dmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ref" ucd="meta.ref;pos.frame" datatype="char" arraysize="7*"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference(s) (2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51520008&amp;notid=5&amp;-out.emph=${Ref}"/>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_152_8_table7" name="J/AJ/152/8/table7">
+    <DESCRIPTION>System properties for candidate binary systems</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/152/8/table7 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table7&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Gr" ucd="meta.id" datatype="char" arraysize="1"><!-- ucd="ID_GROUP" -->
+      <DESCRIPTION>Group type (M=Masking, B=PSF fitting binary, T=PSF fitting triple, or I=Imaging)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="KOI" ucd="meta.id;meta.main" datatype="short" width="4"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Object of Interest number</DESCRIPTION>
+<!-- Kepler Object of Interest number \linkRole{stellar parameters in table1 } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8&amp;-corr=PK=KOI&amp;KOI===${KOI}"/>
+    </FIELD>
+    <FIELD name="I/PSF" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Iml" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 imaging detection limits (table4)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMl" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>Number of Keck/NIRC2 NRM detection limits (table2)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="NRMc" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Indicates a Keck/NIRC2 NRM candidate companion (table3)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/AJ/152/8/table3&amp;KOI=${KOI}"/>
+    </FIELD>
+    <FIELD name="l_Mass2" ucd="meta.code.error" datatype="char" arraysize="1"><!-- ucd="CODE_LIMIT" -->
+      <DESCRIPTION>[&lt;] Upper limit flag on Mass2</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mass2" ucd="phys.mass" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.099/1.597] Secondary mass (M_sec_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="l_M2/M1" ucd="meta.code.error" datatype="char" arraysize="1"><!-- ucd="CODE_LIMIT" -->
+      <DESCRIPTION>[&lt;] Upper limit flag on M2/M1</DESCRIPTION>
+    </FIELD>
+    <FIELD name="M2/M1" ucd="phys.mass;arith.ratio" datatype="float" width="6" precision="3"><!-- ucd="PHYS_MASS_RATIO" -->
+      <DESCRIPTION>[0.068/1.021] Ratio of secondary to primary masses (q)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="float" width="7" precision="1" unit="AU"><!-- ucd="ORBIT_DISTANCE" -->
+      <DESCRIPTION>[4.7/12439.1] Separation</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

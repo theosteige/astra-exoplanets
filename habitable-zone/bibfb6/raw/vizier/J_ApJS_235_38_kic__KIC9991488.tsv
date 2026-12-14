@@ -1,0 +1,46 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:51:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:51:58	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38%2Fkic&-c=281.06805+%2B46.974682&-c.rs=30&-out=KIC%2CPapVII%2CM17%2CNinv%2CNscr%2CHZ%2CFP%2CNttv&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=281.068050+46.974682,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22350038
+#Name: J/ApJS/235/38
+#Title: Kepler planetary cand. VIII. DR25 reliability (Thompson+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/235/38	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/235/38	    IVOID of underlying data collection
+#INFO	creator=Thompson S.E.	    First author or institution
+#INFO	cites=bibcode:2018ApJS..235...38T	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/235/38	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22350038	    Dataset identifier that can be used for citation
+#INFO	publication_date=2020-01-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_235_38_kic:
+#Name: J/ApJS/235/38/kic
+#Title: List of KIC stars studied in this paper; table added by CDS
+#Column	_r	(F5.2)	Distance from center (281.06805+46.97468)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	KIC	(I9)	[757099/100001645] Kepler Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	PapVII	(I3)	Data from Paper VII (Coughlin+, 2016, J/ApJS/224/12) for this KIC	[ucd=meta.ref.url]
+#Column	M17	(I3)	Display data from Mathur+, 2017, J/ApJS/229/30	[ucd=meta.ref.url]
+#Column	Ninv	(I3)	Number of invTCEs for this KIC (link to table 1)	[ucd=meta.number]
+#Column	Nscr	(I3)	Number of scrTCEs for this KIC (link to table 2)	[ucd=meta.number]
+#Column	HZ	(I3)	Has habitable zone planet candidate(s) (link to table 7)	[ucd=meta.ref.url]
+#Column	FP	(I3)	False positive TCEs (link to table 8)	[ucd=meta.ref.url]
+#Column	Nttv	(I5)	Number of transit-timing variation (TTV) measurements for this KIC (link to table 6)	[ucd=meta.number]
+_r	KIC	PapVII	M17	Ninv	Nscr	HZ	FP	Nttv
+arcsec	 	 	 	 	 	 	 	
+-----	---------	---	---	---	---	---	---	-----
+ 0.00	  9991488	  0	  1	  1	  0	  0	  0	    0
+

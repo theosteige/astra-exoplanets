@@ -1,0 +1,45 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:22:27 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:22:37	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F139%2Ftable5&-c=290.03885+%2B40.662689&-c.rs=10&-out=LSPM%2CGaia%2CNAO%2CNGaia%2CTIC%2C_RA%2C_DE&-out.add=_r&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=290.038850+40.662689,rs=10.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_51590139
+#Name: J/AJ/159/139
+#Title: Multiple M dwarf stars with Robo-AO and Gaia DR2 (Lamman+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/aj/159/139	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/159/139	    IVOID of underlying data collection
+#INFO	creator=Lamman C.	    First author or institution
+#INFO	cites=bibcode:2020AJ....159..139L	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/159/139	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51590139	    Dataset identifier that can be used for citation
+#INFO	publication_date=2020-10-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_159_139_table5:
+#Name: J/AJ/159/139/table5
+#Title: Cross-match between LSPM (I/298) and Gaia DR2 (I/345)
+#Column	_r	(F5.2)	Distance from center (290.03885+40.66269)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	LSPM	(A11)	Star name from Lepine+, 2005, I/298	[ucd=meta.id;meta.main]
+#Column	Gaia	(I19)	? Gaia DR2 identifier	[ucd=meta.id.cross]
+#Column	NAO	(I1)	[0/3] Number of potential companions resolved by Robo-AO	[ucd=meta.number]
+#Column	NGaia	(I1)	[0/1] Number of potential companions resolved by Gaia DR2	[ucd=meta.number]
+#Column	TIC	(I10)	[1027083/2053833655]? Closest star in the Tess Input Catalog (IV/38)	[ucd=meta.id.cross]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+_r	LSPM	Gaia	NAO	NGaia	TIC	_RA	_DE
+arcsec	 	 	 	 	 	deg	deg
+-----	-----------	-------------------	-	-	----------	---------	---------
+ 0.04	J1920+4039 	2101386730386703104	0	0	 122295332	290.03886	+40.66268
+

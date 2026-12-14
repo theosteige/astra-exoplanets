@@ -1,0 +1,45 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:14:35 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:14:35	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F678%2FA24%2Ftablec1&-out=KIC%2CProtACF%2CLPH%2CProtGPS%2ChIP%2CSNR%2CProtFin%2CMethod%2CProtMcQ14%2CProtS21&-out.max=50&KIC=11013072	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_36780024
+#Name: J/A+A/678/A24
+#Title: New rotation periods of 67163 Kepler stars (Reinhold+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/678/a24	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/678/a24	    IVOID of underlying data collection
+#INFO	creator=Reinhold T.	    First author or institution
+#INFO	cites=bibcode:2023A&A...678A..24R	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/678/A24	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36780024	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_678_A24_tablec1:
+#Name: J/A+A/678/A24/tablec1
+#Title: Periods measured with the ACF and the GPS methods, including a final rotation period
+#Column	KIC	(I8)	KIC number	[ucd=meta.id;meta.main]
+#Column	ProtACF	(F5.2)	ACF rotation period	[ucd=time.period]
+#Column	LPH	(F5.2)	Local ACF peak height	[ucd=phys.size]
+#Column	ProtGPS	(F5.2)	GPS rotation period	[ucd=time.period]
+#Column	hIP	(F5.2)	Inflection point peak height	[ucd=stat.fit.param]
+#Column	SNR	(F7.1)	Signal-to-noise ratio	[ucd=stat.snr]
+#Column	ProtFin	(F5.2)	Final rotation period	[ucd=time.period]
+#Column	Method	(A3)	ACF or GPS method used	[ucd=meta.note]
+#Column	ProtMcQ14	(F5.2)	McQuillan et al. (2014ApJS..211...24M, Cat. J/ApJS/211/24) rotation period	[ucd=time.period]
+#Column	ProtS21	(F6.2)	Santos et al (2021ApJS..255...17S, Cat. J/ApJS/255/17) rotation period	[ucd=time.period]
+KIC	ProtACF	LPH	ProtGPS	hIP	SNR	ProtFin	Method	ProtMcQ14	ProtS21
+ 	d	 	d	 	 	d	 	d	d
+--------	-----	-----	-----	-----	-------	-----	---	-----	------
+11013072	37.87	 0.36	42.81	 1.08	   56.9	42.81	GPS	38.42	 38.24
+

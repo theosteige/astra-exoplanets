@@ -1,0 +1,44 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T13:01:29 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T13:01:30	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F254%2F39%2Ftable2&-c=290.03885+%2B40.662689&-c.rs=30&-out=TIC%2CTOI%2CName%2CTdisp%2CEdisp%2CTmag%2CPer%2Ce_Per%2CTdur%2CTdepth%2CComment&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=290.038850+40.662689,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22540039
+#Name: J/ApJS/254/39
+#Title: Exoplanet candidates from TESS first 2yr obs (Guerrero+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/254/39	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/254/39	    IVOID of underlying data collection
+#INFO	creator=Guerrero N.M.	    First author or institution
+#INFO	cites=bibcode:2021ApJS..254...39G	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/254/39	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22540039	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-06-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_254_39_table2:
+#Name: J/ApJS/254/39/table2
+#Title: TOI catalog, release 2020-10-18, including sectors S0001-S0026
+#Column	_r	(F6.3)	Distance from center (290.038850+40.662689)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	Unique identifier from the TESS Input Cat	[ucd=meta.id.parent]
+#Column	TOI	(F7.2)	[101.01/2321.01] Unique identifier for each TOI planet candidate for the star	[ucd=meta.id;meta.main]
+#Column	Name	(A6)	TESS planet name	[ucd=meta.id]
+#Column	Tdisp	(A2)	TOI Disposition: PC=planet candidates (1984 occurrences) or "KP"=known planets (256 occurrences)	[ucd=meta.code]
+#Column	Edisp	(A3)	EXOFOP Disposition (3)	[ucd=meta.code]
+#Column	Tmag	(F8.5)	[4.6/18.4] TESS magnitude, Vega calibration	[ucd=phot.mag;em.opt]
+#Column	Per	(F10.6)	[0.24/340.4]? Orbital Period Value (4)	[ucd=time.period]
+#Column	e_Per	(E10.3)	[0/0.13]? Orbital Period Error (4)	[ucd=stat.error]
+#Column	Tdur	(F10.7)	[0.3/32.2] Transit Duration Value, from first to fourth contact	[ucd=stat.value]
+#Column	Tdepth	(F13.6)	[19.6/432049] Transit Depth Value, parts per million	[ucd=src.var.amplitude]
+#Column	Comment	(a352)	Public Comment (6)	[ucd=meta.note]

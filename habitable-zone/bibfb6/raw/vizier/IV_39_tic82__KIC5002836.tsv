@@ -1,0 +1,57 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:55:19 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:55:20	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=289.27325+%2B40.123112&-c.rs=10&-out=TIC%2CKIC%2CGAIA%2C2MASS%2CTmag%2CGmag%2CTeff%2Clogg%2C%5BM%2FH%5D%2CRad%2CMass%2CLum%2CLClass%2CDist%2CNcont%2CRcont%2CDisp%2Cm_TIC%2CWDFl&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=289.273250+40.123112,rs=10.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_4039
+#Name: IV/39
+#Title: TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)
+#INFO	ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	creator=Paegert M.	    First author or institution
+#INFO	cites=bibcode:2021arXiv210804778P	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/39	    Dataset landing page
+#INFO	publication_date=2024-02-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	IV_39_tic82:
+#Name: IV/39/tic82
+#Title: Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.2 (TIC-8.2), outpout (on a total of 1,727,987,580 sources)
+#Column	_r	(F6.3)	Distance from center (289.27325000000+40.12311200000)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	TIC	(I11)	[1/10005000540] TESS Input Catalog identifier ( ID ) (1)	[ucd=meta.id;meta.main]
+#Column	KIC	(I8)	[1/13161029]? KIC identifier	[ucd=meta.id]
+#Column	GAIA	(I19)	? GAIA DR2 identifier	[ucd=meta.id]
+#Column	2MASS	(a17)	2MASS identifier (HHMMSSss+DDMMSSs, J2000) (TWOMASS)	[ucd=meta.id]
+#Column	Tmag	(F6.3)	[-1.8/27.4] TESS magnitude (9)	[ucd=phot.mag;em.opt]
+#Column	Gmag	(F9.6)	[1.7/23.5]? GAIA DR2 G magnitude (GAIAmag)	[ucd=phot.mag;em.opt]
+#Column	Teff	(F7.1)	[2717/79742]? Effective temperature (11)	[ucd=phys.temperature.effective]
+#Column	logg	(F7.4)	[3/6.6]? Log of the surface gravity (13)	[ucd=phys.gravity]
+#Column	[M/H]	(F7.4)	[-4.7/1.4]? Metallicity (MH) (14)	[ucd=phys.abund.Z]
+#Column	Rad	(F8.3)	[0.05/2753]? Radius (rad) (16)	[ucd=phys.size.radius]
+#Column	Mass	(F6.3)	[0.08/3.3]? Mass (17)	[ucd=phys.mass]
+#Column	Lum	(F10.5)	[0/5917]? Stellar luminosity; Rad^2^*(Teff/5772)^4^	[ucd=phys.luminosity]
+#Column	LClass	(a8)	Luminosity Class (lumclass) (18)	[ucd=src.class.luminosity]
+#Column	Dist	(F12.4)	[1/1567769]? Distance from Bailer-Jones+ (2018, I/347) (d)	[ucd=pos.distance;pos.heliocentric]
+#Column	Ncont	(I5)	[6/15080]? Number of contaminants found within 10" of the star, used in the calculation of the contamination ratio (numcont)	[ucd=meta.number]
+#Column	Rcont	(F10.4)	[0/40556]? Contamination ratio (contratio) (20)	[ucd=stat.fit.omc]
+#Column	Disp	(a9)	Disposition type (disposition) (21)	[ucd=meta.code]
+#Column	m_TIC	(I11)	[42/10005000536]? TIC ID of the 'other' object in DUPLICATE, or SPLIT set of stars (duplicate_id)	[ucd=meta.code.multip]
+#Column	WDFl	(I2)	[-1/1]? 1=star in Gaia's photometric White Dwarf region (wdflag)	[ucd=meta.code]
+_r	TIC	KIC	GAIA	2MASS	Tmag	Gmag	Teff	logg	[M/H]	Rad	Mass	Lum	LClass	Dist	Ncont	Rcont	Disp	m_TIC	WDFl
+arcsec	 	 	 	 	mag	mag	K	[cm/s2]	[Sun]	Rsun	Msun	Lsun	 	pc	 	 	 	 	
+------	-----------	--------	-------------------	-----------------	------	---------	-------	-------	-------	--------	------	----------	--------	------------	-----	----------	---------	-----------	--
+ 0.023	  121947405	 5002836	2101253861278205824	19170558+4007235 	11.487	12.676700	 3441.0	 4.9036	       	   0.321	 0.300	   0.01298	DWARF   	     28.1421	  456	    0.0455	         	           	 0
+

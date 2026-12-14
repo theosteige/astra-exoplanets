@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:39:28 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:39:29">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F249%2F18&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22490018" name="J/ApJS/249/18" type="results">
+  <DESCRIPTION>The ZTF catalog of periodic variable stars (Chen+, 2020)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/249/18">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/249/18">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Chen X.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2020ApJS..249...18C">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2020">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/249/18">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22490018">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2024-06-07">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TIMESYS ID="time_1" refposition="HELIOCENTER" timeorigin="2400000.500000" timescale="UNKNOWN"/>
+  <TABLE ID="J_ApJS_249_18_table2" name="J/ApJS/249/18/table2">
+    <DESCRIPTION>ZTF variables catalog</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/249/18/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ID" ucd="meta.id;meta.main" datatype="char" arraysize="22"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>ZTF variables catalog identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/249/18/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Seq" ucd="meta.id" datatype="int" width="6"><!-- ucd="ID_NUMBER" -->
+      <DESCRIPTION>[1/781604] Internal source identifier</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Per" ucd="time.period" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.03/973.5] Period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R21" ucd="phot.mag;arith.ratio" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[0/71] Amplitude ratio (a_2_/a_1_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="phi21" ucd="time;arith.diff" datatype="float" width="6" precision="3"><!-- ucd="TIME_DIFF" -->
+      <DESCRIPTION>[3.14/9.5] Phase difference ({phi}_2_-2*{phi}_1_)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="T0" ucd="time.epoch" ref="time_1" datatype="double" width="13" precision="7" unit="d"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>HJD of minimum; HJD-2400000.5</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>[11.7/22]? Mean Palomar/ZTF g band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rmag" ucd="phot.mag;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>[11.2/21.4]? Mean Palomar/ZTF r band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Per-g" ucd="time.period" datatype="double" width="13" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.02/18340]? Period determined in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Per-r" ucd="time.period" datatype="double" width="13" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.02/13242]? Period determined in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ng" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/2084] Number of detections in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nr" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/3300] Number of detections in r band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R21-g" ucd="phot.mag;arith.ratio" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[0/96] Ratio of a_2_/a_1_ in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R21-r" ucd="phot.mag;arith.ratio" datatype="float" width="6" precision="3"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[0/71] Ratio of a_2_/a_1_ in r band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="phi21-g" ucd="time;arith.diff" datatype="float" width="6" precision="3"><!-- ucd="TIME_DIFF" -->
+      <DESCRIPTION>[0/9.5] The {phi}_2_-2*{phi}_1_ in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="phi21-r" ucd="time;arith.diff" datatype="float" width="6" precision="3"><!-- ucd="TIME_DIFF" -->
+      <DESCRIPTION>[0/9.5] The {phi}_2_-2*{phi}_1_ in r band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R2-g" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-0.96/1] R-square in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="R2-r" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[-0.05/1] R-square in r band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gAmp" ucd="phot.mag;arith.ratio" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[0.006/8.11]? Amplitude in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rAmp" ucd="phot.mag;arith.ratio" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[0.01/7]? Amplitude in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="log(FAP-g)" ucd="stat.fit.goodness" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-226.2/0] False alarm probability in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="log(FAP-r)" ucd="stat.fit.goodness" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-223.2/0] False alarm probability in r band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Type" ucd="src.class" datatype="char" arraysize="5*"><!-- ucd="CLASS_OBJECT" -->
+      <DESCRIPTION>Variable type (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22490018&amp;notid=1&amp;-out.emph=${Type}"/>
+    </FIELD>
+    <FIELD name="Dmin-g" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0/2.5] Minimum difference in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dmin-r" ucd="phot.mag;arith.diff" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>[0/2.6] Minimum difference in r band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_249_18_table3" name="J/ApJS/249/18/table3">
+    <DESCRIPTION>ZTF suspected variables catalog</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/249/18/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ID" ucd="meta.id;meta.main" datatype="char" arraysize="22"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>ZTF variables catalog identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/249/18/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>[11.1/22.1]? Mean Palomar/ZTF g band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rmag" ucd="phot.mag;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>[11.2/21.6]? Mean Palomar/ZTF r band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Per-g" ucd="time.period" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.02/969]? Period determined in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Per-r" ucd="time.period" datatype="double" width="11" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.02/956]? Period determined in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="gAmp" ucd="phot.mag;arith.ratio" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[0.01/6]? Amplitude in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rAmp" ucd="phot.mag;arith.ratio" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_RATIO" -->
+      <DESCRIPTION>[0.008/5.7]? Amplitude in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ng" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/1220] Number of detections in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nr" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/1668] Number of detections in r band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="log(FAP-g)" ucd="stat.fit.goodness" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-124.4/0] False alarm probability in g band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="log(FAP-r)" ucd="stat.fit.goodness" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-115.5/0] False alarm probability in r band</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

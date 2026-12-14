@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:38:15 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:38:15">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F159%2F280&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51590280" name="J/AJ/159/280" type="results">
+  <DESCRIPTION>Gaia-Kepler stellar properties catalog.I. KIC stars (Berger+, 2020)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/159/280">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/159/280">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Berger T.A.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2020AJ....159..280B">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2020">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/159/280">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51590280">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2021-02-02">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_AJ_159_280_table1" name="J/AJ/159/280/table1">
+    <DESCRIPTION>Gaia-Kepler Stellar input parameters</DESCRIPTION>
+    <!-- RowName: ${KIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/159/280/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/280/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Input Catalog identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>[6.24/22.1] g band magnitude (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_gmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.18] Uncertainty in gmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ksmag" ucd="phot.mag;em.IR.K" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>[4.33/21.9] Ks band magnitude (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Ksmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.11] Uncertainty in Ksmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plx" ucd="pos.parallax.trig" datatype="float" width="7" precision="4" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>[0.001/83.6] Gaia DR2 Parallax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_plx" ucd="stat.error;pos.parallax" datatype="float" width="7" precision="4" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/1.3] Uncertainty in Par</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]" ucd="phys.abund.Z" datatype="float" width="6" precision="3"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-2.56/0.75]? Spectroscopic metallicity (3)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_[Fe/H]" ucd="stat.error;phys.abund.Fe" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.15]? Uncertainty in [Fe/H]</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RUWE" ucd="phot.mag" datatype="float" width="7" precision="4"><!-- ucd="PHOT_MAG_UNDEF" -->
+      <DESCRIPTION>[0.63/73.5] Re-normalized unit-weight error (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ncomp" ucd="meta.number;phys.atmol.number" datatype="unsignedByte" width="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/6]? Number, Gaia DR2 companions within 4"</DESCRIPTION>
+      <VALUES null="255" />
+    </FIELD>
+    <FIELD name="KsCorr" ucd="phot.mag;em.IR.K" datatype="char" arraysize="14*"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>Potential corrections compared to 2MASS Ks (5)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=51590280&amp;notid=5&amp;-out.emph=${KsCorr}"/>
+    </FIELD>
+    <FIELD name="State" ucd="meta.code.class" datatype="char" arraysize="5"><!-- ucd="CLASS_CODE" -->
+      <DESCRIPTION>[RGB clump] Evolutionary State (6)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="output" ucd="meta.ref.url" datatype="char" arraysize="1"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Stellar output parameters (link to table2)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=51590280&amp;-out.all&amp;-corr=FK=KIC&amp;-out.max=9999&amp;KIC===${KIC}" value="${output}"/>
+    </FIELD>
+    <FIELD name="KSPC" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from J/ApJS/229/30</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/229/30/catalog&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="12" precision="8" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position from Kepler Input Catalog (V/133) (right ascension part)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="12" precision="8" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position from Kepler Input Catalog (V/133) (declination part)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_AJ_159_280_table2" name="J/AJ/159/280/table2">
+    <DESCRIPTION>Gaia-Kepler Stellar output parameters</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/159/280/table2 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/280/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Input Catalog identifier</DESCRIPTION>
+<!-- Kepler Input Catalog identifier \linkRole{Stellar input parameters (link to table1) } -->
+
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/159/280&amp;-corr=PK=KIC&amp;KIC===${KIC}"/>
+    </FIELD>
+    <FIELD name="Mass" ucd="phys.mass" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.1/4.99] Isochrone derived stellar mass</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Mass" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/2.2] Upper error on Mass</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Mass" ucd="stat.error;phys.mass" datatype="float" width="6" precision="3" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-2.23/-0.001] Lower error on Mass</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="float" width="7" precision="1" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2475/19044] Isochrone derived effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Teff" ucd="stat.error;stat.max" datatype="float" width="6" precision="1" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[1.6/4960] Upper error on Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="float" width="7" precision="1" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-4051/-3.2] Lower error on Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="logg" ucd="phys.gravity" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>[-0.85/5.24] Isochrone derived surface gravity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_logg" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.002/4.07] Upper error on logg</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_logg" ucd="stat.error" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-3.27/-0.001] Lower error on logg</DESCRIPTION>
+    </FIELD>
+    <FIELD name="[Fe/H]" ucd="phys.abund.Z" datatype="float" width="6" precision="3"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-2.26/0.6] Isochrone derived surface metallicity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_[Fe/H]" ucd="stat.error;stat.max" datatype="float" width="6" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.002/0.68] Upper error on [Fe/H]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_[Fe/H]" ucd="stat.error;phys.abund.Fe" datatype="float" width="6" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-0.6/-0.002] Lower error on [Fe/H]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rad" ucd="phys.size.radius" datatype="float" width="7" precision="3" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.13/588] Isochrone derived stellar radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Rad" ucd="stat.error;stat.max" datatype="float" width="7" precision="3" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.001/177] Upper error on Rad</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rad" ucd="stat.error" datatype="double" width="8" precision="3" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-112/-0.001] Lower error on Rad</DESCRIPTION>
+    </FIELD>
+    <FIELD name="rho" ucd="phys.density" datatype="float" width="6" precision="3"><!-- ucd="PHYS_DENSITY_MASS_VOL" -->
+      <DESCRIPTION>[-8.08/1.65] Isochrone derived density</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_rho" ucd="stat.error;stat.max" datatype="float" width="6" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-8.37/1.92] Upper error on rho</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_rho" ucd="stat.error" datatype="float" width="6" precision="3"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-8.5/1.08] Lower error on rho</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Lum" ucd="phys.luminosity" datatype="float" width="6" precision="3" unit="log(solLum)"><!-- ucd="PHYS_LUMINOSITY_GENERAL" -->
+      <DESCRIPTION>[-2.87/4.1] Isochrone derived luminosity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Lum" ucd="stat.error;stat.max" datatype="float" width="6" precision="3" unit="log(solLum)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-4/3.87] Upper error on Lum</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Lum" ucd="stat.error" datatype="float" width="6" precision="3" unit="log(solLum)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-3.91/3.6] Lower error on Lum</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Age" ucd="time.age" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>[0.1/19.5] Isochrone derived age</DESCRIPTION>
+    </FIELD>
+    <FIELD name="f_Age" ucd="meta.code" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[*] Age flag (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Age" ucd="stat.error;stat.max" datatype="float" width="5" precision="2" unit="Gyr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/18] Upper error on Age</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Age" ucd="stat.error;time.age" datatype="float" width="6" precision="2" unit="Gyr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-17.5/0] Lower error on Age</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist" ucd="pos.distance" datatype="float" width="7" precision="1" unit="pc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>[11.9/14475] Isochrone derived distance</DESCRIPTION>
+    </FIELD>
+    <FIELD name="E_Dist" ucd="stat.error;stat.max" datatype="float" width="6" precision="1" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.3/5385] Upper error on Dist</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Dist" ucd="stat.error" datatype="float" width="7" precision="1" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[-4525/-0.3] Lower error on Dist</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Avmag" ucd="phys.absorption" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_EXTINCTION_ISM" -->
+      <DESCRIPTION>[0/3.26] Isochrone derived V-band extinction</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GOF" ucd="stat.likelihood" datatype="float" width="7" precision="4"><!-- ucd="STAT_LIKELIHOOD" -->
+      <DESCRIPTION>[0/1] Combined likelihood goodness-of-fit</DESCRIPTION>
+    </FIELD>
+    <FIELD name="TAMS" ucd="time.age;meta.main" datatype="float" width="7" precision="2" unit="Gyr"><!-- ucd="TIME_AGE" -->
+      <DESCRIPTION>[0.1/2842] Terminal age of the main sequence</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

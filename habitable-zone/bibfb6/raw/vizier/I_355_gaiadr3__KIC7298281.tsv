@@ -1,0 +1,81 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T12:46:18 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T12:46:18	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=296.32117+%2B42.855789&-c.rs=30&-out=Source%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CPM%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CRUWE%2Cepsi%2Csepsi%2CIPDfmp%2CIPDfow%2CDup%2CNSS%2CVarFlag%2CGmag%2CBPmag%2CRPmag%2CBP-RP%2CE%28BP%2FRP%29%2CTeff%2Clogg%2C%5BFe%2FH%5D%2CDist%2CAG&-out.add=_r&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=296.321170+42.855789,rs=30.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_1355
+#Name: I/355
+#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1355....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1355	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-12-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_355_gaiadr3:
+#Name: I/355/gaiadr3
+#Title: Gaia DR3 source catalog (1811709771 sources)
+#Column	_r	(F6.3)	Distance from center (296.32117000000+42.85578900000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source	(I19)	Unique source identifier (unique within a particular Data Release) (source_id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F9.4)	? Parallax (parallax)	[ucd=pos.parallax.trig]
+#Column	e_Plx	(F7.4)	? Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax.trig]
+#Column	PM	(F9.3)	? Total proper motion (pm)	[ucd=pos.pm;pos.eq]
+#Column	pmRA	(F9.3)	? Proper motion in right ascension direction, pmRA*cosDE (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	? Standard error of proper motion in right ascension direction (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	? Proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	? Standard error of proper motion in declination direction (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	RUWE	(F7.3)	? Renormalised unit weight error (ruwe)	[ucd=stat.error]
+#Column	epsi	(F8.3)	Excess noise of the source (astrometric_excess_noise)	[ucd=stat.value]
+#Column	sepsi	(E10.3)	Significance of excess noise (astrometric_excess_noise_sig)	[ucd=stat.value]
+#Column	IPDfmp	(I3)	[0/100] Percent of successful-IPD windows with more than one peak (ipd_frac_multi_peak)	[ucd=stat.value]
+#Column	IPDfow	(I3)	[0/100] Percent of transits with truncated windows or multiple gate (ipd_frac_odd_win)	[ucd=stat.value]
+#Column	Dup	(I1)	[0/1] Source with multiple source identifiers (duplicated_source)	[ucd=meta.code.status]
+#Column	NSS	(I1)	[0/7] Flag indicating the availability of additional information in the various Non-Single Star tables (non_single_star)	[ucd=meta.code.status]
+#Column	VarFlag	(a13)	Photometric variability flag (phot_variable_flag)	[ucd=meta.code;src.var]
+#Column	Gmag	(F9.6)	? G-band mean magnitude (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	BPmag	(F9.6)	? Integrated BP mean magnitude (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F9.6)	? Integrated RP mean magnitude (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	BP-RP	(F9.6)	? BP-RP colour (bp_rp)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	E(BP/RP)	(F9.3)	? BP/RP excess factor (phot_bp_rp_excess_factor)	[ucd=arith.factor;phot.flux;em.opt]
+#Column	Teff	(F7.1)	? Effective temperature from GSP-Phot Aeneas best library using BP/RP spectra (teff_gspphot)	[ucd=phys.temperature.effective]
+#Column	logg	(F7.4)	? Surface gravity from GSP-Phot Aeneas best library using BP/RP spectra (logg_gspphot)	[ucd=phys.gravity]
+#Column	[Fe/H]	(F7.4)	? Iron abundance from GSP-Phot Aeneas best library using BP/RP spectra (mh_gspphot)	[ucd=phys.abund.Z]
+#Column	Dist	(F10.4)	? Distance from GSP-Phot Aeneas best library using BP/RP spectra (distance_gspphot)	[ucd=pos.distance;pos.eq]
+#Column	AG	(F7.4)	? Extinction in G band from GSP-Phot Aeneas best library using BP/RP spectra (ag_gspphot)	[ucd=phys.absorption;em.opt]
+_r	Source	RA_ICRS	DE_ICRS	Plx	e_Plx	PM	pmRA	e_pmRA	pmDE	e_pmDE	RUWE	epsi	sepsi	IPDfmp	IPDfow	Dup	NSS	VarFlag	Gmag	BPmag	RPmag	BP-RP	E(BP/RP)	Teff	logg	[Fe/H]	Dist	AG
+arcsec	 	deg	deg	mas	mas	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	 	mas	 	 	 	 	 	 	mag	mag	mag	mag	mag	K	[cm/s2]	[-]	pc	mag
+------	-------------------	---------------	---------------	---------	-------	---------	---------	------	---------	------	-------	--------	----------	---	---	-	-	-------------	---------	---------	---------	---------	---------	-------	-------	-------	----------	-------
+24.317	2077257015703054720	296.31718930300	+42.84969716791	  -0.1034	 0.2391	   11.041	   -3.212	 0.281	  -10.563	 0.283	  1.000	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	19.395287	20.169317	18.562185	 1.607132	    1.262	       	       	       	          	
+22.733	2077257015703071872	296.31256263090	+42.85553736813	   0.0609	 0.2765	    3.838	   -1.985	 0.310	   -3.285	 0.328	  0.944	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	19.607754	20.050460	19.028538	 1.021923	    1.200	       	       	       	          	
+24.100	2077257020000256640	296.31460468780	+42.85113592882	   0.5069	 0.3286	    9.675	   -4.364	 0.391	   -8.635	 0.413	  0.961	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	19.844220	20.487808	19.215263	 1.272545	    1.152	       	       	       	          	
+13.333	2077257020000268928	296.31859712914	+42.85260176786	   0.3901	 0.4186	    7.638	   -0.949	 0.518	   -7.579	 0.520	  0.973	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	20.128792	21.122200	19.375399	 1.746801	    1.133	       	       	       	          	
+18.695	2077257020002742656	296.31484664751	+42.85813021466	         	       	         	         	      	         	      	       	   8.873	 1.905e+01	  0	  0	0	0	NOT_AVAILABLE	21.023592	22.283754	19.921509	 2.362246	    1.389	       	       	       	          	
+ 9.460	2077257050062802944	296.32240672072	+42.85332248112	   1.2623	 0.1648	   14.312	   -9.459	 0.178	  -10.741	 0.199	  0.997	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	18.757880	19.964462	17.646233	 2.318230	    1.411	 3413.5	 4.5002	-1.1345	  482.6880	 0.3185
+22.025	2077257050062817280	296.32840238075	+42.85884211772	   0.0312	 0.1224	    5.477	   -1.566	 0.142	   -5.249	 0.155	  0.996	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	18.500364	19.057566	17.843214	 1.214352	    1.205	 4633.2	 4.8924	-1.6744	 1425.6523	 0.0048
+15.972	2077257050062818304	296.31738347049	+42.85925020837	   0.0149	 0.2129	    4.149	   -1.345	 0.249	   -3.924	 0.250	  1.018	   0.367	 3.416e-01	  0	  0	0	0	NOT_AVAILABLE	19.199900	19.748580	18.524775	 1.223806	    1.221	       	       	       	          	
+25.941	2077257050062841728	296.32587042691	+42.86211781641	   0.1322	 0.0517	    6.285	   -2.875	 0.062	   -5.588	 0.061	  0.935	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	16.952370	17.605335	16.161379	 1.443956	    1.270	 5024.7	 3.8926	 0.1444	 2742.6277	 0.7478
+20.559	2077257050064383616	296.32873409540	+42.85715500198	   1.5851	 0.8131	    4.454	   -1.469	 1.067	   -4.204	 1.165	  1.062	   2.235	 1.316e+00	  0	  0	0	0	NOT_AVAILABLE	20.548927	21.013845	19.530760	 1.483086	    1.548	       	       	       	          	
+11.674	2077257054360037888	296.32516171931	+42.85718674366	   0.7029	 0.7737	    7.260	   -2.667	 0.904	   -6.753	 1.264	  1.009	   0.000	 1.418e-15	  0	  0	0	0	NOT_AVAILABLE	20.557697	21.110125	19.808870	 1.301254	    1.275	       	       	       	          	
+ 2.940	2077257054367690496	296.32064093458	+42.85507028553	  12.5355	 0.0233	  165.696	  -79.036	 0.025	 -145.631	 0.026	  1.091	   0.075	 1.289e+00	  0	  0	0	0	NOT_AVAILABLE	15.032257	16.510565	13.849105	 2.661460	    1.437	 3440.5	 4.8843	-0.1957	   80.9195	 0.5433
+24.849	2077257054367691008	296.32597414878	+42.84985261444	   0.7485	 0.0218	   15.152	  -13.910	 0.023	   -6.009	 0.025	  1.428	   0.161	 1.110e+01	  0	  0	0	0	NOT_AVAILABLE	14.315354	14.685221	13.776907	 0.908314	    1.207	 5812.0	 4.0991	-0.3099	 1052.0060	 0.2710
+ 9.155	2077257054367691136	296.31895267998	+42.85774487011	   0.2759	 0.0441	    3.803	   -0.223	 0.049	   -3.796	 0.053	  0.998	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	16.636557	17.081095	16.023901	 1.057194	    1.222	 5484.5	 4.5383	-0.2683	 1496.0211	 0.3568
+27.446	2077257054367694208	296.32205742101	+42.86338513862	   0.6361	 0.0111	    2.753	    1.723	 0.012	   -2.147	 0.013	  0.990	   0.000	 0.000e+00	  0	  0	0	0	NOT_AVAILABLE	13.399880	13.669843	12.976183	 0.693660	    1.187	 6832.3	 3.9400	-0.0708	 1454.4410	 0.3638
+

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:41:43 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:41:44">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FAJ%2F162%2F98&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_51620098" name="J/AJ/162/98" type="results">
+  <DESCRIPTION>Sample of active stars with composite light curves (Bromley+, 2021)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/aj/162/98">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/aj/162/98">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Bromley B.C.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2021AJ....162...98B">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AJ">    Journal name  </INFO>
+  <INFO name="original_date" value="2021">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/162/98">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.51620098">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2022-03-14">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000_2000.000" system="eq_FK5" equinox="J2000" epoch="2000.000"/>
+  <TABLE ID="J_AJ_162_98_table1" name="J/AJ/162/98/table1">
+    <DESCRIPTION>The complete active stars with composite light curves</DESCRIPTION>
+<!-- The complete sample of active stars with composite light curves -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/AJ/162/98/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/AJ/162/98/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="char" arraysize="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Kepler Input Catalog identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=V/133/kic&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="LC/SC" ucd="src.class" datatype="char" arraysize="2"><!-- ucd="CLASS_OBJECT" -->
+      <DESCRIPTION>Long-cadence, Short-cadence</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="5" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2661/11048]? Effective temperature (1)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="logg" ucd="phys.gravity" datatype="float" width="6" precision="3" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>[-0.04/5.29]? log, surface gravity (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist" ucd="pos.distance;src.orbital" datatype="float" width="9" precision="E2" unit="pc"><!-- ucd="ORBIT_DISTANCE" -->
+      <DESCRIPTION>[48.6/58820]? Gaia DR2 distance (2)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Gmag" ucd="phot.mag;em.opt" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>[8.12/20.35]? Gaia G magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BP-RP" ucd="phot.color;em.opt.B;em.opt.R" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="PHOT_CI_B-R" -->
+      <DESCRIPTION>[-0.43/2.59]? Gaia BP-RP color</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W1-W3" ucd="phot.color;em.IR;em.IR" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_CI_IR" -->
+      <DESCRIPTION>[-1.33/4.67]? WISE W1-W3 color</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="NFlare" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[10/250] Number of flares identified</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ninliers" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[9/204] Number of flares in composite light curve</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pval" ucd="stat.fit.goodness" datatype="float" width="9" precision="E2"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[1.5e-6/1] p-value of no-flare hypothesis test</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Mlim" ucd="phys.mass" datatype="float" width="9" precision="E2" unit="(5.97236x10+24kg)"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.001/9.62] 95%-tile disk mass in MCMC likelihood samples</DESCRIPTION>
+    </FIELD>
+    <FIELD name="M05" ucd="phys.mass" datatype="float" width="9" precision="E2" unit="(5.97236x10+24kg)"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[1.3e-5/0.85] 5%-tile disk mass in MCMC likelihood samples</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gaia" ucd="meta.id.cross" datatype="char" arraysize="19"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>Gaia DR2 identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/345/gaia2&amp;Source=${Gaia}"/>
+    </FIELD>
+    <FIELD name="WISE" ucd="meta.id.cross" datatype="char" arraysize="19"><!-- ucd="ID_CROSSID" -->
+      <DESCRIPTION>WISE identifier</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=II/311/wise&amp;WISE=${WISE}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Position from SIMBAD (right ascension part)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Position from SIMBAD (declination part)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

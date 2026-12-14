@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:42:05 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:42:06">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FApJS%2F276%2F47&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_22760047" name="J/ApJS/276/47" type="results">
+  <DESCRIPTION>SpeX survey on M dwarfs and giant planets (Gan+, 2025)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/276/47">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/276/47">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Gan T.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2025ApJS..276...47G">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2025">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/276/47">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier/bb-8m-1f">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2026-08-03">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000_2000.000" system="eq_FK5" equinox="J2000" epoch="2000.000"/>
+  <TABLE ID="J_ApJS_276_47_table1" name="J/ApJS/276/47/table1">
+    <DESCRIPTION>Field M dwarf catalog</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/276/47/table1 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/276/47/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="2MASS" ucd="meta.id;meta.main" datatype="char" arraysize="17"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>2MASS identifier (JHHMMSSss+DDMMSSs)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=II/246/out&amp;2MASS=${2MASS$2-}"/>
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" datatype="double" width="8" precision="2" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>[-2003/2892] Proper motion in Right Ascension from Gaia DR3 (I/355)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA" ucd="stat.error;pos.pm;pos.eq.ra" datatype="float" width="5" precision="2" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.8] Uncertainty in pmRA</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" datatype="double" width="8" precision="2" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>[-1772/10363] Proper motion in Declination from Gaia DR3 (I/355)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE" ucd="stat.error;pos.pm;pos.eq.dec" datatype="float" width="5" precision="2" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.8] Uncertainty in pmDE</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plx" ucd="pos.parallax.trig" datatype="float" width="6" precision="2" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>[10.2/547] Parallax from Gaia DR3 (I/355)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_plx" ucd="stat.error;pos.parallax" datatype="float" width="5" precision="2" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.8] Uncertainty in plx</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Vmag" ucd="phot.mag;em.opt.V" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_MAG_V" -->
+      <DESCRIPTION>[6.6/16.7] V-band apparent magnitude from APASS (II/336)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Vmag" ucd="stat.error;phot.mag;em.opt.V" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/1.2] Uncertainty in Vmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Jmag" ucd="phot.mag;em.IR.J" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_JHN_J" -->
+      <DESCRIPTION>[3.89/12.4] J-band apparent magnitude from 2MASS (II/246)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Jmag" ucd="stat.error;phot.mag;em.IR.J" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.3] Uncertainty in Jmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Hmag" ucd="phot.mag;em.IR.H" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_JHN_H" -->
+      <DESCRIPTION>[3.3/11.8] H-band apparent magnitude from 2MASS (II/246)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Hmag" ucd="stat.error;phot.mag;em.IR.H" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.3] Uncertainty in Hmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Kmag" ucd="phot.mag;em.IR.K" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>[3.26/11.6] K-band apparent magnitude from 2MASS (II/246)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Kmag" ucd="stat.error;phot.mag;em.IR.K" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.01/0.2] Uncertainty in Kmag</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SpT" ucd="src.spType" datatype="float" width="5" precision="2"><!-- ucd="SPECT_TYPE_MK" -->
+      <DESCRIPTION>[0.01/5.5] M spectral subtype from Terrien+ 2015, J/ApJS/220/16 (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MFeHH" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.61/0.6] Metallicity [Fe/H] from H-band from Terrien+ 2015, J/ApJS/220/16 (G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MFeHK" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.63/0.9] Metallicity [Fe/H] from K-band from Terrien+ 2015, J/ApJS/220/16 (G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MMHH" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.45/0.4] Metallicity [M/H] from H-band from Terrien+ 2015, J/ApJS/220/16 (G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MMHK" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.51/0.6] Metallicity [M/H] from K-band from Terrien+ 2015, J/ApJS/220/16 (G1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ms" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.14/0.81] Stellar mass; this work (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Ms" ucd="stat.error;phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.03] Uncertainty in Ms</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rs" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.16/0.9] Stellar radius; this work (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rs" ucd="stat.error;phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.03] Uncertainty in Rs</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[2812/8125] Stellar effective temperature; this work (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[78/3083] Uncertainty in Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="S20" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Suissa+ 2020, J/ApJ/891/58 within 4"</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="APASS" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from APASS DR9 (II/336) within 4"</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="T15" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Terrien+ 2015, J/ApJS/220/16</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/220/16/table4&amp;2MASS=${2MASS$2-}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_276_47_table3" name="J/ApJS/276/47/table3">
+    <DESCRIPTION>Stellar properties of the M dwarf giant-planet sample</DESCRIPTION>
+<!-- Stellar properties of the M dwarf giant-planet sample\vizContent{spectrum/fits} -->
+
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/276/47/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/276/47/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="2MASS" ucd="meta.id;meta.main" datatype="char" arraysize="17"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>2MASS identifier (JHHMMSSss+DDMMSSs)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=II/246/out&amp;2MASS=${2MASS$2-}"/>
+    </FIELD>
+    <FIELD name="OName" ucd="meta.id" datatype="char" arraysize="14*"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Other name</DESCRIPTION>
+    </FIELD>
+    <FIELD name="r_OName" ucd="meta.ref;pos.frame" datatype="short" width="2"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>[1/22] Reference on OName (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SpT" ucd="src.spType" datatype="float" width="4" precision="1"><!-- ucd="SPECT_TYPE_MK" -->
+      <DESCRIPTION>[0/5] Spectral type</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MFeHH" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.55/0.51] Metallicity [Fe/H] from H-band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_MFeHH" ucd="stat.error;phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.09/0.17] MFeHH uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MFeHK" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.32/0.72] Metallicity [Fe/H] from K-band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_MFeHK" ucd="stat.error;phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.08/0.12] MFeHK uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MMHH" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.29/0.37] Metallicity [M/H] from H-band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_MMHH" ucd="stat.error;phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.09/0.13] MMHH uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MMHK" ucd="phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="PHYS_ABUND_FE/H" -->
+      <DESCRIPTION>[-0.24/0.51] Metallicity [M/H] from K-band</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_MMHK" ucd="stat.error;phys.abund.Z" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.08/0.11] MMHK uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ms" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>[0.13/0.62] Stellar mass</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Ms" ucd="stat.error;phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.03] Ms uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rs" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>[0.16/0.64] Stellar radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rs" ucd="stat.error;phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0.02/0.03] Rs uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>[668/3925] Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="short" width="3" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[80/110] Teff uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fits" ucd="meta.ref.url" datatype="char" arraysize="4"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Download the FITS file</DESCRIPTION>
+      <LINK content-type="spectrum/fits" href="http://vizier.cfa.harvard.edu/viz-bin/nph-Cat?-plus=-+&amp;J/ApJS/276/47/sp/${File}"/>
+    </FIELD>
+    <FIELD name="File" ucd="meta.id;meta.fits" datatype="char" arraysize="41*"><!-- ucd="ID_FILE" -->
+      <DESCRIPTION>Name of the FITS file in subdirectory "sp"; column added by CDS</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/nph-Cat?J/ApJS/276/47/./sp/${File}"/>
+    </FIELD>
+    <FIELD name="r_File" ucd="meta.ref;pos.frame;meta.file" datatype="char" arraysize="3"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Note on file (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="T15" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Terrien+ 2015, J/ApJS/220/16 within 4"</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>

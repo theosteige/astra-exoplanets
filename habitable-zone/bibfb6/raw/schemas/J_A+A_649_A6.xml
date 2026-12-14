@@ -1,0 +1,1463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T12:42:00 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T12:42:00">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FA%2BA%2F649%2FA6&amp;-out.max=0&amp;-out.all=1">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+
+<!--
+Execution Reports
+ -->
+
+<RESOURCE ID="yCat_36490006" name="J/A+A/649/A6" type="results">
+  <DESCRIPTION>Gaia Catalogue of Nearby Stars - GCNS (Gaia collaboration, 2021)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/649/a6">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/649/a6">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Gaia collaboration">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2021A&amp;A...649A...6G">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2021">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/649/A6">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.36490006">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2021-12-07">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="H_2016.000" system="ICRS" epoch="2016.000"/>
+  <COOSYS ID="H_2000.000" system="ICRS" epoch="2000.000"/>
+  <TABLE ID="J_A_A_649_A6_table1c" name="J/A+A/649/A6/table1c">
+    <DESCRIPTION>Selected objects</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/649/A6/table1c -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/table1c&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaEDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia EDR3 source ID (source_id)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0 (ra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RA_ICRS" ucd="stat.error;pos.eq.ra" datatype="double" width="8" precision="5" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on RAdeg (ra_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0 (dec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_DE_ICRS" ucd="stat.error;pos.eq.dec" datatype="double" width="8" precision="5" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on DEdeg (dec_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Plx" ucd="pos.parallax" datatype="double" width="9" precision="3" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax (parallax)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Plx" ucd="stat.error;pos.parallax" datatype="double" width="8" precision="5" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Parallax error (parallax_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" ref="H_2016.000" datatype="double" width="9" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>Proper motion in RA, pmRA*cosDE (pmra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA" ucd="stat.error;pos.pm;pos.eq.ra" datatype="double" width="8" precision="5" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>RA proper motion error (pmra_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" ref="H_2016.000" datatype="double" width="9" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>Proper motion in DE (pmdec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE" ucd="stat.error;pos.pm;pos.eq.dec" datatype="double" width="8" precision="5" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>DE proper motion error (pmdec_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gmag" ucd="phot.mag;stat.mean;em.opt" datatype="double" width="8" precision="4" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>? Gaia G Band magnitude (phot_g_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFG" ucd="arith.ratio" datatype="double" width="9" precision="2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Flux to flux error ratio in G band (phot_g_mean_flux_over_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BPmag" ucd="phot.mag;stat.mean;em.opt.B" datatype="double" width="8" precision="4" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>? Gaia BP Band magnitude (phot_bp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFBP" ucd="arith.ratio" datatype="double" width="9" precision="2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Flux to flux error ratio in BP band (phot_bp_mean_flux_over_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RPmag" ucd="phot.mag;stat.mean;em.opt.R" datatype="double" width="8" precision="4" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>? Gaia RP Band magnitude (phot_rp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFRP" ucd="arith.ratio" datatype="double" width="9" precision="2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Flux to flux error ratio in RP band (phot_rp_mean_flux_over_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E(BP/RP)" ucd="stat.value" datatype="double" width="8" precision="4"><!-- ucd="DATA_SCALE-FACTOR" -->
+      <DESCRIPTION>? BP/RP excess factor (phot_bp_rp_excess_factor)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RUWE" ucd="stat.error" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised Error (ruwe)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfmp" ucd="meta.code" datatype="short" width="3"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Double peak flag (ipd_frac_multi_peak)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RV" ucd="phys.veloc;pos.heliocentric" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>? Adopted Radial Velocity (adoptedRV)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_RV" ucd="stat.error" datatype="double" width="8" precision="4" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in adopted RV (adoptedRV_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="r_RV" ucd="meta.ref;pos.frame" datatype="char" arraysize="19"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference bibcode for RV (adoptedRV_refname)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="f_RV" ucd="meta.code" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>? T/F if eDR3 RV (radial_velocity_is_valid)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GCNSprob" ucd="stat.fit.goodness" datatype="float" width="6" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>? Good astrometry probability (GCNS_prob)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="WDprob" ucd="stat.fit.goodness" datatype="float" width="6" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>? White dwarf probability (WD_prob)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist1" ucd="pos.distance;stat.error;stat.min" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? 1% distance (dist_1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist16" ucd="pos.distance;stat.error;stat.min" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? 16% distance (dist_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist50" ucd="pos.distance" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>? 50% distance (dist_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist84" ucd="pos.distance;stat.error;stat.max" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? 84% distance (dist_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="xcoord50" ucd="pos.cartesian.x;pos.galactic" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="POS_GAL_X" -->
+      <DESCRIPTION>? x in Galactic frame (xcoord_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="xcoord16" ucd="stat.stdev;pos.cartesian.x;stat.min" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? x 1 sigma lower bound (xcoord_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="xcoord84" ucd="stat.stdev;pos.cartesian.x;stat.max" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? x 1 sigma upper bound (xcoord_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ycoord50" ucd="pos.cartesian.y;pos.galactic" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="POS_GAL_Y" -->
+      <DESCRIPTION>? y in Galactic frame (ycoord_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ycoord16" ucd="stat.stdev;pos.cartesian.y;stat.min" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? y 1 sigma lower bound (ycoord_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ycoord84" ucd="stat.stdev;pos.cartesian.y;stat.max" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? y 1 sigma upper bound (ycoord_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zcoord50" ucd="pos.cartesian.z;pos.galactic" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="POS_GAL_Z" -->
+      <DESCRIPTION>? z in Galactic frame (zcoord_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zcoord16" ucd="stat.stdev;pos.cartesian.z;stat.min" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? z 1 sigma lower bound (zcoord_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zcoord84" ucd="stat.stdev;pos.cartesian.z;stat.max" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? z 1 sigma upper bound (zcoord_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Uvel50" ucd="phys.veloc;pos.cartesian.x" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_GAL_U" -->
+      <DESCRIPTION>? U in Galactic frame (uvel_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Uvel16" ucd="phys.veloc;pos.cartesian.x;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? U 1 sigma lower bound (uvel_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Uvel84" ucd="phys.veloc;pos.cartesian.x;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? U 1 sigma upper bound (uvel_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vvel50" ucd="phys.veloc;pos.cartesian.y" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_GAL_V" -->
+      <DESCRIPTION>? V in Galactic frame (vvel_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vvel16" ucd="phys.veloc;pos.cartesian.y;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? V 1 sigma lower bound (vvel_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vvel84" ucd="phys.veloc;pos.cartesian.y;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? V 1 sigma upper bound (vvel_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Wvel50" ucd="phys.veloc;pos.cartesian.z" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_GAL_W" -->
+      <DESCRIPTION>? W in Galactic frame (wvel_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Wvel16" ucd="phys.veloc;pos.cartesian.z;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? W 1 sigma lower bound (wvel_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Wvel84" ucd="phys.veloc;pos.cartesian.z;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? W 1 sigma upper bound (wvel_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GUNN" ucd="meta.id" datatype="char" arraysize="20"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? Name in external catalogue, HHMMSS.ss+DDMMSS.s, PSO JHHMMSS.ss+DDMMSS.s or NNNNNNNNNNNNNNNNNNN (Gaia DR2 source_id) (NAME_GUNN)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="r_GUNN" ucd="meta.ref;pos.frame" datatype="char" arraysize="19"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>? GUNN reference bibcode (REFNAME_GUNN) (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=36490006&amp;notid=1&amp;-out.emph=${r_GUNN}"/>
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>? GUNN g magnitude (gmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_gmag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on gmag (e_gmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rmag" ucd="phot.mag;em.opt.R" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>? GUNN r magnitude (rmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_rmag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on rmag (e_rmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="imag" ucd="phot.mag;em.opt.I" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>? GUNN i magnitude (imag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_imag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on imag (e_imag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zmag" ucd="phot.mag;em.opt.I" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_Z" -->
+      <DESCRIPTION>? GUNN z magnitude (zmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_zmag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on zmag (e_zmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2MASS" ucd="meta.id" datatype="char" arraysize="17"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? 2MASS name, HHMMSSss+DDMMSSs (NAME_2MASS) (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Jmag" ucd="phot.mag;em.IR.J" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_JHN_J" -->
+      <DESCRIPTION>? J magnitude (j_m_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Jmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on Jmag (j_msig_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Hmag" ucd="phot.mag;em.IR.H" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_JHN_H" -->
+      <DESCRIPTION>? H magnitude (h_m_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Hmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on Hmag (h_msig_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ksmag" ucd="phot.mag;em.IR.K" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>? Ks magnitude (k_m_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Ksmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on Ksmag (k_msig_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="WISE" ucd="meta.id" datatype="char" arraysize="20"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? CATWISE name, JHHMMSS.ss+DDMMSS.s (NAME_WISE) (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="W1mag" ucd="phot.mag;em.IR.3-4um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_IR_3.4" -->
+      <DESCRIPTION>? CATWISE W1 magnitude (w1mpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W1mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W1mag (w1sigmpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W2mag" ucd="phot.mag;em.IR.4-8um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_IR_4.2" -->
+      <DESCRIPTION>? CATWISE W2 magnitude (w2mpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W2mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W2mag (w2sigmpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W3mag" ucd="phot.flux.density;em.IR.8-15um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_FLUX_IR_12" -->
+      <DESCRIPTION>? ALLWISE W3 magnitude (w3mpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W3mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W3mag (w3sigmpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W4mag" ucd="phot.flux.density;em.IR.15-30um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_FLUX_IR_25" -->
+      <DESCRIPTION>? ALLWISE W4 magnitude (w4mpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W4mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W4mag (w4sigmpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GAIAEDR3Cat" ucd="meta.ref.url" datatype="char" arraysize="11*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the Gaia EDR3 (Cat. I/350) data</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/350/gaiaedr3&amp;Source=${GaiaEDR3}"/>
+    </FIELD>
+    <FIELD name="_RA.icrs" ucd="pos.eq.ra" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Right Ascension (ICRS, epoch 2000) computed by CDS -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_DE.icrs" ucd="pos.eq.dec" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Declination (ICRS, epoch 2000) computed by CDS -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_649_A6_table1r" name="J/A+A/649/A6/table1r">
+    <DESCRIPTION>Rejected objects</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/649/A6/table1r -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/table1r&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaEDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia EDR3 source ID (source_id)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0 (ra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RA_ICRS" ucd="stat.error;pos.eq.ra" datatype="double" width="8" precision="5" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on RAdeg (ra_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0 (dec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_DE_ICRS" ucd="stat.error;pos.eq.dec" datatype="double" width="8" precision="5" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error on DEdeg (dec_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Plx" ucd="pos.parallax" datatype="double" width="9" precision="3" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax (parallax)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Plx" ucd="stat.error;pos.parallax" datatype="double" width="8" precision="5" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Parallax error (parallax_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmRA" ucd="pos.pm;pos.eq.ra" ref="H_2016.000" datatype="double" width="9" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMRA" -->
+      <DESCRIPTION>Proper motion in RA, pmRA*cosDE (pmra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmRA" ucd="stat.error;pos.pm;pos.eq.ra" datatype="double" width="8" precision="5" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>RA proper motion error (pmra_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="pmDE" ucd="pos.pm;pos.eq.dec" ref="H_2016.000" datatype="double" width="9" precision="3" unit="mas/yr"><!-- ucd="POS_EQ_PMDEC" -->
+      <DESCRIPTION>Proper motion in DE (pmdec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_pmDE" ucd="stat.error;pos.pm;pos.eq.dec" datatype="double" width="8" precision="5" unit="mas/yr"><!-- ucd="ERROR" -->
+      <DESCRIPTION>DE proper motion error (pmdec_error)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Gmag" ucd="phot.mag;stat.mean;em.opt" datatype="double" width="8" precision="4" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>? Gaia G Band magnitude (phot_g_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFG" ucd="arith.ratio" datatype="double" width="9" precision="2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Flux to flux error ratio in G band (phot_g_mean_flux_over_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="BPmag" ucd="phot.mag;stat.mean;em.opt.B" datatype="double" width="8" precision="4" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>? Gaia BP Band magnitude (phot_bp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFBP" ucd="arith.ratio" datatype="double" width="9" precision="2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Flux to flux error ratio in BP band (phot_bp_mean_flux_over_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RPmag" ucd="phot.mag;stat.mean;em.opt.R" datatype="double" width="8" precision="4" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>? Gaia RP Band magnitude (phot_rp_mean_mag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RFRP" ucd="arith.ratio" datatype="double" width="9" precision="2"><!-- ucd="FIT_RATIO" -->
+      <DESCRIPTION>? Flux to flux error ratio in RP band (phot_rp_mean_flux_over_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="E(BP/RP)" ucd="stat.value" datatype="double" width="8" precision="4"><!-- ucd="DATA_SCALE-FACTOR" -->
+      <DESCRIPTION>? BP/RP excess factor (phot_bp_rp_excess_factor)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="RUWE" ucd="stat.error" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Renormalised Error (ruwe)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="IPDfmp" ucd="meta.code" datatype="short" width="3"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Double peak flag (ipd_frac_multi_peak)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RV" ucd="phys.veloc;pos.heliocentric" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_HC" -->
+      <DESCRIPTION>? Adopted Radial Velocity (adoptedRV)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_RV" ucd="stat.error" datatype="double" width="8" precision="4" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in adopted RV (adoptedRV_error)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="r_RV" ucd="meta.ref;pos.frame" datatype="char" arraysize="19"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference bibcode for RV (adoptedRV_refname)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="f_RV" ucd="meta.code" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>? T/F if eDR3 RV (radial_velocity_is_valid)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GCNSprob" ucd="stat.fit.goodness" datatype="float" width="6" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>? Good astrometry probability (GCNS_prob)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="WDprob" ucd="stat.fit.goodness" datatype="float" width="6" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>? White dwarf probability (WD_prob)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist1" ucd="pos.distance;stat.error;stat.min" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? 1% distance (dist_1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist16" ucd="pos.distance;stat.error;stat.min" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? 16% distance (dist_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist50" ucd="pos.distance" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>? 50% distance (dist_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Dist84" ucd="pos.distance;stat.error;stat.max" datatype="double" width="12" precision="5" unit="kpc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? 84% distance (dist_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="xcoord50" ucd="pos.cartesian.x;pos.galactic" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="POS_GAL_X" -->
+      <DESCRIPTION>? x in Galactic frame (xcoord_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="xcoord16" ucd="stat.stdev;pos.cartesian.x;stat.min" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? x 1 sigma lower bound (xcoord_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="xcoord84" ucd="stat.stdev;pos.cartesian.x;stat.max" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? x 1 sigma upper bound (xcoord_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ycoord50" ucd="pos.cartesian.y;pos.galactic" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="POS_GAL_Y" -->
+      <DESCRIPTION>? y in Galactic frame (ycoord_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ycoord16" ucd="stat.stdev;pos.cartesian.y;stat.min" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? y 1 sigma lower bound (ycoord_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="ycoord84" ucd="stat.stdev;pos.cartesian.y;stat.max" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? y 1 sigma upper bound (ycoord_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zcoord50" ucd="pos.cartesian.z;pos.galactic" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="POS_GAL_Z" -->
+      <DESCRIPTION>? z in Galactic frame (zcoord_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zcoord16" ucd="stat.stdev;pos.cartesian.z;stat.min" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? z 1 sigma lower bound (zcoord_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zcoord84" ucd="stat.stdev;pos.cartesian.z;stat.max" datatype="double" width="12" precision="5" unit="pc"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? z 1 sigma upper bound (zcoord_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Uvel50" ucd="phys.veloc;pos.cartesian.x" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_GAL_U" -->
+      <DESCRIPTION>? U in Galactic frame (uvel_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Uvel16" ucd="phys.veloc;pos.cartesian.x;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? U 1 sigma lower bound (uvel_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Uvel84" ucd="phys.veloc;pos.cartesian.x;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? U 1 sigma upper bound (uvel_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vvel50" ucd="phys.veloc;pos.cartesian.y" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_GAL_V" -->
+      <DESCRIPTION>? V in Galactic frame (vvel_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vvel16" ucd="phys.veloc;pos.cartesian.y;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? V 1 sigma lower bound (vvel_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vvel84" ucd="phys.veloc;pos.cartesian.y;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? V 1 sigma upper bound (vvel_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Wvel50" ucd="phys.veloc;pos.cartesian.z" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="VELOC_GAL_W" -->
+      <DESCRIPTION>? W in Galactic frame (wvel_50)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Wvel16" ucd="phys.veloc;pos.cartesian.z;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? W 1 sigma lower bound (wvel_16)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Wvel84" ucd="phys.veloc;pos.cartesian.z;stat.error" datatype="double" width="8" precision="3" unit="km/s"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? W 1 sigma upper bound (wvel_84)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GUNN" ucd="meta.id" datatype="char" arraysize="20"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? Name in external catalogue, HHMMSS.ss+DDMMSS.s, PSO JHHMMSS.ss+DDMMSS.s or NNNNNNNNNNNNNNNNNNN (Gaia DR2 source_id) (NAME_GUNN)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="r_GUNN" ucd="meta.ref;pos.frame" datatype="char" arraysize="19"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>? GUNN reference bibcode (REFNAME_GUNN) (1)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=36490006&amp;notid=1&amp;-out.emph=${r_GUNN}"/>
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>? GUNN g magnitude (gmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_gmag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on gmag (e_gmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rmag" ucd="phot.mag;em.opt.R" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>? GUNN r magnitude (rmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_rmag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on rmag (e_rmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="imag" ucd="phot.mag;em.opt.I" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>? GUNN i magnitude (imag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_imag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on imag (e_imag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zmag" ucd="phot.mag;em.opt.I" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_Z" -->
+      <DESCRIPTION>? GUNN z magnitude (zmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_zmag" ucd="stat.error;phot.mag" datatype="double" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on zmag (e_zmag_GUNN)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2MASS" ucd="meta.id" datatype="char" arraysize="17"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? 2MASS name, HHMMSSss+DDMMSSs (NAME_2MASS) (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Jmag" ucd="phot.mag;em.IR.J" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_JHN_J" -->
+      <DESCRIPTION>? J magnitude (j_m_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Jmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on Jmag (j_msig_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Hmag" ucd="phot.mag;em.IR.H" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_JHN_H" -->
+      <DESCRIPTION>? H magnitude (h_m_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Hmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on Hmag (h_msig_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ksmag" ucd="phot.mag;em.IR.K" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_JHN_K" -->
+      <DESCRIPTION>? Ks magnitude (k_m_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Ksmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on Ksmag (k_msig_2MASS)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="WISE" ucd="meta.id" datatype="char" arraysize="20"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>? CATWISE name, JHHMMSS.ss+DDMMSS.s (NAME_WISE) (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="W1mag" ucd="phot.mag;em.IR.3-4um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_IR_3.4" -->
+      <DESCRIPTION>? CATWISE W1 magnitude (w1mpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W1mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W1mag (w1sigmpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W2mag" ucd="phot.mag;em.IR.4-8um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_IR_4.2" -->
+      <DESCRIPTION>? CATWISE W2 magnitude (w2mpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W2mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W2mag (w2sigmpro_pm_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W3mag" ucd="phot.flux.density;em.IR.8-15um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_FLUX_IR_12" -->
+      <DESCRIPTION>? ALLWISE W3 magnitude (w3mpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W3mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W3mag (w3sigmpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="W4mag" ucd="phot.flux.density;em.IR.15-30um" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="PHOT_FLUX_IR_25" -->
+      <DESCRIPTION>? ALLWISE W4 magnitude (w4mpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_W4mag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error on W4mag (w4sigmpro_WISE)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GAIAEDR3Cat" ucd="meta.ref.url" datatype="char" arraysize="11*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the Gaia EDR3 (Cat. I/350) data</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/350/gaiaedr3&amp;Source=${GaiaEDR3}"/>
+    </FIELD>
+    <FIELD name="_RA.icrs" ucd="pos.eq.ra" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Right Ascension (ICRS, epoch 2000) computed by CDS -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_DE.icrs" ucd="pos.eq.dec" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Epoch=J2000, proper motions taken into account</DESCRIPTION>
+<!-- Declination (ICRS, epoch 2000) computed by CDS -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_649_A6_progwd" name="J/A+A/649/A6/progwd">
+    <DESCRIPTION>WDs comparison to Gentile-Fusillo</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/649/A6/progwd -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/progwd&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaEDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia EDR3 source ID (sourceId)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/table1c&amp;GaiaEDR3=${GaiaEDR3}"/>
+    </FIELD>
+    <FIELD name="PWD" ucd="stat.fit.goodness" datatype="float" width="7" precision="4"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>WD Probability from this work (PWD)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PGF" ucd="stat.fit.goodness" datatype="float" width="7" precision="4"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>WD Probability from Gentile-Fusillo et al. (2019, Cat. J/MNRAS/482/4570) (PGF)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_649_A6_table3" name="J/A+A/649/A6/table3">
+    <DESCRIPTION>Resolved GCNS multiple systems</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/649/A6/table3 -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="SourceID1" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia EDR3 source ID of primary (sourceID1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SourceID2" ucd="meta.id.part;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN:2" -->
+      <DESCRIPTION>Gaia EDR3 source ID of secondary (sourceID2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sep" ucd="pos.angDistance" datatype="double" width="9" precision="4" unit="arcsec"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Angular separation (separation)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="magDiff" ucd="phot.mag;arith.diff" datatype="double" width="7" precision="4" unit="Gmag"><!-- ucd="PHOT_DIFF_MAG" -->
+      <DESCRIPTION>G magnitude difference (magDiff)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="projSep" ucd="pos.angDistance" datatype="double" width="11" precision="4" unit="AU"><!-- ucd="ORBIT_DISTANCE" -->
+      <DESCRIPTION>Projected separation (projSep)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="binary" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] binary (1) and multiple (0) flag (binary)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Coma" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Flag for Coma Berenices cluster members (coma)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Hyades" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Flag for Hyades cluster members (hyades)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="bound" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Flag for formally bound systems (bound)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_649_A6_maglim" name="J/A+A/649/A6/maglim">
+    <DESCRIPTION>Healpixel 5 magnitude percentiles</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/649/A6/maglim -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/maglim&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="nHEALpix" ucd="pos.healpix" datatype="int" width="6"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>HEALpix number for nested using RA and DE (nHEALpix)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag0" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 0 percentile (magnitude_0)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag1" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 1 percentile (magnitude_1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag2" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 2 percentile (magnitude_2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag3" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 3 percentile (magnitude_3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag4" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 4 percentile (magnitude_4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag5" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 5 percentile (magnitude_5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag6" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 6 percentile (magnitude_6)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag7" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 7 percentile (magnitude_7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag8" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 8 percentile (magnitude_8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag9" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 9 percentile (magnitude_9)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag10" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 10 percentile (magnitude_10)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag11" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 11 percentile (magnitude_11)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag12" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 12 percentile (magnitude_12)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag13" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 13 percentile (magnitude_13)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag14" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 14 percentile (magnitude_14)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag15" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 15 percentile (magnitude_15)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag16" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 16 percentile (magnitude_16)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag17" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 17 percentile (magnitude_17)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag18" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 18 percentile (magnitude_18)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag19" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 19 percentile (magnitude_19)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag20" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 20 percentile (magnitude_20)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag21" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 21 percentile (magnitude_21)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag22" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 22 percentile (magnitude_22)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag23" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 23 percentile (magnitude_23)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag24" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 24 percentile (magnitude_24)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag25" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 25 percentile (magnitude_25)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag26" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 26 percentile (magnitude_26)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag27" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 27 percentile (magnitude_27)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag28" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 28 percentile (magnitude_28)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag29" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 29 percentile (magnitude_29)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag30" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 30 percentile (magnitude_30)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag31" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 31 percentile (magnitude_31)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag32" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 32 percentile (magnitude_32)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag33" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 33 percentile (magnitude_33)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag34" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 34 percentile (magnitude_34)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag35" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 35 percentile (magnitude_35)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag36" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 36 percentile (magnitude_36)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag37" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 37 percentile (magnitude_37)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag38" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 38 percentile (magnitude_38)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag39" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 39 percentile (magnitude_39)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag40" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 40 percentile (magnitude_40)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag41" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 41 percentile (magnitude_41)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag42" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 42 percentile (magnitude_42)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag43" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 43 percentile (magnitude_43)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag44" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 44 percentile (magnitude_44)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag45" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 45 percentile (magnitude_45)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag46" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 46 percentile (magnitude_46)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag47" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 47 percentile (magnitude_47)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag48" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 48 percentile (magnitude_48)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag49" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 49 percentile (magnitude_49)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag50" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 50 percentile (magnitude_50)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag51" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 51 percentile (magnitude_51)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag52" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 52 percentile (magnitude_52)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag53" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 53 percentile (magnitude_53)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag54" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 54 percentile (magnitude_54)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag55" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 55 percentile (magnitude_55)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag56" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 56 percentile (magnitude_56)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag57" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 57 percentile (magnitude_57)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag58" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 58 percentile (magnitude_58)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag59" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 59 percentile (magnitude_59)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag60" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 60 percentile (magnitude_60)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag61" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 61 percentile (magnitude_61)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag62" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 62 percentile (magnitude_62)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag63" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 63 percentile (magnitude_63)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag64" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 64 percentile (magnitude_64)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag65" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 65 percentile (magnitude_65)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag66" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 66 percentile (magnitude_66)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag67" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 67 percentile (magnitude_67)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag68" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 68 percentile (magnitude_68)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag69" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 69 percentile (magnitude_69)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag70" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 70 percentile (magnitude_70)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag71" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 71 percentile (magnitude_71)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag72" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 72 percentile (magnitude_72)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag73" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 73 percentile (magnitude_73)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag74" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 74 percentile (magnitude_74)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag75" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 75 percentile (magnitude_75)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag76" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 76 percentile (magnitude_76)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag77" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 77 percentile (magnitude_77)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag78" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 78 percentile (magnitude_78)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag79" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 79 percentile (magnitude_79)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag80" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 80 percentile (magnitude_80)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag81" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 81 percentile (magnitude_81)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag82" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 82 percentile (magnitude_82)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag83" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 83 percentile (magnitude_83)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag84" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 84 percentile (magnitude_84)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag85" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 85 percentile (magnitude_85)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag86" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 86 percentile (magnitude_86)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag87" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 87 percentile (magnitude_87)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag88" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 88 percentile (magnitude_88)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag89" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 89 percentile (magnitude_89)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag90" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 90 percentile (magnitude_90)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag91" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 91 percentile (magnitude_91)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag92" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 92 percentile (magnitude_92)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag93" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 93 percentile (magnitude_93)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag94" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 94 percentile (magnitude_94)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag95" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 95 percentile (magnitude_95)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag96" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 96 percentile (magnitude_96)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag97" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 97 percentile (magnitude_97)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag98" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 98 percentile (magnitude_98)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag99" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 99 percentile (magnitude_99)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mag100" ucd="phot.mag;em.opt" datatype="float" width="5" precision="1" unit="mag"><!-- ucd="PHOT_MAG_OPTICAL" -->
+      <DESCRIPTION>Magnitude at 100 percentile (magnitude_100)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Count" ucd="phot.count" datatype="int" width="9"><!-- ucd="PHOT_COUNTS_MISC" -->
+      <DESCRIPTION>Sources per HEALpix (sourcecount)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_649_A6_missing" name="J/A+A/649/A6/missing">
+    <DESCRIPTION>Objects with parallax &gt; 10mas</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/missing&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Name" ucd="meta.id;meta.main" datatype="char" arraysize="26*"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Simbad source name (main_id)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/missing&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="RAICRS" ucd="pos.eq.ra;meta.main" ref="H_2000.000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS, epoch 2000.0) (ra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEICRS" ucd="pos.eq.dec;meta.main" ref="H_2000.000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS, epoch 2000.0) (dec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="plx" ucd="pos.parallax.trig" datatype="float" width="7" precision="3" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax (plx_value)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="r_plx" ucd="meta.ref;pos.frame" datatype="char" arraysize="19"><!-- ucd="REFER_CODE" -->
+      <DESCRIPTION>Reference bibcode for parallax (plx_bibcode)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Type" ucd="src.class" datatype="char" arraysize="4"><!-- ucd="CLASS_OBJECT" -->
+      <DESCRIPTION>Simbad object type (otype_txt)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SimbadName" ucd="meta.id" datatype="float" arraysize="*"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- Designation understandable by the {\bf\fg{FireBrick}Simbad} data-base -->
+
+      <LINK href="$IMBAD_URL/sim-id?Ident=${SimbadName}"/>
+    </FIELD>
+    <FIELD name="_RA.icrs" ucd="pos.eq.ra" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right ascension (ICRS) at Epoch=J2000. (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)</DESCRIPTION>
+<!-- Right Ascension (ICRS, epoch 2000) computed by CDS -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_DE.icrs" ucd="pos.eq.dec" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>Declination (ICRS) at Epoch=J2000. (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)</DESCRIPTION>
+<!-- Declination (ICRS, epoch 2000) computed by CDS -->
+
+      <VALUES null="NaN" />
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_649_A6_hyacomb" name="J/A+A/649/A6/hyacomb">
+    <DESCRIPTION>Hyades and Coma cluster members</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/649/A6/hyacomb -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/hyacomb&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaEDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia EDR3 source ID (source_id)</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/table1c&amp;GaiaEDR3=${GaiaEDR3}"/>
+    </FIELD>
+    <FIELD name="Cluster" ucd="meta.id.parent" datatype="char" arraysize="7"><!-- ucd="ID_PARENT" -->
+      <DESCRIPTION>Cluster name (name)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="MembCluster" ucd="meta.code.member" datatype="float" width="6" precision="3"><!-- ucd="CODE_MEMB" -->
+      <DESCRIPTION>Membership value (c_cluster) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DistCluster" ucd="pos.distance" datatype="float" width="7" precision="3" unit="pc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>Barycentre distance (dist_cluster) (2)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_649_A6_distpdf" name="J/A+A/649/A6/distpdf">
+    <DESCRIPTION>Distance PDF all objects</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/649/A6/distpdf -->
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/649/A6/distpdf&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaEDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia EDR3 source ID (source_id)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist1" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>1 percentile of the distance PDF (dist_1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist2" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>2 percentile of the distance PDF (dist_2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist3" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>3 percentile of the distance PDF (dist_3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist4" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>4 percentile of the distance PDF (dist_4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist5" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>5 percentile of the distance PDF (dist_5)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist6" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>6 percentile of the distance PDF (dist_6)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist7" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>7 percentile of the distance PDF (dist_7)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist8" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>8 percentile of the distance PDF (dist_8)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist9" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>9 percentile of the distance PDF (dist_9)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist10" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>10 percentile of the distance PDF (dist_10)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist11" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>11 percentile of the distance PDF (dist_11)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist12" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>12 percentile of the distance PDF (dist_12)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist13" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>13 percentile of the distance PDF (dist_13)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist14" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>14 percentile of the distance PDF (dist_14)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist15" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>15 percentile of the distance PDF (dist_15)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist16" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>16 percentile of the distance PDF (dist_16)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist17" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>17 percentile of the distance PDF (dist_17)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist18" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>18 percentile of the distance PDF (dist_18)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist19" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>19 percentile of the distance PDF (dist_19)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist20" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>20 percentile of the distance PDF (dist_20)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist21" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>21 percentile of the distance PDF (dist_21)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist22" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>22 percentile of the distance PDF (dist_22)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist23" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>23 percentile of the distance PDF (dist_23)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist24" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>24 percentile of the distance PDF (dist_24)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist25" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>25 percentile of the distance PDF (dist_25)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist26" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>26 percentile of the distance PDF (dist_26)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist27" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>27 percentile of the distance PDF (dist_27)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist28" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>28 percentile of the distance PDF (dist_28)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist29" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>29 percentile of the distance PDF (dist_29)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist30" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>30 percentile of the distance PDF (dist_30)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist31" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>31 percentile of the distance PDF (dist_31)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist32" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>32 percentile of the distance PDF (dist_32)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist33" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>33 percentile of the distance PDF (dist_33)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist34" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>34 percentile of the distance PDF (dist_34)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist35" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>35 percentile of the distance PDF (dist_35)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist36" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>36 percentile of the distance PDF (dist_36)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist37" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>37 percentile of the distance PDF (dist_37)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist38" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>38 percentile of the distance PDF (dist_38)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist39" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>39 percentile of the distance PDF (dist_39)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist40" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>40 percentile of the distance PDF (dist_40)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist41" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>41 percentile of the distance PDF (dist_41)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist42" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>42 percentile of the distance PDF (dist_42)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist43" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>43 percentile of the distance PDF (dist_43)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist44" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>44 percentile of the distance PDF (dist_44)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist45" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>45 percentile of the distance PDF (dist_45)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist46" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>46 percentile of the distance PDF (dist_46)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist47" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>47 percentile of the distance PDF (dist_47)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist48" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>48 percentile of the distance PDF (dist_48)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist49" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>49 percentile of the distance PDF (dist_49)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist50" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>50 percentile of the distance PDF (dist_50)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist51" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>51 percentile of the distance PDF (dist_51)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist52" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>52 percentile of the distance PDF (dist_52)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist53" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>53 percentile of the distance PDF (dist_53)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist54" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>54 percentile of the distance PDF (dist_54)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist55" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>55 percentile of the distance PDF (dist_55)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist56" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>56 percentile of the distance PDF (dist_56)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist57" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>57 percentile of the distance PDF (dist_57)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist58" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>58 percentile of the distance PDF (dist_58)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist59" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>59 percentile of the distance PDF (dist_59)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist60" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>60 percentile of the distance PDF (dist_60)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist61" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>61 percentile of the distance PDF (dist_61)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist62" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>62 percentile of the distance PDF (dist_62)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist63" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>63 percentile of the distance PDF (dist_63)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist64" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>64 percentile of the distance PDF (dist_64)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist65" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>65 percentile of the distance PDF (dist_65)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist66" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>66 percentile of the distance PDF (dist_66)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist67" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>67 percentile of the distance PDF (dist_67)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist68" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>68 percentile of the distance PDF (dist_68)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist69" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>69 percentile of the distance PDF (dist_69)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist70" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>70 percentile of the distance PDF (dist_70)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist71" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>71 percentile of the distance PDF (dist_71)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist72" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>72 percentile of the distance PDF (dist_72)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist73" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>73 percentile of the distance PDF (dist_73)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist74" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>74 percentile of the distance PDF (dist_74)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist75" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>75 percentile of the distance PDF (dist_75)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist76" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>76 percentile of the distance PDF (dist_76)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist77" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>77 percentile of the distance PDF (dist_77)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist78" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>78 percentile of the distance PDF (dist_78)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist79" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>79 percentile of the distance PDF (dist_79)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist80" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>80 percentile of the distance PDF (dist_80)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist81" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>81 percentile of the distance PDF (dist_81)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist82" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>82 percentile of the distance PDF (dist_82)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist83" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>83 percentile of the distance PDF (dist_83)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist84" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>84 percentile of the distance PDF (dist_84)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist85" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>85 percentile of the distance PDF (dist_85)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist86" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>86 percentile of the distance PDF (dist_86)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist87" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>87 percentile of the distance PDF (dist_87)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist88" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>88 percentile of the distance PDF (dist_88)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist89" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>89 percentile of the distance PDF (dist_89)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist90" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>90 percentile of the distance PDF (dist_90)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist91" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>91 percentile of the distance PDF (dist_91)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist92" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>92 percentile of the distance PDF (dist_92)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist93" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>93 percentile of the distance PDF (dist_93)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist94" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>94 percentile of the distance PDF (dist_94)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist95" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>95 percentile of the distance PDF (dist_95)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist96" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>96 percentile of the distance PDF (dist_96)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist97" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>97 percentile of the distance PDF (dist_97)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist98" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>98 percentile of the distance PDF (dist_98)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Dist99" ucd="pos.distance" datatype="double" width="9" precision="6" unit="kpc"><!-- ucd="PHYS_DISTANCE_TRUE" -->
+      <DESCRIPTION>99 percentile of the distance PDF (dist_99)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mnacc-frac" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>Mean acceptance fraction of MCMC chains (mn_acc_frac)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mncor-time" ucd="stat.correlation" datatype="float" width="4" precision="1"><!-- ucd="STAT_CORRELATION" -->
+      <DESCRIPTION>? Mean autocorrelation time of MCMC chains (mn_cor_time)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="GAIAEDR3Cat" ucd="meta.ref.url" datatype="char" arraysize="11*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the Gaia EDR3 (Cat. I/350) data</DESCRIPTION>
+      <LINK href="http://vizier.cfa.harvard.edu/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/350/gaiaedr3&amp;Source=${GaiaEDR3}"/>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+</RESOURCE>
+</VOTABLE>
