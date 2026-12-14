@@ -1,0 +1,13 @@
+{
+ "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+ "params": {
+  "REQUEST": "doQuery",
+  "LANG": "ADQL",
+  "FORMAT": "csv",
+  "QUERY": "SELECT column_name FROM TAP_SCHEMA.columns WHERE table_name='gaiadr4.ap_xp' AND column_name LIKE '%gspphot%'"
+ },
+ "request": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27gaiadr4.ap_xp%27+AND+column_name+LIKE+%27%25gspphot%25%27",
+ "bytes": 1508,
+ "sha256": "702e831a44de7a55139d2cb60a156a78f401e08da2418bb320f22b827f88064e",
+ "utc": "2026-12-14T08:08:22.783785+00:00"
+}
