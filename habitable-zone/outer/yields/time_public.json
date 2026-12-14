@@ -1,0 +1,52 @@
+{
+  "files": {
+    "yields/dates/t1468c.json": "b54992bc8bf36bbd402bfeb5f06f1926059444fc1c0f87b9648d06a6779a1245",
+    "yields/dates/wolf6.json": "508d39b16136ced74fff462b61f427f4e827edf5c0c70d4be449fa86bfc814ba",
+    "yields/dates/wolf7.csv.gz": "dde951a55363843c6f58d99e676e8b6caa5218ed0b7f7fea7a9a98827b548674",
+    "yields/dates/wolf7.json": "a1aa6ccca71248f0e3a531cb7f46b3d7f46bdf41861cba21ffaa54ab850e4d23",
+    "yields/dates/wolf8.csv.gz": "3ef9163ab18c1b17c5f6f3fb68a22c55c8e524de951ba8f44064ba9812df4fd4",
+    "yields/dates/wolf8.json": "b49511ff24df455e9c2cb0dfda44dd36c55c80dd6fe38b16145e3df61b9a9e7a",
+    "yields/time_lock.json": "9949ed5925165e6b2b4b1b80767df0b44956458c88209cbca5859d5c51c11e0c",
+    "yr_meta_count.py": "23eb05914acf25e0f5e91ca63dddc73bf526414de72d0c8fe169c3469dc5cc8a",
+    "yr_meta_public.py": "e5f10bcd223c0b463b58e983309cb59ecc56af27fa5712687d68857154d2b7db"
+  },
+  "registration": "9949ed5925165e6b2b4b1b80767df0b44956458c88209cbca5859d5c51c11e0c",
+  "requests": [
+    {
+      "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "count": 275,
+      "fields": [
+        "recno",
+        "BJD",
+        "Inst"
+      ],
+      "host": "Wolf 359",
+      "id": "wolf6",
+      "offset": 2400000,
+      "params": {
+        "-out": "recno,BJD,Inst",
+        "-out.max": "276",
+        "-source": "J/AJ/166/260/table6"
+      }
+    },
+    {
+      "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "count": 65,
+      "fields": [
+        "recno",
+        "BJD",
+        "Arm"
+      ],
+      "host": "TOI-1468",
+      "id": "t1468c",
+      "offset": 0,
+      "params": {
+        "-out": "recno,BJD,Arm",
+        "-out.max": "66",
+        "-source": "J/A+A/666/A155/tableb2"
+      }
+    }
+  ],
+  "scope": "Retry exactly two failed date-only projections. No additional rows or fields. At most two attempts per table for transport errors only. Receipt and sanitized date and instrument records under new names. The catalog declares TOI-1468 channel label Arm applies only to tableb3, so accept blank values in tableb2. Retain Wolf 359 raw BJD text. Test full JD, BJD minus 2400000 or 2450000 only. Require an unambiguous supported time base with at least ten paired MAROON-X dates inside 0.02 d and a match to HIRES, otherwise quarantine anomalous labels. Mixed origins are diagnostic only. No other fields and no velocities.",
+  "utc": "2026-12-14T10:04:54.578771+00:00"
+}
