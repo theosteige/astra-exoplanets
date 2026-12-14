@@ -1,0 +1,3 @@
+# Kepler positions 5500 through 6299
+
+The discovery pass produced 1,727 ranked signals on 488 stars. Ten dimmings and fourteen brightenings met the filter. All ten selected stars have predictions for both signs across 39 reserved quarters in total. A first fetch of the TIC 121122305 ExoFOP JSON yielded no usable bytes. A successful repeat retrieved both source formats before the prediction lock. No matching signal emerged from the early table and literature screens. All three grouped SciX views displayed zero. Recheck any reproducible survivor individually for citations, aliases, source and systematics.
