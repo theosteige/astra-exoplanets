@@ -1,0 +1,29 @@
+Static 35 partial overlap 0 D,H,excluded 431 135 0 0
+closest old 125.36441796659253
+static/vzc_0_1.tsv 1327
+unavailable vizier.cfa.harvard.edu conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+error https://vizier.nao.ac.jp/viz-bin/asu-tsv HTTPSConnectionPool(host='vizier.nao.ac.jp', port=443): Max retries exceeded with url: /viz-bin/asu-tsv?-source=J%2FA%2BA%2F696%2FA243%2Ftablea1&-out=KIC%2CGaiaDR3%2CTIC%
+unavailable vizier.nao.ac.jp None
+static/gavo_field0.csv 369338
+static/gavo_field8.csv 377612
+static/gavo_field16.csv 375376
+static/gavo_field24.csv 367874
+static/gavo_field32.csv 126595
+cones 35 of 35
+Traceback (most recent call last):
+  File "$WORK/match.py", line 14, in <module>
+    if __name__=='__main__':prepare()
+                            ^^^^^^^^^
+  File "$WORK/match.py", line 6, in prepare
+    matched={r['KIC']:r for r in read(D/'cross.csv')};rows=[];failed=[]
+                                 ^^^^^^^^^^^^^^^^^^^
+  File "$WORK/identity.py", line 7, in read
+    a=gzip.decompress(p.read_bytes())if p.name.endswith('.gz')else p.read_bytes()
+                                                                   ^^^^^^^^^^^^^^
+  File "$HOME/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '$WORK/cross.csv'
