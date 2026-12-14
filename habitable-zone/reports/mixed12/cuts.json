@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-14T04:16:57.820595+00:00",
+  "jobs": [
+    {
+      "tic": 365455747,
+      "sector": 76,
+      "camera": 4,
+      "ccd": 1,
+      "col": 863.2145400086268,
+      "row": 1629.7312377707756,
+      "midpoint": 3381.0,
+      "edge": 419.2687622292244,
+      "ra": 327.6994252372422,
+      "dec": 56.89986177791291,
+      "role": "reserved",
+      "product": "qlp",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0076/0000/0003/6545/5747/hlsp_qlp_tess_ffi_s0076-0000000365455747_tess_v01_llc.fits",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=327.69942524&dec=56.89986178&x=15&y=15&units=px&sector=76"
+    }
+  ],
+  "design": "Supplementary test of the one HTTP 404 gap only. Use the original sealed dimming and brightening clocks once each on the previously unseen missing sector. Apertures of radius 1.55 and 2.35 pixels, annular sky beyond 4 pixels, nominal quality only. Same off-phase scaling and gates as mixed12. No merger with the initial trial. Missing or off-chip windows are unscored.",
+  "files": {
+    "reports/mixed12/series.json": "badcd9ba2fda73e54fff5f76c50c5d3791227c05d6df464ae9ec5d522e0a4e09",
+    "reports/mixed12/scores.csv": "ee4cacc1773733a532812f4596a4e2343e615cd8bb0f402aece349094a5829a4",
+    "src/mix_pixels.py": "0004b8e61a79d1f96ff928610875836ca59945a4903b5b79883a3638f817b88d",
+    "src/mixed12_cuts.py": "86007cbde4b71bbeeced143f740fb22018bd5df3c952e57754f51ec7786ed2be"
+  }
+}
