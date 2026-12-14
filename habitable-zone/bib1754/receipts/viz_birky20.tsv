@@ -1,0 +1,113 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:08:35 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:08:35	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F892%2F31&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_18920031
+#Name: J/ApJ/892/31
+#Title: Teff and metallicities of M dwarfs in APOGEE DR14 (Birky+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apj/892/31	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/892/31	    IVOID of underlying data collection
+#INFO	creator=Birky J.	    First author or institution
+#INFO	cites=bibcode:2020ApJ...892...31B	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/892/31	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.18920031	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-06-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_892_31_table6:
+#Name: J/ApJ/892/31/table6
+#Title: Test results for 14828 sources
+#Column	Csp	(I3)	Display spectral type data from the Cannon results (Table 5)	[ucd=meta.ref.url]
+#Column	2MASS	(A18)	APOGEE 2MASS designation (2MHHMMSSss+DDMMSSs; J2000) (APOGEE_ID)	[ucd=meta.id;meta.main]
+#Column	C	(I3)	Display temperature and metallicity data from the Cannon results (Table 2)	[ucd=meta.ref.url]
+#Column	Gaia	(I19)	Gaia DR2 identification number (GAIA_ID)	[ucd=meta.id.cross]
+#Column	Teff	(I4)	[2485/4158] Mann-trained Cannon effective temperature	[ucd=phys.temperature.effective]
+#Column	[Fe/H]	(F5.2)	[-0.63/1.42] Mann-trained Cannon [Fe/H] (FE_H)	[ucd=phys.abund.Fe]
+#Column	SpT	(F4.1)	[-1.7/8.9] West-trained Cannon spectral subtype ( M0-M9 )	[ucd=src.spType]
+#Column	TeffA	(I5)	[2500/7998]? ASPCAP pipeline effective temperature (TEFF_APOGEE)	[ucd=phys.temperature.effective]
+#Column	[M/H]A	(F8.2)	[-2.5/0.75]? ASPCAP pipeline [M/H] (M_H_APOGEE)	[ucd=phys.abund.Z]
+#Column	Chi2M	(I7)	[3696/6648141] Chi-squared fit of Mann-trained Cannon model (CHI_MANN)	[ucd=stat.fit.chi2]
+#Column	Chi2W	(I7)	[3666/5606271] Chi-squared fit of West-trained Cannon model (CHI_WEST)	[ucd=stat.fit.chi2]
+#Column	Jmag	(F6.3)	[3.89/16.65] APOGEE J band photometry (J_MAG)	[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)	[3.29/15.52] APOGEE H band photometry (H_MAG)	[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F9.3)	[2.96/15.34]? APOGEE K band photometry (K_MAG)	[ucd=phot.mag;em.IR.K]
+#Column	Gmag	(F6.3)	[-1.6/17.24] Gaia DR2 G band photometry (G_MAG)	[ucd=phot.mag;em.opt]
+#Column	BPmag	(F6.3)	[6.8/22.9] Gaia DR2 BP band photometry (BP_MAG)	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F6.3)	[6.8/22.9] Gaia DR2 RP band photometry (RP_MAG)	[ucd=phot.mag;em.opt.R]
+#Column	JMag	(F6.3)	[-4.11/12.13] APOGEE J band absolute magnitude (J_ABS)	[ucd=phys.magAbs]
+#Column	HMag	(F6.3)	[-4.98/11.24] APOGEE H band absolute magnitude (H_ABS)	[ucd=phys.magAbs]
+#Column	KMag	(F10.3)	[-5.22/10.8]? APOGEE K band absolute magnitude (K_ABS)	[ucd=phys.magAbs]
+#Column	GMag	(F6.3)	[-1.55/17.24] Gaia DR2 G band absolute magnitude (G_ABS)	[ucd=phys.magAbs]
+#Column	BP-RP	(F6.3)	[1.007/5.64] Gaia DR2 BP-RP color (BP_RP)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	RAJ2000	(F10.6)	APOGEE radial ascension angle (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	[-32.6/87.6] APOGEE declination angle (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F8.2)	[-1574/2892] Gaia DR2 radial ascension proper motion	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F8.2)	[-1157/542]? Gaia DR2 declination proper motion (PMDEC)	[ucd=pos.pm;pos.eq.dec]
+#Column	Dist	(F8.5)	[0.003/22.3] Distance (1/parallax)	[ucd=pos.distance]
+#Column	RVA	(F9.3)	[-1013/1513] APOGEE radial velocity (RV_APOGEE)	[ucd=spect.dopplerVeloc]
+#Column	RVG	(F8.3)	[-211/110]? Gaia DR2 radial velocity (RV_GAIA)	[ucd=phys.veloc;pos.heliocentric]
+#Column	SNR	(I4)	[0/1737] Signal-to-noise ratio of the APOGEE spectrum	[ucd=stat.snr]
+#Column	Safe	(I1)	[0/1] 0=Full test sample; 1=Sources from selections 1-5 in Section 5.3 (5875 sources)	[ucd=meta.code]
+#Column	2M	(A2)	Display the 2MASS data (II/246)	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+Csp	2MASS	C	Gaia	Teff	[Fe/H]	SpT	TeffA	[M/H]A	Chi2M	Chi2W	Jmag	Hmag	Kmag	Gmag	BPmag	RPmag	JMag	HMag	KMag	GMag	BP-RP	RAJ2000	DEJ2000	pmRA	pmDE	Dist	RVA	RVG	SNR	Safe	2M	Simbad
+ 	 	 	 	K	[-]	 	K	[-]	 	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	deg	deg	mas/yr	mas/yr	kpc	km/s	km/s	 	 	 	
+---	------------------	---	-------------------	----	-----	----	-----	--------	-------	-------	------	------	---------	------	------	------	------	------	----------	------	------	----------	----------	--------	--------	--------	---------	--------	----	-	--	------
+  0	2M17422264+5726521	  0	1422202558064520576	3860	 0.10	 1.4	 3932	   -0.07	 145308	 172761	10.484	 9.810	    9.657	 8.128	13.650	13.650	 5.922	 5.248	     5.095	 8.128	 1.915	265.594347	+57.447823	   -8.12	  -13.90	 0.08174	   -4.123	  -3.478	 247	0	2M	Simbad
+
+#Table	J_ApJ_892_31_table1:
+#Name: J/ApJ/892/31/table1
+#Title: Metallicities of APOGEE M dwarfs in wide binaries
+#Column	GaiaM	(I19)	Mdwarf Gaia DR2 Identifier	[ucd=meta.id;meta.main]
+#Column	GaiaC	(I19)	Companion Gaia DR2 Identifier	[ucd=meta.id.assoc]
+#Column	[M/H]M	(F5.2)	[-0.34/0.06] Mdwarf, [M/H], ASPCAP	[ucd=phys.abund.Z]
+#Column	[Fe/H]M	(F5.2)	[-0.25/0.2] Mdwarf, [Fe/H], Cannon	[ucd=phys.abund.Fe]
+#Column	[Fe/H]C	(F5.2)	[-0.34/0.32] Companion, [Fe/H], Cannon	[ucd=phys.abund.Fe]
+#Column	Source	(a15)	Companion metallicity/spectral type source	[ucd=meta.bib]
+#Column	Sep	(I5)	[1043/16091] Separation	[ucd=pos.angDistance]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Positions of the M dwarf from SIMBAD (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions of the M dwarf from SIMBAD (declination part)	[ucd=pos.eq.dec;meta.main]
+#Table	J_ApJ_892_31_table2:
+#Name: J/ApJ/892/31/table2
+#Title: Cannon results for Temperature/Metallicity model
+#Column	2MASS	(A18)	2MASS designation (2MHHMMSSss+DDMMSSs; J2000)	[ucd=meta.id;meta.main]
+#Column	S	(I3)	Display data from the sample results (Table 6)	[ucd=meta.ref.url]
+#Column	RAJ2000	(F9.5)	[4.5/357.4] Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	[-13.82/68.4] Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	TeffTr	(I4)	[2859/4131] Training Effective temperature (1)	[ucd=phys.temperature.effective]
+#Column	TeffTest	(I4)	[2804/4012] Tested Effective temperature (2)	[ucd=phys.temperature.effective]
+#Column	Teffl	(I4)	[2878/3957] LOOCV Effective temperature (G1)	[ucd=phys.temperature.effective]
+#Column	[Fe/H]Tr	(F5.2)	[-0.48/0.49] Training Metallicity (1)	[ucd=phys.abund.Fe]
+#Column	[Fe/H]Test	(F5.2)	[-0.48/0.5] Tested Metallicity (2)	[ucd=phys.abund.Fe]
+#Column	[Fe/H]l	(F5.2)	[-0.42/0.36] LOOCV Metallicity (G1)	[ucd=phys.abund.Fe]
+#Column	Chi2Test	(I6)	[5743/379921] Test {chi}^2^	[ucd=meta.note]
+#Column	Chi2l	(I6)	[5743/379921] LOOCV {chi}^2^ (G1)	[ucd=meta.note]
+#Column	2M	(A2)	Display the 2MASS data (II/246)	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Table	J_ApJ_892_31_table5:
+#Name: J/ApJ/892/31/table5
+#Title: Cannon results for Spectral Type model
+#Column	2MASS	(A18)	2MASS designation (2MHHMMSSss+DDMMSSs; J2000)	[ucd=meta.id;meta.main]
+#Column	S	(I3)	Display data from the sample results (Table 6)	[ucd=meta.ref.url]
+#Column	RAJ2000	(F10.6)	[47.9/352.5] Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	[-6.8/56.5] Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	SpTt	(I1)	[0/9] Training Spectral type (1)	[ucd=src.spType]
+#Column	SpTtest	(F4.1)	[-1.0/8.9] Test Spectral type (1)	[ucd=src.spType]
+#Column	SpTl	(F4.1)	[-1.2/6.7] LOOCV Spectral type (1)(G1)	[ucd=src.spType]
+#Column	Chi2test	(I6)	[7933/429256] Test {chi}^2^	[ucd=meta.note]
+#Column	2M	(A2)	Display the 2MASS data (II/246)	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]

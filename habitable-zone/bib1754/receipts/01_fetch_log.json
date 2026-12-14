@@ -1,0 +1,64 @@
+{
+  "timestamp_utc": "2026-12-14T01:55:21.964661+00:00",
+  "calls": [
+    {
+      "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=332477926&json",
+      "dest": "./bib1754/receipts/exofop_tic332477926.json",
+      "status": 200,
+      "bytes": 107381,
+      "ok": true
+    },
+    {
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+%2A+FROM+toi+WHERE+tid+%3D+332477926+OR+toipfx+%3D+1754",
+      "dest": "./bib1754/receipts/nea_toi.json",
+      "status": 200,
+      "bytes": 2094,
+      "ok": true
+    },
+    {
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+%2A+FROM+ps+WHERE+tic_id+%3D+%27TIC+332477926%27+OR+pl_name+LIKE+%27%251754%25%27+OR+hostname+LIKE+%27%251754%25%27",
+      "dest": "./bib1754/receipts/nea_ps.json",
+      "status": 200,
+      "bytes": 87090,
+      "ok": true
+    },
+    {
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+%2A+FROM+pscomppars+WHERE+tic_id+%3D+%27TIC+332477926%27+OR+pl_name+LIKE+%27%251754%25%27+OR+hostname+LIKE+%27%251754%25%27",
+      "dest": "./bib1754/receipts/nea_pscomppars.json",
+      "status": 200,
+      "bytes": 48747,
+      "ok": true
+    },
+    {
+      "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+b.oid%2C+b.main_id%2C+b.ra%2C+b.dec%2C+b.otype%2C+b.sp_type%2C+b.plx_value%2C+b.plx_err%2C+b.pmra%2C+b.pmdec%2C+b.rvz_radvel%2C+b.rvz_err%2C+b.nbref+FROM+basic+AS+b+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C+b.ra%2C+b.dec%29%2C+CIRCLE%28%27ICRS%27%2C+265.59431%2C+57.447771%2C+0.015%29%29+%3D+1",
+      "dest": "./bib1754/receipts/simbad_cone.json",
+      "error": "HTTP Error 404: Not Found",
+      "ok": false
+    },
+    {
+      "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+i.oidref%2C+i.id+FROM+ident+AS+i+JOIN+basic+AS+b+ON+i.oidref+%3D+b.oid+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C+b.ra%2C+b.dec%29%2C+CIRCLE%28%27ICRS%27%2C+265.59431%2C+57.447771%2C+0.005%29%29+%3D+1",
+      "dest": "./bib1754/receipts/simbad_idents.json",
+      "error": "HTTP Error 404: Not Found",
+      "ok": false
+    },
+    {
+      "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+r.bibcode%2C+r.year%2C+r.journal%2C+r.title%2C+r.doi+FROM+basic+AS+b+JOIN+has_ref+AS+hr+ON+b.oid+%3D+hr.oidref+JOIN+ref+AS+r+ON+hr.oidbibref+%3D+r.oidbib+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C+b.ra%2C+b.dec%29%2C+CIRCLE%28%27ICRS%27%2C+265.59431%2C+57.447771%2C+0.005%29%29+%3D+1+ORDER+BY+r.year+DESC",
+      "dest": "./bib1754/receipts/simbad_bib.json",
+      "error": "HTTP Error 404: Not Found",
+      "ok": false
+    },
+    {
+      "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+f.oidref%2C+f.filter%2C+f.flux%2C+f.flux_err%2C+f.flux_bibcode+FROM+flux+AS+f+JOIN+basic+AS+b+ON+f.oidref+%3D+b.oid+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C+b.ra%2C+b.dec%29%2C+CIRCLE%28%27ICRS%27%2C+265.59431%2C+57.447771%2C+0.005%29%29+%3D+1",
+      "dest": "./bib1754/receipts/simbad_flux.json",
+      "error": "HTTP Error 404: Not Found",
+      "ok": false
+    },
+    {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+ruwe%2C+astrometric_excess_noise%2C+astrometric_excess_noise_sig%2C+ipd_gof_harmonic_amplitude%2C+ipd_frac_multi_peak%2C+ipd_frac_odd_win%2C+non_single_star%2C+phot_g_mean_mag%2C+phot_bp_mean_mag%2C+phot_rp_mean_mag%2C+bp_rp%2C+radial_velocity%2C+radial_velocity_error%2C+rv_nb_transits%2C+rv_amplitude_robust%2C+rv_chisq_pvalue%2C+teff_gspphot%2C+logg_gspphot%2C+mh_gspphot%2C+distance_gspphot%2C+azero_gspphot%2C+has_xp_continuous%2C+has_rvs%2C+has_epoch_photometry%2C+has_epoch_rv+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+265.59431%2C+57.447771%2C+0.01%29%29",
+      "dest": "./bib1754/receipts/gaia_dr3_cone.json",
+      "status": 200,
+      "bytes": 9320,
+      "ok": true
+    }
+  ]
+}

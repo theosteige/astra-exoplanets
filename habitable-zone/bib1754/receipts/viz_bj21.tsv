@@ -1,0 +1,47 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:07:11 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:07:11	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F352%2Fgedr3dis&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_1352
+#Name: I/352
+#Title: Distances to 1.47 billion stars in Gaia EDR3 (Bailer-Jones+, 2021)
+#INFO	ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	creator=Bailer-Jones C.A.L.	    First author or institution
+#INFO	cites=bibcode:2021AJ....161..147B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/352	    Dataset landing page
+#INFO	publication_date=2024-01-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_352_gedr3dis:
+#Name: I/352/gedr3dis
+#Title: Estimating distances from parallaxes (1467744818 sources)
+#Column	Source	(I19)	Source identifier, identical to the Gaia-EDR3 source_id (id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)	Barycentric right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Barycentric declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	rgeo	(F15.8)	? Median of the geometric distance posterior (r_med_geo)	[ucd=pos.distance;stat.mean]
+#Column	b_rgeo	(F14.8)	? 16th percentile of the geometric distance posterior (r_lo_geo)	[ucd=pos.distance;stat.min]
+#Column	B_rgeo	(F14.8)	? 84th percentile of the geometric distance posterior (r_hi_geo)	[ucd=pos.distance;stat.max]
+#Column	rpgeo	(F15.8)	? Median of the photogeometric distance posterior (r_med_photogeo)	[ucd=pos.distance;stat.mean]
+#Column	b_rpgeo	(F14.8)	? 16th percentile of the photogeometric distance posterior (r_lo_photogeo)	[ucd=pos.distance;stat.min]
+#Column	B_rpgeo	(F14.8)	? 84th percentile of the photogeometric distance posterior (r_hi_photogeo)	[ucd=pos.distance;stat.max]
+#Column	Flag	(I5)	Flag (flag) (1)	[ucd=meta.code]
+Source	RA_ICRS	DE_ICRS	rgeo	b_rgeo	B_rgeo	rpgeo	b_rpgeo	B_rpgeo	Flag
+ 	deg	deg	pc	pc	pc	pc	pc	pc	
+-------------------	---------------	---------------	---------------	--------------	--------------	---------------	--------------	--------------	-----
+1422202558064520576	265.59430777792	+57.44776886535	    81.19718170	   81.11108400	   81.28974910	    81.21479030	   81.13571170	   81.29433440	10033
+

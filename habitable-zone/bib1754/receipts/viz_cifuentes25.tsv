@@ -1,0 +1,63 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:08:32 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:08:32	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F693%2FA228&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_36930228
+#Name: J/A+A/693/A228
+#Title: CARMENES input catalogue of M dwarfs. IX. (Cifuentes+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/693/a228	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/693/a228	    IVOID of underlying data collection
+#INFO	creator=Cifuentes C.	    First author or institution
+#INFO	cites=bibcode:2025A&A...693A.228C	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/693/A228	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36930228	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-04-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_A_A_693_A228_tablea1:
+#Name: J/A+A/693/A228/tablea1
+#Title: Multiplicity status for 2214 M dwarfs
+#Column	IDstar	(I4)	Star identifier (1)	[ucd=meta.id]
+#Column	IDsystem	(I3)	System identifier	[ucd=meta.id.parent]
+#Column	Name	(a28)	Discovery or most common name (2)	[ucd=meta.id;meta.main]
+#Column	Karmn	(A11)	Carmencita catalogue identifier (JHHMMm+DDdAAA) (4)	[ucd=meta.id]
+#Column	RA_ICRS	(A11)	Right ascension (ICRS) at Ep=2016.0	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(A11)	Declination (ICRS) at Ep=2016.0	[ucd=pos.eq.dec;meta.main]
+#Column	SpType	(A7)	Spectral type	[ucd=src.spType]
+#Column	Class	(A9)	Multiplicity class	[ucd=src.class]
+#Column	Comp	(A6)	Component designation and their resolution (7)	[ucd=meta.code.multip]
+#Column	SB	(A9)	Type of spectroscopic system (8)	[ucd=meta.code]
+#Column	Nplanet	(I1)	Number of confirmed planets	[ucd=meta.number]
+#Column	WDS	(A10)	Washington double star catalogue (WDS) identifier code	[ucd=meta.id]
+#Column	Mass	(F7.4)	? Stellar mass	[ucd=phys.mass]
+#Column	Rad	(F7.4)	? Stellar radius	[ucd=phys.size.radius]
+#Column	LBol	(D12.5)	? Bolometric luminosity	[ucd=phys.luminosity]
+#Column	GMAG	(F7.4)	? Absolute magnitude in Gaia G-band	[ucd=phys.magAbs]
+#Column	Teff	(I5)	? Effective temperature	[ucd=phys.temperature.effective]
+#Column	logg	(F5.2)	? Surface gravity	[ucd=phys.gravity]
+#Column	[Fe/H]	(F5.2)	? Metallicity	[ucd=phys.abund.Z]
+#Column	q	(F7.4)	? Mass ratio	[ucd=phys.mass]
+#Column	GaiaDR3	(I19)	? Gaia DR3 identifier	[ucd=meta.id]
+#Column	2MASS	(A16)	2MASS identifier	[ucd=meta.id]
+#Column	AllWISE	(A19)	AllWISE identifier	[ucd=meta.id]
+#Column	_RA.icrs	(A11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(A11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+IDstar	IDsystem	Name	Karmn	RA_ICRS	DE_ICRS	SpType	Class	Comp	SB	Nplanet	WDS	Mass	Rad	LBol	GMAG	Teff	logg	[Fe/H]	q	GaiaDR3	2MASS	AllWISE	_RA.icrs	_DE.icrs
+ 	 	 	 	"h:m:s"	"d:m:s"	 	 	 	 	 	 	Msun	Rsun	Lsun	mag	K	[cm/s2]	 	 	 	 	 	"h:m:s"	"d:m:s"
+----	---	----------------------------	-----------	-----------	-----------	-------	---------	------	---------	-	----------	-------	-------	------------	-------	-----	-----	-----	-------	-------------------	----------------	-------------------	-----------	-----------
+1979	  0	2MASS J17422264+5726521     	J17423+574 	17 42 22.63	+57 26 52.0	 M0.0 V	         	     -	         	0	          	 0.6191	 0.5908	 7.10846e-02	 8.1300	 3800	 5.00	 0.10	       	1422202558064520576	17422264+5726521	J174222.64+572652.0	17 42 22.65	+57 26 52.2
+

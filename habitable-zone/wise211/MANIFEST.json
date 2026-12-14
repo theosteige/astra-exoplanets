@@ -1,0 +1,219 @@
+{
+  "generated_utc": "2026-12-14T09:14:36.042852+00:00",
+  "workspace_dir": "./wise211",
+  "target": "EPIC 211904757 / TIC 175264879 / Gaia DR4 660995883467817472",
+  "protocol_lock_sha256": "3c1d9509b2949feec3783552a2cc03797f90ab6127fbff5954d21af02c87b98d",
+  "protocol_locked_utc": "2026-12-14T09:03:20.748812+00:00",
+  "resource_audit": {
+    "retained_disk_mb": 9.956,
+    "retained_disk_limit_mb": 100.0,
+    "retained_disk_ok": true,
+    "disk_free_gib": 12.878,
+    "disk_free_guard_gib": 12.5,
+    "disk_free_ok": true,
+    "network_total_mb_upper_bound": 405.79,
+    "network_limit_mb": 1800.0,
+    "network_ok": true,
+    "network_requests_logged": 14,
+    "endpoints_used": [
+      "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query",
+      "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/unwise/neo7/catalogs/time_domain/healpix_k5/unwise-neo7-time_domain-healpix_k5.parquet/healpix_k0=1/healpix_k5=1171/part0.snappy.parquet",
+      "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/unwise/neo7/catalogs/time_domain/healpix_k5/unwise-neo7-time_domain-healpix_k5.parquet/healpix_k0=1/healpix_k5=1174/part0.snappy.parquet"
+    ],
+    "prohibited_endpoints_used": []
+  },
+  "read_only_reused_inputs": [
+    "./astrom211/data/target_gaia_source.json (static Gaia DR4 5p/6p parameters of target)",
+    "./astrom211/data/controls_gaia_source.parquet (static Gaia DR4 local M-dwarf controls)",
+    "./astrom211/data/control_catalog.json (clean single-star control flags)",
+    "./astrom211/results/target_transits.csv (47-transit Gaia scan design ONLY; zero epoch residuals used)",
+    "./long211/data/gaia_dr4_field_30arcmin.parquet (static Gaia DR4 30-arcmin field reference stars)",
+    "./long211/data/field_nss_flags.json (static Gaia DR4 NSS exclusion list)",
+    "./ultra211/results/ucd_contrasts_mass_age.csv (5 Gyr calibrated G/Ks/W1/W2 contrasts)",
+    "./sed211/data/target_static_vizier.json (pre-existing static AllWISE W1/W2 magnitudes ONLY; documented prior exposure)",
+    "./irpos211/results/irpos_physical_cool_blend_power.csv (for UKIRT K-G comparison)",
+    "./wfcam211/results/orbital_sim_completeness_table.csv (for UKIRT PSF comparison)"
+  ],
+  "files": {
+    "./wise211/PROTOCOL.md": {
+      "bytes": 12293,
+      "sha256": "3c1d9509b2949feec3783552a2cc03797f90ab6127fbff5954d21af02c87b98d"
+    },
+    "./wise211/REPORT.md": {
+      "bytes": 19781,
+      "sha256": "05021ad2838dc8888442a344045b5a31bb9ae8205c64c973458f8ecab019fd53"
+    },
+    "./wise211/protocol.lock.json": {
+      "bytes": 1732,
+      "sha256": "81bae564a8288fa2dc475851e942e173e7aad737969832d82679706245b3f0bc"
+    },
+    "./wise211/results/blind_l1b_controls_loo.csv": {
+      "bytes": 19020,
+      "sha256": "5a4a598a8a5bc6ed0c227edec30f2c2b834b14eb4211a5c4bd1a720d10b752cd"
+    },
+    "./wise211/results/blind_neighbor_blending_audit.csv": {
+      "bytes": 2090,
+      "sha256": "42324c559074fd01673f3b060a66da5919a252d27254de8ef75a044a55858ad2"
+    },
+    "./wise211/results/stage2a_untimely_W1_controls_loo.csv": {
+      "bytes": 18274,
+      "sha256": "a91a8ebf47ee965eec827bf11e00c8d85c12d0fcf21aaeea9adb331f4009c154"
+    },
+    "./wise211/results/stage2a_untimely_W2_controls_loo.csv": {
+      "bytes": 17352,
+      "sha256": "400dd5a68c414faecbfd285d6e903abee746c2d07b0d468fa3b4fd40f0dffa68"
+    },
+    "./wise211/results/stage2a_untimely_control_audit.json": {
+      "bytes": 14494,
+      "sha256": "668d3a399a42ea360d61762e013833456f5bc8c9fffd419b176812f4ed7f309a"
+    },
+    "./wise211/results/target_sensitivity_variants.csv": {
+      "bytes": 4511,
+      "sha256": "19150cd78128cc7d4b82648ead1c34929f3769fd617335c35325f684f0846cda"
+    },
+    "./wise211/results/target_wise_unblinded_summary.json": {
+      "bytes": 5946,
+      "sha256": "c2f7d0fcb831c722cf69aa0cc11cdecc9e82251fff4ac5518e0783f9b01eff06"
+    },
+    "./wise211/results/wise_orbital_modeling_bundle.json": {
+      "bytes": 8530,
+      "sha256": "8125b487b3087d317da4320f8e22b84238c0f391499152ca1879edbc1a81ab7e"
+    },
+    "./wise211/results/wise_pa_response_and_exclusion_grid.csv": {
+      "bytes": 2661545,
+      "sha256": "520e747acdf8b63af4035f95068d5382c15a99a35a8dbf17b8915f972d2dfe13"
+    },
+    "./wise211/results/wise_physical_cool_blend_power.csv": {
+      "bytes": 90847,
+      "sha256": "25f1f69652b47ac0dc1613e0a819085769c7f7bf9e32055522c9f279b3f4a4ac"
+    },
+    "./wise211/results/wise_psf_injection_response_grid.csv": {
+      "bytes": 25782,
+      "sha256": "75d833a2d32697f41da7d207c8b414e90d677c0d912106b157ce68e556a1f5a5"
+    },
+    "./wise211/results/wise_vs_ukirt_comparison.csv": {
+      "bytes": 8835,
+      "sha256": "a13d1935e2f4ab9225de50baa0b177e60c0fe4d1add00933526d5dbf9599fb45"
+    },
+    "./wise211/figures/fig1_controls_calibration_and_positives.png": {
+      "bytes": 330679,
+      "sha256": "cf57304e9c0dfdc931019b811ef6badff03b47996153d7aa0790a2471a7ea890"
+    },
+    "./wise211/figures/fig2_target_timeseries_and_sensitivity.png": {
+      "bytes": 271988,
+      "sha256": "4411b23ed3db4e121b19f2222e4fe215d8077240799e1acfd73c9f7ec6cd6110"
+    },
+    "./wise211/figures/fig3_cool_companion_power_vs_ukirt.png": {
+      "bytes": 371444,
+      "sha256": "e864654ce8780ef71f11dfa47d01abcab0000d512c995ce4a365ecaaf3832d11"
+    },
+    "./wise211/scripts/01a_acquire_catwise_unwise_untimely_blind.py": {
+      "bytes": 17468,
+      "sha256": "1c17e891e2d914143247e98e58e9c0592e5f687442d18755766eced40e575345"
+    },
+    "./wise211/scripts/01b_acquire_l1b_controls_blind.py": {
+      "bytes": 6719,
+      "sha256": "266a7cdfd9c9d71b054947eadde63377a6cd19b5ec7e3b8b9c16edccece05848"
+    },
+    "./wise211/scripts/02_calibrate_and_audit_controls_blind.py": {
+      "bytes": 29679,
+      "sha256": "0731a28a7a670cb4285bc2242c59f381d48eca3fdd1f424275a0c1b2f009e6f3"
+    },
+    "./wise211/scripts/03a_stage2a_untimely_controls_k5_1174.py": {
+      "bytes": 13212,
+      "sha256": "3f2d383772c915327e45f6ccb7c5ef3aa65b57a955f21b24a290d7a340aff303"
+    },
+    "./wise211/scripts/03b_stage2b_unblind_target.py": {
+      "bytes": 40592,
+      "sha256": "1b53313517ec6d33c26a0f225e94224d158ad49191a6b19b30c94f0c4e43c168"
+    },
+    "./wise211/scripts/04_injection_gaia_absorption_and_comparison.py": {
+      "bytes": 23711,
+      "sha256": "4123576779130b890e5acb06ed4464bd6e867683174a52ca0796beddf7c24b70"
+    },
+    "./wise211/scripts/05_make_figures_and_manifest.py": {
+      "bytes": 26045,
+      "sha256": "e35ca311319e8c87235726b43a4e97d30adcbdad8002e181573cfea14dd1e00f"
+    },
+    "./wise211/scripts/wise_astrom_core.py": {
+      "bytes": 6564,
+      "sha256": "4cc1f39bf99e37e2b62ce576f8b80d15b3c6a99f9780bc1d79d987b1f8159db8"
+    },
+    "./wise211/raw_meta/network_log_step1a.json": {
+      "bytes": 418,
+      "sha256": "493cbcc2d7e96dba435b96d56ad056ddd2cddfe457b7c3f1e791dafa3537eeea"
+    },
+    "./wise211/raw_meta/network_log_step1b.json": {
+      "bytes": 1406,
+      "sha256": "7d8092e391ab3145408b7c841c3ea820f49602f32c13b77d25338f06ecaae232"
+    },
+    "./wise211/raw_meta/network_log_step3a.json": {
+      "bytes": 427,
+      "sha256": "9467f4bd43fa8c06c71e990d66a746b94856bc19458580bf74b2b45e25cf4aea"
+    },
+    "./wise211/raw_meta/network_log_step3b.json": {
+      "bytes": 905,
+      "sha256": "740fa8d5ab1b33990d0de81406d273f491d91c068a71a65c9fa9efe76d232a21"
+    },
+    "./wise211/data/catwise2020_ext_astrom211_blind.parquet": {
+      "bytes": 36643,
+      "sha256": "22d7ec8aff00d6a1769c64d47aa7b13813d87c8c67cda76695c4e77eaa5bb72c"
+    },
+    "./wise211/data/catwise2020_field30_blind.parquet": {
+      "bytes": 780821,
+      "sha256": "4280ce09c39fb1bba664813b6924b6c501825f35f831e14623ed05f9e1fc1aa3"
+    },
+    "./wise211/data/gaia_dr4_controls_master.parquet": {
+      "bytes": 276203,
+      "sha256": "80c51ff51cd0b42c3d574f10c1be4784fa05c9f24d7eb48fb58a77a263bd0f45"
+    },
+    "./wise211/data/l1b_controls_all_epochs_blind.parquet": {
+      "bytes": 1661274,
+      "sha256": "d29aba16a21081fa517f7f5a863617789e4412a8f2225cf75bd1dfb79f8a1c17"
+    },
+    "./wise211/data/l1b_selected_controls_blind.parquet": {
+      "bytes": 40640,
+      "sha256": "f8d6b96bfa2238624dd7b4cd9291a54cbeb97ab6be947f9f25dd13d3ace7f7ae"
+    },
+    "./wise211/data/neighbor16_catwise2020.parquet": {
+      "bytes": 28455,
+      "sha256": "ac9496bffcab997d54e0906c07eb1ec3400b26d63bbdfdd5e40e04f9a8abfb83"
+    },
+    "./wise211/data/neighbor16_unwise2019.parquet": {
+      "bytes": 21707,
+      "sha256": "20afaf3baf8111ee2220d0f7b4bc1e3ac7ef25726d59f3840d8ac599c9be3eb6"
+    },
+    "./wise211/data/target_catwise2020.parquet": {
+      "bytes": 28548,
+      "sha256": "c6f1ac69657c3968dfe7777d6c7e3d95ed921ffd27aadfb5c8284eb18eb83861"
+    },
+    "./wise211/data/target_l1b_all_epochs.parquet": {
+      "bytes": 61883,
+      "sha256": "c0efea17504f82b0b40e02b1f64f16e6f6820c567b7fda7bede6f7943aa5fbd8"
+    },
+    "./wise211/data/target_untimely_neo7.parquet": {
+      "bytes": 16002,
+      "sha256": "a2d6f4b5daed42e22b5495feec5f9f714667b261af8ff85c41051c860ab08284"
+    },
+    "./wise211/data/target_unwise2019.parquet": {
+      "bytes": 21707,
+      "sha256": "d983d72cde2c6aedbf051bf919e093707dc505aca633cdddaee744d2fac00de6"
+    },
+    "./wise211/data/untimely_neo7_k5_1171_blind.parquet": {
+      "bytes": 485950,
+      "sha256": "be677211ac4f82e8140bcb13271e9e7c6154984d546305ff0ab8dcb0794d9c63"
+    },
+    "./wise211/data/untimely_neo7_k5_1174_controls_only.parquet": {
+      "bytes": 779183,
+      "sha256": "3791d44c3b8a399ab6a1f5b7e1da32a27998b1e684941f5d22302eceb3da528a"
+    },
+    "./wise211/data/unwise2019_ext_astrom211_blind.parquet": {
+      "bytes": 27852,
+      "sha256": "0ad7d25c18dec37e2b34a75862294f21205dba1a6d4ebf2c5b25be34bd07bd6e"
+    },
+    "./wise211/data/unwise2019_field30_blind.parquet": {
+      "bytes": 1636983,
+      "sha256": "08f64e84ea5f5381af13c46f64221d20fb767599a9d4ca160556fa857c574bce"
+    }
+  }
+}

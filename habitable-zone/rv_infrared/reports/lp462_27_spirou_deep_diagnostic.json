@@ -1,0 +1,198 @@
+{
+  "n_nights": 181,
+  "n_exp": 772,
+  "span_d": 863.2508995872922,
+  "tests": {
+    "23.4705d_primary": {
+      "white": {
+        "n_hold_nights": 181,
+        "n_groups": 1,
+        "nu_fixed": 178,
+        "hold_span_d": 863.2508995872922,
+        "dt_mean_yr": 2.5886009929384235,
+        "sigma_phi_prop_deg": 25.09567293729379,
+        "K_hold_fixed": 0.2953302497964149,
+        "se_K_fixed": 0.6405542395481453,
+        "z_fixed": 0.46105424265827116,
+        "p_fixed_1sided": 0.3226612700585331,
+        "dlnl_fixed_t": 0.10622209372217706,
+        "dlnl_fixed_prof": 0.10911327005214844,
+        "K_free": 0.5605956720440923,
+        "dphi_deg": 56.57191031766482,
+        "dlnl_free_prof": 0.38874051188190606,
+        "dlnl_prior_marg": -1.4765660245553711,
+        "z_prior_best": 1.0647062161500664,
+        "P_prior_best": 23.373425868165395,
+        "K_prior_best": 0.6712614429135797,
+        "sj0_hold": 5.536138337171989,
+        "ctrl_z_signflip": -0.46105424265827116,
+        "ctrl_z_quad90": -0.7247809360960796
+      },
+      "gp": {
+        "gp_prot_d": 35.73,
+        "gp_sj_ms": 2.221,
+        "K_gp_ms": 0.088,
+        "K_gp_fix_ms": 0.086,
+        "se_K_gp_ms": 0.908,
+        "z_gp_fix": 0.095,
+        "z_gp_ll": 0.099,
+        "dlnl_gp_fixed": 0.005
+      },
+      "K_ul95_white_ms": 1.349,
+      "K_ul95_gp_ms": 1.58,
+      "msini_ul95_gp_me": 3.66,
+      "tension_vs_Kpred_white_sigma": 1.93,
+      "tension_vs_Kpred_gp_sigma": 1.59,
+      "tension_combined_gp_sigma": 1.42
+    },
+    "25.1624d_alias": {
+      "white": {
+        "n_hold_nights": 181,
+        "n_groups": 1,
+        "nu_fixed": 178,
+        "hold_span_d": 863.2508995872922,
+        "dt_mean_yr": 2.5886009929384235,
+        "sigma_phi_prop_deg": 25.095672937294975,
+        "K_hold_fixed": -0.3687453217275658,
+        "se_K_fixed": 0.6240030847553149,
+        "z_fixed": -0.5909350942906938,
+        "p_fixed_1sided": 0.7223432402362437,
+        "dlnl_fixed_t": -0.17443109735517245,
+        "dlnl_fixed_prof": -0.17915100746677126,
+        "K_free": 1.4195600317583246,
+        "dphi_deg": 106.3130801496215,
+        "dlnl_free_prof": 2.4925304662181134,
+        "dlnl_prior_marg": -2.080778031063622,
+        "z_prior_best": 1.925476121677482,
+        "P_prior_best": 25.023160727252396,
+        "K_prior_best": 1.2363264774412468,
+        "sj0_hold": 5.536138337171989,
+        "ctrl_z_signflip": 0.5909350942906938,
+        "ctrl_z_quad90": -2.1205839869187697
+      },
+      "gp": {
+        "gp_prot_d": 35.73,
+        "gp_sj_ms": 2.221,
+        "K_gp_ms": -0.101,
+        "K_gp_fix_ms": -0.097,
+        "se_K_gp_ms": 0.949,
+        "z_gp_fix": -0.102,
+        "z_gp_ll": -0.094,
+        "dlnl_gp_fixed": 0.004
+      },
+      "K_ul95_white_ms": 1.026,
+      "K_ul95_gp_ms": 1.561,
+      "msini_ul95_gp_me": 3.7,
+      "tension_vs_Kpred_white_sigma": 2.91,
+      "tension_vs_Kpred_gp_sigma": 1.63,
+      "tension_combined_gp_sigma": 1.5
+    }
+  },
+  "spirou_rv_gp_top_peaks": [
+    {
+      "P_d": 2.259,
+      "dlnl_gp": 6.61,
+      "K_gp": NaN
+    },
+    {
+      "P_d": 2.51,
+      "dlnl_gp": 5.88,
+      "K_gp": NaN
+    },
+    {
+      "P_d": 5.72,
+      "dlnl_gp": 5.53,
+      "K_gp": NaN
+    },
+    {
+      "P_d": 2.155,
+      "dlnl_gp": 4.8,
+      "K_gp": NaN
+    },
+    {
+      "P_d": 4.842,
+      "dlnl_gp": 4.76,
+      "K_gp": NaN
+    },
+    {
+      "P_d": 6.593,
+      "dlnl_gp": 4.68,
+      "K_gp": NaN
+    },
+    {
+      "P_d": 7.09,
+      "dlnl_gp": 4.62,
+      "K_gp": NaN
+    },
+    {
+      "P_d": 3.188,
+      "dlnl_gp": 4.61,
+      "K_gp": NaN
+    }
+  ],
+  "telemetry_peaks": {
+    "ccf_fwhm": {
+      "peak_P_d": 150.0,
+      "F": 15.69,
+      "p": 5.34e-07
+    },
+    "ccf_cont": {
+      "peak_P_d": 26.0,
+      "F": 15.12,
+      "p": 8.7e-07
+    },
+    "ccf_bis": {
+      "peak_P_d": 21.5,
+      "F": 11.23,
+      "p": 2.56e-05
+    },
+    "berv": {
+      "peak_P_d": 27.5,
+      "F": 46.56,
+      "p": 5.67e-17
+    },
+    "tlpeh2o": {
+      "peak_P_d": 27.7,
+      "F": 9.53,
+      "p": 0.000118
+    },
+    "rv_drift_kms": {
+      "peak_P_d": 18.5,
+      "F": 6.92,
+      "p": 0.00128
+    }
+  },
+  "injection_recovery": {
+    "K_1.53": {
+      "K_w": 1.82,
+      "z_w": 2.85,
+      "K_gp": 1.577,
+      "se_gp": 0.936,
+      "z_gp": 1.685,
+      "dlnl_gp": 1.506
+    },
+    "K_2.0": {
+      "K_w": 2.29,
+      "z_w": 3.58,
+      "K_gp": 2.028,
+      "se_gp": 0.955,
+      "z_gp": 2.123,
+      "dlnl_gp": 2.452
+    },
+    "K_2.5": {
+      "K_w": 2.79,
+      "z_w": 4.36,
+      "K_gp": 2.503,
+      "se_gp": 0.983,
+      "z_gp": 2.547,
+      "dlnl_gp": 3.658
+    }
+  },
+  "posthoc_joint_carmenes_spirou_gp": {
+    "n_total": 246,
+    "dlnl_gp_joint": 0.86,
+    "K_gp_joint_ms": 0.81,
+    "Prot_gp_joint_d": 34.05,
+    "note": "Post-hoc joint diagnostic only (NOT blind); note SPIRou has higher white jitter than CARMENES VIS so CARMENES still dominates joint weight unless SPIRou LBL is used."
+  }
+}

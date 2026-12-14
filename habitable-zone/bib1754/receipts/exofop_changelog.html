@@ -1,0 +1,197 @@
+
+<html>
+<head>
+<title>ExoFOP</title>
+<link rel="stylesheet" type="text/css" href="bootstrap3/css/bootstrap.css">
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/tooltipster.bundle.min.css" />
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-light.min.css" />
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-punk.min.css" />
+<link rel="icon" href="images/favicon.png">
+<script defer src="https://use.fontawesome.com/releases/v5.2.0/js/all.js" integrity="sha384-4oV5EgaV02iISL2ban6c/RmotsABqE4yZxZLcYMAdG7FAPsyHYAPpywE9PJo+Khy" crossorigin="anonymous"></script>
+<script type ="text/javascript" src="jquery-1.10.2.min.js"></script>
+<script type ="text/javascript" src="tooltipster/dist/js/tooltipster.bundle.min.js"></script>
+<script>
+  $(document).ready(function() {
+     $('.tooltipster').tooltipster({
+       theme: 'tooltipster-light',
+       maxWidth: 300,
+       trigger: 'click'
+      });
+
+     $('.tooltipster2').tooltipster({
+       theme: 'tooltipster-punk',
+     contentAsHTML: 'true',
+       maxWidth: 300,
+       trigger: 'click',
+	   side: 'bottom'
+      });
+
+
+  });
+</script>
+</head>
+
+<body topmargin=0 leftmargin=0 marginwidth=0 marginheight=0>
+
+<table width=100% cellspacing=0 cellpadding=0 border=0>
+<tr>
+<td bgcolor=#000000 height=50>
+<a href="/tess"><img src="/tess/images/exofop-logo.png" class="logo" alt="exofop" align="middle" width="65" height="40"></a>
+<a href="/gfop"><img src="/images/gfop-logo.png" class="logo" alt="gfop" align="middle" height="28"></a>
+</td><td bgcolor=#000000 align=right>
+
+<div class="headright">
+</div>
+
+
+<a class="top2" href="news.php">News</a>
+
+<a class="top2" href="help.php">Help</a>
+
+<a class="top2" href="login.php?ref=%2Ftess%2Fchangelog.php%3Fid%3D332477926">Login</a></td>
+</tr>
+</table>
+</p>
+<script type="text/javascript" src="clear_changelog.js"></script>
+
+<form name="frmMain" action="changelog.php" method="GET">
+
+<center>
+<table class="wid80">
+<tr>
+<td width=20%>
+<h4>Change Log (6)</h4>
+</td>
+
+<td align=left valign=middle width=30% nowrap>
+TIC ID: <input type = "text" name = "id" value="332477926" onchange="this.form.page1[0].selected=true; this.form.showall=1; this.form.submit();"> 
+<button type="button" onclick="clearID(); this.form.submit(); ">Show All</button></td>
+
+<td align=center valign=middle width=30% nowrap>
+
+<select name="page1" onchange="this.form.submit();">
+<option value="1" selected>Page 1 of 1</option></select>
+
+
+&nbsp;&nbsp;
+Items per page:
+<select name="ipp1" onchange="this.form.page1[0].selected=true; this.form.submit();">
+<option >All</option>
+<option >100</option>
+<option >200</option>
+<option selected>500</option>
+<option >1000</option>
+</select>
+</td>
+
+
+
+<td align=right valign=middle width=20% nowrap>
+Sort by:
+<select name="sort" onchange="this.form.page1[0].selected=true; this.form.submit();">
+<option value="date" selected >Date</option>
+<option value="id" >TIC ID</option>
+<option value="action" >Action</option>
+<option value="user" >User</option>
+<option value="group" >Group</option>
+<option value="tag" >Tag</option>
+</select>
+<!--<input type="hidden" name="id" value="332477926">-->
+<!--<input type="hidden" name="page1" value=""> -->
+<input type="hidden" name="showall" value="">
+</form>
+</td>
+</tr>
+</table>
+
+
+<table class="table table-condensed table-hover table-bordered wid80">
+<tr class="active">
+	<td>Date</td>
+	<td>User</td>
+	<td>Group</td>
+	<td>Tag</td>
+	<td>Action</td>
+	<td>TIC ID</td>
+</tr>
+
+<tr bgcolor=#ffffff onMouseOver="this.bgColor='#ebeef4';" 
+onMouseOut="this.bgColor='#ffffff';"><td class="whiteleft2">2026-12-12 22:32:05</td><td><a href="#"
+onClick="window.open('view_obs.php?id=25909','edob', 'width=700,height=600,status=yes,resizable=yes'); 
+return false;">santoni</a></td><td></td><td><a href="view_tag.php?tag=486612"
+                   onClick="window.open('view_tag.php?tag=486612','viewtag');
+ return false;">486612</a></td><td>updated observing notes</td><td height=22><a target="332477926" href="target.php?id=332477926">332477926</a></td></tr><tr bgcolor=#ffffff onMouseOver="this.bgColor='#ebeef4';" 
+onMouseOut="this.bgColor='#ffffff';"><td class="whiteleft2">2026-12-06 06:35:40</td><td><a href="#"
+onClick="window.open('view_obs.php?id=25909','edob', 'width=700,height=600,status=yes,resizable=yes'); 
+return false;">santoni</a></td><td></td><td><a href="view_tag.php?tag=486612"
+                   onClick="window.open('view_tag.php?tag=486612','viewtag');
+ return false;">486612</a></td><td>updated observing notes</td><td height=22><a target="332477926" href="target.php?id=332477926">332477926</a></td></tr><tr bgcolor=#ffffff onMouseOver="this.bgColor='#ebeef4';" 
+onMouseOut="this.bgColor='#ffffff';"><td class="whiteleft2">2026-12-06 06:34:17</td><td><a href="#"
+onClick="window.open('view_obs.php?id=25909','edob', 'width=700,height=600,status=yes,resizable=yes'); 
+return false;">santoni</a></td><td></td><td><a href="view_tag.php?tag=486612"
+                   onClick="window.open('view_tag.php?tag=486612','viewtag');
+ return false;">486612</a></td><td>updated observing notes</td><td height=22><a target="332477926" href="target.php?id=332477926">332477926</a></td></tr><tr bgcolor=#ffffff onMouseOver="this.bgColor='#ebeef4';" 
+onMouseOut="this.bgColor='#ffffff';"><td class="whiteleft2">2026-12-06 06:33:26</td><td><a href="#"
+onClick="window.open('view_obs.php?id=25909','edob', 'width=700,height=600,status=yes,resizable=yes'); 
+return false;">santoni</a></td><td></td><td><a href="view_tag.php?tag=486612"
+                   onClick="window.open('view_tag.php?tag=486612','viewtag');
+ return false;">486612</a></td><td>entered new observing notes</td><td height=22><a target="332477926" href="target.php?id=332477926">332477926</a></td></tr><tr bgcolor=#ffffff onMouseOver="this.bgColor='#ebeef4';" 
+onMouseOut="this.bgColor='#ffffff';"><td class="whiteleft2">2020-10-09 16:43:29</td><td><a href="#"
+onClick="window.open('view_obs.php?id=182','edob', 'width=700,height=600,status=yes,resizable=yes'); 
+return false;">latham</a></td><td></td><td><a href="view_tag.php?tag=1573"
+                   onClick="window.open('view_tag.php?tag=1573','viewtag');
+ return false;">1573</a></td><td>entered new observing notes</td><td height=22><a target="332477926" href="target.php?id=332477926">332477926</a></td></tr><tr bgcolor=#ffffff onMouseOver="this.bgColor='#ebeef4';" 
+onMouseOut="this.bgColor='#ffffff';"><td class="whiteleft2">2020-03-06 19:20:45</td><td><a href="#"
+onClick="window.open('view_obs.php?id=182','edob', 'width=700,height=600,status=yes,resizable=yes'); 
+return false;">latham</a></td><td></td><td><a href="view_tag.php?tag=1573"
+                   onClick="window.open('view_tag.php?tag=1573','viewtag');
+ return false;">1573</a></td><td>entered new observing notes</td><td height=22><a target="332477926" href="target.php?id=332477926">332477926</a></td></tr>
+</table>
+
+<br>
+
+<table width=75% border=0>
+<tr>
+<td align=center>
+<form action="changelog.php" method="GET">
+
+
+
+<select name="page2" onchange="this.form.submit();">
+<option value="1" selected>Page 1 of 1</option></select>
+
+
+
+&nbsp;&nbsp;
+Items per page:
+<select name="ipp2" onchange="this.form.page2[0].selected=true; this.form.submit();">
+<option >All</option>
+<option >100</option>
+<option >200</option>
+<option selected>500</option>
+<option >1000</option>
+</select>
+
+
+
+
+
+</td>
+</tr>
+</table>
+<br>
+<input type="hidden" name="sort" value="date">
+<input type="hidden" name="showall" value="">
+
+</form>
+
+
+
+
+<br><br><br>
+
+
+</body>
+</html>
+

@@ -1,0 +1,155 @@
+{
+  "c6_drn": {
+    "c6_drn_full_text": "K2 Campaign 6\nThese release notes are for the C6 data currently available at MAST (Data Release 35) in the nominal K2 data locations, which have been processed with the final version of the K2 pipeline as part of the \nK2 global uniform reprocessing effort\n. The original release notes corresponding to the previous versions of C6 data (Data Release 8) can be found in the \narchived data release notes page\n.\nAt a glance\nPointing\nRA: 204.8650344 degrees\nDec: -11.2953585 degrees\nRoll: 159.6356000 degrees\nTargets With Data Available at MAST\n47,550 EPIC IDs in long cadence (LC).\n84 EPIC IDs in short cadence (LC).\nSeveral custom targets (see below)\nFull Frame Images (FFI)\nktwo2015207050529-c06_ffi-cal.fits\nktwo2015246104018-c06_ffi-cal.fits\nFirst cadence\nTime: 2015-07-13 22:45:04 UTC\nLong Cadence Number: 111362\nShort Cadence Number: 3329320\nLast cadence\nTime: 2015-09-30 21:11:29 UTC\nLong Cadence Number: 115224\nShort Cadence Number: 3445209 \nMost Recent Processing Version\n \nData Release 35\n \nFigure C6-Mag: Distribution of the Kepler magnitudes of observed LC targets in C6. All targets are chosen by Guest Observers. The shape is due to how the largest \nGuest Observer programs\n were selected.\nFigure: Figure C6-FOV: Schematic of Kepler's C6 field-of-view with high profile objects.\nFigure: Figure C6-FFI: A full frame image (FFI) taken during C6, with a flux scaling designed to highlight features of interest.\nFeatures and Events\nSpica\nThe star Spica (\u03b1 Virginis, \nEPIC 212573842\n), the 15th brightest star in the sky, is on silcon during Campaign 6. As can be seen on the FFI above, Spica is on mod.out 18.3 (channel 63) and its Schmidt-corrector reflection lies on mod.out 8.3. (See \nthis image\n for the module/channel layout.) The star bleeds into both smear regions, preventing proper smear correction on columns 805\u2013816 on channel 63. Also, because of cross-talk, the Spica signal appears on all channels of module 18 at the same row and column position, but to a lesser degree. For more information on cross-talk, see the \nInstrument Handbook\n.\nObserved Trojans\nDuring Campaign 6, K2 observed 65 Trojan asteroids. Each was tiled with 1 x n pixel target definitions, where n ranges from 1 to 217. The tiled regions for three examples are shown in the figure below. The range of custom aperture numbers given to the Trojans is 200041889 \u2013 200061149. A mapping of the minor planet designation numbers to the custom aperture numbers can be \ndownloaded here.\nFigure: The selected pixels are highlighted in green to show the paths of three Trojans captured during C6.\nVariable Guide Star\nThe star on Module 25 used for guiding during C6 was highly variable, appearing to be a contact binary with a period of 14.5 hours and a depth of approximately 40 percent. A signal with the same period and phase is seen in a large number of long cadence, PDC light curves with an amplitude as large as 0.1 per cent. Please see the folded light curve and normalized BLS spectra below, and \nread this document\n, written for the previous processing release, for a detailed explanation. In short, the variable guide star caused periodic pointing errors of \u00b110 mas in RA and Dec, resulting in photometric variations in all targets and PDC cotrending basis vectors. Note that we expect the current data release (35) to be affected in the same way as the previous data release (8).\nTo help users understand and mitigate the effects of this guide star, we make available the \nmodule 25 guide star fluxes\n in a csv file. \nThis data can also be found as part of the K2 Fine guidance sensor delivery\n. The guide star was selected from the USNO catalog and has an RA of 200.6867 degrees, Dec of -6.0353 degrees, and R magnitude of 9.51.\n Figure C6-GuideStar: The folded light curve of one long cadence target (top) and the module 25 guide star (bottom). Both are folded at a period of 0.6046 days, the approximate period of the variability of the guide star.\n \n Figure C6-BLS: The normalized BLS (box-least squares) spectra for 400 long cadence targets on channel 42, sorted by magnitude (with the brightest at the top). The 14.5-hour period and a series of peaks every ~7 hours show-up as yellow vertical lines on this figure. The majority of targets on this channel have a significant signal at this period.\n \nPointing and Roll Performance\nThe C6 pointing and roll behavior are well within the limits of that seen in other K2 campaigns. The pipeline-calculated maximum distance between the derived and nominal positions for any target (the \"maximum attitude residual\", or MAR) for C6 is less than 2.2 pixels for nearly the entire campaign, well under the 3-pixel limit accommodated by the C6 aperture halos.\nUsers should note a significant ~6.5-hour pointing excursion that occurred just after mid-campaign, which encompasses long cadences 113663 \u2013 113676 (short cadences 3398351 \u2013 3398711). While these cadences are gapped in the delivered PDC lightcurve data, they are intentionally not gapped in the PA lightcurve data.\n Figure C6-Roll-Error: the roll-error between the photometrically derived attitude (PAD) and the nominal pointing plotted against time for C6.\n \n Figure C6-MAR: the maximum distance between the photometrically derived attitude (PAD) and the nominal position plotted against time for C6.\n \nData Quality and Processing Notes\nLight Curve Quality\nAs in other campaigns, the 6-hour spacecraft roll cycle dominates the systematic errors in C6 simple aperture photometry light curves.\nThe pipeline CDPP 12th magnitude noise benchmark for C6 (DR35) is comparable to that seen in other campaigns with similar star density.\nThe magnitude dependence of CDPP and its distribution over the focal\nplane are shown below. Other CDPP benchmarks can be found in the\ntable giving 6.5-hr CDPP as a function of magnitude.\nFigure C6-CDPP: 6.5-hr CDPP measurements for all targets as a function of Kepler magnitude. Dim targets have poorer overall photometric precision than bright targets, but can look better because the residual sawtooth falls below the noise floor. The saturated targets tend to have the lowest CDPP, but often show a residual sawtooth. \nFigure C6-CDPP FocalPlane: 6.5-hr CDPP measured as a function of position on the focal plane, for 12th and 14th magnitude dwarf stars. The photometric precision is generally better near the center of the focal plane where the variations in roll angle produce less pixel motion. All cadences coincident with a definite thruster firing are gapped.\nMissing PDC Data for Short-Cadence Lightcurves\nDue to a processing bug, in this data release there is no PDC (PDCSAP_FLUX) data for all short-cadence lightcurves starting with short cadence 3345210 until the end of the campaign, i.e., the last ~86% of the PDCSAP_FLUX values are NaN. This bug only affected this campaign and only the short-cadence PDC data \u2014 the long-cadence data is unaffected, and the PA (SAP_FLUX) lightcurve data for short-cadence is unaffected.\nUsers of the short-cadence lightcurve data are encouraged to do their own detrending, starting with the PA (SAP_FLUX) photometric data. For example, see \nhttps://docs.lightkurve.org/api/correctors.html#module-lightkurve.correctors\n.",
+    "c6_go_proposals": {
+      "GO6008": "GO6008 Crossfield The K2 M Dwarf Program: Fields 6-7 2281 GO6010 Silvotti A survey to detect first sdB Planetary Transits 7 GO6015 Wehrle Measuring the Optical Light Curves of Fermi Blazars 225 GO6016 Guzik Statistics of Variability in Main-Sequence Stars of Kepler 2 Fields 6 and 7 996 GO6018 Southworth High-precision photometry of Qatar-2 and WASP-55: t",
+      "GO6032": "GO6032 Stello Galactic Archaeology on a grand scale 8313 GO6033 Gaulme Solar-like Oscillations in Eclipsing-Binary Systems 3 GO6034 Summers K2 Photometry of Qatar-2b: A Hot Jupiter Orbiting a K Dwarf Amenable to Characterization 1 GO6036 Lewis Exploring Optical Phase Variations of Hot Jupiters with K2 1 GO6037 Muirhead Activity and Planets at the Bottom ",
+      "GO6086": "GO6086 Thompson Discovery and Vetting of K2 Exoplanets 2830 GO6087 Dragomir Searching for small planets around bright F, G and K stars 1097 Campaign 5 The Campaign 5 target list consists of 25,850 standard long cadence and 204 standard short cadence targets. We also observed Trans-Neptunian Object 2001 YH40 and the open cluster M67. The cluster was tiled"
+    }
+  },
+  "dattilo_c6_clustering": {
+    "total_c6_tces": 2493,
+    "bin01_mean": 3.196,
+    "bin01_median": 0,
+    "top_15_spike_bins_01d": [
+      [
+        2384.8,
+        610
+      ],
+      [
+        2393.3,
+        318
+      ],
+      [
+        2413.8,
+        169
+      ],
+      [
+        2413.7,
+        88
+      ],
+      [
+        2393.4,
+        82
+      ],
+      [
+        2410.8,
+        81
+      ],
+      [
+        2384.9,
+        78
+      ],
+      [
+        2388.0,
+        44
+      ],
+      [
+        2393.1,
+        41
+      ],
+      [
+        2388.2,
+        38
+      ],
+      [
+        2403.7,
+        37
+      ],
+      [
+        2392.3,
+        34
+      ],
+      [
+        2385.1,
+        33
+      ],
+      [
+        2385.0,
+        29
+      ],
+      [
+        2385.2,
+        27
+      ]
+    ],
+    "window_2409_5_to_2413_4_01d": {
+      "2409.5": 0,
+      "2409.6": 1,
+      "2409.7": 0,
+      "2409.8": 0,
+      "2409.9": 0,
+      "2410.0": 1,
+      "2410.1": 18,
+      "2410.2": 0,
+      "2410.3": 0,
+      "2410.4": 0,
+      "2410.5": 1,
+      "2410.6": 1,
+      "2410.7": 0,
+      "2410.8": 81,
+      "2410.9": 1,
+      "2411.0": 1,
+      "2411.1": 0,
+      "2411.2": 1,
+      "2411.3": 0,
+      "2411.4": 0,
+      "2411.5": 0,
+      "2411.6": 0,
+      "2411.7": 0,
+      "2411.8": 3,
+      "2411.9": 0,
+      "2412.0": 1,
+      "2412.1": 1,
+      "2412.2": 0,
+      "2412.3": 1,
+      "2412.4": 0,
+      "2412.5": 3,
+      "2412.6": 0,
+      "2412.7": 1,
+      "2412.8": 1,
+      "2412.9": 0,
+      "2413.0": 1,
+      "2413.1": 4,
+      "2413.2": 0,
+      "2413.3": 0,
+      "2413.4": 0
+    },
+    "tces_within_0_25d_of_2411_292": [
+      {
+        "epic": "212404365",
+        "per": 27.67576419,
+        "time": 2411.094214,
+        "dur": 8.356931799,
+        "label": "J"
+      },
+      {
+        "epic": "212663815",
+        "per": 26.76104305,
+        "time": 2411.217972,
+        "dur": 7.058657038,
+        "label": "J"
+      }
+    ]
+  },
+  "reprocessing_notes": {
+    "k2-uniform-global-reprocessing-underway.html": {
+      "len": 20286,
+      "c6_mentions": [
+        ", C17, etc.) will always be prioritized over reprocessing of older campaigns. Current Priority of Older Campaigns : C2, C13, C0, C11, C1, C3, C4, C5, C6, C7, C8, C9, C10, C12, C14. (Not guaranteed to be actual order delivered due to processing constraints.) All data will be delivered to the K2 data archive at MAST as it is reprocessed, where the reprocessed data for a given campaign will replace the older processing when searching for data via MAST's K2 Data Search and Retrieval page and any other",
+        "ed for multiple cadences in several campaigns. Specifically, 1,237 cadences are flagged in C2 most likely due to the Kp~4 star EPIC 205283834, 128 in C6 most likely due to Spica, 148 in C11 most likely due to Saturn, and between 2\u201311 cadences in all other campaigns. Inspecting the cadences, the actual data was found to not exhibit any defects, and thus these cadences should ideally not be discarded. As shown in Figure Minor-Proc-Status , the pipeline was set to discard cadences based on the 'LDE P",
+        "e discarded. As shown in Figure Minor-Proc-Status , the pipeline was set to discard cadences based on the 'LDE Parity Error' flag for C0, C1, C3, C4, C6, and C8. No ill effects were seen in the other campaigns when the pipeline was set to ignore the flag. Thus, for C15 and all future campaigns, as well as all reprocessing, the pipeline will continue to ignore the flag, which will result in more cadences with good data available to users. Momentum Dump Flag A 'Momentum Dump' flag is set on-board th",
+        "e target pixel and lightcurve files. As shown in Figure Minor-Proc-Status , the pipeline utilized the 'Momentum Dump' flag for C0\u2013C5 and C11\u2013C15. For C6\u2013C10, the mission experimented with setting the pipeline to ignore the flag, as there was a possibility that some of these flagged cadences did not have significant motion and might produce accurate photometry. However, upon examination based on the C6\u2013C10 data, the mission found that indeed these flagged cadences should be discarded and accurate p",
+        "ity that some of these flagged cadences did not have significant motion and might produce accurate photometry. However, upon examination based on the C6\u2013C10 data, the mission found that indeed these flagged cadences should be discarded and accurate photometry was not able to be recovered for them. Thus, for C15 and all future campaigns, as well as all reprocessing, the pipeline will discard cadences flagged as 'Momentum Dump' (QUALITY and SAP_QUALITY bit #6, decimal value = 32) in both the target ",
+        "m Dump' (QUALITY and SAP_QUALITY bit #6, decimal value = 32) in both the target pixel and lightcurve files. This will result in ~40 less cadences for C6\u2013C10, but likely improved light curves as PDC will be able to better detrend the data without have to spend power on correcting flux outliers as a result of the momentum dumps. C13 Smear Coefficient In C13, the 1st magnitude star Aldebaran on channel 73 bleeds heavily into the serial register of the CCD, corrupting the first three rows of the maske"
+      ]
+    },
+    "k2-c6-data-release.html": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "k2-fields.html": {
+      "len": 5094,
+      "c6_mentions": []
+    }
+  }
+}

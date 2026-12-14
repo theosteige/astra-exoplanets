@@ -1,0 +1,360 @@
+{
+  "generated_utc": "2026-12-14T09:03:29.022584+00:00",
+  "policy": "C5-only, blind to C6-C19 (esp. C18) and all TESS data; zero arxiv/OpenAlex/ESA TAP/NEA/ExoFOP/MAST; no credentials/barrier crossing",
+  "part1_channels_go_pipelines": {
+    "c05_channels": {
+      "211407372": {
+        "epic": "211407372",
+        "kp_mag": "14.411",
+        "channel": 53,
+        "extra_flag": "False"
+      },
+      "212110888": {
+        "epic": "212110888",
+        "kp_mag": "11.441",
+        "channel": 69,
+        "extra_flag": "False"
+      },
+      "211732823": {
+        "epic": "211732823",
+        "kp_mag": "11.966",
+        "channel": 44,
+        "extra_flag": "False"
+      },
+      "211916756": {
+        "epic": "211916756",
+        "kp_mag": "15.498",
+        "channel": 46,
+        "extra_flag": "False"
+      }
+    },
+    "go_proposals": {
+      "status": 404
+    },
+    "pipeline_c5_cadence_checks": {
+      "k2sc_k2data_py": {
+        "status": 404
+      },
+      "k2sc_campaign_py": {
+        "status": 404
+      },
+      "lightkurve_utils_py": {
+        "status": 200,
+        "n_snips": 50,
+        "snips": [
+          "ogging.getLogger(__name__) __all__ = [ \"LightkurveError\", \"LightkurveWarning\", \"KeplerQualityFlags\", \"TessQualityFlags\", \"bkjd_to_astropy_time\", \"btjd_to_astropy_time\", \"show_citation_instructions\", \"finalize_notebook_url\", \"remote_jupyter_proxy_url\" ] class QualityF",
+          "_) __all__ = [ \"LightkurveError\", \"LightkurveWarning\", \"KeplerQualityFlags\", \"TessQualityFlags\", \"bkjd_to_astropy_time\", \"btjd_to_astropy_time\", \"show_citation_instructions\", \"finalize_notebook_url\", \"remote_jupyter_proxy_url\" ] class QualityFlags(object): \"\"\"Abs",
+          "\"show_citation_instructions\", \"finalize_notebook_url\", \"remote_jupyter_proxy_url\" ] class QualityFlags(object): \"\"\"Abstract class\"\"\" STRINGS = {} OPTIONS = {} @classmethod def decode(cls, quality): \"\"\"Converts a QUALITY value into a list of human-readable strings.",
+          "ist of str List of human-readable strings giving a short description of the quality flags raised. Returns an empty list if no flags raised. \"\"\" # If passed an astropy quantity object, get the value if isinstance(quality, Quantity): quality = qual",
+          "ed. \"\"\" # If passed an astropy quantity object, get the value if isinstance(quality, Quantity): quality = quality.value result = [] for flag in cls.STRINGS.keys(): if quality & flag > 0: result.append(cls.STRINGS[flag])",
+          "sed an astropy quantity object, get the value if isinstance(quality, Quantity): quality = quality.value result = [] for flag in cls.STRINGS.keys(): if quality & flag > 0: result.append(cls.STRINGS[flag]) return result @classmethod",
+          "ropy quantity object, get the value if isinstance(quality, Quantity): quality = quality.value result = [] for flag in cls.STRINGS.keys(): if quality & flag > 0: result.append(cls.STRINGS[flag]) return result @classmethod def c",
+          "quality = quality.value result = [] for flag in cls.STRINGS.keys(): if quality & flag > 0: result.append(cls.STRINGS[flag]) return result @classmethod def create_quality_mask(cls, quality_array, bitmask=None): \"\"\"Returns a boolean array",
+          "result.append(cls.STRINGS[flag]) return result @classmethod def create_quality_mask(cls, quality_array, bitmask=None): \"\"\"Returns a boolean array which flags good cadences given a bitmask. This method is used by the readers of :class:`KeplerTargetPixelFile`",
+          ".append(cls.STRINGS[flag]) return result @classmethod def create_quality_mask(cls, quality_array, bitmask=None): \"\"\"Returns a boolean array which flags good cadences given a bitmask. This method is used by the readers of :class:`KeplerTargetPixelFile` and :class:`K",
+          "eaders of :class:`KeplerTargetPixelFile` and :class:`KeplerLightCurve` to initialize their `quality_mask` class attribute which is used to ignore bad-quality data. Parameters ---------- quality_array : array of int 'QUALITY' column of a Kepler target pix",
+          "rLightCurve` to initialize their `quality_mask` class attribute which is used to ignore bad-quality data. Parameters ---------- quality_array : array of int 'QUALITY' column of a Kepler target pixel or lightcurve file. bitmask : int or str Bi"
+        ]
+      }
+    }
+  },
+  "part2_crossref_datacite_zenodo": {
+    "crossref": {
+      "positive_control_K2_95": {
+        "status": 200,
+        "count": 5,
+        "titles": [
+          "K2 of non-commutative local rings",
+          "Calibrated explanations for regression",
+          "Compensation of a hydraulic pipeline resonance by fluid\u2013structure interaction"
+        ]
+      },
+      "EPIC": {
+        "query": "211407372",
+        "status": 200,
+        "exact_hits": 0,
+        "items": []
+      },
+      "TIC": {
+        "query": "366399453",
+        "status": 200,
+        "exact_hits": 0,
+        "items": []
+      },
+      "Gaia": {
+        "query": "649234098348072448",
+        "status": 200,
+        "exact_hits": 0,
+        "items": []
+      },
+      "2MASS": {
+        "query": "08243911+1145137",
+        "status": 200,
+        "exact_hits": 0,
+        "items": []
+      },
+      "UCAC4": {
+        "query": "509-045751",
+        "status": 200,
+        "exact_hits": 0,
+        "items": []
+      },
+      "APASS": {
+        "query": "41713399",
+        "status": 200,
+        "exact_hits": 0,
+        "items": []
+      },
+      "PH_comp_211732823": {
+        "query": "211732823",
+        "status": 200,
+        "exact_hits": 0,
+        "items": []
+      }
+    },
+    "datacite": {
+      "positive_control_K2_95": {
+        "status": 200,
+        "total": 8
+      },
+      "EPIC": {
+        "query": "211407372",
+        "status": 200,
+        "total": 0,
+        "items": []
+      },
+      "TIC": {
+        "query": "366399453",
+        "status": 200,
+        "total": 0,
+        "items": []
+      },
+      "Gaia": {
+        "query": "649234098348072448",
+        "status": 200,
+        "total": 0,
+        "items": []
+      },
+      "2MASS": {
+        "query": "08243911+1145137",
+        "status": 200,
+        "total": 0,
+        "items": []
+      },
+      "UCAC4": {
+        "query": "509-045751",
+        "status": 200,
+        "total": 0,
+        "items": []
+      },
+      "APASS": {
+        "query": "41713399",
+        "status": 200,
+        "total": 0,
+        "items": []
+      },
+      "PH_comp_211732823": {
+        "query": "211732823",
+        "status": 200,
+        "total": 0,
+        "items": []
+      }
+    },
+    "zenodo": {
+      "positive_control_K2_95": {
+        "status": 0,
+        "total": null
+      },
+      "EPIC": {
+        "query": "211407372",
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "TIC": {
+        "query": "366399453",
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "Gaia": {
+        "query": "649234098348072448",
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "2MASS": {
+        "query": "08243911+1145137",
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "UCAC4": {
+        "query": "509-045751",
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "APASS": {
+        "query": "41713399",
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "PH_comp_211732823": {
+        "query": "211732823",
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "pope_2016_k2": {
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "lacourse_k2_single": {
+        "status": 0,
+        "total": null,
+        "items": []
+      },
+      "k2_c5_bad_cadence": {
+        "status": 0,
+        "total": null,
+        "items": []
+      }
+    }
+  },
+  "part3_k2ojos_pdf": {
+    "ok": true,
+    "source_url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/63043/MNRAS-published.pdf?sequence=1&isAllowed=y",
+    "pdf_bytes": 15953897,
+    "extract_method": "pdftotext",
+    "positive_control_unique_epics": 37,
+    "positive_control_sample": [
+      "211309648",
+      "211317649",
+      "211319617",
+      "211319779",
+      "211335816",
+      "211359660",
+      "211393988",
+      "211407755"
+    ],
+    "target_hits": {}
+  },
+  "part4_non_tess_zooniverse": {
+    "positive_control": {
+      "Exoplanet_Explorers_211916756": {
+        "status": 200,
+        "count": 3
+      }
+    },
+    "projects": {
+      "Exoplanet_Explorers_K2": {
+        "project_id": "3757",
+        "count": 0,
+        "hits": [],
+        "errors": []
+      },
+      "SuperWASP": {
+        "project_id": "6767",
+        "count": 0,
+        "hits": [],
+        "errors": []
+      },
+      "NGTS": {
+        "project_id": "11435",
+        "count": 0,
+        "hits": [],
+        "errors": []
+      }
+    }
+  },
+  "part5_ds_and_mirror_probes": {
+    "ADS_API_unauth": {
+      "status": 401,
+      "response_preview": "{'error': '{\"message\": \"Missing \\\\\"Authorization\\\\\" in headers.\"}'}",
+      "requires_auth": true
+    },
+    "CDS_Strasbourg_probes": {
+      "CDS_vizier_ustrasbg_K2_95": {
+        "url": "https://vizier.u-strasbg.fr/viz-bin/asu-tsv?-source=J/AJ/159/154&-c=129.362735+%2B18.976673&-c.rs=15&-out=_r,EPIC&-out.max=3",
+        "status": 404,
+        "positive_verified": false,
+        "preview": "<!doctype html> <html lang=\"en\"> <head>   <meta charset=\"utf-8\">   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">   <meta name=\"robots\" co"
+      },
+      "CDS_cdsarc_Zink2020_ReadMe": {
+        "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/159/154/ReadMe",
+        "status": 404,
+        "positive_verified": false,
+        "preview": "<!doctype html> <html lang=\"en\"> <head>   <meta charset=\"utf-8\">   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">   <meta name=\"robots\" co"
+      },
+      "CDS_xmatch_ping": {
+        "url": "http://cdsxmatch.u-strasbg.fr/xmatch/api/v1/sync/tables?action=getVizieRTableNames&catName=J/AJ/159/154",
+        "status": 0,
+        "positive_verified": false,
+        "preview": "<urlopen error timed out>"
+      }
+    },
+    "EuropePMC": {
+      "ctrl_K2_95": {
+        "status": 0,
+        "hitCount": null,
+        "titles": []
+      },
+      "EPIC_211407372": {
+        "status": 0,
+        "hitCount": null,
+        "titles": []
+      },
+      "TIC_366399453": {
+        "status": 0,
+        "hitCount": null,
+        "titles": []
+      },
+      "Gaia_649234098348072448": {
+        "status": 200,
+        "hitCount": 0,
+        "titles": []
+      },
+      "2MASS_08243911": {
+        "status": 200,
+        "hitCount": 0,
+        "titles": []
+      },
+      "UCAC4_509_045751": {
+        "status": 200,
+        "hitCount": 0,
+        "titles": []
+      }
+    },
+    "SemanticScholar_unauth": {
+      "ctrl_K2_95": {
+        "status": 200,
+        "total": 1756,
+        "papers": [
+          {
+            "title": "A Long Spin Period for a Sub-Neptune-mass Exoplanet",
+            "year": 2024
+          },
+          {
+            "title": "THE K2-ESPRINT PROJECT. II. SPECTROSCOPIC FOLLOW-UP OF THREE EXOPLANET SYSTEMS FROM CAMPAIGN 1 OF K2",
+            "year": 2016
+          },
+          {
+            "title": "A Ly\u03b1 Transit Left Undetected: the Environment and Atmospheric Behavior of K2-25b",
+            "year": 2021
+          }
+        ]
+      },
+      "EPIC_211407372": {
+        "status": 429,
+        "note": "Rate-limited unauthenticated; respected immediately"
+      }
+    },
+    "DASCH_CfA_homepage_probe": {
+      "status": 200,
+      "note": "Static reachability probe only; no plate light curves/images queried"
+    }
+  }
+}

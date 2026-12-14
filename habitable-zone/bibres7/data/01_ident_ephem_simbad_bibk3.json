@@ -1,0 +1,2669 @@
+{
+  "generated_utc": "2026-12-14T05:29:04.750294+00:00",
+  "policy": "C16-blind, metadata-only, no arxiv.org/ESA TAP/MAST/ExoFOP, single-threaded, relative paths only",
+  "sample_csv_sha256": "8b5018c45e4be25532161800dc0d763120d0d6ad8e5b823c210d5a8559cb7cb2",
+  "bibk3_reuse": {
+    "source_dir": "bibk3",
+    "read_only": true,
+    "source_hashes_sha256": {
+      "bibk3/reports/audit_summary.json": "8e4e4090b4a76d13e2ef147c4e0864117d8dfa8da9e26b2288435c4fccbae96f",
+      "bibk3/data/01_ident_ephem_simbad_local.json": "b583601509b1dbaa2cda72c501a1abc0f6be7e86c1597f7b991e0435b452b02c",
+      "bibk3/data/02_gaia_vsx_eb_rot_neighbors.json": "78273b0adc56afe96caf072991f4d6d5a620b2579382919f4ec4c1bfe1754dd2",
+      "bibk3/data/03_vizier_k2_c5_c18_surveys.json": "a73038208d8a94e8d3908b1484378866450755402089639922580708af6122c0",
+      "bibk3/data/04_citizensci_zenodo_k2ojos_bib.json": "7923bb16587b6e29be37fd9a7dd1a36dd66c20ef36fc56bfa8051af97b136180",
+      "bibk3/data/05_targeted_verify_and_deep_audit.json": "6fe6a05160f91ff167d2b98d8bde1cb975ebe04dec350bec2b027466075b0469"
+    },
+    "epic_211642289_receipts": {
+      "audit_summary": {
+        "priority": "optional_lower",
+        "epic": "211642289",
+        "tic": "21336595",
+        "gaia": "657573550446835712",
+        "twomass": "J08400489+1507452",
+        "key_aliases": [
+          "PM I08400+1507",
+          "AllWISE J084004.88+150743.9"
+        ],
+        "period_d": 27.17295,
+        "p_half_d": 13.586475,
+        "t0_bkjd": 2346.81365,
+        "dur_d": null,
+        "direct_priority_conflict": false,
+        "explicit_k2_null_receipts": [
+          "Zink+2020 C5 Np=0 (CDPP10=781 ppm)",
+          "Hardegree-Ullman+2020 C5 & C18 Np=0"
+        ],
+        "risk_level": "LOW",
+        "key_flags": [
+          "Field M3 dwarf (G=16.06, d=121.6 pc, RUWE=1.109 DR3 / 1.079 DR4, Rcont=0.0652)",
+          "0 SIMBAD entries, 0 rotation/EB/TESS TCE hits; ZTF Arevalo+2026 nonvar-star (prob=0.957)"
+        ]
+      },
+      "bibk3_step3_nonzero_hits": {
+        "Zink2020_ScalingK2_II_C5": 2,
+        "HardegreeUllman2020_K2": 2
+      },
+      "exominer_pp": {
+        "status": 200,
+        "n_rows": 0,
+        "rows": []
+      },
+      "neighbors_30arcsec": {
+        "total_gaia_120arcsec": 26,
+        "gaia_within_30arcsec": [
+          {
+            "source_id": "657573511791440000",
+            "sep_arcsec": 16.7,
+            "G": 18.99,
+            "bp_rp": 1.8,
+            "ruwe": 1.02,
+            "var": "NOT_AVAILABLE",
+            "nss": 0
+          }
+        ],
+        "gaia_dr4_rot_neighbors_120arcsec": [],
+        "ztf_arevalo2026_within_30arcsec": [
+          {
+            "_r": "0.271",
+            "magMean": "18.48",
+            "predClass": "nonvar-star",
+            "predClassProb": "0.957",
+            "predVarClass": "None"
+          },
+          {
+            "_r": "16.550",
+            "magMean": "20.77",
+            "predClass": "nonvar-star",
+            "predClassProb": "0.990",
+            "predVarClass": "None"
+          }
+        ]
+      }
+    }
+  },
+  "targets": {
+    "P1_211642289": {
+      "spec": {
+        "key": "P1_211642289",
+        "priority": "first_priority",
+        "epic": "211642289",
+        "period_d": 26.8262464563,
+        "t0_bkjd": 2319.64030305,
+        "alt_lead": {
+          "period_d": 27.17295,
+          "t0_bkjd": 2346.81365,
+          "note": "earlier C5/C18 lead sharing first C5 event ~2319.6403-2319.6407; audited in bibk3"
+        }
+      },
+      "sample": {
+        "epic": "211642289",
+        "tid": "21336595",
+        "gaia": "657573550446835712",
+        "tm_name": "2MASS J08400489+1507452",
+        "ra": 130.02032471528,
+        "dec": 15.128710833299,
+        "pmra": -20.3376,
+        "pmdec": -100.06,
+        "teff": 3298.346343829,
+        "rstar": 0.31040116709994,
+        "mstar": 0.28860609601051,
+        "mag": 16.195,
+        "nearest_arcsec": 16.575805227743,
+        "ruwe_sample": 1.0794442,
+        "ipd_sample": 0.0,
+        "plx": 8.2587037672984,
+        "eplx": 0.03754891,
+        "route": "revisit"
+      },
+      "ephemeris": {
+        "period_d": 26.8262464563,
+        "t0_bkjd": 2319.64030305,
+        "period_aliases_d": {
+          "P/1": 26.826246,
+          "P/2": 13.413123,
+          "P/3": 8.942082,
+          "P/4": 6.706562,
+          "P/5": 5.365249,
+          "P/6": 4.471041,
+          "2P": 53.652493,
+          "3P": 80.478739
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted.",
+        "c5_epochs_bkjd": [
+          2319.6403,
+          2346.46655,
+          2373.2928
+        ],
+        "c18_epochs_bkjd": [
+          3419.51641,
+          3446.34265
+        ],
+        "c5_c18_epochs_bjd_tdb": [
+          2457152.6403,
+          2457179.46655,
+          2457206.2928,
+          2458252.51641,
+          2458279.34265
+        ],
+        "c5_c18_epochs_btjd": [
+          152.6403,
+          179.46655,
+          206.2928,
+          1252.51641,
+          1279.34265
+        ],
+        "p_half_c5_intermediate_bkjd": [
+          2306.22718,
+          2333.05343,
+          2359.87967
+        ],
+        "p_half_c18_intermediate_bkjd": [
+          3432.92953,
+          3459.75578
+        ]
+      },
+      "alt_lead_ephemeris": {
+        "period_d": 27.17295,
+        "t0_bkjd": 2346.81365,
+        "period_aliases_d": {
+          "P/1": 27.17295,
+          "P/2": 13.586475,
+          "P/3": 9.05765,
+          "P/4": 6.793238,
+          "P/5": 5.43459,
+          "P/6": 4.528825,
+          "2P": 54.3459,
+          "3P": 81.51885
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted.",
+        "c5_epochs_bkjd": [
+          2319.6407,
+          2346.81365,
+          2373.9866
+        ],
+        "c18_epochs_bkjd": [
+          3433.73165,
+          3460.9046
+        ],
+        "c5_c18_epochs_bjd_tdb": [
+          2457152.6407,
+          2457179.81365,
+          2457206.9866,
+          2458266.73165,
+          2458293.9046
+        ],
+        "c5_c18_epochs_btjd": [
+          152.6407,
+          179.81365,
+          206.9866,
+          1266.73165,
+          1293.9046
+        ],
+        "p_half_c5_intermediate_bkjd": [
+          2306.05422,
+          2333.22717,
+          2360.40013
+        ],
+        "p_half_c18_intermediate_bkjd": [
+          3420.14518,
+          3447.31812
+        ],
+        "note_alt": "earlier C5/C18 lead sharing first C5 event ~2319.6403-2319.6407; audited in bibk3"
+      },
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 0,
+          "rows": []
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 2,
+          "rows": [
+            {
+              "oid": 27051716,
+              "main_id": "UCAC4 526-048659",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.05023514687332,
+              "dec": 15.129721122701115,
+              "pmra": -5.475,
+              "pmdec": -14.957,
+              "plx_value": 1.4389,
+              "sp_type": null,
+              "nbref": 2,
+              "sep_arcsec": 104.00902457051778
+            },
+            {
+              "oid": 11891049,
+              "main_id": "2MASS J08395959+1509500",
+              "otype": "RG*",
+              "otype_txt": "RG*",
+              "ra": 129.99834535327,
+              "dec": 15.163883433649998,
+              "pmra": -2.99,
+              "pmdec": -2.199,
+              "plx_value": 0.2001,
+              "sp_type": null,
+              "nbref": 9,
+              "sep_arcsec": 147.87297965388225
+            }
+          ]
+        },
+        "target_oids": [],
+        "neighbor_oids_count": 2,
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 0,
+          "n_c16_scrubbed": 0,
+          "refs": []
+        }
+      }
+    },
+    "P2_212173098": {
+      "spec": {
+        "key": "P2_212173098",
+        "priority": "first_priority",
+        "epic": "212173098",
+        "period_d": 34.2914371778,
+        "t0_bkjd": 2332.47587379
+      },
+      "sample": {
+        "epic": "212173098",
+        "tid": "197293275",
+        "gaia": "686587050963783040",
+        "tm_name": "2MASS J08582272+2333402",
+        "ra": 134.59468473782,
+        "dec": 23.560726219932,
+        "pmra": -2.33623,
+        "pmdec": -97.5739,
+        "teff": 3171.491182358,
+        "rstar": 0.24865615484009,
+        "mstar": 0.21951417873788,
+        "mag": 16.533,
+        "nearest_arcsec": 40.178741120304,
+        "ruwe_sample": 1.0142971,
+        "ipd_sample": 0.0,
+        "plx": 9.3648333226475,
+        "eplx": 0.03921497,
+        "route": "revisit"
+      },
+      "ephemeris": {
+        "period_d": 34.2914371778,
+        "t0_bkjd": 2332.47587379,
+        "period_aliases_d": {
+          "P/1": 34.291437,
+          "P/2": 17.145719,
+          "P/3": 11.430479,
+          "P/4": 8.572859,
+          "P/5": 6.858287,
+          "P/6": 5.71524,
+          "2P": 68.582874,
+          "3P": 102.874312
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted.",
+        "c5_epochs_bkjd": [
+          2332.47587,
+          2366.76731
+        ],
+        "c18_epochs_bkjd": [
+          3429.80186,
+          3464.0933
+        ],
+        "c5_c18_epochs_bjd_tdb": [
+          2457165.47587,
+          2457199.76731,
+          2458262.80186,
+          2458297.0933
+        ],
+        "c5_c18_epochs_btjd": [
+          165.47587,
+          199.76731,
+          1262.80186,
+          1297.0933
+        ],
+        "p_half_c5_intermediate_bkjd": [
+          2315.33016,
+          2349.62159,
+          2383.91303
+        ],
+        "p_half_c18_intermediate_bkjd": [
+          3446.94758
+        ]
+      },
+      "alt_lead_ephemeris": null,
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 0,
+          "rows": []
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 3,
+          "rows": [
+            {
+              "oid": 1124821,
+              "main_id": "TYC 1950-1408-1",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 134.58011631335,
+              "dec": 23.552838408129997,
+              "pmra": -0.391,
+              "pmdec": -8.012,
+              "plx_value": 2.696,
+              "sp_type": null,
+              "nbref": 3,
+              "sep_arcsec": 55.8355728600692
+            },
+            {
+              "oid": 6623679,
+              "main_id": "TYC 1950-1325-1",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 134.57194612794,
+              "dec": 23.59888635592,
+              "pmra": -7.332,
+              "pmdec": -22.117,
+              "plx_value": 3.3327,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 156.5276713060242
+            },
+            {
+              "oid": 1124752,
+              "main_id": "FIRST J085834.9+233400",
+              "otype": "Rad",
+              "otype_txt": "Rad",
+              "ra": 134.6480541666667,
+              "dec": 23.566586111111114,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 177.36846304667503
+            }
+          ]
+        },
+        "target_oids": [],
+        "neighbor_oids_count": 3,
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 0,
+          "n_c16_scrubbed": 0,
+          "refs": []
+        }
+      }
+    },
+    "P3_211828146": {
+      "spec": {
+        "key": "P3_211828146",
+        "priority": "first_priority",
+        "epic": "211828146",
+        "period_d": 20.0787972878,
+        "t0_bkjd": 2324.53548492
+      },
+      "sample": {
+        "epic": "211828146",
+        "tid": "46382459",
+        "gaia": "611849564835673984",
+        "tm_name": "2MASS J08554308+1742594",
+        "ra": 133.92960236366,
+        "dec": 17.716265333432,
+        "pmra": 17.5265,
+        "pmdec": -50.8747,
+        "teff": 3299.0440004939,
+        "rstar": 0.31068116663511,
+        "mstar": 0.28892728513104,
+        "mag": 16.716,
+        "nearest_arcsec": 9.2667023746806,
+        "ruwe_sample": 1.007252,
+        "ipd_sample": 0.0,
+        "plx": 7.7487607106686,
+        "eplx": 0.043763243,
+        "route": "revisit"
+      },
+      "ephemeris": {
+        "period_d": 20.0787972878,
+        "t0_bkjd": 2324.53548492,
+        "period_aliases_d": {
+          "P/1": 20.078797,
+          "P/2": 10.039399,
+          "P/3": 6.692932,
+          "P/4": 5.019699,
+          "P/5": 4.015759,
+          "P/6": 3.346466,
+          "2P": 40.157595,
+          "3P": 60.236392
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted.",
+        "c5_epochs_bkjd": [
+          2304.45669,
+          2324.53548,
+          2344.61428,
+          2364.69308
+        ],
+        "c18_epochs_bkjd": [
+          3428.86934,
+          3448.94813,
+          3469.02693
+        ],
+        "c5_c18_epochs_bjd_tdb": [
+          2457137.45669,
+          2457157.53548,
+          2457177.61428,
+          2457197.69308,
+          2458261.86934,
+          2458281.94813,
+          2458302.02693
+        ],
+        "c5_c18_epochs_btjd": [
+          137.45669,
+          157.53548,
+          177.61428,
+          197.69308,
+          1261.86934,
+          1281.94813,
+          1302.02693
+        ],
+        "p_half_c5_intermediate_bkjd": [
+          2314.49609,
+          2334.57488,
+          2354.65368,
+          2374.73248
+        ],
+        "p_half_c18_intermediate_bkjd": [
+          3418.82994,
+          3438.90873,
+          3458.98753
+        ]
+      },
+      "alt_lead_ephemeris": null,
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 0,
+          "rows": []
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 4,
+          "rows": [
+            {
+              "oid": 18280577,
+              "main_id": "SDSS J085548.06+174218.4",
+              "otype": "QSO",
+              "otype_txt": "QSO",
+              "ra": 133.950285,
+              "dec": 17.705119,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 81.4924560409272
+            },
+            {
+              "oid": 18280502,
+              "main_id": "SDSS J085532.20+174257.4",
+              "otype": "QSO",
+              "otype_txt": "QSO",
+              "ra": 133.88416899999999,
+              "dec": 17.715953,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 155.80748523660847
+            },
+            {
+              "oid": 9310633,
+              "main_id": "[RRB2014] RM J085555.4+174231.2",
+              "otype": "ClG",
+              "otype_txt": "ClG",
+              "ra": 133.9809129,
+              "dec": 17.7086554,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 2,
+              "sep_arcsec": 178.08131793596175
+            },
+            {
+              "oid": 9451392,
+              "main_id": "SDSS J085555.41+174231.1",
+              "otype": "BiC",
+              "otype_txt": "BiC",
+              "ra": 133.980914,
+              "dec": 17.708657,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 178.08415853386572
+            }
+          ]
+        },
+        "target_oids": [],
+        "neighbor_oids_count": 4,
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 0,
+          "n_c16_scrubbed": 0,
+          "refs": []
+        }
+      }
+    },
+    "S1_211616041": {
+      "spec": {
+        "key": "S1_211616041",
+        "priority": "secondary",
+        "epic": "211616041",
+        "period_d": 62.25268,
+        "t0_bkjd": 2316.48705
+      },
+      "sample": {
+        "epic": "211616041",
+        "tid": "293375338",
+        "gaia": "609380375253398400",
+        "tm_name": "2MASS J08445761+1445299",
+        "ra": 131.23986069735,
+        "dec": 14.758478222156,
+        "pmra": -40.6264,
+        "pmdec": 30.3254,
+        "teff": 3946.0,
+        "rstar": 0.59059787098179,
+        "mstar": 0.5801907298766,
+        "mag": 15.248,
+        "nearest_arcsec": 23.519510360468,
+        "ruwe_sample": 0.9886834,
+        "ipd_sample": 0.0,
+        "plx": 3.564186115325,
+        "eplx": 0.023341093,
+        "route": "gap"
+      },
+      "ephemeris": {
+        "period_d": 62.25268,
+        "t0_bkjd": 2316.48705,
+        "period_aliases_d": {
+          "P/1": 62.25268,
+          "P/2": 31.12634,
+          "P/3": 20.750893,
+          "P/4": 15.56317,
+          "P/5": 12.450536,
+          "P/6": 10.375447,
+          "2P": 124.50536,
+          "3P": 186.75804
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted.",
+        "c5_epochs_bkjd": [
+          2316.48705,
+          2378.73973
+        ],
+        "c18_epochs_bkjd": [
+          3437.03529
+        ],
+        "c5_c18_epochs_bjd_tdb": [
+          2457149.48705,
+          2457211.73973,
+          2458270.03529
+        ],
+        "c5_c18_epochs_btjd": [
+          149.48705,
+          211.73973,
+          1270.03529
+        ],
+        "p_half_c5_intermediate_bkjd": [
+          2347.61339
+        ],
+        "p_half_c18_intermediate_bkjd": [
+          3468.16163
+        ]
+      },
+      "alt_lead_ephemeris": null,
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 0,
+          "rows": []
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 1,
+          "rows": [
+            {
+              "oid": 29788907,
+              "main_id": "Gaia DR3 609380237814446080",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 131.22160035498666,
+              "dec": 14.740468868358336,
+              "pmra": -7.271,
+              "pmdec": 0.587,
+              "plx_value": 0.6104,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 90.80025933669289
+            }
+          ]
+        },
+        "target_oids": [],
+        "neighbor_oids_count": 1,
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 0,
+          "n_c16_scrubbed": 0,
+          "refs": []
+        }
+      }
+    },
+    "S2_211616135": {
+      "spec": {
+        "key": "S2_211616135",
+        "priority": "secondary",
+        "epic": "211616135",
+        "period_d": 29.77736,
+        "t0_bkjd": 2337.37442
+      },
+      "sample": {
+        "epic": "211616135",
+        "tid": "257216082",
+        "gaia": "607127269769116672",
+        "tm_name": "2MASS J09075752+1445343",
+        "ra": 136.98925352212,
+        "dec": 14.758760612017,
+        "pmra": -111.055,
+        "pmdec": -190.164,
+        "teff": 3430.8081094768,
+        "rstar": 0.3676490423838,
+        "mstar": 0.35462115947628,
+        "mag": 14.996,
+        "nearest_arcsec": 5.536507155151,
+        "ruwe_sample": 1.0038456,
+        "ipd_sample": 0.0,
+        "plx": 9.8697237584947,
+        "eplx": 0.020355504,
+        "route": "revisit"
+      },
+      "ephemeris": {
+        "period_d": 29.77736,
+        "t0_bkjd": 2337.37442,
+        "period_aliases_d": {
+          "P/1": 29.77736,
+          "P/2": 14.88868,
+          "P/3": 9.925787,
+          "P/4": 7.44434,
+          "P/5": 5.955472,
+          "P/6": 4.962893,
+          "2P": 59.55472,
+          "3P": 89.33208
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted.",
+        "c5_epochs_bkjd": [
+          2307.59706,
+          2337.37442,
+          2367.15178
+        ],
+        "c18_epochs_bkjd": [
+          3439.13674,
+          3468.9141
+        ],
+        "c5_c18_epochs_bjd_tdb": [
+          2457140.59706,
+          2457170.37442,
+          2457200.15178,
+          2458272.13674,
+          2458301.9141
+        ],
+        "c5_c18_epochs_btjd": [
+          140.59706,
+          170.37442,
+          200.15178,
+          1272.13674,
+          1301.9141
+        ],
+        "p_half_c5_intermediate_bkjd": [
+          2322.48574,
+          2352.2631,
+          2382.04046
+        ],
+        "p_half_c18_intermediate_bkjd": [
+          3424.24806,
+          3454.02542
+        ]
+      },
+      "alt_lead_ephemeris": null,
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 5,
+          "rows": [
+            {
+              "oid": 1604501,
+              "main_id": "LP  426-58",
+              "otype": "PM*",
+              "otype_txt": "PM*",
+              "ra": 136.98976430143,
+              "dec": 14.759605700960002,
+              "pmra": -111.134,
+              "pmdec": -190.143,
+              "plx_value": 9.8169,
+              "sp_type": null,
+              "nbref": 6,
+              "matched_id": "2MASS J09075752+1445343"
+            },
+            {
+              "oid": 1604501,
+              "main_id": "LP  426-58",
+              "otype": "PM*",
+              "otype_txt": "PM*",
+              "ra": 136.98976430143,
+              "dec": 14.759605700960002,
+              "pmra": -111.134,
+              "pmdec": -190.143,
+              "plx_value": 9.8169,
+              "sp_type": null,
+              "nbref": 6,
+              "matched_id": "EPIC 211616135"
+            },
+            {
+              "oid": 1604501,
+              "main_id": "LP  426-58",
+              "otype": "PM*",
+              "otype_txt": "PM*",
+              "ra": 136.98976430143,
+              "dec": 14.759605700960002,
+              "pmra": -111.134,
+              "pmdec": -190.143,
+              "plx_value": 9.8169,
+              "sp_type": null,
+              "nbref": 6,
+              "matched_id": "Gaia DR2 607127269769116672"
+            },
+            {
+              "oid": 1604501,
+              "main_id": "LP  426-58",
+              "otype": "PM*",
+              "otype_txt": "PM*",
+              "ra": 136.98976430143,
+              "dec": 14.759605700960002,
+              "pmra": -111.134,
+              "pmdec": -190.143,
+              "plx_value": 9.8169,
+              "sp_type": null,
+              "nbref": 6,
+              "matched_id": "Gaia DR3 607127269769116672"
+            },
+            {
+              "oid": 1604501,
+              "main_id": "LP  426-58",
+              "otype": "PM*",
+              "otype_txt": "PM*",
+              "ra": 136.98976430143,
+              "dec": 14.759605700960002,
+              "pmra": -111.134,
+              "pmdec": -190.143,
+              "plx_value": 9.8169,
+              "sp_type": null,
+              "nbref": 6,
+              "matched_id": "TIC 257216082"
+            }
+          ]
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 9,
+          "rows": [
+            {
+              "oid": 1604501,
+              "main_id": "LP  426-58",
+              "otype": "PM*",
+              "otype_txt": "PM*",
+              "ra": 136.98976430143,
+              "dec": 14.759605700960002,
+              "pmra": -111.134,
+              "pmdec": -190.143,
+              "plx_value": 9.8169,
+              "sp_type": null,
+              "nbref": 6,
+              "sep_arcsec": 3.5238436299515357
+            },
+            {
+              "oid": 1604470,
+              "main_id": "NVSS J090759+144317",
+              "otype": "rG",
+              "otype_txt": "rG",
+              "ra": 136.9990940416667,
+              "dec": 14.723462194444444,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 0,
+              "sep_arcsec": 131.61160792250547
+            },
+            {
+              "oid": 27053913,
+              "main_id": "UCAC4 524-049031",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 136.99429461685543,
+              "dec": 14.716174015970276,
+              "pmra": 0.649,
+              "pmdec": -10.882,
+              "plx_value": 0.7865,
+              "sp_type": null,
+              "nbref": 2,
+              "sep_arcsec": 154.31307646295005
+            },
+            {
+              "oid": 5902872,
+              "main_id": "SDSSCGB 36494.3",
+              "otype": "G",
+              "otype_txt": "G",
+              "ra": 136.949731,
+              "dec": 14.784624,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 166.12348210428112
+            },
+            {
+              "oid": 5902871,
+              "main_id": "SDSSCGB 36494.2",
+              "otype": "G",
+              "otype_txt": "G",
+              "ra": 136.945803,
+              "dec": 14.778591999999998,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 167.25662524870273
+            },
+            {
+              "oid": 5714168,
+              "main_id": "SDSSCGB 36494",
+              "otype": "CGG",
+              "otype_txt": "CGG",
+              "ra": 136.94708333333332,
+              "dec": 14.782222222222217,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 169.36015174408564
+            },
+            {
+              "oid": 5902873,
+              "main_id": "SDSSCGB 36494.4",
+              "otype": "G",
+              "otype_txt": "G",
+              "ra": 136.945746,
+              "dec": 14.780100000000001,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 169.82140990962193
+            },
+            {
+              "oid": 1604280,
+              "main_id": "4C 15.30",
+              "otype": "Rad",
+              "otype_txt": "Rad",
+              "ra": 136.99212083333336,
+              "dec": 14.807452777777778,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 5,
+              "sep_arcsec": 175.57570198310177
+            },
+            {
+              "oid": 5902870,
+              "main_id": "SDSSCGB 36494.1",
+              "otype": "G",
+              "otype_txt": "G",
+              "ra": 136.946258,
+              "dec": 14.785259999999997,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 177.48588966109978
+            }
+          ]
+        },
+        "target_oids": [
+          1604501
+        ],
+        "neighbor_oids_count": 8,
+        "target_idents": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 11,
+          "rows": [
+            {
+              "oidref": 1604501,
+              "id": "2MASS J09075752+1445343"
+            },
+            {
+              "oidref": 1604501,
+              "id": "AP J09075752+1445343"
+            },
+            {
+              "oidref": 1604501,
+              "id": "EPIC 211616135"
+            },
+            {
+              "oidref": 1604501,
+              "id": "Gaia DR2 607127269769116672"
+            },
+            {
+              "oidref": 1604501,
+              "id": "Gaia DR3 607127269769116672"
+            },
+            {
+              "oidref": 1604501,
+              "id": "LP  426-58"
+            },
+            {
+              "oidref": 1604501,
+              "id": "LSPM J0907+1445"
+            },
+            {
+              "oidref": 1604501,
+              "id": "NLTT 21017"
+            },
+            {
+              "oidref": 1604501,
+              "id": "TIC 257216082"
+            },
+            {
+              "oidref": 1604501,
+              "id": "UCAC2  37000702"
+            },
+            {
+              "oidref": 1604501,
+              "id": "USNO-B1.0 1047-00176368"
+            }
+          ]
+        },
+        "target_hierarchy": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 0,
+          "rows": []
+        },
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 6,
+          "n_c16_scrubbed": 0,
+          "refs": [
+            {
+              "oidbib": 413745,
+              "bibcode": "2022ApJS..259...35A",
+              "title": "The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar, and APOGEE-2 Data."
+            },
+            {
+              "oidbib": 326130,
+              "bibcode": "2016ApJS..224....2H",
+              "title": "The K2 ecliptic plane input catalog (EPIC) and stellar classifications of 138,600 targets in campaigns 1-8."
+            },
+            {
+              "oidbib": 247786,
+              "bibcode": "2010ApJS..190..100K",
+              "title": "Discoveries from a near-infrared proper motion survey using multi-epoch  Two Micron All-Sky Survey data."
+            },
+            {
+              "oidbib": 184745,
+              "bibcode": "2005AJ....129.1483L",
+              "title": "A catalog of northern stars with annual proper motions larger than 0.15\" (LSPM-NORTH catalog)."
+            },
+            {
+              "oidbib": 163589,
+              "bibcode": "2003ApJ...582.1011S",
+              "title": "Improved astrometry and photometry for the Luyten catalog. II. Faint stars and the revised catalog."
+            },
+            {
+              "oidbib": 359316,
+              "bibcode": "1995yCat.1098....0L",
+              "title": "New Luyten Catalogue of stars with proper motions larger than two tenths of an arcsecond (NLTT)."
+            }
+          ]
+        }
+      }
+    },
+    "S3_211757404": {
+      "spec": {
+        "key": "S3_211757404",
+        "priority": "secondary",
+        "epic": "211757404",
+        "period_d": 26.69984,
+        "t0_bkjd": 2342.17856
+      },
+      "sample": {
+        "epic": "211757404",
+        "tid": "357266549",
+        "gaia": "658221128435734784",
+        "tm_name": "2MASS J08432432+1642435",
+        "ra": 130.85123700703,
+        "dec": 16.711863523533,
+        "pmra": -35.8988,
+        "pmdec": -61.008,
+        "teff": 3397.7420238052,
+        "rstar": 0.35224038504418,
+        "mstar": 0.33686133718652,
+        "mag": 16.905,
+        "nearest_arcsec": 11.069480147084,
+        "ruwe_sample": 1.005607,
+        "ipd_sample": 0.0,
+        "plx": 5.0486743492177,
+        "eplx": 0.04939648,
+        "route": "revisit"
+      },
+      "ephemeris": {
+        "period_d": 26.69984,
+        "t0_bkjd": 2342.17856,
+        "period_aliases_d": {
+          "P/1": 26.69984,
+          "P/2": 13.34992,
+          "P/3": 8.899947,
+          "P/4": 6.67496,
+          "P/5": 5.339968,
+          "P/6": 4.449973,
+          "2P": 53.39968,
+          "3P": 80.09952
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted.",
+        "c5_epochs_bkjd": [
+          2315.47872,
+          2342.17856,
+          2368.8784
+        ],
+        "c18_epochs_bkjd": [
+          3436.872,
+          3463.57184
+        ],
+        "c5_c18_epochs_bjd_tdb": [
+          2457148.47872,
+          2457175.17856,
+          2457201.8784,
+          2458269.872,
+          2458296.57184
+        ],
+        "c5_c18_epochs_btjd": [
+          148.47872,
+          175.17856,
+          201.8784,
+          1269.872,
+          1296.57184
+        ],
+        "p_half_c5_intermediate_bkjd": [
+          2328.82864,
+          2355.52848,
+          2382.22832
+        ],
+        "p_half_c18_intermediate_bkjd": [
+          3423.52208,
+          3450.22192
+        ]
+      },
+      "alt_lead_ephemeris": null,
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 0,
+          "rows": []
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 2,
+          "rows": [
+            {
+              "oid": 23352787,
+              "main_id": "UCAC4 534-047234",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.89759571158083,
+              "dec": 16.703926788278054,
+              "pmra": -10.766,
+              "pmdec": 5.774,
+              "plx_value": 1.3721,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 162.37921707402342
+            },
+            {
+              "oid": 22915489,
+              "main_id": "UCAC4 534-047230",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.86086577416583,
+              "dec": 16.663616851518054,
+              "pmra": -9.81,
+              "pmdec": -13.396,
+              "plx_value": 1.7145,
+              "sp_type": null,
+              "nbref": 2,
+              "sep_arcsec": 176.83328768905656
+            }
+          ]
+        },
+        "target_oids": [],
+        "neighbor_oids_count": 2,
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 0,
+          "n_c16_scrubbed": 0,
+          "refs": []
+        }
+      }
+    },
+    "S4_211886612": {
+      "spec": {
+        "key": "S4_211886612",
+        "priority": "secondary",
+        "epic": "211886612",
+        "period_d": 36.06,
+        "t0_bkjd": null,
+        "notes": "Especially flag rotation, cluster member, and binary evidence (Rebull+17, Douglas+17, Rampalli+21, etc.)"
+      },
+      "sample": {
+        "epic": "211886612",
+        "tid": "184892738",
+        "gaia": "660917921221670400",
+        "tm_name": "2MASS J08431292+1831509",
+        "ra": 130.80364907336,
+        "dec": 18.53071858972,
+        "pmra": -38.1892,
+        "pmdec": -11.9961,
+        "teff": 3547.8023890921,
+        "rstar": 0.44323213564927,
+        "mstar": 0.43928106346273,
+        "mag": 15.935,
+        "nearest_arcsec": 17.639869267005,
+        "ruwe_sample": 1.0161356,
+        "ipd_sample": 0.0,
+        "plx": 5.5695635075967,
+        "eplx": 0.03036832,
+        "route": "revisit"
+      },
+      "ephemeris": {
+        "period_d": 36.06,
+        "t0_bkjd": null,
+        "period_aliases_d": {
+          "P/1": 36.06,
+          "P/2": 18.03,
+          "P/3": 12.02,
+          "P/4": 9.015,
+          "P/5": 7.212,
+          "P/6": 6.01,
+          "2P": 72.12,
+          "3P": 108.18
+        },
+        "note": "Strictly C5 & C18 epochs only; C16 projections omitted."
+      },
+      "alt_lead_ephemeris": null,
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 5,
+          "rows": [
+            {
+              "oid": 1110147,
+              "main_id": "Cl* NGC 2632     JS     525",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.803827234135,
+              "dec": 18.530771765613608,
+              "pmra": -38.007,
+              "pmdec": -11.963,
+              "plx_value": 5.5443,
+              "sp_type": "M1.9",
+              "nbref": 38,
+              "matched_id": "2MASS J08431292+1831509"
+            },
+            {
+              "oid": 1110147,
+              "main_id": "Cl* NGC 2632     JS     525",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.803827234135,
+              "dec": 18.530771765613608,
+              "pmra": -38.007,
+              "pmdec": -11.963,
+              "plx_value": 5.5443,
+              "sp_type": "M1.9",
+              "nbref": 38,
+              "matched_id": "EPIC 211886612"
+            },
+            {
+              "oid": 1110147,
+              "main_id": "Cl* NGC 2632     JS     525",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.803827234135,
+              "dec": 18.530771765613608,
+              "pmra": -38.007,
+              "pmdec": -11.963,
+              "plx_value": 5.5443,
+              "sp_type": "M1.9",
+              "nbref": 38,
+              "matched_id": "Gaia DR2 660917921221670400"
+            },
+            {
+              "oid": 1110147,
+              "main_id": "Cl* NGC 2632     JS     525",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.803827234135,
+              "dec": 18.530771765613608,
+              "pmra": -38.007,
+              "pmdec": -11.963,
+              "plx_value": 5.5443,
+              "sp_type": "M1.9",
+              "nbref": 38,
+              "matched_id": "Gaia DR3 660917921221670400"
+            },
+            {
+              "oid": 1110147,
+              "main_id": "Cl* NGC 2632     JS     525",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.803827234135,
+              "dec": 18.530771765613608,
+              "pmra": -38.007,
+              "pmdec": -11.963,
+              "plx_value": 5.5443,
+              "sp_type": "M1.9",
+              "nbref": 38,
+              "matched_id": "TIC 184892738"
+            }
+          ]
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 5,
+          "rows": [
+            {
+              "oid": 1110147,
+              "main_id": "Cl* NGC 2632     JS     525",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.803827234135,
+              "dec": 18.530771765613608,
+              "pmra": -38.007,
+              "pmdec": -11.963,
+              "plx_value": 5.5443,
+              "sp_type": "M1.9",
+              "nbref": 38,
+              "sep_arcsec": 0.6375446343546126
+            },
+            {
+              "oid": 24639751,
+              "main_id": "Gaia DR3 660917921221670272",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.8087219506821,
+              "dec": 18.529815898104722,
+              "pmra": -2.322,
+              "pmdec": -2.894,
+              "plx_value": 0.0188,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 17.617865974329323
+            },
+            {
+              "oid": 8588009,
+              "main_id": "UGCS J084306.19+183100.9",
+              "otype": "NIR",
+              "otype_txt": "NIR",
+              "ra": 130.7759125,
+              "dec": 18.516941666666664,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 106.88252813184498
+            },
+            {
+              "oid": 1110569,
+              "main_id": "TYC 1396-151-1",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.83324676807,
+              "dec": 18.548867106770004,
+              "pmra": -5.221,
+              "pmdec": -1.226,
+              "plx_value": 1.0659,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 120.30819137536938
+            },
+            {
+              "oid": 6549342,
+              "main_id": "TYC 1396-184-1",
+              "otype": "SB*",
+              "otype_txt": "SB*",
+              "ra": 130.78451938242,
+              "dec": 18.55944255564,
+              "pmra": -5.586,
+              "pmdec": -6.339,
+              "plx_value": 1.4754,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 122.29373548034286
+            }
+          ]
+        },
+        "target_oids": [
+          1110147
+        ],
+        "neighbor_oids_count": 4,
+        "target_idents": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 10,
+          "rows": [
+            {
+              "oidref": 1110147,
+              "id": "2MASSI J0843129+183151"
+            },
+            {
+              "oidref": 1110147,
+              "id": "2MASS J08431292+1831509"
+            },
+            {
+              "oidref": 1110147,
+              "id": "Cl* NGC 2632   HSHJ     447"
+            },
+            {
+              "oidref": 1110147,
+              "id": "Cl* NGC 2632     JS     525"
+            },
+            {
+              "oidref": 1110147,
+              "id": "EPIC 211886612"
+            },
+            {
+              "oidref": 1110147,
+              "id": "Gaia DR2 660917921221670400"
+            },
+            {
+              "oidref": 1110147,
+              "id": "Gaia DR3 660917921221670400"
+            },
+            {
+              "oidref": 1110147,
+              "id": "TIC 184892738"
+            },
+            {
+              "oidref": 1110147,
+              "id": "UGCS J084312.90+183150.8"
+            },
+            {
+              "oidref": 1110147,
+              "id": "UGCS J084312.91+183150.8"
+            }
+          ]
+        },
+        "target_hierarchy": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 24,
+          "rows": [
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 27420409,
+              "parent_id": "OCSN 234",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1110147,
+              "child_id": "Cl* NGC 2632     JS     525",
+              "child_otype": "*"
+            }
+          ]
+        },
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 38,
+          "n_c16_scrubbed": 0,
+          "refs": [
+            {
+              "oidbib": 457941,
+              "bibcode": "2025A&A...694A.258R",
+              "title": "Tidal tails of nearby open clusters I. Mapping with {\\em Gaia} DR3."
+            },
+            {
+              "oidbib": 443025,
+              "bibcode": "2024ApJ...962...12N",
+              "title": "The Factory and the Beehive. V. Chromospheric and Coronal Activity and Its Dependence on Rotation in Praesepe and the Hyades."
+            },
+            {
+              "oidbib": 454347,
+              "bibcode": "2024AJ....168..282B",
+              "title": "The Radiative-Convective Gap: Fact or Fiction?"
+            },
+            {
+              "oidbib": 453914,
+              "bibcode": "2024A&A...691A..28K",
+              "title": "Tidal tails of open clusters."
+            },
+            {
+              "oidbib": 427020,
+              "bibcode": "2023ApJS..265...12Q",
+              "title": "Hunting for Neighboring Open Clusters with Gaia DR3: 101 New Open Clusters within 500 pc."
+            },
+            {
+              "oidbib": 438183,
+              "bibcode": "2023A&A...678A..75Z",
+              "title": "Young nearby open clusters and their luminosity functions."
+            },
+            {
+              "oidbib": 437345,
+              "bibcode": "2023A&A...677A.163A",
+              "title": "A {\\em Gaia} astrometric view of the open clusters Pleiades, Praesepe, and Blanco 1."
+            },
+            {
+              "oidbib": 420947,
+              "bibcode": "2022ApJS..262....7H",
+              "title": "A Blind All-sky Search for Star Clusters in Gaia EDR3: 886 Clusters within 1.2 kpc of the Sun."
+            },
+            {
+              "oidbib": 416587,
+              "bibcode": "2022ApJ...931..156P",
+              "title": "3D Morphology of Open Clusters in the Solar Neighborhood with Gaia EDR 3. II. Hierarchical Star Formation Revealed by Spatial and Kinematic Substructures."
+            },
+            {
+              "oidbib": 416209,
+              "bibcode": "2022ApJ...931...45N",
+              "title": "The Factory and the Beehive. IV. A Comprehensive Study of the Rotation X-Ray Activity Relation in Praesepe and the Hyades."
+            },
+            {
+              "oidbib": 413446,
+              "bibcode": "2022A&A...659A..59T",
+              "title": "Structural parameters of 389 local open clusters."
+            },
+            {
+              "oidbib": 398056,
+              "bibcode": "2021MNRAS.503.3279S",
+              "title": "The GALAH survey: tracing the Galactic disc with open clusters."
+            },
+            {
+              "oidbib": 407729,
+              "bibcode": "2021ApJS..257...46G",
+              "title": "Stellar rotation in the Gaia era: revised open clusters' sequences."
+            },
+            {
+              "oidbib": 407189,
+              "bibcode": "2021ApJ...921..167R",
+              "title": "Three K2 campaigns yield rotation periods for 1013 stars in Praesepe."
+            },
+            {
+              "oidbib": 394358,
+              "bibcode": "2021A&A...645A..42I",
+              "title": "Flares in open clusters with K2. II. Pleiades, Hyades, Praesepe, Ruprecht 147, and M 67."
+            },
+            {
+              "oidbib": 391747,
+              "bibcode": "2020ApJ...904..140C",
+              "title": "When do stalled stars resume spinning down? Advancing gyrochronology with Ruprecht 147."
+            },
+            {
+              "oidbib": 388047,
+              "bibcode": "2020A&A...640A.127Z",
+              "title": "Exploring open cluster properties with Gaia and LAMOST."
+            },
+            {
+              "oidbib": 387921,
+              "bibcode": "2020A&A...640A...1C",
+              "title": "Painting a portrait of the Galactic disc with its stellar clusters."
+            },
+            {
+              "oidbib": 376462,
+              "bibcode": "2020A&A...633A..99C",
+              "title": "Clusters and mirages: cataloguing stellar aggregates in the Milky Way."
+            },
+            {
+              "oidbib": 369553,
+              "bibcode": "2019ApJ...879..100D",
+              "title": "K2 rotation periods for low-mass Hyads and a quantitative comparison of the distribution of slow rotators in the Hyades and Praesepe."
+            },
+            {
+              "oidbib": 370295,
+              "bibcode": "2019A&A...627A...4R",
+              "title": "Praesepe (NGC 2632) and its tidal tails."
+            },
+            {
+              "oidbib": 363689,
+              "bibcode": "2019A&A...622A.133I",
+              "title": "Flares in open clusters with K2. I. M 45 (Pleiades), M 44 (Praesepe), and M 67."
+            },
+            {
+              "oidbib": 358860,
+              "bibcode": "2018A&A...618A..93C",
+              "title": "A Gaia DR2 view of the open cluster population in the Milky Way."
+            },
+            {
+              "oidbib": 356839,
+              "bibcode": "2018A&A...616A..10G",
+              "title": "Gaia Data Release 2. Observational Hertzsprung-Russell diagrams."
+            },
+            {
+              "oidbib": 339888,
+              "bibcode": "2017ApJ...842...83D",
+              "title": "Poking the beehive from space: K2 rotation periods for Praesepe."
+            },
+            {
+              "oidbib": 338253,
+              "bibcode": "2017ApJ...839...92R",
+              "title": "Rotation of late-type stars in Praesepe with K2."
+            },
+            {
+              "oidbib": 346148,
+              "bibcode": "2017AJ....154..224R",
+              "title": "Zodiacal Exoplanets In Time (ZEIT). V. A uniform search for transiting planets in young clusters observed by K2."
+            },
+            {
+              "oidbib": 326130,
+              "bibcode": "2016ApJS..224....2H",
+              "title": "The K2 ecliptic plane input catalog (EPIC) and stellar classifications of 138,600 targets in campaigns 1-8."
+            },
+            {
+              "oidbib": 303014,
+              "bibcode": "2014ApJ...795..161D",
+              "title": "The factory and the beehive. II. Activity and rotation in Praesepe and the Hyades."
+            },
+            {
+              "oidbib": 296370,
+              "bibcode": "2014ApJ...784...57W",
+              "title": "Characterization of the Praesepe star cluster by photometry and proper motions with 2MASS, PPMXL, and Pan-STARRS."
+            },
+            {
+              "oidbib": 291165,
+              "bibcode": "2013MNRAS.434.3236K",
+              "title": "The stellar mass function, binary content and radial structure of the  open cluster Praesepe derived from PPMXL and SDSS data."
+            },
+            {
+              "oidbib": 282710,
+              "bibcode": "2012MNRAS.426.3419B",
+              "title": "Astrometric and photometric initial mass functions from the UKIDSS Galactic Clusters Survey - III. Praesepe."
+            },
+            {
+              "oidbib": 263275,
+              "bibcode": "2011ApJ...740..110A",
+              "title": "The factory and the beehive. I. Rotation periods for low-mass stars in  Praesepe."
+            },
+            {
+              "oidbib": 216431,
+              "bibcode": "2007AJ....134.2340K",
+              "title": "The stellar populations of Praesepe and Coma Berenices."
+            },
+            {
+              "oidbib": 195310,
+              "bibcode": "2006AJ....132.1517K",
+              "title": "Spectroscopy of active and inactive M dwarfs in Praesepe."
+            },
+            {
+              "oidbib": 153318,
+              "bibcode": "2002AJ....124.1570A",
+              "title": "Structure of the Praesepe star cluster."
+            },
+            {
+              "oidbib": 96400,
+              "bibcode": "1995A&AS..109...29H",
+              "title": "Very low mass stars in the galactic cluster Praesepe."
+            },
+            {
+              "oidbib": 72824,
+              "bibcode": "1991AJ....102.1080J",
+              "title": "The luminosity function of Praesepe. I. A proper motion and photometric search for candidate members."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "positive_controls": {
+    "CTRL1_211916756_K2_95b": {
+      "spec": {
+        "key": "CTRL1_211916756_K2_95b",
+        "role": "positive_control_C5_planet_praesepe",
+        "epic": "211916756",
+        "tic": "175262756",
+        "gaia": "661010005320092672",
+        "twomass": "2MASS J08433979+1857415",
+        "ra": 130.9157,
+        "dec": 18.9614,
+        "period_d": 10.1351,
+        "t0_bkjd": null,
+        "purpose": "Verify positive recovery of known C5 Praesepe M-dwarf planet K2-95b across SIMBAD, Pope+16, Kruse+19, Zink+20, Zink+21(CAMP=5), HU+20(Camp=5), Mann+17, Rizzuto+17, Rebull+17, Douglas+17, Rampalli+21"
+      },
+      "simbad": {
+        "direct_id_lookup": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 2,
+          "rows": [
+            {
+              "oid": 1091045,
+              "main_id": "K2-95",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 129.36273459689,
+              "dec": 18.97667255634,
+              "pmra": -35.776,
+              "pmdec": -12.274,
+              "plx_value": 5.552,
+              "sp_type": "M3V",
+              "nbref": 82,
+              "matched_id": "EPIC 211916756"
+            },
+            {
+              "oid": 1109107,
+              "main_id": "UCAC4 561-047359",
+              "otype": "*",
+              "otype_txt": "*",
+              "ra": 130.00366420115,
+              "dec": 22.05460754145,
+              "pmra": -25.473,
+              "pmdec": 8.476,
+              "plx_value": 4.2911,
+              "sp_type": null,
+              "nbref": 3,
+              "matched_id": "TIC 175262756"
+            }
+          ]
+        },
+        "cone_180arcsec": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 3,
+          "rows": [
+            {
+              "oid": 13191472,
+              "main_id": "LB  1885",
+              "otype": "QSO",
+              "otype_txt": "QSO",
+              "ra": 130.96353154098,
+              "dec": 18.96111938407,
+              "pmra": -0.075,
+              "pmdec": 0.245,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 6,
+              "sep_arcsec": 162.8531986450648
+            },
+            {
+              "oid": 1110152,
+              "main_id": "Cl* NGC 2632     JS     541",
+              "otype": "Er*",
+              "otype_txt": "Er*",
+              "ra": 130.89730710000003,
+              "dec": 19.003947299999997,
+              "pmra": -34.2,
+              "pmdec": -6.2,
+              "plx_value": null,
+              "sp_type": "M3.2",
+              "nbref": 19,
+              "sep_arcsec": 165.4738187669884
+            },
+            {
+              "oid": 18265168,
+              "main_id": "SDSS J084341.92+190036.6",
+              "otype": "QSO",
+              "otype_txt": "QSO",
+              "ra": 130.924702,
+              "dec": 19.010171000000003,
+              "pmra": null,
+              "pmdec": null,
+              "plx_value": null,
+              "sp_type": null,
+              "nbref": 1,
+              "sep_arcsec": 178.22979502917983
+            }
+          ]
+        },
+        "target_oids": [
+          1091045,
+          1109107
+        ],
+        "neighbor_oids_count": 3,
+        "target_idents": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 20,
+          "rows": [
+            {
+              "oidref": 1091045,
+              "id": "2MASSI J0837270+185836"
+            },
+            {
+              "oidref": 1091045,
+              "id": "2MASS J08372705+1858360"
+            },
+            {
+              "oidref": 1091045,
+              "id": "AP J08372705+1858360"
+            },
+            {
+              "oidref": 1091045,
+              "id": "Cl* NGC 2632   HSHJ     163"
+            },
+            {
+              "oidref": 1091045,
+              "id": "Cl* NGC 2632     JS     183"
+            },
+            {
+              "oidref": 1091045,
+              "id": "EPIC 211916756"
+            },
+            {
+              "oidref": 1091045,
+              "id": "Gaia DR2 659744295638254336"
+            },
+            {
+              "oidref": 1091045,
+              "id": "Gaia DR3 659744295638254336"
+            },
+            {
+              "oidref": 1091045,
+              "id": "K2-95"
+            },
+            {
+              "oidref": 1091045,
+              "id": "LAMOST J083727.03+185835.9"
+            },
+            {
+              "oidref": 1091045,
+              "id": "TIC 195193025"
+            },
+            {
+              "oidref": 1091045,
+              "id": "UGCS J083727.04+185835.9"
+            },
+            {
+              "oidref": 1109107,
+              "id": "2MASSI J0840008+220316"
+            },
+            {
+              "oidref": 1109107,
+              "id": "2MASS J08400088+2203167"
+            },
+            {
+              "oidref": 1109107,
+              "id": "EPIC 212101737"
+            },
+            {
+              "oidref": 1109107,
+              "id": "Gaia DR2 665208524830880000"
+            },
+            {
+              "oidref": 1109107,
+              "id": "Gaia DR3 665208524830880000"
+            },
+            {
+              "oidref": 1109107,
+              "id": "GALAH 160402004101138"
+            },
+            {
+              "oidref": 1109107,
+              "id": "TIC 175262756"
+            },
+            {
+              "oidref": 1109107,
+              "id": "UCAC4 561-047359"
+            }
+          ]
+        },
+        "target_hierarchy": {
+          "ok": true,
+          "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+          "n_rows": 26,
+          "rows": [
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1091045,
+              "parent_id": "K2-95",
+              "parent_otype": "*",
+              "child": 11232815,
+              "child_id": "K2-95b",
+              "child_otype": "Pl"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1091045,
+              "parent_id": "K2-95",
+              "parent_otype": "*",
+              "child": 11232815,
+              "child_id": "K2-95b",
+              "child_otype": "Pl"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 27420409,
+              "parent_id": "OCSN 234",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            },
+            {
+              "parent": 1110595,
+              "parent_id": "NGC  2632",
+              "parent_otype": "OpC",
+              "child": 1091045,
+              "child_id": "K2-95",
+              "child_otype": "*"
+            }
+          ]
+        },
+        "target_bibliography": {
+          "ok": true,
+          "n_refs": 83,
+          "n_c16_scrubbed": 0,
+          "refs": [
+            {
+              "oidbib": 469743,
+              "bibcode": "2026AJ....171...63L",
+              "title": "Searching for Transit Timing Variations in Young Transiting Systems."
+            },
+            {
+              "oidbib": 468405,
+              "bibcode": "2025ApJS..281...61L",
+              "title": "Stellar Characterization, Magnesium Abundances, and Chromospheric Activity Analysis of Stars with Confirmed Exoplanets from the K2 Mission."
+            },
+            {
+              "oidbib": 455637,
+              "bibcode": "2025ApJS..276...29L",
+              "title": "Ultraviolet Photometry and Habitable Zones of over 2700 Planet-hosting Stars."
+            },
+            {
+              "oidbib": 467007,
+              "bibcode": "2025ApJ...993..233W",
+              "title": "An Analysis of the Radius Gap in a Sample of Kepler, K2, and TESS Exoplanets Orbiting M-dwarf Stars."
+            },
+            {
+              "oidbib": 458530,
+              "bibcode": "2025AJ....169..208F",
+              "title": "Signatures of Atmospheric Mass Loss and Planet Migration in the Time Evolution of Short-period Transiting Exoplanets."
+            },
+            {
+              "oidbib": 463494,
+              "bibcode": "2025A&A...699A.100D",
+              "title": "The {\\em Gaia} spectroscopic catalogue of exoplanets and host stars."
+            },
+            {
+              "oidbib": 457941,
+              "bibcode": "2025A&A...694A.258R",
+              "title": "Tidal tails of nearby open clusters I. Mapping with {\\em Gaia} DR3."
+            },
+            {
+              "oidbib": 453492,
+              "bibcode": "2024ApJ...975..109W",
+              "title": "Magnetic Fields in a Sample of Planet-hosting M Dwarf Stars from Kepler, K2, and TESS Observed by APOGEE."
+            },
+            {
+              "oidbib": 449326,
+              "bibcode": "2024ApJ...970...53L",
+              "title": "Stellar Characterization and a Chromospheric Activity Analysis of a K2 Sample of Planet-hosting Stars."
+            },
+            {
+              "oidbib": 443025,
+              "bibcode": "2024ApJ...962...12N",
+              "title": "The Factory and the Beehive. V. Chromospheric and Coronal Activity and Its Dependence on Rotation in Praesepe and the Hyades."
+            },
+            {
+              "oidbib": 454347,
+              "bibcode": "2024AJ....168..282B",
+              "title": "The Radiative-Convective Gap: Fact or Fiction?"
+            },
+            {
+              "oidbib": 441552,
+              "bibcode": "2024AJ....167...79K",
+              "title": "The Strength and Variability of the Helium 10830 \u00c5 Triplet in Young Stars, with Implications for Exosphere Detection."
+            },
+            {
+              "oidbib": 453939,
+              "bibcode": "2024A&A...691A..53S",
+              "title": "SWEET-Cat: A view on the planetary mass-radius relation."
+            },
+            {
+              "oidbib": 453914,
+              "bibcode": "2024A&A...691A..28K",
+              "title": "Tidal tails of open clusters."
+            },
+            {
+              "oidbib": 426656,
+              "bibcode": "2023MNRAS.520.5283G",
+              "title": "The TIME Table: rotation and ages of cool exoplanet host stars."
+            },
+            {
+              "oidbib": 427020,
+              "bibcode": "2023ApJS..265...12Q",
+              "title": "Hunting for Neighboring Open Clusters with Gaia DR3: 101 New Open Clusters within 500 pc."
+            },
+            {
+              "oidbib": 436775,
+              "bibcode": "2023ApJ...954L..50E",
+              "title": "Living with a Red Dwarf: The Rotation-Age Relationships of M Dwarfs."
+            },
+            {
+              "oidbib": 438682,
+              "bibcode": "2023AJ....166..219D",
+              "title": "Understanding the Planetary Formation and Evolution in Star Clusters (UPiC). I. Evidence of Hot Giant Exoplanets Formation Timescales."
+            },
+            {
+              "oidbib": 438183,
+              "bibcode": "2023A&A...678A..75Z",
+              "title": "Young nearby open clusters and their luminosity functions."
+            },
+            {
+              "oidbib": 437345,
+              "bibcode": "2023A&A...677A.163A",
+              "title": "A {\\em Gaia} astrometric view of the open clusters Pleiades, Praesepe, and Blanco 1."
+            },
+            {
+              "oidbib": 412950,
+              "bibcode": "2022MNRAS.512...41K",
+              "title": "The strongly irradiated planets in Praesepe."
+            },
+            {
+              "oidbib": 408348,
+              "bibcode": "2022MNRAS.509.1075C",
+              "title": "The K2-OjOS Project: New and revisited planets and candidates in K2 campaigns 5, 16, & 18."
+            },
+            {
+              "oidbib": 420947,
+              "bibcode": "2022ApJS..262....7H",
+              "title": "A Blind All-sky Search for Star Clusters in Gaia EDR3: 886 Clusters within 1.2 kpc of the Sun."
+            },
+            {
+              "oidbib": 418500,
+              "bibcode": "2022ApJS..261...26S",
+              "title": "Magnetic Activity and Physical Parameters of Exoplanet Host Stars Based on LAMOST DR7, TESS, Kepler, and K2 Surveys."
+            },
+            {
+              "oidbib": 413745,
+              "bibcode": "2022ApJS..259...35A",
+              "title": "The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar, and APOGEE-2 Data."
+            },
+            {
+              "oidbib": 416587,
+              "bibcode": "2022ApJ...931..156P",
+              "title": "3D Morphology of Open Clusters in the Solar Neighborhood with Gaia EDR 3. II. Hierarchical Star Formation Revealed by Spatial and Kinematic Substructures."
+            },
+            {
+              "oidbib": 416209,
+              "bibcode": "2022ApJ...931...45N",
+              "title": "The Factory and the Beehive. IV. A Comprehensive Study of the Rotation X-Ray Activity Relation in Praesepe and the Hyades."
+            },
+            {
+              "oidbib": 415376,
+              "bibcode": "2022AJ....163..289Z",
+              "title": "A Mini-Neptune from TESS and CHEOPS Around the 120 Myr Old AB Dor Member HIP 94235."
+            },
+            {
+              "oidbib": 412227,
+              "bibcode": "2022AJ....163..152S",
+              "title": "APOGEE Net: An Expanded Spectral Model of Both Low-mass and High-mass Stars."
+            },
+            {
+              "oidbib": 413446,
+              "bibcode": "2022A&A...659A..59T",
+              "title": "Structural parameters of 389 local open clusters."
+            },
+            {
+              "oidbib": 403387,
+              "bibcode": "2021MNRAS.506..150B",
+              "title": "The GALAH+ survey: Third data release."
+            },
+            {
+              "oidbib": 398056,
+              "bibcode": "2021MNRAS.503.3279S",
+              "title": "The GALAH survey: tracing the Galactic disc with open clusters."
+            },
+            {
+              "oidbib": 407729,
+              "bibcode": "2021ApJS..257...46G",
+              "title": "Stellar rotation in the Gaia era: revised open clusters' sequences."
+            },
+            {
+              "oidbib": 407189,
+              "bibcode": "2021ApJ...921..167R",
+              "title": "Three K2 campaigns yield rotation periods for 1013 stars in Praesepe."
+            },
+            {
+              "oidbib": 396789,
+              "bibcode": "2021ApJ...909..115C",
+              "title": "Planets Across Space and Time (PAST). I. Characterizing the memberships of Galactic components and stellar ages: revisiting the kinematic methods and applying to planet host stars."
+            },
+            {
+              "oidbib": 407544,
+              "bibcode": "2021AJ....162..259Z",
+              "title": "Scaling K2. IV. A uniform planet sample for Campaigns 1-8 and 10-18."
+            },
+            {
+              "oidbib": 404120,
+              "bibcode": "2021AJ....162..128W",
+              "title": "Characterizing undetected stellar companions with combined data sets."
+            },
+            {
+              "oidbib": 408950,
+              "bibcode": "2021A&A...656A.124K",
+              "title": "TOI-1201 b: A mini-Neptune transiting a bright and moderately young M dwarf."
+            },
+            {
+              "oidbib": 401515,
+              "bibcode": "2021A&A...650A..66B",
+              "title": "Constraints on the mass and on the atmospheric composition and evolution of the low-density young planet DS Tucanae A b."
+            },
+            {
+              "oidbib": 394358,
+              "bibcode": "2021A&A...645A..42I",
+              "title": "Flares in open clusters with K2. II. Pleiades, Hyades, Praesepe, Ruprecht 147, and M 67."
+            },
+            {
+              "oidbib": 391747,
+              "bibcode": "2020ApJ...904..140C",
+              "title": "When do stalled stars resume spinning down? Advancing gyrochronology with Ruprecht 147."
+            },
+            {
+              "oidbib": 377469,
+              "bibcode": "2020ApJ...890...23L",
+              "title": "Current population statistics do not favor photoevaporation over core-powered mass loss as the dominant cause of the exoplanet radius gap."
+            },
+            {
+              "oidbib": 387921,
+              "bibcode": "2020A&A...640A...1C",
+              "title": "Painting a portrait of the Galactic disc with its stellar clusters."
+            },
+            {
+              "oidbib": 380510,
+              "bibcode": "2020A&A...635A.191M",
+              "title": "Spatial distribution of exoplanet candidates based on Kepler and Gaia data."
+            },
+            {
+              "oidbib": 376462,
+              "bibcode": "2020A&A...633A..99C",
+              "title": "Clusters and mirages: cataloguing stellar aggregates in the Milky Way."
+            },
+            {
+              "oidbib": 363930,
+              "bibcode": "2019MNRAS.484....8L",
+              "title": "K2-264: a transiting multiplanet system in the Praesepe open cluster."
+            },
+            {
+              "oidbib": 361618,
+              "bibcode": "2019MNRAS.483.1125J",
+              "title": "A search for radius inflation among active M-dwarfs in Praesepe."
+            },
+            {
+              "oidbib": 371883,
+              "bibcode": "2019ApJS..244...11K",
+              "title": "Detection of hundreds of new planet candidates and eclipsing binaries in K2 campaigns 0-8."
+            },
+            {
+              "oidbib": 376014,
+              "bibcode": "2019ApJ...887..261M",
+              "title": "Exomoons in the habitable zones of M dwarfs."
+            },
+            {
+              "oidbib": 369553,
+              "bibcode": "2019ApJ...879..100D",
+              "title": "K2 rotation periods for low-mass Hyads and a quantitative comparison of the distribution of slow rotators in the Hyades and Praesepe."
+            },
+            {
+              "oidbib": 372397,
+              "bibcode": "2019AJ....158..135R",
+              "title": "Characterization of low-mass K2 planet hosts using near-infrared spectroscopy."
+            },
+            {
+              "oidbib": 370022,
+              "bibcode": "2019AJ....158...87D",
+              "title": "Characterizing K2 candidate planetary systems orbiting low-mass stars. IV. Updated properties for 86 cool dwarfs observed during Campaigns 1-17."
+            },
+            {
+              "oidbib": 364660,
+              "bibcode": "2019AJ....157..124K",
+              "title": "Discovery and Vetting of Exoplanets. I. Benchmarking K2 vetting tools."
+            },
+            {
+              "oidbib": 370295,
+              "bibcode": "2019A&A...627A...4R",
+              "title": "Praesepe (NGC 2632) and its tidal tails."
+            },
+            {
+              "oidbib": 363689,
+              "bibcode": "2019A&A...622A.133I",
+              "title": "Flares in open clusters with K2. I. M 45 (Pleiades), M 44 (Praesepe), and M 67."
+            },
+            {
+              "oidbib": 359222,
+              "bibcode": "2018ApJ...868....1V",
+              "title": "How do disks and planetary systems in high-mass open clusters differ from those around field stars?"
+            },
+            {
+              "oidbib": 360252,
+              "bibcode": "2018AJ....156..302D",
+              "title": "Discovery of a transiting adolescent sub-Neptune exoplanet with K2."
+            },
+            {
+              "oidbib": 360227,
+              "bibcode": "2018AJ....156..277L",
+              "title": "Sixty validated planets from K2 campaigns 5-8."
+            },
+            {
+              "oidbib": 350476,
+              "bibcode": "2018AJ....155..173C",
+              "title": "K2-231 b: a sub-Neptune exoplanet transiting a solar twin in Ruprecht 147."
+            },
+            {
+              "oidbib": 348342,
+              "bibcode": "2018AJ....155...97H",
+              "title": "M dwarf variability and periodicities in Praesepe."
+            },
+            {
+              "oidbib": 346633,
+              "bibcode": "2018AJ....155...21P",
+              "title": "Planet candidates from K2 campaigns 5-8 and follow-up optical spectroscopy."
+            },
+            {
+              "oidbib": 358860,
+              "bibcode": "2018A&A...618A..93C",
+              "title": "A Gaia DR2 view of the open cluster population in the Milky Way."
+            },
+            {
+              "oidbib": 356839,
+              "bibcode": "2018A&A...616A..10G",
+              "title": "Gaia Data Release 2. Observational Hertzsprung-Russell diagrams."
+            },
+            {
+              "oidbib": 339888,
+              "bibcode": "2017ApJ...842...83D",
+              "title": "Poking the beehive from space: K2 rotation periods for Praesepe."
+            },
+            {
+              "oidbib": 338253,
+              "bibcode": "2017ApJ...839...92R",
+              "title": "Rotation of late-type stars in Praesepe with K2."
+            },
+            {
+              "oidbib": 336797,
+              "bibcode": "2017ApJ...837...72M",
+              "title": "Stellar and planetary parameters for K2's late-type dwarf systems from C1 to C5."
+            },
+            {
+              "oidbib": 346148,
+              "bibcode": "2017AJ....154..224R",
+              "title": "Zodiacal Exoplanets In Time (ZEIT). V. A uniform search for transiting planets in young clusters observed by K2."
+            },
+            {
+              "oidbib": 337659,
+              "bibcode": "2017AJ....153..177P",
+              "title": "A low-mass exoplanet candidate detected by K2 transiting the Praesepe M dwarf JS 183."
+            },
+            {
+              "oidbib": 335204,
+              "bibcode": "2017AJ....153...64M",
+              "title": "Zodiacal exoplanets in time (ZEIT). IV. Seven transiting planets in the Praesepe cluster."
+            },
+            {
+              "oidbib": 333957,
+              "bibcode": "2016MNRAS.463.1780L",
+              "title": "A PSF-based approach to Kepler/K2 data - II. Exoplanet candidates in Praesepe (M 44)."
+            },
+            {
+              "oidbib": 331234,
+              "bibcode": "2016ApJS..226....7C",
+              "title": "197 candidates and 104 validated planets in K2's first five fields."
+            },
+            {
+              "oidbib": 326130,
+              "bibcode": "2016ApJS..224....2H",
+              "title": "The K2 ecliptic plane input catalog (EPIC) and stellar classifications of 138,600 targets in campaigns 1-8."
+            },
+            {
+              "oidbib": 334654,
+              "bibcode": "2016AJ....152..223O",
+              "title": "K2 discovers a busy bee: an unusual transiting Neptune found in the Beehive cluster."
+            },
+            {
+              "oidbib": 303014,
+              "bibcode": "2014ApJ...795..161D",
+              "title": "The factory and the beehive. II. Activity and rotation in Praesepe and the Hyades."
+            },
+            {
+              "oidbib": 296370,
+              "bibcode": "2014ApJ...784...57W",
+              "title": "Characterization of the Praesepe star cluster by photometry and proper motions with 2MASS, PPMXL, and Pan-STARRS."
+            },
+            {
+              "oidbib": 291165,
+              "bibcode": "2013MNRAS.434.3236K",
+              "title": "The stellar mass function, binary content and radial structure of the  open cluster Praesepe derived from PPMXL and SDSS data."
+            },
+            {
+              "oidbib": 282710,
+              "bibcode": "2012MNRAS.426.3419B",
+              "title": "Astrometric and photometric initial mass functions from the UKIDSS Galactic Clusters Survey - III. Praesepe."
+            },
+            {
+              "oidbib": 216431,
+              "bibcode": "2007AJ....134.2340K",
+              "title": "The stellar populations of Praesepe and Coma Berenices."
+            },
+            {
+              "oidbib": 195310,
+              "bibcode": "2006AJ....132.1517K",
+              "title": "Spectroscopy of active and inactive M dwarfs in Praesepe."
+            },
+            {
+              "oidbib": 153318,
+              "bibcode": "2002AJ....124.1570A",
+              "title": "Structure of the Praesepe star cluster."
+            },
+            {
+              "oidbib": 120809,
+              "bibcode": "1998ApJ...506..347B",
+              "title": "Stellar activity in coeval open clusters: Praesepe and the Hyades."
+            },
+            {
+              "oidbib": 96400,
+              "bibcode": "1995A&AS..109...29H",
+              "title": "Very low mass stars in the galactic cluster Praesepe."
+            },
+            {
+              "oidbib": 72824,
+              "bibcode": "1991AJ....102.1080J",
+              "title": "The luminosity function of Praesepe. I. A proper motion and photometric search for candidate members."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

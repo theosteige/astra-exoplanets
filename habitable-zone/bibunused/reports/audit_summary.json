@@ -1,0 +1,141 @@
+{
+  "audit_utc": "2026-12-14T06:54:41.608768+00:00",
+  "scope": "Independent early-priority static metadata check ONLY for 3 K2 targets (EPIC 213844354, EPIC 245940514, EPIC 205961768). No discovery or statistical validation claims.",
+  "policy": {
+    "strictly_under_bibunused": true,
+    "single_worker_no_pyc": true,
+    "zero_esa_tap_exofop_mast_arxiv_openalex": true,
+    "zero_lightcurves_flux_images_pixels_rv_epochs_coverage_c19": true,
+    "vizier_zero_row_schema_gated": true,
+    "timestamps_redacted": true,
+    "strictly_relative_paths": true
+  },
+  "sample_csv_relpath": "k2/design/unused19/sample.csv",
+  "sample_csv_sha256": "80850e55717f299a398322ace79d752e9213f078d802b215194c25a825cb1215",
+  "overall_verdict": "NO_PUBLISHED_PLANET_PERIOD_CONFLICT_ON_ANY_OF_3_TARGETS; HIGH_EB_AND_ROTATION_PRIOR_FLAG_ON_EPIC_205961768; CROWDING_FLAG_ON_EPIC_213844354; CLEAN_ISOLATED_ON_EPIC_245940514",
+  "targets": {
+    "T1_213844354": {
+      "epic": "213844354",
+      "tic": "169683404",
+      "gaia_dr3": "6765045873182592256",
+      "twomass": "2MASS J19334255-2806252",
+      "aliases": [
+        "Gaia DR3 6765045873182592256",
+        "WISEA J193342.60-280626.4"
+      ],
+      "primary_campaign": "C7",
+      "period_d": 10.4435906874,
+      "radius_re": 1.509,
+      "direct_planet_period_conflict": false,
+      "prior_eb_or_var_flag": false,
+      "risk_level": "LOW_MODERATE_CROWDING",
+      "ruwe_dr3": 0.999,
+      "ipdfmp_dr3": 1,
+      "nss_dr3": 0,
+      "tic82_rcont": 0.103,
+      "gaia_neighbors_30arcsec_count": 11,
+      "closest_neighbor_arcsec": 6.51,
+      "closest_neighbor_dG": 3.45,
+      "comoving_neighbors_60arcsec": 0,
+      "neighbor_period_alias_match_300arcsec": false,
+      "flags": [
+        "0 planet/EB/var/citizen-science/Zenodo/Skydex/Exofinder/H-Company hits",
+        "Nearby single astrometric M dwarf (d=53.7 pc, G=15.70, RUWE=0.999, NSS=0; 1 SIMBAD GCNS ref)",
+        "Crowded Sgr field: 11 Gaia DR3 background neighbors <=30\" (closest 6.51\" dG=+3.45), TIC82 Rcont=0.1030",
+        "Dismissed non-astro GitHub numeric collision: oppia/oppia#16630"
+      ]
+    },
+    "T2_245940514": {
+      "epic": "245940514",
+      "tic": "49710644",
+      "gaia_dr3": "2436606380916952704",
+      "twomass": "2MASS J23283383-1112007",
+      "aliases": [
+        "LP 762-78",
+        "NLTT 56981",
+        "Gaia DR2 2436606380916952704"
+      ],
+      "primary_campaign": "C12",
+      "period_d": 15.721180021,
+      "radius_re": 1.805,
+      "direct_planet_period_conflict": false,
+      "prior_eb_or_var_flag": false,
+      "risk_level": "LOW",
+      "ruwe_dr3": 1.048,
+      "ipdfmp_dr3": 0,
+      "nss_dr3": 0,
+      "tic82_rcont": 0.0012,
+      "gaia_neighbors_30arcsec_count": 0,
+      "closest_neighbor_arcsec": null,
+      "comoving_neighbors_60arcsec": 0,
+      "neighbor_period_alias_match_300arcsec": false,
+      "flags": [
+        "0 planet/EB/var/citizen-science/Zenodo/GitHub/Skydex/Exofinder/H-Company hits",
+        "Cleanest target: isolated high-PM M dwarf (d=75.7 pc, G=15.38, RUWE=1.048, IPDfmp=0, NSS=0, Rcont=0.0012, 0 Gaia neighbors <=30\")",
+        "SIMBAD 4 PM/nearby-star refs (Bioverse, GCNS, Salim+03, NLTT); ZTF Arevalo+2026 nonvar-star (0.547)"
+      ]
+    },
+    "T3_205961768": {
+      "epic": "205961768",
+      "tic": "240625745",
+      "gaia_dr3": "2596630265296144384",
+      "twomass": "2MASS J22371271-1559139",
+      "aliases": [
+        "SIPS J2237-1559",
+        "AP J22371271-1559139",
+        "Gaia DR2 2596630265296144384"
+      ],
+      "primary_campaign": "C3",
+      "period_d": 8.292694225,
+      "radius_re": 2.323,
+      "direct_planet_period_conflict": false,
+      "prior_eb_or_var_flag": true,
+      "risk_level": "HIGH_PRIOR_EB_AND_FAST_ROTATOR",
+      "ruwe_dr3": 1.07,
+      "ipdfmp_dr3": 0,
+      "nss_dr3": 0,
+      "tic82_rcont": 0.0418,
+      "gaia_neighbors_30arcsec_count": 2,
+      "closest_neighbor_arcsec": 5.4,
+      "closest_neighbor_dG": 3.34,
+      "comoving_neighbors_60arcsec": 0,
+      "neighbor_period_alias_match_300arcsec": false,
+      "prior_classifications": [
+        {
+          "source": "Planet Hunters Talk DPH0000nvq (C3 K2 Finds, Martti_Holst_Kristiansen)",
+          "classification": "Eclipsing Binary Candidate",
+          "period_d": null,
+          "timestamps_redacted": true
+        },
+        {
+          "source": "Armstrong+2016 (J/MNRAS/456/2260/table5,6,7, C3) & AAVSO VSX OID 691025",
+          "classification": "OTHPER (POTHPER=0.915, PEB=0.040) / VSX VAR",
+          "period_d": 0.768461,
+          "amplitude_frac": 0.0323,
+          "secondary_period_d": 13.300284,
+          "period_ratio_P_over_Per1": 10.791,
+          "timestamps_redacted": true
+        }
+      ],
+      "flags": [
+        "PRIOR CITIZEN-SCIENCE EB FLAG: listed under 'Eclipsing Binary Candidates' in Planet Hunters Talk DPH0000nvq (C3 K2 Finds, Martti_Holst_Kristiansen)",
+        "PUBLISHED PERIODIC VARIABLE: Armstrong+2016 C3 & AAVSO VSX OID 691025 (Per1=0.768461 d, Amp=3.23% / 0.032 Kp, Class=OTHPER/VAR; non-harmonic to P=8.2927 d)",
+        "0 published K2/TESS planet catalog hits; 0 Zooniverse/Zenodo/Skydex/Exofinder/H-Company hits",
+        "Faint background Gaia neighbor at 5.40\" (G=20.10, dG=+3.34), TIC82 Rcont=0.0418; dismissed GitHub collision elastic/kibana#147120"
+      ]
+    }
+  },
+  "novel_catalogs": {
+    "H_Company": "CHECKED (hcompany.ai/blog/a-thousand-pairs-of-eyes + HF Hcompany): 3 candidates TOI-2215 (2.22 d), TOI-2289 (TIC 82452140, 14.68 d), TOI-6871 (17.47 d); 0 overlap",
+    "Skydex": "CHECKED (macrogrants/skydex: 966 findings filenames, 100 PRs, repo issue/PR search; skydex.org sitemap 1094 URLs): 0 hits",
+    "Exofinder": "CHECKED (colindm/exofinder: 7690 file paths, 25 text files, 100 PRs, repo issue/PR search; exofinder.com): 0 hits",
+    "PHANTOM_Zenodo": "CHECKED (70 live PHANTOM records; per-target Zenodo ID+alias queries): 0 hits"
+  },
+  "gaps": [
+    "Intentional exclusions: ExoFOP/NEA/SciX (parent), ESA TAP, MAST, arxiv.org, OpenAlex (cooldown), light curves/flux/images/pixels/RVs/epochs/coverage/C19.",
+    "Non-VizieR K2 catalogs (Adams+16/21, Heller+19, Christiansen+22, Hirano+18, Gordon+21, LaCourse+19, Incha+23) absent from CDS/VizieR; indirectly covered via SIMBAD/Crossref/DataCite/Zenodo/PH and parent SciX/NEA.",
+    "Skydex full-body text of 966 finding files not bulk-downloaded (filenames, 1094 sitemap URLs, 100 PRs, and repo issue/PR searches checked with 0 hits).",
+    "Zooniverse /tags ignores unmatched tag names; relied on exact /searches (positive control K2-138 PASS with 5 hits; 0 target hits across 6 projects).",
+    "Transient VizieR error on J/MNRAS/456/2260/table4 for EPIC 205961768 (table5, table6, table7 all succeeded and returned full C3 classification & periods)."
+  ]
+}

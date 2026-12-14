@@ -1,0 +1,57 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:09:23 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:09:23	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F512%2FL60&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=5	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=5
+
+#RESOURCE=yCat_75129060
+#Name: J/MNRAS/512/L60
+#Title: Flare detections of TOI host stars (Howard+, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/512/l60	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/512/l60	    IVOID of underlying data collection
+#INFO	creator=Howard W.S.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.512L..60H	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/512/L60	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bg-g0/wga	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.500:	ICRS
+#Table	J_MNRAS_512_L60_table1:
+#Name: J/MNRAS/512/L60/table1
+#Title: Flares catalog of all 2250 TOIs with 2-min cadence TESS data and a non false positive disposition
+#Column	TOI	(F7.2)	TESS Objects of Interest identifier number (TOI)	[ucd=meta.id;meta.main]
+#Column	NEA	(A3)	Display the NEA TOI exoplanet archive data page	[ucd=meta.ref.url]
+#Column	Rp	(F6.2)	Planet radius (planet_radius_Re) (1)	[ucd=phys.size.radius]
+#Column	Orb	(F6.3)	? Planet orbital distance (orb_dist_au)	[ucd=pos.distance]
+#Column	Per	(F6.2)	? Planet orbital period (orb_period_d) (2)	[ucd=time.period]
+#Column	TFOP	(A1)	TESS Follow-up Observing Program disposition (TFOP_disp) (3)	[ucd=meta.code.class]
+#Column	GaiaDR2	(I19)	Gaia DR2 unique identifier number (GAIA_ID)	[ucd=meta.id.assoc]
+#Column	HIP	(A3)	Link to Binarity of Hipparcos stars from Gaia pm anomaly Kervella et al. 2019A&A...623A..72K, Cat. J/A+A/623/A72	[ucd=meta.ref.url]
+#Column	RA_ICRS	(F10.6)	Barycentric right ascension (ICRS) at Ep=2015.5 (coord_RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	Barycentric declination (ICRS) at Ep=2015.5 (coord_Dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Tmag	(F9.6)	TESS magnitude from TIC Stassun et al. 2019AJ....158..138S, Cat. IV/38 (Tmags)	[ucd=phot.mag;em.opt]
+#Column	D*	(F10.5)	? Stellar distance from TIC Stassun et al. 2019AJ....158..138S, Cat. IV/38 (stellar_distance_pc)	[ucd=pos.distance]
+#Column	M*	(F7.5)	? Stellar mass from TIC Stassun et al. 2019AJ....158..138S, Cat. IV/38 (stellar_mass)	[ucd=phys.mass]
+#Column	Nfl	(I3)	Number of flares observed (N_flares)	[ucd=meta.number]
+#Column	EminU	(F5.2)	Smallest energy flare used to detect flares (MinUse_Erg)	[ucd=phys.energy;em.opt]
+#Column	ED	(F7.3)	The equivalent duration flare rate (ED_flare_rate)	[ucd=meta.number]
+#Column	Nsuper	(F11.4)	The superflare rate number for energy flare equal or greater than 10^34^ erg (superflare_rate)	[ucd=meta.number]
+#Column	FRM	(F7.4)	The flare ranking metric (FRM) (6)	[ucd=stat.param;stat.rank;meta.modelled]
+#Column	TSM	(F5.1)	The transmission spectroscopy metric (TSM_Kempton_et_al_2018) (7)	[ucd=stat.param;stat.rank;meta.modelled]
+TOI	NEA	Rp	Orb	Per	TFOP	GaiaDR2	HIP	RA_ICRS	DE_ICRS	Tmag	D*	M*	Nfl	EminU	ED	Nsuper	FRM	TSM
+ 	 	Rgeo	au	d	 	 	 	deg	deg	mag	pc	Msun	 	10-7J	1/yr	1/yr	 	
+-------	---	------	------	------	-	-------------------	---	----------	----------	---------	----------	-------	---	-----	-------	-----------	-------	-----
+1754.01	NEA	  2.46	 0.105	 16.22	Y	1422202558064520576	HIP	265.594290	+57.447769	11.722900	  81.55110	0.58258	  0	33.73	  0.488	     1.3474	 0.9555	 28.0
+

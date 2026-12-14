@@ -1,0 +1,52 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:08:36 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:08:36	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F703%2FA8&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_37030008
+#Name: J/A+A/703/A8
+#Title: TIC low mass stars radius (Mysore Parashivamurthy+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/703/a8	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/703/a8	    IVOID of underlying data collection
+#INFO	creator=Mysore Parashivamurthy H.	    First author or institution
+#INFO	cites=bibcode:2025A&A...703A...8M	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/703/A8	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bc-nz/li	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-09-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_703_A8_table2:
+#Name: J/A+A/703/A8/table2
+#Title: *Stellar and planetary parameters
+#Column	Gaia-DR3	(a7)	Display the Gaia DR3 data (Cat. I/355)	[ucd=meta.ref.url]
+#Column	TIC	(I10)	TESS Input Catalog (TIC) identifier	[ucd=meta.id;meta.main]
+#Column	Planet	(I1)	Number of planet candidates in the system	[ucd=meta.number]
+#Column	Teff	(I4)	Stellar effective temperature	[ucd=phys.temperature.effective]
+#Column	Radius	(F6.3)	Stellar radius	[ucd=phys.angSize;src]
+#Column	Mass	(F6.3)	Stellar mass	[ucd=phys.mass]
+#Column	Dist	(F7.3)	Stellar distance	[ucd=pos.distance]
+#Column	Per	(F12.7)	? Planet orbital period	[ucd=time.period]
+#Column	Rp	(F19.16)	? Planet radius	[ucd=phys.angSize;src]
+#Column	TFOPWGdisp	(A3)	TESS Follow-up Observing Program Working Group (TFOPWG) disposition (1)	[ucd=meta.id;obs]
+#Column	RUWE	(F5.2)	? Gaia DR3 renormalised unit weight error	[ucd=stat.error]
+#Column	HU23	(A4)	Display the data of Hardegree-Ullman et al., 2023, Cat. J/AJ/165/267	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from Simbad and TIC (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from Simbad and TIC (declination part)	[ucd=pos.eq.dec;meta.main]
+Gaia-DR3	TIC	Planet	Teff	Radius	Mass	Dist	Per	Rp	TFOPWGdisp	RUWE	HU23	Simbad	_RA	_DE
+ 	 	 	K	Rsun	Msun	pc	d	Rgeo	 	 	 	 	deg	deg
+-------	----------	-	----	------	------	-------	------------	-------------------	---	-----	----	------	---------	---------
+GaiaDR3	 332477926	1	3808	 0.592	 0.586	 81.230	  16.2143217	 2.8173445587776738	 PC	 1.28	HU23	Simbad	265.59437	+57.44781
+

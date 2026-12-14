@@ -1,0 +1,233 @@
+{
+  "utc": "2026-12-13T23:57:28.353259+00:00",
+  "prior_audit": {
+    "carmenes_catalog_row": {
+      "carmenes_id": "J23216+172",
+      "name": "LP 462-27",
+      "nobs": 66.0,
+      "nspect": 67,
+      "mass": 0.372,
+      "err_mass": 0.015,
+      "radius": 0.376,
+      "err_radius": 0.01,
+      "teff": 3400.0,
+      "err_teff": 50.0,
+      "p_rot": 74.7,
+      "p_rot_source": "DA19",
+      "survey": " GTO",
+      "remarks": NaN,
+      "ra": 350.40604,
+      "dec": 17.29039,
+      "lum_lsun": 0.01695044905015317,
+      "a_hz_in_opt": 0.10661201928227142,
+      "a_hz_out_opt": 0.27802174933116564,
+      "p_hz_in_opt": 20.84661618975256,
+      "p_hz_in_cons": 29.717736477978377,
+      "p_hz_out_cons": 81.0409989028921,
+      "p_hz_out_opt": 87.78988381925922,
+      "prior_tic": -1,
+      "prior_sep_arcsec": NaN,
+      "n_known_planets": 0,
+      "known_planets": "[]",
+      "n_rv": 66.0,
+      "span_days": 1186.7713300036266,
+      "bjd_min": 2457588.644671798,
+      "bjd_max": 2458775.416001802,
+      "rv_std_raw": 3.0374391634636644,
+      "rv_med_err": 1.254133
+    },
+    "nearby_tic_match": {
+      "sep_arcsec": 31133.15552838123
+    },
+    "hz_kopparapu2014": {
+      "lum_lsun": 0.01695044905015317,
+      "opt_in_d": 20.84661618975256,
+      "opt_in_au": 0.10661201928227142,
+      "cons_in_d": 29.717736477978377,
+      "cons_in_au": 0.1350391224238698,
+      "cons_out_d": 81.0409989028921,
+      "cons_out_au": 0.2635839604065643,
+      "opt_out_d": 87.78988381925922,
+      "opt_out_au": 0.27802174933116564
+    },
+    "carmenes_n_raw": 67,
+    "carmenes_n_clean": 66,
+    "carmenes_bjd_min": 2457588.644671798,
+    "carmenes_bjd_max": 2458775.416001802,
+    "cab_vet_files_in_rv_neon": [],
+    "hires_overlap_audit": {
+      "talor_n_exp": 17,
+      "talor_n_nights": 16,
+      "talor_bjd_min": 2451899.7883,
+      "talor_bjd_max": 2455841.96164,
+      "cls_n_exp": 24,
+      "cls_n_nights": 23,
+      "cls_bjd_min": 2451899.788299,
+      "cls_bjd_max": 2458341.081752,
+      "cls_instruments": {
+        "j": 14,
+        "k": 10
+      },
+      "talor_matched_in_cls_within_1min": 15,
+      "talor_matched_in_cls_within_halfday": 17,
+      "talor_unique_not_in_cls": 0,
+      "cls_unique_not_in_talor": 7,
+      "note": "Tal-Or+2019 and CLS share Keck/HIRES raw spectra up to 2014; CLS adds post-2014 HIRES nights. Never combine overlapping epochs!"
+    },
+    "window_function_audit": [
+      {
+        "label": "1yr_365.25d",
+        "period_d": 365.25,
+        "window_power": 0.7112
+      },
+      {
+        "label": "0.5yr_182.6d",
+        "period_d": 182.625,
+        "window_power": 0.2525
+      },
+      {
+        "label": "lunar_29.53d",
+        "period_d": 29.53,
+        "window_power": 0.0325
+      },
+      {
+        "label": "cand_23.47d",
+        "period_d": 23.471,
+        "window_power": 0.0181
+      },
+      {
+        "label": "alt_25.16d",
+        "period_d": 25.162,
+        "window_power": 0.023
+      },
+      {
+        "label": "beat_23.47_vs_25.16",
+        "period_d": 349.06,
+        "window_power": 0.7399
+      },
+      {
+        "label": "beat_23.47_1yr_plus",
+        "period_d": 22.053,
+        "window_power": 0.0059
+      },
+      {
+        "label": "beat_23.47_1yr_minus",
+        "period_d": 25.082,
+        "window_power": 0.0244
+      }
+    ],
+    "carmenes_activity_audit": {
+      "dlw": {
+        "n": 66,
+        "p_23.47d": 0.23069,
+        "p_25.16d": 0.06676,
+        "p_67.86d": 0.70522,
+        "p_74.7d": 0.01405,
+        "peak_period_d": 148.6,
+        "peak_p": 0.000129
+      },
+      "halpha": {
+        "n": 66,
+        "p_23.47d": 0.52135,
+        "p_25.16d": 0.44173,
+        "p_67.86d": 0.41316,
+        "p_74.7d": 0.05421,
+        "peak_period_d": 17.2,
+        "peak_p": 0.000179
+      },
+      "nad1": {
+        "n": 66,
+        "p_23.47d": 0.89038,
+        "p_25.16d": 0.89683,
+        "p_67.86d": 0.04527,
+        "p_74.7d": 0.23632,
+        "peak_period_d": 92.3,
+        "peak_p": 0.004997
+      },
+      "nad2": {
+        "n": 66,
+        "p_23.47d": 0.70821,
+        "p_25.16d": 0.60353,
+        "p_67.86d": 0.0299,
+        "p_74.7d": 0.57049,
+        "peak_period_d": 91.6,
+        "peak_p": 0.004909
+      },
+      "ccf_fwhm": {
+        "n": 66,
+        "p_23.47d": 0.74243,
+        "p_25.16d": 0.88302,
+        "p_67.86d": 0.40069,
+        "p_74.7d": 0.15519,
+        "peak_period_d": 31.1,
+        "peak_p": 0.000297
+      },
+      "ccf_bis": {
+        "n": 66,
+        "p_23.47d": 0.50302,
+        "p_25.16d": 0.5544,
+        "p_67.86d": 0.12787,
+        "p_74.7d": 0.23032,
+        "peak_period_d": 30.6,
+        "peak_p": 0.029848
+      },
+      "ccf_contrast": {
+        "n": 66,
+        "p_23.47d": 0.28178,
+        "p_25.16d": 0.20067,
+        "p_67.86d": 0.51292,
+        "p_74.7d": 0.58577,
+        "peak_period_d": 16.6,
+        "peak_p": 0.024655
+      },
+      "berv": {
+        "n": 66,
+        "p_23.47d": 0.86264,
+        "p_25.16d": 0.75935,
+        "p_67.86d": 0.28284,
+        "p_74.7d": 0.31063,
+        "peak_period_d": 119.1,
+        "peak_p": 0.0
+      }
+    }
+  },
+  "simbad": {
+    "status": "http_404",
+    "aliases": [],
+    "main_id": "",
+    "sp_type": "",
+    "fluxes": {}
+  },
+  "nea": {
+    "ps": [],
+    "pscomppars": [],
+    "toi": []
+  },
+  "exofop": {
+    "status": "no_tic"
+  },
+  "zenodo": {
+    "record_24033274": {
+      "status": "ok",
+      "title": "Three additional transiting planet candidates in the TOI-2215, TOI-2289 and TOI-6871 systems: data products and code",
+      "publication_date": "2026-11-07",
+      "creators": [
+        "Barbaste, Paul"
+      ],
+      "files": [
+        "README.md",
+        "exoplanets_zenodo.zip"
+      ],
+      "mentions_target": false,
+      "description_snippet": " Data products and code for the Research Note \"Three Additional Transiting Planet Candidates in the TOI-2215, TOI-2289 and TOI-6871 Systems from TESS Photometry\" (P. Barbaste, submitted to RNAAS). \n Three stars that already host a TESS Object of Interest show a second periodic transit signal in TESS 2-min photometry: TOI-2215 (2.216 d, 1.71 Earth radii), TOI-2289 (14.68 d, 2.26 Earth radii) and TO"
+    },
+    "search_hits": []
+  },
+  "arxiv": [],
+  "local_trees": {
+    "skydex_lines": 947,
+    "exofinder_lines": 7652,
+    "skydex_hits": [],
+    "exofinder_hits": []
+  }
+}

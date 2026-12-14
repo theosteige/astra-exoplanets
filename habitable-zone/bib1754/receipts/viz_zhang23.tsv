@@ -1,0 +1,128 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:08:33 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:08:33	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F264%2F17&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_22640017
+#Name: J/ApJS/264/17
+#Title: Spectroscopic data of TESS objects with LAMOST (Zhang+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/264/17	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/264/17	    IVOID of underlying data collection
+#INFO	creator=Zhang L.-Y.	    First author or institution
+#INFO	cites=bibcode:2023ApJS..264...17Z	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/264/17	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22640017	    Dataset identifier that can be used for citation
+#INFO	publication_date=2025-02-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_264_17_table1:
+#Name: J/ApJS/264/17/table1
+#Title: Stellar parameters and H{alpha} information of TESS objects in the field of LAMOST low-resolution spectral survey
+#Column	MRS	(I3)	Display MRS data from Table 2 if any	[ucd=meta.ref.url]
+#Column	LAMOST	(A19)	LAMOST identifier (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id;meta.main]
+#Column	HJD	(F11.5)	[55858.9/58643.2] Heliocentric Julian Date; HJD-2400000	[ucd=time.epoch]
+#Column	Exp	(F8.2)	[500/9000]? Exposure time	[ucd=time.duration;obs.exposure]
+#Column	SpT	(a10)	Spectral type	[ucd=src.spType]
+#Column	S/Nu	(F8.2)	[0/525]? Signal-to-noise ratio in the u band	[ucd=stat.snr;em.opt.U]
+#Column	S/Nr	(F8.2)	[0/999]? Signal-to-noise ratio in the R band	[ucd=stat.snr;em.opt.R]
+#Column	RV	(F8.2)	[-1191/29742]? Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(F8.2)	[0.04/316]? Uncertainty in RV	[ucd=stat.error]
+#Column	SDSS	(A19)	SDSS identifier (JHHMMSS.ss+DDMMSS.s) if any	[ucd=meta.id]
+#Column	umag	(F6.3)	[6.79/33.41]? Apparent u-band AB magnitude	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	[6.53/36.35]? Apparent g-band AB magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[6.77/28.24]? Apparent r-band AB magnitude	[ucd=phot.mag;em.opt.R]
+#Column	g-r	(F7.3)	[-14.52/28.73]? The (g-r) color index	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	imag	(F6.3)	[5.95/27.73]? Apparent i-band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	[5/31.71]? Apparent z-band magnitude	[ucd=phot.mag;em.opt.I]
+#Column	EWHa	(F10.6)	[-13.63/96.71] H{alpha} equivalent width	[ucd=spect.line.eqWidth]
+#Column	e_EWHa	(F9.6)	[0.01/10.3] Uncertainty in EWHa	[ucd=stat.error]
+#Column	E	(A1)	[NY-] Stellar activity code (Y=active; N=inactive)	[ucd=meta.code]
+#Column	Teff	(F7.1)	[2824/62000]? Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(F7.1)	[3/15000]? Uncertainty in Teff	[ucd=stat.error;phys.temperature.effective]
+#Column	log(g)	(F6.3)	[3.17/6.4]? log surfact gravity	[ucd=phys.gravity]
+#Column	e_log(g)	(F6.3)	[0/0.7]? Uncertainty in log(g)	[ucd=stat.error]
+#Column	[Fe/H]	(F6.3)	[-2.3/0.75]? Metallicity	[ucd=phys.abund.Z]
+#Column	e_[Fe/H]	(F6.3)	[0.003/0.31]? Uncertainty in [Fe/H]	[ucd=stat.error;phys.abund.Fe]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from LAMOST names (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from LAMOST names (declination part)	[ucd=pos.eq.dec;meta.main]
+MRS	LAMOST	HJD	Exp	SpT	S/Nu	S/Nr	RV	e_RV	SDSS	umag	gmag	rmag	g-r	imag	zmag	EWHa	e_EWHa	E	Teff	e_Teff	log(g)	e_log(g)	[Fe/H]	e_[Fe/H]	Simbad	_RA	_DE
+ 	 	d	s	 	 	 	km/s	km/s	 	mag	mag	mag	mag	mag	mag	0.1nm	0.1nm	 	K	K	[cm/s2]	[cm/s2]	[Sun]	[Sun]	 	deg	deg
+---	-------------------	-----------	--------	----------	--------	--------	--------	--------	-------------------	------	------	------	-------	------	------	----------	---------	-	-------	-------	------	------	------	------	------	---------	---------
+  0	J174222.65+572652.2	57857.14306	 1200.00	M0        	    0.37	   66.12	   -9.43	    1.76	J174222.65+572652.1	16.780	15.121	12.977	  2.144	12.312	12.597	 -0.308290	 0.121205	N	 3849.0	  157.0	 4.657	 0.011	      	      	Simbad	265.59437	+57.44783
+
+#Table	J_ApJS_264_17_table2:
+#Name: J/ApJS/264/17/table2
+#Title: Stellar parameters and H{alpha} information of TESS objects in the field of LAMOST medium-resolution spectral survey
+#Column	LAMOST	(A19)	LAMOST identifier (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id;meta.main]
+#Column	HJD	(F11.5)	[58024.8/58649.2]? Heliocentric Julian Date; HJD-2400000 (1)	[ucd=time.epoch]
+#Column	SNR	(F5.1)	[0/999] Spectrum signal-to-noise ratio	[ucd=stat.snr]
+#Column	EWHa	(F9.3)	[-2995/7401] H{alpha} equivalent width; Angstroms	[ucd=spect.line.eqWidth]
+#Column	e_EWHa	(F6.3)	[0/2] Uncertainty in EWHa	[ucd=stat.error]
+#Column	RatioHa	(F8.3)	[-131.1/238.5] Maximum to minimum H{alpha} equivalent width ratio	[ucd=spect.line.eqWidth;arith.diff]
+#Column	DiffHa	(F9.3)	[0/10395] Difference between maximum and minimum H{alpha} equivalent width; Angstroms	[ucd=spect.line.eqWidth;arith.diff]
+#Column	VarHa	(A1)	Does H{alpha} change; Y(es) or N(o)	[ucd=meta.code]
+#Column	RV	(F7.2)	[-599/600]? Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(F5.2)	[0.1/9]? Uncertainty in RV	[ucd=stat.error]
+#Column	RatioRV	(F7.2)	[-435/309]? Maximum to minimum radial velocity ratio	[ucd=spect.dopplerVeloc;arith.diff]
+#Column	DiffRV	(F7.2)	[0.04/1158]? Difference between maximum and minimum radial velocity	[ucd=spect.dopplerVeloc;arith.diff]
+#Column	VarRV	(A1)	Does RVel change; Y(es) or N(o)	[ucd=meta.code]
+#Column	Teff	(F7.1)	[3011/50000]? Effective temperature	[ucd=phys.temperature.effective]
+#Column	logg	(F7.4)	[3.2/6]? Log surface gravity	[ucd=phys.gravity]
+#Column	[Fe/H]	(F6.3)	[-2.2/0.4]? Log Fe/H number abundance	[ucd=meta.id]
+#Column	E	(A1)	Stellar activity flag (Y=active or N=inactive)	[ucd=meta.code.error]
+#Column	_RA	(F9.5)	Positions from LAMOST names (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from LAMOST names (declination part)	[ucd=pos.eq.dec;meta.main]
+#Table	J_ApJS_264_17_table3:
+#Name: J/ApJS/264/17/table3
+#Title: Stellar parameters and H{alpha} information of TESS objects in the field of LAMOST low-resolution spectral for multiple survey
+#Column	LAMOST	(A19)	LAMOST identifier (JHHMMSS.ss+DDMMSS.s)	[ucd=meta.id;meta.main]
+#Column	HJD	(F11.5)	[55859/58634] Heliocentric Julian Date; HJD-2400000	[ucd=time.epoch]
+#Column	SpT	(a8)	Spectral type	[ucd=src.spType]
+#Column	EWHa	(F10.6)	[-8.5/106] H{alpha} equivalent width; Angstroms	[ucd=spect.line.eqWidth]
+#Column	e_EWHa	(F9.6)	[0.01/8] Uncertainty in EWHa	[ucd=stat.error]
+#Column	RatioHa	(F8.3)	[-87/2386] Maxmimum to minimum H{alpha} equivalent width ratio	[ucd=spect.line.eqWidth;arith.diff]
+#Column	DiffHa	(F6.3)	[0/41] Difference between maximum and minimum H{alpha} equivalent width; Angstroms	[ucd=spect.line.eqWidth;arith.diff]
+#Column	VarHa	(A1)	Does H{alpha} change; Y(es) or N(o)	[ucd=meta.code]
+#Column	RV	(F8.2)	[-1240/29950]? Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(F6.2)	[0/151]? Uncertainty in RV	[ucd=stat.error]
+#Column	RatioRV	(F8.3)	[-2.1/1249]? Maxmimum to minimum radial velocity ratio	[ucd=spect.dopplerVeloc;arith.diff]
+#Column	DiffRV	(F8.3)	[0.1/10000]? Difference between maximum and minimum radial velocity	[ucd=spect.dopplerVeloc;arith.diff]
+#Column	VarRV	(A1)	Does RVel change; Y(es) or N(o)	[ucd=meta.code]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from LAMOST names (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from LAMOST names (declination part)	[ucd=pos.eq.dec;meta.main]
+LAMOST	HJD	SpT	EWHa	e_EWHa	RatioHa	DiffHa	VarHa	RV	e_RV	RatioRV	DiffRV	VarRV	Simbad	_RA	_DE
+ 	d	 	0.1nm	0.1nm	 	0.1nm	 	km/s	km/s	 	km/s	 	 	deg	deg
+-------------------	-----------	--------	----------	---------	--------	------	-	--------	------	--------	--------	-	------	---------	---------
+J174222.65+572652.2	56392.17535	dM0     	  0.014796	 0.099042	  -0.048	 0.323	N	   -9.43	  1.76	   2.851	   2.474	N	Simbad	265.59437	+57.44783
+J174222.65+572652.2	56392.17535	dM0     	 -0.308290	 0.121205	  -0.048	 0.323	N	  -12.28	  1.74	   2.851	   2.474	N	Simbad	265.59437	+57.44783
+
+#Table	J_ApJS_264_17_table4:
+#Name: J/ApJS/264/17/table4
+#Title: Flare parameters based on TESS data
+#Column	TIC	(I10)	[1006569/1400714115] TESS identifier	[ucd=meta.id;meta.main]
+#Column	Peak	(F10.5)	[1387.6/2169.5] Peak time, HJD-2457000	[ucd=time.epoch]
+#Column	Start	(F10.5)	[1387.6/2169.5] Start time, HJD-2457000	[ucd=time.epoch]
+#Column	End	(F10.5)	[1387.6/2169.6] End time, HJD-2457000	[ucd=time.epoch]
+#Column	Dur	(F8.5)	[0.0097/1.03] Duration	[ucd=time.duration]
+#Column	Decay	(F8.5)	[0.0027/0.27] Decay time	[ucd=time.interval]
+#Column	Amp	(F9.6)	[0.0015/12.2] Amplitude	[ucd=src.var.amplitude]
+#Column	Teff	(I5)	[2554/44000]? Stellar effective temperature	[ucd=phys.temperature.effective]
+#Column	Rad	(F6.3)	[0.12/95.7]? Stellar radius	[ucd=phys.size.radius]
+#Column	Eng	(E8.1)	[5.6e+31/2.3e+38]? Energy; erg	[ucd=phys.energy]
+#Column	Type	(A12)	Reason for flare ("flare star" or "microlensing")	[ucd=meta.note]
+#Column	_RA	(F9.5)	Positions from original catalogs in TIC v8 (IV/38) (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from original catalogs in TIC v8 (IV/38) (declination part)	[ucd=pos.eq.dec;meta.main]

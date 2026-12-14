@@ -1,0 +1,54 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:07:07 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:07:07	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F156%2Fdr7lrs&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_5156
+#Name: V/156
+#Title: LAMOST DR7 catalogs (Luo+, 2019)
+#INFO	ivoid=ivo://cds.vizier/v/156	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/156	    IVOID of underlying data collection
+#INFO	creator=Luo A.-L.	    First author or institution
+#INFO	cites=2019RAA..in.prep..L	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/156	    Dataset landing page
+#INFO	publication_date=2024-09-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	V_156_dr7lrs:
+#Name: V/156/dr7lrs
+#Title: LAMOST LRS General Catalog
+#Column	sp	(A2)	Display the LaMOST spectrum	[ucd=meta.ref.url]
+#Column	ObsID	(I9)	Unique Spectra ID (obsid)	[ucd=meta.id]
+#Column	Target	(A19)	Target Designation, JHHMMSS.ss+DDMMSS.s (designation)	[ucd=meta.id;meta.main]
+#Column	PlanId	(a20)	Plan Name (planid)	[ucd=obs.field]
+#Column	RAJ2000	(F14.10)	Fiber Pointing Right Ascension (J2000) (ra_obs)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F14.10)	Fiber Pointing Declination (J2000) (dec_obs)	[ucd=pos.eq.dec;meta.main]
+#Column	snru	(F8.2)	? S/N of u filter (snru)	[ucd=stat.snr]
+#Column	snrg	(F8.2)	? S/N of g filter (snrg)	[ucd=stat.snr]
+#Column	snrr	(F8.2)	? S/N of r filter (snrr)	[ucd=stat.snr]
+#Column	snri	(F8.2)	? S/N of i filter (snri)	[ucd=stat.snr]
+#Column	snrz	(F8.2)	? S/N of z filter (snrz)	[ucd=stat.snr]
+#Column	magType	(a10)	Target Magnitude Type (magtype)	[ucd=meta.note]
+#Column	mag1	(F5.2)	? Magnitude in Band 1 of magType (mag1)	[ucd=phot.mag]
+#Column	mag2	(F5.2)	? Magnitude in Band 2 of magType (mag2)	[ucd=phot.mag]
+#Column	mag3	(F5.2)	? Magnitude in Band 3 of magType (mag3)	[ucd=phot.mag]
+#Column	mag4	(F5.2)	? Magnitude in Band 4 of magType (mag4)	[ucd=phot.mag]
+#Column	mag5	(F5.2)	? Magnitude in Band 5 of magType (mag5)	[ucd=phot.mag]
+#Column	mag6	(F5.2)	? Magnitude in Band 6 of magType (mag6)	[ucd=phot.mag]
+#Column	mag7	(F5.2)	? Magnitude in Band 7 of magType (mag7)	[ucd=phot.mag]
+sp	ObsID	Target	PlanId	RAJ2000	DEJ2000	snru	snrg	snrr	snri	snrz	magType	mag1	mag2	mag3	mag4	mag5	mag6	mag7
+ 	 	 	 	deg	deg	 	 	 	 	 	 	mag	mag	mag	mag	mag	mag	mag
+--	---------	-------------------	--------------------	--------------	--------------	--------	--------	--------	--------	--------	----------	-----	-----	-----	-----	-----	-----	-----
+sp	142312148	J174222.65+572652.2	HD173714N554427B01  	265.5943820000	+57.4478350000	    0.37	   22.07	   66.12	  127.66	  109.34	gribvjh   	14.10	12.70	12.00	14.88	13.30	10.48	 9.81
+sp	562812148	J174222.65+572652.2	HD173714N554427V01  	265.5943820000	+57.4478350000	    0.00	   19.02	  100.20	  130.13	  126.32	gri       	14.10	12.70	12.00	     	     	     	
+

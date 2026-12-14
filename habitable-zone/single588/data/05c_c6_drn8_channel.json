@@ -1,0 +1,38 @@
+{
+  "drn8_c6_text": "K2 Campaign 6 (\nArchived\n)\nAt a glance\nPointing\nRA: 204.8650344 degrees\nDec: -11.2953585 degrees\nRoll: 159.6356000 degrees\nTargets With Data Available at MAST\n47,550 EPIC IDs in long cadence (LC).\n84 EPIC IDs in short cadence (LC).\nSeveral custom targets (see below)\nFull Frame Images (FFI)\nktwo2015207050529-c06_ffi-cal.fits\nktwo2015246104018-c06_ffi-cal.fits\nFirst cadence\nTime: 2015-07-13 22:45:04 UTC\nLong Cadence Number: 111362\nShort Cadence Number: 3329320\nLast cadence\nTime: 2015-09-30 21:11:29 UTC\nLong Cadence Number: 115224\nShort Cadence Number: 3445209 \nMost Recent Processing Version\n \nData Release 8\n \nFigure: Schematic of Kepler's C6 field-of-view with observed targets shown with purple dots.\nFigure: Distribution of the Kepler magnitudes of observed LC targets. All targets are chosen by guest observers. The bimodality is due to how the largest \nGO programs\n were selected.\nFeatures and Events\nSpica\nThe star Spica (\u03b1 Virginis, \nEPIC 212573842\n) the 15th brightest star in the sky, is on silcon during Campaign 6. As can be seen on the FFI below, Spica is on mod.out 18.3 (channel 63) and its Schmidt-corrector reflection lies on mod.out 8.3. The star bleeds into both smear regions, preventing proper smear correction on columns 805-816 on channel 63. Also, because of cross-talk, the Spica signal appears on all channels of module 18 at the same row and column position, but to a lesser degree. For more information on cross-talk, see the \nInstrument Handbook\n.\nFigure: The FFI taken during Campaign 6 showing the bright star Spica and its reflection.\nObserved Trojans\nDuring Campaign 6, K2 observed 65 Trojan asteroids. Each was tiled with 1 x n pixel target definitions, where n ranges from 1 to 217. The tiled regions for three examples are shown in the figure below. The range of custom aperture numbers given to the Trojans is 200041889 -- 200061149. A mapping of the minor planet designation numbers to the custom aperture numbers can be \ndownloaded here.\nFigure: The selected pixels are highlighted in green to show the paths of three Trojans captured during C6.\nVariable Guide Star\nThe star on Module 25 used for guiding during C6 was highly variable. No adverse effects of this variability were detected in the data collection or spacecraft operations. \n*Update -- February 18, 2016\n*\n The signal seen in the guide star on module 25 appears to be that of a contact binary with a period of 14.5 hours and a depth of approximately 40 percent. A signal with the same period and phase is seen in a large number of long cadence, PDC, light curves with an amplitude as large as 0.1 per cent. See the folded light curve, and normalized BLS spectra below. The mechanism by which this signal is propagating into the K2 data is still under investigation.\nTo help users understand and mitigate the effects of this guide star, we make available the \n module 25 guide star fluxes \n in a csv file. The guide star was selected from the USNO catalog and has an RA of 200.6867 degrees, Dec of -6.0353 degrees, and R magnitude of 9.51. \nFigure C6-GuideStar: The folded light curve of one long cadence target (top) and the module 25 guide star (bottom). Both are folded at a period of 0.6046 days, the approximate period of the guide star. \nFigure C6-BLS: The normalized BLS (box-least squares) spectra for 400 long cadence targets on channel 42, sorted by magnitude (with the brightest at the top). The 14.5-hour period and a series of peaks every ~7 hours show-up as yellow vertical lines on this figure. The majority of targets on this channel have a significant signal at this period. \n*Update -- April 2016\n*\nSee this \naddendum\n for a thorough description of the pointing and photometric errors induced by the variable guide star in C6.\nData Quality and Processing Notes\nLight Curve Quality\nThe dominant systematic present in K2 simple aperture photometry light curves is a sawtooth shape that is due to the roll of the spacecraft approximately every 6 hours. The PDC module of the Kepler Pipeline uses Principle Component Analysis to remove this signal in addition to other systematics. Below, we examine observed noise levels in the PDC light curves for C6, Data Release 8.\nTable giving 6.5-hr CDPP as a function of magnitude.\nFigure C6-CDPP: CDPP measured for all targets as a function of Kepler magnitude. Dim targets have poorer overall photometric precision than bright targets, but can look better because the residual sawtooth falls below the noise floor. The saturated targets tend to have the lowest CDPP, but often show a residual sawtooth. Also, the photometric precision is generally better near the center of the focal plane where the variations in roll angle produce less pixel motion. \nSee here for CDPP as a function of position on the focal plane.\n All cadences coincident with a definite thruster firing are gapped.",
+  "footprint_source": "https://raw.githubusercontent.com/KeplerGO/K2FootprintFiles/master/json/k2-footprint.json",
+  "EPIC_212621588": {
+    "channel": "77",
+    "module": "23",
+    "output": "1",
+    "corners_ra": [
+      200.44514306335066,
+      200.27097523589657,
+      199.1443331494536,
+      199.323131698321
+    ],
+    "corners_dec": [
+      -9.481459076004418,
+      -10.671865462568313,
+      -10.509710953679608,
+      -9.319456234565036
+    ]
+  },
+  "Spica_control": {
+    "channel": "63",
+    "module": "18",
+    "output": "3",
+    "corners_ra": [
+      200.62163802049216,
+      200.7957339461694,
+      201.92400785519595,
+      201.75390991224464
+    ],
+    "corners_dec": [
+      -11.949055185626559,
+      -10.758667774016912,
+      -10.91546362995729,
+      -12.107004060124044
+    ]
+  }
+}

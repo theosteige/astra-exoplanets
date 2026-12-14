@@ -1,0 +1,2960 @@
+<html lang="en-US">
+<head>
+<title>ExoFOP TIC 332477926</title>
+<link rel="stylesheet" type="text/css" href="bootstrap3/css/bootstrap.css">
+<link rel="stylesheet" href="fontawesome-5.13.0/css/all.css" >
+<link rel="stylesheet" type="text/css" href="style.css?id=5567889"> <!-- to prevent cache -->
+
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/tooltipster.bundle.min.css" />
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-light.min.css" />
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-punk.min.css" />
+
+<link rel="icon" href="images/favicon.png">
+<!--
+<script defer src="https://use.fontawesome.com/releases/v5.2.0/js/all.js" integrity="sha384-4oV5EgaV02iISL2ban6c/RmotsABqE4yZxZLcYMAdG7FAPsyHYAPpywE9PJo+Khy" crossorigin="anonymous"></script>
+-->
+
+<!-- ag-Grid enterprise version -->
+<!-- if point at v27.0.1 full width rows don't work -->
+<!--
+<script src="https://unpkg.com/ag-grid-enterprise/dist/ag-grid-enterprise.min.noStyle.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/ag-grid-enterprise/dist/styles/ag-grid.css">
+<link rel="stylesheet" href="https://unpkg.com/ag-grid-enterprise/dist/styles/ag-theme-balham.css">
+-->
+
+<!-- ag-Grid enterprise local files (v28) -->
+<script src="aggrid/ag-grid-enterprise.min.noStyle_v28.js"></script>
+<link rel="stylesheet" href="aggrid/ag-grid_v28.css">
+<link rel="stylesheet" href="aggrid/ag-theme-balham_v28.css">
+
+<script>
+agGrid.LicenseManager.setLicenseKey("Using_this_{AG_Grid}_Enterprise_key_{AG-098066}_in_excess_of_the_licence_granted_is_not_permitted___Please_report_misuse_to_legal@ag-grid.com___For_help_with_changing_this_key_please_contact_info@ag-grid.com___{California_Institute_of_Technology}_is_granted_a_{Multiple_Applications}_Developer_License_for_{2}_Front-End_JavaScript_developers___All_Front-End_JavaScript_developers_need_to_be_licensed_in_addition_to_the_ones_working_with_{AG_Grid}_Enterprise___This_key_has_been_granted_a_Deployment_License_Add-on_for_{2}_Production_Environments___This_key_works_with_{AG_Grid}_Enterprise_versions_released_before_{21_April_2027}____[v3]_[01]_MTgwODI2MjAwMDAwMA==edb652cf6925a39df030cfeffce13e3f");
+</script>
+
+<script src="jquery.js"></script>
+<script src="jquery-ui.js"></script>
+<script src="bootstrap3/js/bootstrap.js"></script>
+<script src="tooltipster/dist/js/tooltipster.bundle.min.js"></script>
+<script src="customTooltip.js"></script>
+<script src="customCellRender.js"></script>
+
+<script>
+
+$(document).ready(function() {
+
+//
+// smooth scrolling to anchors
+//
+$('a[href*="#"]')
+  .not('[href="#"]')
+  .not('[href="#0"]')
+  .click(function(event) {
+    // On-page links
+    if (
+      location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') 
+      && 
+      location.hostname == this.hostname
+    ) {
+      // Figure out element to scroll to
+      var target = $(this.hash);
+      target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+      // Does a scroll target exist?
+      if (target.length) {
+        // Only prevent default if animation is actually gonna happen
+        event.preventDefault();
+        $('html, body').animate({
+          scrollTop: target.offset().top
+        }, 1000, function() {
+          // Callback after animation
+          // Must change focus!
+          var $target = $(target);
+          $target.focus();
+          if ($target.is(":focus")) { // Checking if the target was focused
+            return false;
+          } else {
+            $target.attr('tabindex','-1'); // Adding tabindex for elements not focusable
+            $target.focus(); // Set focus again
+          };
+        });
+      }
+    }
+  });
+
+
+   $('.tooltipster').tooltipster({
+     theme: 'tooltipster-punk',
+     trigger: 'custom',
+     delay: 0,
+	 side: 'bottom',
+	 distance: 3
+    });
+
+	// trigger tooltip on focus as well as hover (added for accessibility)
+	//
+	$('.tooltipster').on('mouseenter focus', function () {
+		$(this).tooltipster('open');
+	});
+
+	$('.tooltipster').on('mouseleave blur', function () {
+		$(this).tooltipster('close');
+	});
+
+   $('.tooltipster2').tooltipster({
+     contentAsHTML: 'true',
+     theme: 'tooltipster-punk',
+     maxWidth: 300,
+     trigger: 'hover',
+     delay: 0,
+	 side: 'top'
+    });
+
+
+  // thumbnail popover previews (moved to onGridReady in target.php)
+  //$('.myPop').popover({'html': 'true', 'trigger': 'hover'});
+
+});
+
+function goToNewPage() {
+  var url = document.getElementById('list').value;
+  if (url != 'none') window.location = url;   
+}
+
+// scroll to top
+window.onscroll = function() {
+    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+		
+        document.getElementById("scrollBtn").style.display = "block";
+		// hide button after 5 seconds
+		//var scrBut = document.getElementById("scrollBtn");
+		//setTimeout(function(){hide(scrBut);}, 5000);
+		//function hide(element){
+		//	element.style.display="none";
+		//}
+
+    	} else {
+        document.getElementById("scrollBtn").style.display = "none";
+    	}
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+    document.body.scrollTo({top:0, behavior: 'smooth'}); // For Chrome, Safari and Opera 
+    document.documentElement.scrollTo({top:0, behavior: 'smooth'}); // For IE and Firefox
+}
+    
+</script>
+    
+</head>
+
+<body topmargin=0 leftmargin=0 marginwidth=0 marginheight=0>
+
+<a name="top"></a>
+
+<table width=100% cellspacing=0 cellpadding=0 border=0>
+<tr>
+<td bgcolor=#000000 height=50>
+<a href="/tess"><img src="/tess/images/exofop-logo.png" class="logo" alt="exofop" align="middle" width="65" height="40"></a>
+<a href="/gfop"><img src="/images/gfop-logo.png" class="logo" alt="gfop" align="middle" height="28"></a>
+</td><td bgcolor=#000000 align=right>
+
+<div class="headright">
+</div>
+
+
+<a class="top2" href="news.php">News</a>
+
+<a class="top2" href="help.php">Help</a>
+
+<a class="top2" href="login.php?ref=%2Ftess%2Ftarget.php%3Fid%3D332477926">Login</a></td>
+</tr>
+
+</table>
+
+<div class="overview_header0">
+
+	<div class="overview_tid">TIC 332477926	
+	
+	<span class="badge-over badge-tess2"><img src="images/tess_xmas.png" class="img-kepk2"> &nbsp;TOI-1754	
+	</div>
+
+	<a target="_blank" href="edit_obsnotes.php?id=332477926" aria-label="Go to Observing Notes">
+	<span class="overview_obsnotes obsnotes">
+	<span class="tooltipster" title="Go to Observing Notes" tabindex="0">
+	<i class="fa fa-comments"></i>
+    <div class="count" role="status">5</div>
+	</span>
+	</span>
+	</a>
+
+	<a target="_blank" href="view_changelog.php?id=332477926&showbulk=on" aria-label="Go to Change Log">
+	<span class="overview_obsnotes">
+	<span class="tooltipster" title="Go to Change Log" tabindex="0">
+	<i class="fa fa-user-edit"></i>
+    <div class="count" role="status">29</div>
+	</span>
+	</span>
+	</a>
+
+
+
+</div>
+
+
+<div class="overview_header">
+
+
+<span class="wide6">
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-info fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">Basic Information</span>
+
+
+<ul>
+<li>Star Name(s): TIC 332477926, 2MASS J17422264+5726521, APASS 57397932, Gaia DR2 1422202558064520576, Gaia DR3 1422202558064520576, Gaia DR4 1422202558064520576, SDSS DR9 1237655747242688521, TOI-1754, UCAC4 738-057769, WISE J174222.64+572652.0</li>
+
+<li>Confirmed Planet(s):
+N/A</li>
+
+
+<li>
+TESS mag: 11.7229 &plusmn; 0.00734034 | 
+K mag: 9.657 &plusmn; 0.021</li>
+
+
+<li>TIC Contamination Ratio: 0.026518</li>
+
+
+</ul>
+
+</span>
+
+
+
+<span class="wide7">
+
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-info fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">TOI Summary</span>
+
+	
+<table class="toitable">
+	<tr>
+		<th width=33%>TOI</th>
+		<th width=33%>Period<br>(days)</th>
+		<th width=34%>Radius<br>(R<sub>&oplus;</sub>)</th>
+	</tr>
+
+<tr><td>1754.01</td><td>16.214</td><td>2.824</td></tr>
+</table>
+
+</span>
+
+
+
+<span class="wide8">
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-globe fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">Coordinates</span>
+
+
+<ul>
+<li>RA/Dec (ICRS, epoch 2015.5):
+17:42:22.63&nbsp+57:26:51.97 (265.59431&deg57.447771&deg;)</li>
+
+<li>Galactic Long/Lat:
+85.74893
++31.76766</li>
+
+<li>Ecliptic Long/Lat:
+255.2437
++80.6611
+</li>
+
+<li>Proper Motion (mas/yr):
+
+	<table border=0 class="inline-table">
+	<tr>
+	<td>RA: </td>
+	<td>-8.12315</td>
+	<td>&nbsp;Dec: </td>
+	<td>-12.378</td>
+	</tr>
+	<tr>
+	<td>&nbsp;</td>
+	<td><div class="error">&plusmn; 0.050606</div></td>
+	<td>&nbsp;</td>
+	<td><div class="error">&plusmn; 0.04692</div></td>
+	</tr>
+	</table>
+
+</li>
+
+</ul>
+
+</span>
+
+<span class="wide9">
+
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-download fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">Downloads</span>
+
+
+<ul>
+<li>Download 11 nearby TIC targets within 1 arcmin:
+<a class="over" target="nearby1" href="download_nearbytarget.php?id=332477926&output=csv">csv</a> &middot;
+<a class="over" target="nearby2" href="download_nearbytarget.php?id=332477926&output=pipe">pipe</a> &middot;
+<a class="over" target="nearby3" href="download_nearbytarget.php?id=332477926&output=text">text</a> &middot;
+<a class="over" target="nearby4" href="nearbytarget.php?id=332477926">view</a>
+
+
+
+<li>Download Gaia DR3 targets within 1 arcmin:
+<a class="over" target="gaia" href="https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id,phot_g_mean_mag,ra,dec,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,ruwe,non_single_star+FROM+gaiadr3.gaia_source+WHERE+CONTAINS(POINT('ICRS',gaiadr3.gaia_source.ra,gaiadr3.gaia_source.dec),CIRCLE('ICRS',265.59430974601901,+57.447770646981098,0.0167))=1">JSON</a>
+</li>
+
+
+
+
+<li>Download this page: 
+<a class="over" target="downjson" href="target.php?id=332477926&json">JSON</a> 
+<!--&middot;
+<a class="over" target="down_stellar" href="download_stellar.php?id=332477926">Stellar parameters</a>
+&middot;
+<a class="over" target="down_planet" href="download_planet.php?id=332477926">Planet parameters</a>
+-->
+
+<li>Download 173 Files: 
+<a class="over" target="dfiles1" href="download_files.php?id=332477926">tar</a> &middot;
+<a class="over" target="dfiles2" href="download_files_zip.php?id=332477926">zip</a> &middot;
+
+File List: 
+<a class="over" target="dfiles1" href="download_filelist.php?id=332477926&output=csv">csv</a> &middot;
+<a class="over" target="dfiles2" href="download_filelist.php?id=332477926">pipe</a> 
+
+</ul>
+</span>
+
+
+<span class="wide9">
+
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-link fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">External Links</span>
+
+<ul>
+
+<li>
+<label for="exoarch">NASA Exoplanet Archive:</label>
+<select id="exoarch" name="exoarch" onChange="window.open(this.value, '_blank');">
+<option value="" selected="true" disabled="disabled">select</option><option value="https://exoplanetarchive.ipac.caltech.edu/overview/TIC332477926">Overview: TIC 332477926</option><option value="https://exoplanetarchive.ipac.caltech.edu/cgi-bin/TransitView/nph-visibletbls?dataset=transits&getParams=1&sname=TOI-1754.01">Transit service: TOI 1754.01</option><option value="https://exoplanetarchive.ipac.caltech.edu/cgi-bin/Inventory/nph-Inventory?locstr=17:42:22.63++57:26:51.97&radius=5">Inventory search</option></select>
+
+	
+<li>
+<a class="over" target="irsafinding" 
+href="https://irsa.ipac.caltech.edu/applications/finderchart/servlet/api?mode=getResult&locstr=265.59430974601901++57.447770646981098&subsetsize=5&survey=DSS%2CSDSS%2C2MASS%2CWISE">IRSA Finding Chart</a>
+&middot;
+<a class="over" target="swarthmorefinding"
+href="https://astro.swarthmore.edu/transits/aladin.html?name=TIC+332477926">Swarthmore Finding Chart</a>
+&middot;
+<a class="over" target="simbad" 
+href="https://simbad.u-strasbg.fr/simbad/sim-coo?Coord=265.59430974601901++57.447770646981098&Radius=2&Radius.unit=arcmin">
+SIMBAD</a>
+&middot;
+
+<a class="over" target="mast" href="
+https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMDB%22%2C%22inputText%22%3A%22TIC%20332477926%22%2C%22paramsService%22%3A%22Mast.Caom.Cone%22%2C%22title%22%3A%22MAST%3A%20TIC%20332477926%22%2C%22columns%22%3A%22*%22%2C%22caomVersion%22%3Anull%7D">
+MAST</a>
+&middot;
+
+
+<a class="over" target="koa" href="https://koa.ipac.caltech.edu/cgi-bin/bgServices/nph-bgExec?bgApp=/KOA/nph-KOA&instrument_de=deimos&instrument_es=esi&instrument_hi=hires&instrument_lr=lris&instrument_lw=lws&instrument_mf=mosfire&instrument_n1=nirc&instrument_n2=nirc2&instrument_ns=nirspec&instrument_os=osiris&filetype=science&calibassoc=assoc&locstr=85.74893+31.76766+ga&regSize=30&resolver=ned&radunits=arcsec&spt_obj=spatial&single_multiple=single">KOA</a>
+</li>
+
+<li>exo.MAST (candidate): <a class="over" target="exomast" href="https://exo.mast.stsci.edu/exomast_planet.html?planet=TOI-1754.01">TOI-1754.01</a><li>Search the <a class="over" target="tebc" 
+href="https://tessebs.villanova.edu/332477926">TESS EB Catalog</a> &middot; <a class="over" target="wtv" href="https://heasarc.gsfc.nasa.gov/wsgi-scripts/TESS/TESS-point_Web_Tool/TESS-point_Web_Tool/wtv_v2.0.py/TICID_result/ticid=332477926">TESS Web Visibility Tool</a>
+
+
+</ul>
+</span>
+
+
+</div>  
+
+
+<!-- end header -->
+
+<!-- start navbar -->
+
+<div class="navbar0 sticky0">
+
+    <a href="#tois">TOIs <span class="super">1</span></a>
+    <a href="#ctois">CTOIs <span class="super">0</span></a>
+    <a href="#planets">Planet Params <span class="super">1</span></a>
+    <a href="#stellar">Stellar Params <span class="super">2</span></a>
+    <a href="#stellarcomp">Stellar Companions <span class="super">0</span></a>
+    <a href="#magnitudes">Magnitudes <span class="super">16</span></a>
+    <a href="#imaging">Imaging <span class="super">6</span></a>
+    <a href="#spect">Spectroscopy <span class="super">2</span></a>
+    <a href="#tseries">Time Series <span class="super">10</span></a>
+    <a href="#files">Files <span class="super">173</span></a>
+	<a href="edit_obsnotes.php?id=332477926" target="_blank">Observing Notes <span class="super">5</span></a>
+	
+</div>
+
+<!-- end navbar -->
+
+<!-- start ag-grids -->
+
+
+<a name="tois" class="sticky_anchor"></a>
+
+<div class="grid_header">TOIs <span class="grid_badge">1</span>
+
+<button class="myButt5" onClick="window.open('Supplementary_ExoFOP_Calculations.pdf','_blank');
+return false;"><i class="fa fa-question" aria-hidden="true"></i> Supplementary ExoFOP Calculations</button>
+
+</div>
+
+<div id="myGrid1" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs = [
+	{
+		headerName: "TOI", 
+		field: "toi",
+		filter: "agTextColumnFilter", 
+		width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "TIC", 
+		field: "ctoi",
+		filter: "agNumberColumnFilter", 
+    	width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+        {
+                headerName: "Discovery Data Source",
+                field: "discovery",
+                filter: "agTextColumnFilter",
+                width: 150,
+                pinned: 'left',
+                lockPosition: true,
+                headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+                        '&nbsp;<span class="tooltipster2" title="Discovery Data Source: TESS, NGTS, KPF, etc.">' +
+                        '<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+                        '<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+                        '<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+                }
+        },
+	{
+		headerName: "Master priority", 
+		field: "pri_m",
+		filter: "agNumberColumnFilter",
+		width: 170,
+
+		//headerTooltip: '1=high, 5=low',
+		//tooltipShowDelay: 0,
+		//cellRenderer: 'MastPriCellRender'  //applies to cells, not header
+		
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="All priorities (except SG3): 1=high, 5=low">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "SG1A priority", 
+		field: "pri_1a",
+		filter: "agNumberColumnFilter",
+                hide: true,
+		width: 150,		
+	},
+	{
+		headerName: "SG1B priority", 
+		field: "pri_1b",
+		filter: "agNumberColumnFilter",		
+		width: 150,
+	},
+	{
+		headerName: "SG2 priority", 
+		field: "pri_2",
+		filter: "agNumberColumnFilter",
+		width: 150,		
+	},
+	{
+		headerName: "SG3 priority", 
+		field: "pri_3",
+		filter: "agNumberColumnFilter",	
+		width: 150,			
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="1=No Obs, 2=AO only, 3=Spkle only, 4=AO & Spkle or CP, 5=KP or FP or FA">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "SG4 priority", 
+		field: "pri_4",
+		filter: "agNumberColumnFilter",	
+		width: 150,	
+	},
+	{
+		headerName: "SG5 priority", 
+		field: "pri_5",
+		filter: "agNumberColumnFilter",
+		width: 150,			
+	},
+	
+	
+	{
+		headerName: "ESM", 
+		field: "esm",
+		filter: "agNumberColumnFilter",
+		width: 120,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Emission Spectroscopy Metric">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "TSM", 
+		field: "tsm",
+		filter: "agNumberColumnFilter",
+		width: 120,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Transmission Spectroscopy Metric">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "Predicted Mass (M_Earth)", 
+		field: "predicted_mass",
+		filter: "agNumberColumnFilter",
+		width: 160,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Chen & Kipping (2017) Predicted Mass">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+
+	{
+		headerName: "Predicted RV Semi-amplitude (m/s)", 
+		field: "predicted_rv",
+		filter: "agNumberColumnFilter",
+		width: 160,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Predicted Radial Velocity Semi-amplitude">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "TESS Disposition", 
+		field: "disp_tess",
+		filter: "agTextColumnFilter",	
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="CP = confirmed planet<br />\nEB = eclipsing binary<br />\nIS = instrument noise<br />\nKP = known planet<br />\nO = other<br />\nPC = planet candidate<br />\nV = stellar variability">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "TFOPWG Disposition", 
+		field: "disp_tfop",
+		filter: "agTextColumnFilter",
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="APC = ambiguous planetary candidate<br />\nCP = confirmed planet<br />\nFA = false alarm<br />\nFP = false positive<br />\nKP = known planet<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}		
+	},
+
+	{
+		
+			headerName: "View TFOPWG Disposition", 
+		
+		field: "editdisp",
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: 'DispCellRender'
+	},
+
+	{
+		headerName: "Pipeline Signal ID", 
+		field: "signal",
+		filter: "agNumberColumnFilter"
+	},
+	{
+		headerName: "Source", 
+		field: "source",
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Sectors", 
+		field: "sector",
+		filter: "agTextColumnFilter",
+		tooltipField: 'sector',
+		tooltipComponentParams: {column: 'sector'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Notes", 
+		field: "notes",
+		filter: "agTextColumnFilter",
+		tooltipField: 'notes',
+		tooltipComponentParams: {column: 'notes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date TOI Alerted (by TESS Project)", 
+		field: "toidate1",
+		filter: "agTextColumnFilter", 	
+	},
+	{
+		headerName: "Date TOI Updated (by TESS Project)", 
+		field: "toidate2",
+		filter: "agTextColumnFilter", 	
+	},
+	{
+		headerName: "Date Modified (at ExoFOP)", 
+		field: "date",
+		filter: "agTextColumnFilter", 	
+	},
+];
+// end column definitions 
+
+// Row data
+var rowData = [{"toi":"TOI 1754.01","ctoi":"TIC 332477926.01","discovery":"TESS","pri_m":1,"pri_1a":4,"pri_1b":1,"pri_2":1,"pri_3":4,"pri_4":4,"pri_5":4,"editpri":"TOI 1754.01","esm":1.3,"tsm":35.5,"predicted_mass":8.3900000000000006,"predicted_rv":3,"disp_tess":"PC","disp_tfop":"PC","editdisp":"TOI 1754.01","signal":1,"source":"spoc-s14-s60-b0A-PC","sector":"14,15,16,17,18,19,20,21,23,24,25,26,40,41,47,48,49,50,51,52,53,54,55,57,58,59,60","notes":"L1 candidate; v-shaped","date":"2025-07-31 12:59:22","toidate1":"2020-02-27","toidate2":"2023-05-25"}];
+
+// Grid options
+var gridOptions = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+	// alwaysShowHorizontalScroll: true,          /* not working */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No TOIs</span>',
+
+	columnDefs: columnDefs,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData,
+    rowHeight: 33,    // so that scrollbar doesn't cover last row
+	headerHeight: 36,
+
+	components: {'PriCellRender': PriCellRenderer, 'DispCellRender': DispCellRenderer},
+
+	//components: {agColumnHeader: CustomHeader},
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true,  // to get html in column headers to render 
+										 // (specifically the ones not scrolled into view)
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true
+};
+
+
+// Cell renderer - Priorities
+function PriCellRenderer() {}
+PriCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+	var text = "<a class=\"over2\" href=\"#\"  onClick=\"window.open('edit_toipriorities.php?toi=" +
+			params.value.slice(4) + "','editpriorities','width=800,height=900,status=yes," +
+			"resizable=yes,scrollbars=yes');return false;\">Edit</a>";
+    this.eGui.innerHTML = text;
+};
+PriCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+// Cell renderer - View/Edit dispositions
+function DispCellRenderer() {}
+DispCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+	var text = "<a class=\"over2\" href=\"#\" onClick=\"window.open('view_tfopdisp.php?toi=" +
+			params.value.slice(4) + "','viewdisp','width=800,height=900,status=yes," +
+			"resizable=yes,scrollbars=yes');return false;\">";
+			
+			 text += "View"; 			
+			text += "</a>";
+			
+    this.eGui.innerHTML = text;
+};
+DispCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+
+
+
+//
+// Draw the grid
+//
+var eGridDiv = document.querySelector('#myGrid1');
+new agGrid.Grid(eGridDiv, gridOptions);
+
+</script>
+
+
+<!-- End TOIs grid -->
+
+
+<!-- Start CTOIs grid -->
+
+
+<a name="ctois" class="sticky_anchor"></a>
+
+<div class="grid_header">Community Planet Candidates <span class="grid_badge">0</span>
+
+
+<button class="myButt5 "onClick="window.open('candidate_help.php','newctoihelp',
+'width=800,height=800,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-question" aria-hidden="true"></i> Submitting Published  Planet Candidate Guidelines</button>
+
+</div>
+
+
+
+<div id="myGrid2" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs2 = [
+	{
+		headerName: "Candidate TIC ID", 
+		field: "ctoi",
+		filter: "agTextColumnFilter", 
+		width: 230,
+		pinned: 'left', 
+		lockPosition: true
+	},
+        {
+                headerName: "Discovery Data Source",
+                field: "discovery",
+                filter: "agTextColumnFilter",
+                width: 150,
+                pinned: 'left',
+                lockPosition: true,
+                headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+                        '&nbsp;<span class="tooltipster2" title="Discovery Data Source: TESS, NGTS, KPF, etc.">' +
+                        '<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+                        '<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+                        '<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+                }
+        },
+	{
+		headerName: "Candidate Name", 
+		field: "candname",
+		filter: "agTextColumnFilter", 
+		width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "Master priority", 
+		field: "cpri_m",
+		filter: "agNumberColumnFilter",
+		width: 170,
+		
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="All priorities: 1=high, 5=low">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "SG1A priority", 
+		field: "cpri_1a",
+		filter: "agNumberColumnFilter",
+                hide: true,
+		width: 150,				
+	},
+	{
+		headerName: "SG1B priority", 
+		field: "cpri_1b",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG2 priority", 
+		field: "cpri_2",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG3 priority", 
+		field: "cpri_3",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG4 priority", 
+		field: "cpri_4",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG5 priority", 
+		field: "cpri_5",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+
+
+	{
+		headerName: "Initial Community Disposition", 
+		field: "cdisp",
+		filter: "agTextColumnFilter",			
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="CP = confirmed planet<br />\nFP = false positive<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+		
+	},
+	{
+		headerName: "TFOPWG Disposition", 
+		field: "tdisp",
+		filter: "agTextColumnFilter",			
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="APC = ambiguous planetary candidate<br />\nCP = confirmed planet<br />\nFA = false alarm<br />\nFP = false positive<br />\nKP = known planet<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}		
+	},
+
+	{
+		
+			headerName: "View TFOPWG Disposition", 
+		
+		field: "editctoidisp",
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: 'CtoiDispCellRender'
+	},
+	{
+		headerName: "Paper", 
+		field: "paper",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'paper',
+		tooltipComponentParams: {column: 'paper'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Initial Notes", 
+		field: "cnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'cnotes',
+		tooltipComponentParams: {column: 'cnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date Modified", 
+		field: "cdate",
+		filter: "agTextColumnFilter",	
+	},
+	{
+		headerName: "Date Created", 
+		field: "ctoi_created",
+		filter: "agTextColumnFilter",	
+	},
+	{
+		headerName: "User", 
+		field: "cuser",
+		width: 140,	
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "cobid", user_name: "cuser"}		
+	},
+	{
+		headerName: "Group", 
+		field: "cgroup",
+		width: 140,
+		filter: "agTextColumnFilter",		
+	},
+	{
+		headerName: "Tag", 
+		field: "ctag",
+		width: 120,
+		filter: "agNumberColumnFilter",
+		//cellRenderer: 'CtoiTagCellRender'		
+		cellRenderer: TagCellRenderer
+	}
+
+];
+// end column definitions 
+
+// Row data
+var rowData2 = [];
+
+// Grid options
+var gridOptions2 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+	
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Candidates</span>',
+
+	columnDefs: columnDefs2,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData2,
+    rowHeight: 33,
+    headerHeight: 36,
+
+	components: {'CtoiPriCellRender': CtoiPriCellRenderer, 'CtoiDispCellRender': CtoiDispCellRenderer},
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true
+};
+
+
+
+// Cell renderer - Priorities
+function CtoiPriCellRenderer() {}
+CtoiPriCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+    var disc = params.data.discovery;
+    if (disc == 'TESS') {
+	var text = "<a class=\"over2\" href=\"#\" onClick=\"window.open('edit_ctoipriorities.php?ctoi=" +
+			params.value.slice(4) + "','editctoipriorities','width=800,height=900,status=yes," +
+			"resizable=yes,scrollbars=yes');return false;\">Edit</a>";
+    }
+    else {
+        var text = "";
+    }
+    this.eGui.innerHTML = text;
+};
+CtoiPriCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+// Cell renderer - View/Edit dispositions
+function CtoiDispCellRenderer() {}
+CtoiDispCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+    var text = "";
+    if (params.value != '') {
+                           text = "<a href=\"#\" onClick=\"window.open('view_tfopdisp.php?toi=" + params.value +
+               "','settfopdisp','width=800,height=900,status=yes,resizable=yes,scrollbars=yes');return false;\">View</a>";
+        
+    }
+    this.eGui.innerHTML = text;
+};
+CtoiDispCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+//
+// Draw the grid
+//
+var eGridDiv2 = document.querySelector('#myGrid2');
+new agGrid.Grid(eGridDiv2, gridOptions2);
+
+</script>
+
+
+<!-- End CTOIs grid -->
+
+<!-- Start Planet Params grid -->
+
+
+<a name="planets" class="sticky_anchor"></a>
+
+<div class="grid_header">Planet Parameters <span class="grid_badge">1</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=newplanetparams','newplanetparams',
+'width=850,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+
+<!--
+<button onclick="redrawAllRows()">Redraw Rows</button>
+<button onclick="onBtnExport()">Download CSV</button>
+-->
+
+</div>
+
+<div id="myGrid3" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs3 = [
+	{
+		headerName: "provenance", 
+		field: "prov",
+		hide: true,
+	},
+	{
+		headerName: "provenance title", 
+		field: "prov_title",
+		hide: true,
+	},
+	{
+		headerName: "provenance number", 
+		field: "prov_num",
+		hide: true,
+	},
+	{
+		headerName: "Name", 
+		field: "name",
+		filter: "agTextColumnFilter", 
+                width: 230,
+		pinned: 'left', 
+		lockPosition: true
+	},
+        {
+                headerName: "Discovery Data Source",
+                field: "discovery",
+                filter: "agTextColumnFilter",
+                width: 150,
+                pinned: 'left',
+                lockPosition: true,
+                headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+                        '&nbsp;<span class="tooltipster2" title="Discovery Data Source: TESS, NGTS, KPF, etc.">' +
+                        '<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+                        '<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+                        '<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+                }
+
+        },
+	{
+		headerName: "Candidate Name", 
+		field: "candname",
+		filter: "agTextColumnFilter", 
+		width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "TOI", 
+		field: "toi",
+		filter: "agTextColumnFilter",
+		width: 150, 
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "Disposition", 
+		field: "disp",
+		filter: "agTextColumnFilter",			
+		width: 150,
+
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="CP = confirmed planet<br />\nFP = false positive<br />\nKP = known planet<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}		
+	},
+	{
+		headerName: "Epoch (BJD)",
+		field:"epoch",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		
+		//tooltipField: 'epoch',
+		//tooltipComponentParams: {column: 'epoch', column_e: 'epoch_e'},
+		//tooltipComponent: CustomTooltip,
+	
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'epoch', column_e: 'epoch_e'},
+		
+		/* works but make it a function?
+		cellRenderer: function(params) {
+			var myVal = params.value;
+			var myErr = params.data.epoch_e;
+			var myCell = '';
+			
+			if (myVal !== null) myCell += myVal;
+			if (myErr !== null) myCell += " <span class=\"error3\">&plusmn; " + myErr + "</span>";
+			return myCell;
+		}*/
+	},
+	{
+		headerName: "Period (days)",
+		field:"per",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		
+		//tooltipField: 'per',
+		//tooltipComponentParams: {column: 'per', column_e: 'per_e'},
+		//tooltipComponent: CustomTooltip,
+
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'per', column_e: 'per_e'},
+	},
+	{
+		headerName: "Depth (mmag)",
+		field:"dep_m",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		
+		//tooltipField: 'dep_m',
+		//tooltipComponentParams: {column: 'dep_m', column_e: 'dep_m_e'},
+		//tooltipComponent: CustomTooltip,
+
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dep_m', column_e: 'dep_m_e'},
+	},
+	{
+		headerName: "Depth (ppm)",
+		field:"dep_p",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dep_p', column_e: 'dep_p_e'},
+	},
+	{
+		headerName: "Duration (hrs)",
+		field:"dur",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dur', column_e: 'dur_e'},
+
+	},
+	{
+		headerName: "Inclination (deg)",
+		field:"inc",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'inc', column_e: 'inc_e'},
+
+	},
+	{
+		headerName: "Impact Parameter",
+		field:"imp",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'imp', column_e: 'imp_e'},
+	},
+	{
+		headerName: "Rad_p/Rad_s",
+		field:"rr",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rr', column_e: 'rr_e'},
+	},
+	{
+		headerName: "a/Rad_s",
+		field:"ar",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'ar', column_e: 'ar_e'},		
+	},
+	{
+		headerName: "Radius (R_Earth)",
+		field:"rad",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rad', column_e: 'rad_e'},		
+	},
+	{
+		headerName: "Mass (M_Earth)",
+		field:"mass",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'mass', column_e: 'mass_e'},		
+	},
+	{
+		headerName: "Insolation (Earth Flux)",
+		field:"ins",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'ins', column_e: 'ins_e'},		
+	},
+	{
+		headerName: "Equilibrium Temp (K)",
+		field:"eqt",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'eqt', column_e: 'eqt_e'},		
+	},
+	{
+		headerName: "Fitted Stellar Density (g/cm3)",
+		field:"dens",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dens', column_e: 'dens_e'},		
+	},
+	{
+		headerName: "Semi-major Axis (AU)",
+		field:"sma",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'sma', column_e: 'sma_e'},		
+	},
+	{
+		headerName: "Eccentricity",
+		field:"ecc",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'ecc', column_e: 'ecc_e'},		
+	},
+	{
+		headerName: "Arg of Periastron",
+		field:"arg",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'arg', column_e: 'arg_e'},		
+	},
+	{
+		headerName: "Time of Periastron (BJD)",
+		field:"time",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'time', column_e: 'time_e'},		
+	},
+	{
+		headerName: "Velocity Semi-amplitude (m/s)",
+		field: "vsa",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'vsa', column_e: 'vsa_e'},		
+	},
+	{
+		headerName: "SNR",
+		field: "snr",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'snr', column_e: 'snr_e'},		
+	},
+	{
+		headerName: "Notes",
+		field: "pnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'pnotes',
+		tooltipComponentParams: {column: 'pnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date",
+		field: "pdate",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "User",
+		field:"puser",
+		width: 140,
+		filter: "agTextColumnFilter",
+		//cellRenderer: 'PlanetUserCellRender',
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "pobid", user_name: "puser"}
+	},
+	{
+		headerName: "Edit", 
+		field: "planet_id",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		//suppressMenu: true,
+
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Planet parameters are editable by the owner except for the initial registered candidate parameters.">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+            '</div>' +
+            '</div>' 
+		},				
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "planetparams", edit_id: "planet_id", edit_user: "puser", 
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group",
+		field:"pgroup",
+		width: 120,
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "Tag",
+		field:"ptag",
+		width: 120,
+		filter: "agNumberColumnFilter",
+		//cellRenderer: 'PlanetTagCellRender'		
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+
+// Row data
+var rowData3 = [{"prov":"toi","prov_title":"TOIs (TESS Project)","prov_num":1},{"name":"TIC 332477926.01","candname":"","discovery":"TESS","toi":"TOI 1754.01","disp":"","epoch":2459662.8022230002,"epoch_e":0.0034166999999999999,"per":16.2143216884247,"per_e":6.8492219999999996e-5,"dep_m":1.6882269999999999,"dep_m_e":0.089343000000000006,"dep_p":1553.7064338555399,"dep_p_e":82.284610000000001,"dur":3.8395249449337601,"dur_e":0.20868565,"inc":"","inc_e":"","imp":"","imp_e":"","rr":"","rr_e":"","ar":"","ar_e":"","rad":2.8235074558867601,"rad_e":0.14136812000000001,"mass":"","mass_e":"","ins":6.3061638733334497,"ins_e":"","eqt":404.16719718942397,"eqt_e":"","dens":"","dens_e":"","sma":"","sma_e":"","ecc":"","ecc_e":"","arg":"","arg_e":"","time":"","time_e":"","vsa":"","vsa_e":"","snr":20.657053000000001,"snr_e":"","pnotes":"","pdate":"2023-05-25 16:02:01","puser":"TESS project","pgroup":"","ptag":""}];
+
+// Grid options
+var gridOptions3 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Planet Parameters</span>',
+
+	columnDefs: columnDefs3,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData3,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	isFullWidthRow: function (params) {
+    	return isFullWidth2(params.rowNode.data);
+  	},
+	fullWidthCellRenderer: FullWidthCellRenderer2,
+	/*embedFullWidthRows: true,  -- doesn't work with pinned columns */
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+
+/*	works but only if domLayout: autoHeight is turned off
+	
+		getRowClass: function (params) {
+		//console.log(params.node.rowIndex); // works
+		//console.log(params.api.rowModel.rowsToDisplay.length); // works
+		if (params.node.rowIndex === params.api.rowModel.rowsToDisplay.length - 1) {   // last row?
+            return 'last-row';
+        }
+        },
+*/       
+
+};
+
+//function redrawAllRows() {
+//
+// don't think we need this, should happen automatically
+//
+//alert('hi');  
+//gridOptions3.api.redrawRows();
+//console.log(data);
+//gridOptions3.api.refreshCells();
+//gridOptions.api.setRowData(gridOptions3.rowData3)
+//var eGridDiv3 = document.querySelector('#myGrid3');
+//new agGrid.Grid(eGridDiv3, gridOptions3);
+//}
+
+
+// Full width rows function
+function isFullWidth2(data) {
+// return true when prov = confirmed, etc.
+return ['confirmed','toi','ctoi','planets','kic_planets','epic_planets'].indexOf(data.prov) >= 0;
+}
+
+// Cell renderer - full width rows
+function FullWidthCellRenderer2() {}
+FullWidthCellRenderer2.prototype.init = function(params) {  
+    this.eGui = document.createElement('div');
+	this.eGui.classList.add('full_width_header');
+	var text = params.data.prov_title + "<span class=\"grid_badge2\">" + params.data.prov_num + "</span>";
+    this.eGui.innerHTML = text;
+};
+FullWidthCellRenderer2.prototype.getGui = function() {
+    return this.eGui;
+};
+
+//
+// Draw the grid
+//
+var eGridDiv3 = document.querySelector('#myGrid3');
+new agGrid.Grid(eGridDiv3, gridOptions3);
+
+</script>
+
+
+
+<!-- end Planet Params grid -->
+
+
+<!-- Start Stellar Params grid -->
+
+
+<a name="stellar" class="sticky_anchor"></a>
+
+<div class="grid_header">Stellar Parameters <span class="grid_badge">2</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=stellar','newstellarparam',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+
+</div>
+
+<div id="myGrid4" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs4 = [
+	{
+		headerName: "provenance", 
+		field: "prov",
+		hide: true,
+	},
+	{
+		headerName: "provenance title", 
+		field: "prov_title",
+		hide: true,
+	},
+	{
+		headerName: "provenance number", 
+		field: "prov_num",
+		hide: true,
+	},
+	{
+		headerName: "Telescope", 
+		field: "tel",
+		filter: "agTextColumnFilter", 
+		width: 150
+	},
+	{
+		headerName: "Instrument", 
+		field: "inst",
+		filter: "agTextColumnFilter",
+		width: 150 
+	},
+
+	{
+		headerName: "Spectral Type", 
+		field: "spectype",
+		filter: "agTextColumnFilter",
+		width: 150 
+	},
+
+	{
+		headerName: "Teff (K)", 
+		field: "teff",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'teff', column_e: 'teff_e'},		
+	},
+	{
+		headerName: "log(g)", 
+		field: "logg",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'logg', column_e: 'logg_e'},		
+	},
+	{
+		headerName: "Radius (R_Sun)", 
+		field: "srad",
+		filter: "agNumberColumnFilter",  
+		width: 160, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'srad', column_e: 'srad_e'},		
+	},
+	{
+		headerName: "logR'HK", 
+		field: "logr",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'logr', column_e: 'logr_e'},		
+	},
+	{
+		headerName: "S-index", 
+		field: "sindex",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'sindex', column_e: 'sindex_e'},		
+	},
+	{
+		headerName: "H-alpha", 
+		field: "halpha",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'halpha', column_e: 'halpha_e'},
+	},
+	{
+		headerName: "Vsini (km/s)", 
+		field: "vsini",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'vsini', column_e: 'vsini_e'},
+	},
+	{
+		headerName: "Rot Period (days)", 
+		field: "rotper",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rotper', column_e: 'rotper_e'},		
+	},
+	{
+		headerName: "Metallicity", 
+		field: "met",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'met', column_e: 'met_e'},
+	},
+	{
+		headerName: "Mass (M_Sun)", 
+		field: "mass",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'mass', column_e: 'mass_e'},
+	},
+	{
+		headerName: "Density (g/cm3)", 
+		field: "dens",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dens', column_e: 'dens_e'},
+	},
+	{
+		headerName: "Luminosity (L_Sun)", 
+		field: "lum",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'lum', column_e: 'lum_e'},
+	},
+	{
+		headerName: "Observation Time (BJD)", 
+		field: "otime",
+		filter: "agNumberColumnFilter",  
+	},
+	{
+		headerName: "RV (m/s)", 
+		field:"rv",
+		filter: "agNumberColumnFilter",  		
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rv', column_e: 'rv_e'},
+	},
+	{
+		headerName: "Distance (pc)", 
+		field: "dist",
+		filter: "agNumberColumnFilter",  		
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dist', column_e: 'dist_e'},
+	},
+	{
+		headerName: "Age (Gyr)", 
+		field: "age",
+		filter: "agNumberColumnFilter",  		
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'age', column_e: 'age_e'},
+	},
+	{
+		headerName: "SNR", 
+		field: "snr",
+		filter: "agNumberColumnFilter",  		
+	},
+	{
+		headerName: "Fit Quality", 
+		field: "fitq",
+		filter: "agTextColumnFilter",
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="E=Excellent, G=Good, F=Fair, P=Poor ">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "Notes",
+		field: "snotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'snotes',
+		tooltipComponentParams: {column: 'snotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date",
+		field: "sdate",
+		filter: "agTextColumnFilter",	
+	},
+	{
+		headerName: "User",
+		field: "suser",
+		width: 140,
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "sobid", user_name: "suser"}
+	},
+
+{
+		headerName: "Edit", 
+		field: "stellar_id",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "stellar", edit_id: "stellar_id", edit_user: "suser", 
+			my_user: "", my_status: ""},		
+	},
+
+	{
+		headerName: "Group",
+		field: "sgroup",
+		width: 120,
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Tag",
+		field: "stag",
+		width: 120,
+		filter: "agNumberColumnFilter",
+		cellRenderer: TagCellRenderer
+	}
+
+];
+// end column definitions 
+
+
+// Row data
+var rowData4 = [{"prov":"tic","prov_title":"TESS Input Catalog Stellar Parameters","prov_num":1},{"tel":"","inst":"","teff":3849,"teff_e":157,"logg":4.6568800000000001,"logg_e":0.0106348,"srad":0.59329500000000002,"srad_e":0.017575899999999998,"logr":"","logr_e":"","sindex":"","sindex_e":"","halpha":"","halpha_e":"","vsini":"","vsini_e":"","rotper":"","rotper_e":"","met":null,"met_e":null,"mass":0.58258399999999999,"mass_e":0.0202531,"dens":3.9333779999999998,"dens_e":0.21313099999999999,"lum":0.06960297,"lum_e":0.01555029,"otime":"","otime_e":"","rv":"","rv_e":"","dist":81.551100000000005,"dist_e":0.15135000000000001,"age":"","age_e":"","snr":"","snr_e":"","fitq":"","snotes":"TIC v8.2","sdate":"2019-04-15","suser":"TESS project","sgroup":"","stag":""},{"prov":"toi","prov_title":"TESS Object of Interest (TESS Project) Stellar Parameters","prov_num":1},{"tel":"","inst":"","teff":3849,"teff_e":157,"logg":4.6568800000000001,"logg_e":null,"srad":0.593294978141785,"srad_e":0.017575899999999998,"logr":"","logr_e":"","sindex":"","sindex_e":"","halpha":"","halpha_e":"","vsini":"","vsini_e":"","rotper":"","rotper_e":"","met":"","met_e":"","mass":"","mass_e":"","dens":"","dens_e":"","lum":"","lum_e":"","otime":"","otime_e":"","rv":"","rv_e":"","dist":"","dist_e":"","age":"","age_e":"","snr":"","snr_e":"","fitq":"","snotes":"TOI 1754","sdate":"2023-05-25 16:02:01","suser":"TESS project","sgroup":"","stag":""}];
+
+// Grid options
+var gridOptions4 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+	
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Stellar Parameters</span>',
+
+	columnDefs: columnDefs4,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData4,
+    rowHeight: 38,
+	headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	isFullWidthRow: function (params) {
+    	return isFullWidth(params.rowNode.data);
+  	},
+	fullWidthCellRenderer: FullWidthCellRenderer,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+// Full width rows function
+function isFullWidth(data) {
+// return true when prov = confirmed, etc.
+return ['tic','toi','stellar','kicstellar','epicstellar'].indexOf(data.prov) >= 0;
+}
+
+//
+// Cell renderer
+//
+function FullWidthCellRenderer() {}
+FullWidthCellRenderer.prototype.init = function(params) {  
+    this.eGui = document.createElement('div');
+	this.eGui.classList.add('full_width_header');
+	var text = params.data.prov_title + "<span class=\"grid_badge2\">" + params.data.prov_num + "</span>";
+    this.eGui.innerHTML = text;
+};
+FullWidthCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv4 = document.querySelector('#myGrid4');
+new agGrid.Grid(eGridDiv4, gridOptions4);
+
+</script>
+
+
+<!-- end Stellar Params grid -->
+
+<!-- start Stellar Companions grid -->
+
+
+<a name="stellarcomp" class="sticky_anchor"></a>
+
+<div class="grid_header">Stellar Companions <span class="grid_badge">0</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=stellarcomp','newstellarcomp',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid5" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs5 = [
+
+	{
+		headerName: "Separation (arcsec)", 
+		field: "sep",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'sep', column_e: 'sep_e'},
+	},
+	{
+		headerName: "Position Angle (E of N (deg))", 
+		field: "pa",
+		filter: "agNumberColumnFilter",  
+		width: 220,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'pa', column_e: 'pa_e'},
+	},
+	{
+		headerName: "Filter", 
+		field: "filt",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "Delta Magnitude", 
+		field: "dmag",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dmag', column_e: 'dmag_e'},
+	},
+	{
+		headerName: "Observation Date (UT)", 
+		field: "odate",
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Notes", 
+		field: "scnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'scnotes',
+		tooltipComponentParams: {column: 'scnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date", 
+		field: "scdate",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "User", 
+		field: "scuser",
+		width: 140,
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "scobid", user_name: "scuser"}
+	},
+	{
+		headerName: "Edit", 
+		field: "scid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "scomp", edit_id: "scid", edit_user: "scuser", 
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "scgroup",
+		width: 120,
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Tag", 
+		field: "sctag",
+		width: 120,
+		filter: "agNumberColumnFilter",		
+		cellRenderer: TagCellRenderer
+}
+
+
+];
+// end column definitions 
+
+
+// Row data
+var rowData5 = [];
+
+// Grid options
+var gridOptions5 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Stellar Companions</span>',
+
+	columnDefs: columnDefs5,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData5,
+    rowHeight: 38,
+	headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv5 = document.querySelector('#myGrid5');
+new agGrid.Grid(eGridDiv5, gridOptions5);
+
+</script>
+
+
+<!-- end Stellar Companions grid -->
+
+
+<!-- start Magnitudes grid -->
+
+<a name="magnitudes" class="sticky_anchor"></a>
+
+<div class="grid_header">Magnitudes <span class="grid_badge">16</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=mag','newmag',
+'width=800,height=1100,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid6" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs6 = [
+	{
+		headerName: "Band", 
+		field: "band",
+		filter: "agTextColumnFilter", 
+        width: 150
+	},
+	{
+		headerName: "Value", 
+		field: "value",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'value', column_e: 'value_e'},		
+        width: 150
+	},
+	{
+		headerName: "Notes", 
+		field: "mnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'mnotes',
+		tooltipComponentParams: {column: 'mnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date", 
+		field: "mdate",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "User", 
+		field: "muser",
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "mobid", user_name: "muser"},
+        width: 120         
+	},
+	{
+		headerName: "Edit", 
+		field: "mag_id",
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "mag", edit_id: "mag_id", edit_user: "muser", 
+			my_user: "", my_status: "",
+			mtabname: "mtabname"},
+        width: 120
+	},
+	{
+		headerName: "Group", 
+		field: "mgroup",
+		filter: "agTextColumn Filter",
+        width: 120
+	},
+	{
+		headerName: "Tag", 
+		field: "mtag",
+		filter: "agNumberColumnFilter",
+		cellRenderer: TagCellRenderer
+}
+
+];
+// end column definitions 
+
+
+// Row data
+var rowData6 = [{"band":"TESS","value":11.722899999999999,"value_e":0.0073403399999999999,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"tmag"},{"band":"B","value":14.875,"value_e":0.028000000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"bmag"},{"band":"V","value":13.260999999999999,"value_e":0.19500000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"vmag"},{"band":"Gaia","value":12.690200000000001,"value_e":0.00032400000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"gaiamag"},{"band":"u","value":16.780100000000001,"value_e":0.0082181800000000003,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"umag"},{"band":"g","value":15.121499999999999,"value_e":0.0055897999999999998,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"gmag"},{"band":"r","value":12.9771,"value_e":0.0025528600000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"rmag"},{"band":"i","value":12.311500000000001,"value_e":0.0012499900000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"imag"},{"band":"z","value":12.597099999999999,"value_e":0.0053920000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"zmag"},{"band":"J","value":10.484,"value_e":0.021999999999999999,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"jmag"},{"band":"H","value":9.8100000000000005,"value_e":0.031,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"hmag"},{"band":"K","value":9.657,"value_e":0.021000000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"kmag"},{"band":"WISE 3.4 micron","value":9.5589999999999993,"value_e":0.023,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w1mag"},{"band":"WISE 4.6 micron","value":9.5600000000000005,"value_e":0.02,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w2mag"},{"band":"WISE 12 micron","value":9.4420000000000002,"value_e":0.028000000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w3mag"},{"band":"WISE 22 micron","value":9.1470000000000002,"value_e":0.32200000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w4mag"}];
+
+// Grid options
+var gridOptions6 = {
+
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Magnitudes</span>',
+
+	columnDefs: columnDefs6,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData6,
+    rowHeight: 38,
+	headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv6 = document.querySelector('#myGrid6');
+new agGrid.Grid(eGridDiv6, gridOptions6);
+
+</script>
+
+
+<!-- end Magnitudes grid -->
+
+
+
+
+<!-- start Imaging grid -->
+
+<a name="imaging" class="sticky_anchor"></a>
+
+<div class="grid_header">Imaging Observations <span class="grid_badge">6</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=img','newimg',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid7" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs7 = [
+	{
+		headerName: "Name", 
+		field: "iplname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+		width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "itoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+		width: 120
+	},
+	{
+		headerName: "User", 
+		field: "imuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "imobid", user_name: "imuser"}   
+	},
+	{
+		headerName: "Telescope", 
+		field: "itel",
+		filter: "agTextColumnFilter",  
+		width: 150
+	},
+	{
+		headerName: "Instrument", 
+		field: "iinst",
+		filter: "agTextColumnFilter",  
+		width: 150
+	},
+	{
+		headerName: "Filter", 
+		field: "ifilt",
+		filter: "agTextColumnFilter",  
+		width: 150
+	},
+	{
+		headerName: "Image Type", 
+		field: "itype",
+		filter: "agTextColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Pixel scale (arcsec)", 
+		field: "ipix",
+		filter: "agNumberColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Estimated PSF (arcsec)", 
+		field: "ipsf",
+		filter: "agNumberColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Estimated Contrast", 
+		field: "icont",
+		filter: "agTextColumnFilter",  
+		cellRenderer: ContrastCellRenderer,
+		width: 120
+	},
+	{
+		headerName: "Observation date (UT)", 
+		field: "idate",
+		filter: "agTextColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Notes", 
+		field: "inotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'inotes',
+		tooltipComponentParams: {column: 'inotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Edit", 
+		field: "imid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "img", edit_id: "imid", edit_user: "imuser", tid: "332477926",
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "igroup",
+		filter: "agTextColumnFilter",		 
+		width: 120  
+	},
+	{
+		headerName: "Tag", 
+		field: "itag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+
+];
+// end column definitions 
+
+// Row data
+var rowData7 = [{"iplname":"","itoi":"","itel":"WIYN (3.5 m)","iinst":"NESSI","ifilt":"832: 832 (40) nm","itype":"Speckle","ipix":0.02,"ipsf":0.059999999999999998,"icont":"","idate":"2022-04-18","inotes":"","imuser":"everett","igroup":"","itag":417061,"imobid":9,"imid":31423},{"iplname":"","itoi":"","itel":"WIYN (3.5 m)","iinst":"NESSI","ifilt":"832: 832 (40) nm","itype":"Speckle","ipix":0.02,"ipsf":0.059999999999999998,"icont":"","idate":"2021-04-25","inotes":"","imuser":"everett","igroup":"","itag":417357,"imobid":9,"imid":31941},{"iplname":"","itoi":"","itel":"WIYN (3.5 m)","iinst":"NESSI","ifilt":"562: 562 (44) nm","itype":"Speckle","ipix":0.02,"ipsf":0.040000000000000001,"icont":"","idate":"2021-04-25","inotes":"","imuser":"everett","igroup":"","itag":417357,"imobid":9,"imid":31940},{"iplname":"","itoi":"","itel":"SAI-2.5m (2.5 m)","iinst":"Speckle Polarimeter","ifilt":"I","itype":"Speckle","ipix":0.020490000000000001,"ipsf":0.083000000000000004,"icont":"delta 3.1 mag @ 1\"","idate":"2021-03-05","inotes":"","imuser":"safonov","igroup":"tfopwg","itag":96477,"imobid":4626,"imid":20251},{"iplname":"","itoi":"TOI 1754","itel":"2.2m@CAHA (2.2 m)","iinst":"AstraLux","ifilt":"SDSSz: 909.7 (137) nm","itype":"Lucky","ipix":0.023269999999999999,"ipsf":null,"icont":"delta 5.3 mag @ 1\"","idate":"2020-08-07","inotes":"","imuser":"lillobox","igroup":"","itag":35903,"imobid":187,"imid":6128},{"iplname":"","itoi":"TOI 1754","itel":"Keck2 (10 m)","iinst":"NIRC2","ifilt":"Brgamma","itype":"AO","ipix":0.0099419999999999994,"ipsf":0.052965499999999999,"icont":"delta 7.454 mag @ 0.5\"","idate":"2020-05-28","inotes":"Keck NIR Adaptive Optics (PI: Gonzales)","imuser":"ciardi","igroup":"tfopwg","itag":19392,"imobid":4,"imid":5556}];
+
+// Grid options
+var gridOptions7 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Imaging Observations</span>',
+
+	columnDefs: columnDefs7,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData7,
+    rowHeight: 33,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+//
+// Cell renderer - Estimated contrast
+//
+function ContrastCellRenderer() {}
+ContrastCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+	var blah = params.value;
+	var text = blah.replace('delta','&#916;');
+    this.eGui.innerHTML = text;
+};
+ContrastCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv7 = document.querySelector('#myGrid7');
+new agGrid.Grid(eGridDiv7, gridOptions7);
+
+</script>
+
+
+<!-- end Imaging grid -->
+
+
+<!-- start Spectroscopy grid -->
+
+<a name="spect" class="sticky_anchor"></a>
+
+<div class="grid_header">Spectroscopy Observations <span class="grid_badge">2</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=spect','newspect',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid8" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs8 = [
+	{
+		headerName: "Name", 
+		field: "splname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+		width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "stoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+		width: 120
+	},
+	{
+		headerName: "User", 
+		field: "specuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "specobid", user_name: "specuser"}   
+	},
+	{
+		headerName: "Telescope", 
+		field: "stel",
+		filter: "agTextColumnFilter", 
+		width: 150  
+    },
+	{
+		headerName: "Instrument", 
+		field: "sinst",
+		filter: "agTextColumnFilter", 
+		width: 150
+    },
+	{
+		headerName: "Spectral resolution (R)", 
+		field: "ssres",
+		filter: "agNumberColumnFilter", 
+		width: 130
+	},
+	{
+		headerName: "Wavelength coverage", 
+		field: "swave",
+		filter: "agTextColumnFilter", 
+		width: 150
+    },
+	{
+		headerName: "SNR/resolution element", 
+		field: "ssnr1",
+		filter: "agNumberColumnFilter", 
+		width: 130
+    },
+	{
+		headerName: "SNR wavelength", 
+		field: "ssnr2",
+		filter: "agNumberColumnFilter", 
+		width: 120
+    },
+	{
+		headerName: "Appropriate to PRVs", 
+		field: "sapp",
+		filter: "agTextColumnFilter", 
+		width: 120
+    },
+	{
+		headerName: "Observation date (UT)", 
+		field: "sdate",
+		filter: "agTextColumnFilter", 
+		width: 120
+    },
+	{
+		headerName: "Notes", 
+		field: "snotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'snotes',
+		tooltipComponentParams: {column: 'snotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Edit", 
+		field: "spid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "spec", edit_id: "spid", edit_user: "specuser", tid: "332477926",
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "sgroup",
+		filter: "agTextColumnFilter",		 
+		width: 120  
+	},
+	{
+		headerName: "Tag", 
+		field: "stag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+// Row data
+var rowData8 = [{"splname":"","stoi":"","stel":"FLWO (1.5 m)","sinst":"TRES","ssres":44000,"swave":"3850 to 9096 Angstroms","ssnr1":13.199999999999999,"ssnr2":"5110 Angstroms","sapp":"No","sdate":"2020-10-09 04:10:27","snotes":"","specuser":"bieryla","sgroup":"","stag":36328,"specobid":7,"spid":6666},{"splname":"","stoi":"","stel":"FLWO (1.5 m)","sinst":"TRES","ssres":44000,"swave":"3850 to 9096 Angstroms","ssnr1":10.1,"ssnr2":"5110 Angstroms","sapp":"No","sdate":"2020-03-05 11:37:51","snotes":"","specuser":"bieryla","sgroup":"","stag":18002,"specobid":7,"spid":4549}];
+
+// Grid options
+var gridOptions8 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Spectroscopy Observations</span>',
+
+	columnDefs: columnDefs8,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData8,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv8 = document.querySelector('#myGrid8');
+new agGrid.Grid(eGridDiv8, gridOptions8);
+
+</script>
+
+<!-- end Spectroscopy grid -->
+
+
+<!-- start Time Series grid -->
+
+<a name="tseries" class="sticky_anchor"></a>
+
+<div class="grid_header">Time Series Observations <span class="grid_badge">10</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=tseries','newtseries',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid9" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs9 = [
+	{
+		headerName: "Name", 
+		field: "tsplname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+		width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "tstoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+		width: 120
+	},
+	{
+		headerName: "User", 
+		field: "tsuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "tsobid", user_name: "tsuser"}   
+	},
+	{
+		headerName: "Telescope", 
+		field: "tstel",
+		filter: "agTextColumnFilter",
+		width: 150
+	},
+	{
+		headerName: "Camera", 
+		field:"tscam",
+		filter: "agTextColumnFilter",
+		width: 150
+	},
+	{
+		headerName: "Filter", 
+		field:"tsfilt",
+		filter: "agTextColumnFilter",
+		width: 150
+	}, 
+	{
+		headerName: "Pixel scale (arcsec)", 
+		field:"tspix",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Estimated PSF (arcsec)", 
+		field:"tspsf",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Photometric Aperture Radius (pixel)", 
+		field:"tspar",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Transit Coverage", 
+		field:"tstcov",
+		filter: "agTextColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Faintest Neighbor delta Mag", 
+		field:"tsmag",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Observation date (UT)", 
+		field: "tsdate",
+		filter: "agTextColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Observation duration (m)", 
+		field: "tsdur",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Number of Observations", 
+		field: "tsnum",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Observation Type", 
+		field: "tstype",
+		filter: "agTextColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Notes", 
+		field: "tsnotes",
+		filter: "agTextColumnFilter",
+		tooltipField: 'tsnotes',
+		tooltipComponentParams: {column: 'tsnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Edit", 
+		field: "tsid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "tser", edit_id: "tsid", edit_user: "tsuser", tid: "332477926",
+			my_user: "", my_status: ""},		
+	},	
+	{
+		headerName: "Group", 
+		field: "tsgroup",
+		filter: "agTextColumnFilter",		 
+		width: 120
+	},
+	{
+		headerName: "Tag", 
+		field: "tstag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+// Row data
+var rowData9 = [{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"LCO-HAL-M3 (2.0 m)","tscam":"MUSCAT3","tsfilt":"gp-rp-ip-zs","tspix":0.26500000000000001,"tspsf":4.7300000000000004,"tspar":28,"tstcov":"Full","tsmag":null,"tsdate":"2026-05-26","tsdur":356,"tsnum":104,"tstype":"Continuous","tsnotes":"","tsuser":"schwarz","tsgroup":"tfopwg","tstag":474856,"tsobid":741,"tsid":38957},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"TCS-MuSCAT2 (1.52 m)","tscam":"MuSCAT2","tsfilt":"g, r, i, z_s","tspix":0.44,"tspsf":null,"tspar":null,"tstcov":"Egress","tsmag":null,"tsdate":"2026-04-23","tsdur":291,"tsnum":1928,"tstype":"Continuous","tsnotes":"Read MuSCAT2 Report and ReadMe for details","tsuser":"murgas","tsgroup":"tfopwg","tstag":464153,"tsobid":961,"tsid":38343},{"tsplname":"","tstoi":"","tstel":"LCO-TEID (1.0 m)","tscam":"Sinistro","tsfilt":"ip","tspix":0.38900000000000001,"tspsf":2.0499999999999998,"tspar":14,"tstcov":"Full","tsmag":null,"tsdate":"2024-06-11","tsdur":373,"tsnum":351,"tstype":"Continuous","tsnotes":"","tsuser":"relles","tsgroup":"tfopwg","tstag":441191,"tsobid":253,"tsid":26596},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"LCO-TEID (1.0 m)","tscam":"Sinistro","tsfilt":"ip","tspix":0.38900000000000001,"tspsf":1.54,"tspar":13,"tstcov":"Full","tsmag":null,"tsdate":"2024-06-11","tsdur":364,"tsnum":343,"tstype":"Continuous","tsnotes":"","tsuser":"relles","tsgroup":"tfopwg","tstag":441190,"tsobid":253,"tsid":26595},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"LCO-Teid-1m0 (1.0 m)","tscam":"SINISTRO","tsfilt":"gp, ip","tspix":0.38900000000000001,"tspsf":1.97,"tspar":13,"tstcov":"Full","tsmag":null,"tsdate":"2023-08-08","tsdur":320,"tsnum":81,"tstype":"Continuous","tsnotes":"","tsuser":"gardner","tsgroup":"tfopwg","tstag":430522,"tsobid":1358,"tsid":21231},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"LCO-HAL-2m0M (2.0 m)","tscam":"MUSCAT3","tsfilt":"gp,rp,ip,zs","tspix":0.26500000000000001,"tspsf":4.6500000000000004,"tspar":25,"tstcov":"Full","tsmag":null,"tsdate":"2021-08-09","tsdur":332,"tsnum":1550,"tstype":"Continuous","tsnotes":"","tsuser":"schwarz","tsgroup":"tfopwg","tstag":98921,"tsobid":741,"tsid":8814},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"LCO-HAL-2m0M (2.0 m)","tscam":"MUSCAT3","tsfilt":"gp,rp,ip,zs","tspix":0.26500000000000001,"tspsf":3.8599999999999999,"tspar":22,"tstcov":"Full","tsmag":null,"tsdate":"2021-06-05","tsdur":377,"tsnum":1766,"tstype":"Continuous","tsnotes":"","tsuser":"schwarz","tsgroup":"tfopwg","tstag":97520,"tsobid":741,"tsid":8071},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"LCO-McD-1m0 (1.0 m)","tscam":"SINISTRO","tsfilt":"ip","tspix":0.38900000000000001,"tspsf":1.8700000000000001,"tspar":15,"tstcov":"Full","tsmag":null,"tsdate":"2021-05-20","tsdur":345,"tsnum":310,"tstype":"Continuous","tsnotes":"Alternate 15 pixel reduction for tag 97368","tsuser":"collins","tsgroup":"tfopwg","tstag":97389,"tsobid":69,"tsid":7976},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"LCO-CTIO (1.0 m)","tscam":"SINISTRO","tsfilt":"ip","tspix":0.38900000000000001,"tspsf":1.9199999999999999,"tspar":8,"tstcov":"Full","tsmag":null,"tsdate":"2021-05-20","tsdur":348.74000000000001,"tsnum":333,"tstype":"","tsnotes":"Not enough pre ingress OOT coverage","tsuser":"pessanha","tsgroup":"tfopwg","tstag":97368,"tsobid":4925,"tsid":7968},{"tsplname":"TIC 332477926.01","tstoi":"TOI 1754.01","tstel":"TCS (1.52 m)","tscam":"MuSCAT2","tsfilt":"g, r, i, z_s","tspix":0.44,"tspsf":null,"tspar":31.600000000000001,"tstcov":"Full","tsmag":null,"tsdate":"2020-04-25","tsdur":323.39999999999998,"tsnum":628,"tstype":"Continuous","tsnotes":"Read MuSCAT2 Report and ReadMe for details","tsuser":"murgas","tsgroup":"tfopwg","tstag":18939,"tsobid":961,"tsid":4297}];
+
+// Grid options
+var gridOptions9 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows4">No Time Series Observations</span>',
+
+	columnDefs: columnDefs9,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData9,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv9 = document.querySelector('#myGrid9');
+new agGrid.Grid(eGridDiv9, gridOptions9);
+
+</script>
+
+<!-- end Time Series grid -->
+
+
+<!-- start Files grid -->
+
+<a name="files" class="sticky_anchor"></a>
+
+<div class="grid_header">Files <span class="grid_badge">173</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=332477926&param=file','newfile',
+'width=800,height=900,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+
+<a class="tfop" href="login.php">Log in to see files that you have proprietary access to <i class="fa fa-sign-in-alt" aria-hidden="true"></i></a></div>
+
+
+<div id="myGrid10" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs10 = [
+	{
+		headerName: "Name", 
+		field: "fplname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+       	width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "ftoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+    	width: 120
+    },
+	{
+		headerName: "Type", 
+		field: "ftype",
+		filter: "agTextColumnFilter",
+		width: 160
+	},
+	{
+		headerName: "File Name", 
+		field: "fname",
+		filter: "agTextColumnFilter",
+		minWidth: 120,
+		cellRenderer: FileCellRenderer,
+		cellRendererParams: {fname: "fname", fid: "fid", fext: "fext"}
+	},
+	{
+		headerName: "Description", 
+		field: "fdesc",		
+		filter: "agTextColumnFilter",
+		width: 350,
+		tooltipField: 'fdesc',
+		tooltipComponentParams: {column: 'fdesc'},
+		tooltipComponent: CustomTooltip3
+	},
+	{
+		headerName: "Date", 
+		field: "fdate",
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "User", 
+		field: "fuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "fobid", user_name: "fuser"}   
+	},
+	{
+		headerName: "Edit", 
+		field: "fid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "file", edit_id: "fid", edit_user: "fuser", tid: "332477926",
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "fgroup",
+		filter: "agTextColumnFilter",		 
+		width: 120 
+	},
+	{
+		headerName: "Tag", 
+		field: "ftag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+// Row data
+var rowData10 = [{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_WCS.fits.fz","fplname":"","ftoi":"","fdesc":"AstroImageJ WCS.fits.fz","fdate":"2024-06-12 16:42:41","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985439,"fext":"fz"},{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_Seeing-Profile.png","fplname":"","ftoi":"","fdesc":"AstroImageJ seeing-profile.png","fdate":"2024-06-12 16:41:45","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985438,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_Notes.txt","fplname":"","ftoi":"","fdesc":"AstroImageJ Notes.txt","fdate":"2024-06-12 16:41:06","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985437,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_measurements.tbl","fplname":"","ftoi":"","fdesc":"AstroImageJ measurements.tbl","fdate":"2024-06-12 16:40:36","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985436,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_measurements.plotcfg","fplname":"","ftoi":"","fdesc":"AstroImageJ measurements.plotcfg","fdate":"2024-06-12 16:39:53","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985435,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_measurements.apertures","fplname":"","ftoi":"","fdesc":"AstroImageJ measurements.apertures","fdate":"2024-06-12 16:39:23","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985434,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_lightcurve.png","fplname":"","ftoi":"","fdesc":"AstroImageJ Light Curve","fdate":"2024-06-12 16:38:57","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985433,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477928-11_20240611_LCO-TEID-1m0_ip_field.png","fplname":"","ftoi":"","fdesc":"AstroImageJ Field","fdate":"2024-06-12 16:37:49","fuser":"relles","fgroup":"tfopwg","ftag":441191,"fobid":253,"fid":985432,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_WCS.fits.fz","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ WCS.fits.fz","fdate":"2024-06-12 14:10:37","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985431,"fext":"fz"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_Seeing-Profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ seeing-profile.png","fdate":"2024-06-12 14:09:58","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985430,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_Notes.txt","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Notes.txt","fdate":"2024-06-12 14:09:32","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985429,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ measurements.tbl","fdate":"2024-06-12 14:09:00","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985428,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ measurements.plotcfg","fdate":"2024-06-12 14:08:30","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985427,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ measurements.apertures","fdate":"2024-06-12 14:08:05","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985426,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Light Curve","fdate":"2024-06-12 14:07:35","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985425,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477928-01_20240611_LCO-TEID-1m0_ip_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Field","fdate":"2024-06-12 14:06:51","fuser":"relles","fgroup":"tfopwg","ftag":441190,"fobid":253,"fid":985424,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_ip_12px_cw_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Full Photometry Measurements Table","fdate":"2023-08-11 15:42:36","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934277,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_gp_13px_cw_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2023-08-11 15:42:35","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934276,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_gp_13px_cw_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Full Photometry Measurements Table","fdate":"2023-08-11 15:42:35","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934275,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_gp_13px_cw_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2023-08-11 15:42:35","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934274,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_ip_12px_cw_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image with Apertures","fdate":"2023-08-11 15:42:34","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934271,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_ip_12px_cw_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Photometry Aperture File","fdate":"2023-08-11 15:42:34","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934272,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_gp_13px_cw_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Photometry Aperture File","fdate":"2023-08-11 15:42:34","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934273,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_gp_13px_cw_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image with Apertures","fdate":"2023-08-11 15:42:33","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934270,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_ip_12px_cw_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Plot Configuration File","fdate":"2023-08-11 15:42:33","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934269,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_ip_12px_cw_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2023-08-11 15:42:30","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934268,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_gp_13px_cw_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Plot Configuration File","fdate":"2023-08-11 15:42:29","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934267,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20230808_LCO-Teid-1m0_ip_12px_cw_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2023-08-11 15:42:28","fuser":"gardner","fgroup":"tfopwg","ftag":430522,"fobid":1358,"fid":934266,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-08-16 16:48:26","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223170,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-08-16 16:47:54","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223169,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-08-16 16:47:31","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223168,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-08-16 16:47:04","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223167,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-08-16 16:46:34","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223166,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-08-16 16:45:59","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223165,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-08-16 16:45:18","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223164,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-08-16 16:44:47","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223163,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_zs_bjd-flux-err-yfit-bjd_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-08-16 16:44:15","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223162,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-08-16 16:43:30","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223161,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-08-16 16:42:29","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223160,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-08-16 16:41:48","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223159,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-08-16 16:41:03","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223158,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-08-16 16:40:05","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223157,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-08-16 16:39:21","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223156,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-08-16 16:38:38","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223155,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-08-16 16:37:54","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223154,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_rp_bjd-flux-err-air_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-08-16 16:36:10","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223153,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-08-16 16:31:19","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223152,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-08-16 16:30:38","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223151,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-08-16 16:30:10","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223150,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-08-16 16:29:40","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223149,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-08-16 16:28:52","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223148,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-08-16 16:28:20","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223147,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-08-16 16:27:44","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223146,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-08-16 16:26:25","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223145,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ip_bjd-flux-err-air-yfit_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-08-16 16:25:35","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223144,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-08-16 16:24:27","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223143,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-08-16 16:23:46","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223142,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-08-16 16:23:09","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223141,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-08-16 16:22:04","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223140,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-08-16 16:21:27","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223139,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-08-16 16:20:20","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223138,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-08-16 16:19:42","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223137,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-08-16 16:17:47","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223136,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_gp_bjd-flux-err-totc-yfit_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-08-16 16:17:05","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223135,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210809_LCO-HAL-2m0M_ALL_notes.txt","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Notes and Results Text","fdate":"2021-08-16 16:16:17","fuser":"schwarz","fgroup":"tfopwg","ftag":98921,"fobid":741,"fid":223134,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-06-06 16:22:39","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213679,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-06-06 16:21:02","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213678,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-06-06 16:20:19","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213677,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-06-06 16:19:47","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213676,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-06-06 16:19:10","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213675,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-06-06 16:18:19","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213674,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-06-06 16:17:48","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213673,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-06-06 16:17:14","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213672,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_zs_bjd-flux-err-tot-xfit_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-06-06 16:16:44","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213671,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-06-06 16:16:03","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213670,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-06-06 16:15:28","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213669,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-06-06 16:14:29","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213668,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-06-06 16:13:43","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213667,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-06-06 16:13:02","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213666,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-06-06 16:12:35","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213665,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-06-06 16:11:59","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213664,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-06-06 16:11:17","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213663,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_rp_bjd-flux-err-yfit-bjd_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-06-06 16:10:41","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213662,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-06-06 16:09:54","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213661,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-06-06 16:09:13","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213660,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-06-06 16:08:46","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213659,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-06-06 16:08:12","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213658,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-06-06 16:07:40","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213657,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-06-06 16:06:49","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213656,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-06-06 16:06:17","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213655,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-06-06 16:05:42","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213654,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ip_bjd-flux-err-sky-bjd_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-06-06 16:05:08","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213653,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_wcs.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-06-06 16:04:24","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213652,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-06-06 16:03:41","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213651,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Measurement Table","fdate":"2021-06-06 16:02:41","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213650,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Plot Configuration File","fdate":"2021-06-06 16:02:04","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213649,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AIJ Photometry Aperture File","fdate":"2021-06-06 16:01:34","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213648,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-06-06 16:01:04","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213647,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image With Apertures","fdate":"2021-06-06 16:00:22","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213646,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_compstar-lightcurves.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-06-06 15:59:51","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213645,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_gp_bjd-flux-err-xfit-yfit_subset.dat","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Photometry Table Subset For Joint Fitting","fdate":"2021-06-06 15:59:14","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213644,"fext":"dat"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210605_LCO-HAL-2m0M_ALL_notes.txt","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Notes and Results Text","fdate":"2021-06-06 15:57:40","fuser":"schwarz","fgroup":"tfopwg","ftag":97520,"fobid":741,"fid":213643,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_15px_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Full Photometry Measurements Table","fdate":"2021-06-01 03:04:59","fuser":"collins","fgroup":"tfopwg","ftag":97389,"fobid":69,"fid":213072,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_15px_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Plot Configuration File","fdate":"2021-06-01 03:04:58","fuser":"collins","fgroup":"tfopwg","ftag":97389,"fobid":69,"fid":213071,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_15px_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-06-01 03:04:57","fuser":"collins","fgroup":"tfopwg","ftag":97389,"fobid":69,"fid":213069,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_15px_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image with Apertures","fdate":"2021-06-01 03:04:57","fuser":"collins","fgroup":"tfopwg","ftag":97389,"fobid":69,"fid":213068,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_15px_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Photometry Aperture File","fdate":"2021-06-01 03:04:57","fuser":"collins","fgroup":"tfopwg","ftag":97389,"fobid":69,"fid":213070,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_field-zoom.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed-in FOV","fdate":"2021-05-30 08:06:27","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212907,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_measurements_NEBcheck.zip","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"NEB Depth Plots","fdate":"2021-05-30 08:05:46","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212906,"fext":"zip"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_measurements_NEB-table.txt","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"NEB Table","fdate":"2021-05-30 08:05:06","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212905,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_measurements_dmagRMS-plot.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Dmag vs. RMS plot","fdate":"2021-05-30 08:04:09","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212904,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_notes.txt","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Notes and Results Text","fdate":"2021-05-30 08:03:25","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212903,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_seeing-profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile","fdate":"2021-05-30 08:02:36","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212902,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_WCS.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Plate Solved Image","fdate":"2021-05-30 08:01:50","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212901,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image with Apertures","fdate":"2021-05-30 07:56:47","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212900,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_compstar-lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Compstar Light Curve Plots","fdate":"2021-05-30 07:56:12","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212899,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_lightcurve.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light Curve Plot","fdate":"2021-05-30 07:55:32","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212898,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_measurements.apertures","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Photometry Aperture File","fdate":"2021-05-30 07:55:02","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212897,"fext":"apertures"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_measurements.plotcfg","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Plot Configuration File","fdate":"2021-05-30 07:54:31","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212896,"fext":"plotcfg"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20210520_LCO-McD-1m0_ip_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"AstroImageJ Photometry Measurement Table","fdate":"2021-05-30 07:54:02","fuser":"pessanha","fgroup":"tfopwg","ftag":97368,"fobid":4925,"fid":212895,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_z_s_seeing_profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile z_s filter","fdate":"2020-05-04 08:12:47","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62934,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_z_s_possible_blends.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light curve plot, target + nearby stars","fdate":"2020-05-04 08:07:11","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62929,"fext":"pdf"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_z_s_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Measurements Table z_s filter","fdate":"2020-05-04 08:03:24","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62926,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_z_s_frame.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"FITS Image with WCS","fdate":"2020-05-04 08:00:02","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62923,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_z_s_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image + Apertures z_s filter","fdate":"2020-05-04 07:59:01","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62920,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_z_s_field_5am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:58:14","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62918,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_z_s_field_2am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:57:33","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62916,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_transit_fit.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Transit fit for g, r, i, z_s bands","fdate":"2020-05-04 07:56:21","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62914,"fext":"pdf"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_report.txt","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"MuSCAT2 Report file","fdate":"2020-05-04 07:55:57","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62913,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_readme.txt","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"MuSCAT2 ReadMe file","fdate":"2020-05-04 07:52:52","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62908,"fext":"txt"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_r_seeing_profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile r filter","fdate":"2020-05-04 07:49:24","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62905,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_r_possible_blends.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light curve plot, target + nearby stars","fdate":"2020-05-04 07:45:28","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62900,"fext":"pdf"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_r_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Measurements Table r filter","fdate":"2020-05-04 07:44:46","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62899,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_r_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image + Apertures r filter","fdate":"2020-05-04 07:44:04","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62898,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_r_frame.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"FITS Image with WCS","fdate":"2020-05-04 07:43:39","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62897,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_r_field_5am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:43:01","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62896,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_r_field_2am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:40:38","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62894,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_i_seeing_profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile i filter","fdate":"2020-05-04 07:35:18","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62889,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_i_possible_blends.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light curve plot, target + nearby stars","fdate":"2020-05-04 07:33:15","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62888,"fext":"pdf"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_i_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Measurements Table i filter","fdate":"2020-05-04 07:32:08","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62887,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_i_frame.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"FITS Image with WCS","fdate":"2020-05-04 07:30:38","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62886,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_i_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image + Apertures i filter","fdate":"2020-05-04 07:29:35","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62885,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_i_field_5am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:28:58","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62884,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_i_field_2am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:28:33","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62883,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_g_seeing_profile.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Seeing Profile g filter","fdate":"2020-05-04 07:27:41","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62882,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_g_possible_blends.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Light curve plot, target + nearby stars","fdate":"2020-05-04 07:26:56","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62881,"fext":"pdf"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_g_measurements.tbl","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Measurements Table g filter","fdate":"2020-05-04 07:26:16","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62880,"fext":"tbl"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_g_frame.fits","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"FITS Image with WCS","fdate":"2020-05-04 07:25:48","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62879,"fext":"fits"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_g_field.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Field Image + Apertures g filter","fdate":"2020-05-04 07:25:11","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62878,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_g_field_5am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:24:30","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62877,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_g_field_2am.png","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Zoomed Field Image + Apertures","fdate":"2020-05-04 07:23:42","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62876,"fext":"png"},{"ftype":"Light_Curve","fname":"TIC332477926-01_20200425_MuSCAT2_covariates.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Telescope parameters time series","fdate":"2020-05-04 07:23:06","fuser":"murgas","fgroup":"tfopwg","ftag":18939,"fobid":961,"fid":62875,"fext":"pdf"},{"ftype":"Image","fname":"TIC332477926I-sh20210425b.fits","fplname":"","ftoi":"","fdesc":"WIYN speckle image at 562nm","fdate":"2022-07-19 13:07:19","fuser":"everett","fgroup":"","ftag":417357,"fobid":9,"fid":871084,"fext":"fits"},{"ftype":"Image","fname":"TIC332477926I-sh20210425r.fits","fplname":"","ftoi":"","fdesc":"WIYN speckle image at 832nm","fdate":"2022-07-19 13:07:19","fuser":"everett","fgroup":"","ftag":417357,"fobid":9,"fid":871085,"fext":"fits"},{"ftype":"Image","fname":"TIC332477926I-sh20220418r.fits","fplname":"","ftoi":"","fdesc":"WIYN speckle image at 832nm","fdate":"2022-07-18 14:53:57","fuser":"everett","fgroup":"","ftag":417061,"fobid":9,"fid":869518,"fext":"fits"},{"ftype":"Image","fname":"TIC332477926I-bs20210305013557.png","fplname":"","ftoi":"","fdesc":"SAI-2.5m speckle sensitivity curve and ACF","fdate":"2021-04-20 13:27:23","fuser":"safonov","fgroup":"tfopwg","ftag":96477,"fobid":4626,"fid":208728,"fext":"png"},{"ftype":"Image","fname":"TOI1754I-dc20200528-Brgamma_plot.tbl","fplname":"","ftoi":"TOI 1754","fdesc":"Keck2-10m AO sensitivity table as a function of radius from the Target: (PI Gonzales)","fdate":"2020-06-03 18:07:16","fuser":"ciardi","fgroup":"tfopwg","ftag":19392,"fobid":4,"fid":67975,"fext":"tbl"},{"ftype":"Image","fname":"TOI1754I-dc20200528-Brgamma_plot.ps","fplname":"","ftoi":"TOI 1754","fdesc":"Keck2-10m AO Sensitivity Curve and Image Preview: (PI Gonzales)","fdate":"2020-06-03 18:07:15","fuser":"ciardi","fgroup":"tfopwg","ftag":19392,"fobid":4,"fid":67928,"fext":"ps"},{"ftype":"Image","fname":"TOI1754I-dc20200528-Brgamma_plot.jpg","fplname":"","ftoi":"TOI 1754","fdesc":"Keck2-10m AO Sensitivity Curve and Image Preview: (PI Gonzales)","fdate":"2020-06-03 18:07:14","fuser":"ciardi","fgroup":"tfopwg","ftag":19392,"fobid":4,"fid":67881,"fext":"jpg"},{"ftype":"Image","fname":"TOI1754I-dc20200528-Brgamma.fits.jpg","fplname":"","ftoi":"TOI 1754","fdesc":"Keck2-10m AO Image Preview: (PI Gonzales)","fdate":"2020-06-03 18:07:12","fuser":"ciardi","fgroup":"tfopwg","ftag":19392,"fobid":4,"fid":67834,"fext":"jpg"},{"ftype":"Image","fname":"TOI1754I-dc20200528-Brgamma.fits","fplname":"","ftoi":"TOI 1754","fdesc":"Keck2-10m AO Image: (PI Gonzales)","fdate":"2020-06-03 18:07:10","fuser":"ciardi","fgroup":"tfopwg","ftag":19392,"fobid":4,"fid":67787,"fext":"fits"},{"ftype":"Photometry","fname":"TIC332477926P-sh20210425b.pdf","fplname":"","ftoi":"","fdesc":"WIYN speckle background limit plot at 562nm","fdate":"2022-07-19 13:05:48","fuser":"everett","fgroup":"","ftag":417357,"fobid":9,"fid":870808,"fext":"pdf"},{"ftype":"Photometry","fname":"TIC332477926P-sh20210425r.pdf","fplname":"","ftoi":"","fdesc":"WIYN speckle background limit plot at 832nm","fdate":"2022-07-19 13:05:48","fuser":"everett","fgroup":"","ftag":417357,"fobid":9,"fid":870809,"fext":"pdf"},{"ftype":"Photometry","fname":"TIC332477926P-sh20210425b.dat","fplname":"","ftoi":"","fdesc":"WIYN speckle background limit table at 562nm","fdate":"2022-07-19 13:04:35","fuser":"everett","fgroup":"","ftag":417357,"fobid":9,"fid":870532,"fext":"dat"},{"ftype":"Photometry","fname":"TIC332477926P-sh20210425r.dat","fplname":"","ftoi":"","fdesc":"WIYN speckle background limit table at 832nm","fdate":"2022-07-19 13:04:35","fuser":"everett","fgroup":"","ftag":417357,"fobid":9,"fid":870533,"fext":"dat"},{"ftype":"Photometry","fname":"TIC332477926P-sh20220418r.pdf","fplname":"","ftoi":"","fdesc":"WIYN speckle background limit plot at 832nm","fdate":"2022-07-18 14:52:54","fuser":"everett","fgroup":"","ftag":417061,"fobid":9,"fid":869334,"fext":"pdf"},{"ftype":"Photometry","fname":"TIC332477926P-sh20220418r.dat","fplname":"","ftoi":"","fdesc":"WIYN speckle background limit table at 832nm","fdate":"2022-07-18 14:51:32","fuser":"everett","fgroup":"","ftag":417061,"fobid":9,"fid":869150,"fext":"dat"},{"ftype":"Spectrum","fname":"TIC0332477926S-ab20201009.fits","fplname":"","ftoi":"","fdesc":"TRES extracted spectra","fdate":"2020-10-09 15:53:26","fuser":"bieryla","fgroup":"","ftag":36328,"fobid":7,"fid":86589,"fext":"fits"},{"ftype":"Spectrum","fname":"TIC0332477926S-ab20200305.fits","fplname":"","ftoi":"","fdesc":"TRES extracted spectra","fdate":"2020-03-06 18:56:17","fuser":"bieryla","fgroup":"","ftag":18002,"fobid":7,"fid":56263,"fext":"fits"},{"ftype":"Other","fname":"TIC0332477926O-ab59131.67392.ps","fplname":"","ftoi":"","fdesc":"TRES classification: https:\/\/exofop.ipac.caltech.edu\/tess\/classification_plots.php","fdate":"2020-10-09 15:53:26","fuser":"bieryla","fgroup":"","ftag":36328,"fobid":7,"fid":86588,"fext":"ps"},{"ftype":"Other","fname":"TOI1754.01O-cbMINI-SPOC-S14-S19-s0014-s0019-0000000332477926-00280_dvm.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"Ames Mini-report Sector 14-19","fdate":"2020-03-12 17:43:07","fuser":"burke","fgroup":"","ftag":18080,"fobid":496,"fid":57349,"fext":"pdf"},{"ftype":"Other","fname":"TOI1754.01O-cbTEC-SPOC-S14-S19-PN1.pdf","fplname":"TIC 332477926.01","ftoi":"TOI 1754.01","fdesc":"TEC Ames Vetting Doc Sector 14-19","fdate":"2020-03-12 17:38:13","fuser":"burke","fgroup":"","ftag":18076,"fobid":496,"fid":57131,"fext":"pdf"},{"ftype":"Other","fname":"TIC0332477926O-ab58913.98462.ps","fplname":"","ftoi":"","fdesc":"TRES classification: https:\/\/exofop.ipac.caltech.edu\/tess\/classification_plots.php","fdate":"2020-03-06 18:56:17","fuser":"bieryla","fgroup":"","ftag":18002,"fobid":7,"fid":56262,"fext":"ps"}];
+
+// Grid options
+var gridOptions10 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Files</span>',
+
+	columnDefs: columnDefs10,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData10,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	//suppressColumnVirtualisation: true,  /* don't need for files table */
+
+  	onGridReady: function($event) { 
+	  	$event.columnApi.autoSizeColumn(['fname'], true); 
+	  	 $('[data-toggle="popover"]').popover({'html': 'true', 'trigger': 'hover'});
+	},
+
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv10 = document.querySelector('#myGrid10');
+new agGrid.Grid(eGridDiv10, gridOptions10);
+
+</script>
+
+
+<!-- end Files grid -->
+
+
+
+<button onclick="topFunction()" id="scrollBtn" 
+title="Top"><i class="fa fa-arrow-up" aria-hidden="true"></i> Top</button>
+
+<br><br><br>
+<center>
+
+<table>
+<tr>
+<td align=center valign=middle>
+
+
+<a target="nexsci" href="http://nexsci.caltech.edu/">
+<img src="images/nexsci.jpg" border="0" alt="nexsci"></a>
+&nbsp;
+
+<a target="caltech" href="http://www.caltech.edu/">
+<img src="images/caltech.jpg" border="0" alt="caltech"></a>
+&nbsp;
+
+<a target="nasa" href="http://www.nasa.gov/">
+<img src="images/nasa.png" border="0" alt="nasa"></a>
+&nbsp;
+
+<a target="kepler" href="https://www.nasa.gov/mission_pages/kepler/main/index.html">
+<img src="../images/kepler_crop.jpg" border="0" alt="kepler"></a>
+&nbsp;
+
+<a target="k2" href="https://www.nasa.gov/mission_pages/kepler/main/index.html">
+<img src="../images/k2.jpg" border="0" alt="k2"></a>
+&nbsp;
+
+<a target="tess" href="https://www.nasa.gov/tess-transiting-exoplanet-survey-satellite">
+<img src="images/tess.png" border="0" alt="tess"></a>
+
+<br><br>
+
+Questions? Contact us at <a href="/cdn-cgi/l/email-protection#4e6e2b362128213e633d3b3e3e213c3a0e273e2f2d602d2f223a2b2d26602b2a3b"><span class="__cf_email__" data-cfemail="05607d6a636a7528767075756a7771456c7564662b6664697160666d2b606170">[email&#160;protected]</span></a>.
+</td>
+</tr> 
+</table>
+
+<br><br><br><br><br><br>
+</center>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

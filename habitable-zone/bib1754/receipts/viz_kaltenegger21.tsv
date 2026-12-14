@@ -1,0 +1,88 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:08:34 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:08:34	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F161%2F233&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_51610233
+#Name: J/AJ/161/233
+#Title: The revised TESS habitable zone catalog (Kaltenegger+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/aj/161/233	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/161/233	    IVOID of underlying data collection
+#INFO	creator=Kaltenegger L.	    First author or institution
+#INFO	cites=bibcode:2021AJ....161..233K	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/161/233	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51610233	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-06-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_161_233_table3:
+#Name: J/AJ/161/233/table3
+#Title: *The Revised TESS HZ Catalog: 4239 stars TESS observed long enough to see planets with Earth-analog irradiation
+#Column	TIC	(I10)	TESS Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Tmag	(F5.2)	TESS broad band apparent magnitude	[ucd=phot.mag]
+#Column	Teff	(I4)	Effective temperature	[ucd=phys.temperature.effective]
+#Column	Mass	(F6.3)	Stellar mass	[ucd=phys.mass]
+#Column	Rad	(F6.3)	Stellar radius	[ucd=phys.size.radius]
+#Column	Lum	(F6.3)	Stellar luminosity	[ucd=phys.luminosity]
+#Column	Dist	(F6.2)	Stellar distance	[ucd=pos.distance;src.orbital]
+#Column	ELAT	(F8.4)	Ecliptic latitude	[ucd=pos.ecliptic.lat]
+#Column	GLAT	(F8.4)	Galactic latitude	[ucd=pos.galactic.lat]
+#Column	aEA	(F6.3)	Earth Analog irradiation orbital separation	[ucd=pos.angDistance;pos.earth;pos.eop]
+#Column	aEM	(F6.3)	Early Mars irradiation orbital separation	[ucd=pos.angDistance]
+#Column	aRV	(F6.3)	Recent Venus irradiation orbital separation	[ucd=pos.angDistance]
+#Column	PerEA	(F5.2)	Earth Analog irradiation orbital period	[ucd=time.period;pos.eop;pos.earth]
+#Column	PerEM	(F6.2)	Early Mars irradiation orbital period	[ucd=time.period]
+#Column	PerRV	(F6.2)	Recent Venus irradiation orbital period	[ucd=time.period]
+#Column	Dwell	(F7.3)	Real observing time per star	[ucd=time.epoch]
+#Column	Dur	(F7.3)	Duration observing time	[ucd=time.duration]
+#Column	CSD	(F9.5)	Consecutive Section duration observing time	[ucd=time.duration]
+#Column	Gaia	(I19)	Gaia DR2 catalog identifier	[ucd=meta.id.cross]
+#Column	2MASS	(A16)	2MASS all sky survey catalog identifier	[ucd=meta.id.cross]
+#Column	Errors	(a6)	Data errors (table6)	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+TIC	RAJ2000	DEJ2000	Tmag	Teff	Mass	Rad	Lum	Dist	ELAT	GLAT	aEA	aEM	aRV	PerEA	PerEM	PerRV	Dwell	Dur	CSD	Gaia	2MASS	Errors	Simbad
+ 	deg	deg	mag	K	Msun	Rsun	Lsun	pc	deg	deg	AU	AU	AU	d	d	d	h	h	h	 	 	 	
+----------	-----------	-----------	-----	----	------	------	------	------	--------	--------	------	------	------	-----	------	------	-------	-------	---------	-------------------	----------------	------	------
+ 332477926	265.5943097	+57.4477706	11.72	3849	 0.593	 0.583	 0.070	 81.55	 80.6610	 31.7677	 0.212	 0.563	 0.264	46.46	200.35	 64.27	272.153	351.777	214.42928	1422202558064520576	17422264+5726521	errors	Simbad
+
+#Table	J_AJ_161_233_table5:
+#Name: J/AJ/161/233/table5
+#Title: *The 2253 additional stars TESS observed long enough, but not in consecutive sectors, to see 3 transits of planets with Earth-analog irradiation
+#Column	TIC	(I10)	TESS Input Catalog identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Tmag	(F5.2)	TESS broad band apparent magnitude	[ucd=phot.mag]
+#Column	Teff	(I4)	Effective temperature	[ucd=phys.temperature.effective]
+#Column	Mass	(F6.3)	Stellar mass	[ucd=phys.mass]
+#Column	Rad	(F6.3)	Stellar radius	[ucd=phys.size.radius]
+#Column	Lum	(F6.3)	Stellar luminosity	[ucd=phys.luminosity]
+#Column	Dist	(F6.2)	Stellar distance	[ucd=pos.distance;src.orbital]
+#Column	ELAT	(F8.4)	Ecliptic latitude	[ucd=pos.ecliptic.lat]
+#Column	GLAT	(F8.4)	Galactic latitude	[ucd=pos.galactic.lat]
+#Column	aEA	(F6.3)	Earth Analog irradiation orbital separation	[ucd=pos.angDistance;pos.eop;pos.earth]
+#Column	aEM	(F6.3)	Early Mars irradiation orbital separation	[ucd=pos.angDistance]
+#Column	aRV	(F6.3)	Recent Venus irradiation orbital separation	[ucd=pos.angDistance]
+#Column	PerEA	(F5.2)	Earth Analog irradiation orbital period	[ucd=time.period;pos.eop;pos.earth]
+#Column	PerEM	(F6.2)	Early Mars irradiation orbital period	[ucd=time.period]
+#Column	PerRV	(F6.2)	Recent Venus irradiation orbital period	[ucd=time.period]
+#Column	Dwell	(F7.3)	Real observing time per star	[ucd=time.epoch]
+#Column	Dur	(F7.3)	Duration observing time	[ucd=time.duration]
+#Column	CSD	(F9.5)	Consecutive Section duration observing time	[ucd=time.duration]
+#Column	Gaia	(I19)	Gaia DR2 catalog identifier	[ucd=meta.id.cross]
+#Column	2MASS	(A16)	2MASS all sky survey catalog identifier	[ucd=meta.id.cross]
+#Column	Errors	(a6)	Data errors (table6)	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]

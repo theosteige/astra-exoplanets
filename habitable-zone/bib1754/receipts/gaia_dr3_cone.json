@@ -1,0 +1,47 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Unique source identifier (unique within a particular Data Release)", "unit": null, "ucd": "meta.id", "utype": null},
+{"name": "ra", "datatype": "double", "xtype": null, "arraysize": null, "description": "Right ascension", "unit": "deg", "ucd": "pos.eq.ra;meta.main", "utype": "stc:AstroCoords.Position3D.Value3.C1"},
+{"name": "dec", "datatype": "double", "xtype": null, "arraysize": null, "description": "Declination", "unit": "deg", "ucd": "pos.eq.dec;meta.main", "utype": "stc:AstroCoords.Position3D.Value3.C2"},
+{"name": "parallax", "datatype": "double", "xtype": null, "arraysize": null, "description": "Parallax", "unit": "mas", "ucd": "pos.parallax.trig", "utype": null},
+{"name": "parallax_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of parallax", "unit": "mas", "ucd": "stat.error;pos.parallax.trig", "utype": null},
+{"name": "pmra", "datatype": "double", "xtype": null, "arraysize": null, "description": "Proper motion in right ascension direction", "unit": "mas.yr**-1", "ucd": "pos.pm;pos.eq.ra", "utype": "stc:AstroCoords.Velocity3D.Value3.C1"},
+{"name": "pmra_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of proper motion in right ascension direction", "unit": "mas.yr**-1", "ucd": "stat.error;pos.pm;pos.eq.ra", "utype": "stc:AstroCoords.Velocity3D.Error3.C1"},
+{"name": "pmdec", "datatype": "double", "xtype": null, "arraysize": null, "description": "Proper motion in declination direction", "unit": "mas.yr**-1", "ucd": "pos.pm;pos.eq.dec", "utype": "stc:AstroCoords.Velocity3D.Value3.C2"},
+{"name": "pmdec_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Standard error of proper motion in declination direction", "unit": "mas.yr**-1", "ucd": "stat.error;pos.pm;pos.eq.dec", "utype": "stc:AstroCoords.Velocity3D.Error3.C2"},
+{"name": "ruwe", "datatype": "float", "xtype": null, "arraysize": null, "description": "Renormalised unit weight error", "unit": null, "ucd": "stat.error", "utype": null},
+{"name": "astrometric_excess_noise", "datatype": "float", "xtype": null, "arraysize": null, "description": "Excess noise of the source", "unit": "mas", "ucd": "stat.value", "utype": null},
+{"name": "astrometric_excess_noise_sig", "datatype": "float", "xtype": null, "arraysize": null, "description": "Significance of excess noise", "unit": null, "ucd": "stat.value", "utype": null},
+{"name": "ipd_gof_harmonic_amplitude", "datatype": "float", "xtype": null, "arraysize": null, "description": "Amplitude of the IPD GoF versus position angle of scan", "unit": null, "ucd": "stat.value", "utype": null},
+{"name": "ipd_frac_multi_peak", "datatype": "short", "xtype": null, "arraysize": null, "description": "Percent of successful-IPD windows with more than one peak", "unit": null, "ucd": "stat.value", "utype": null},
+{"name": "ipd_frac_odd_win", "datatype": "short", "xtype": null, "arraysize": null, "description": "Percent of transits with truncated windows or multiple gate", "unit": null, "ucd": "stat.value", "utype": null},
+{"name": "non_single_star", "datatype": "short", "xtype": null, "arraysize": null, "description": "Flag indicating the availability of additional information in the various Non-Single Star tables", "unit": null, "ucd": "meta.code.status", "utype": null},
+{"name": "phot_g_mean_mag", "datatype": "float", "xtype": null, "arraysize": null, "description": "G-band mean magnitude", "unit": "mag", "ucd": "phot.mag;em.opt", "utype": null},
+{"name": "phot_bp_mean_mag", "datatype": "float", "xtype": null, "arraysize": null, "description": "Integrated BP mean magnitude", "unit": "mag", "ucd": "phot.mag;em.opt.B", "utype": null},
+{"name": "phot_rp_mean_mag", "datatype": "float", "xtype": null, "arraysize": null, "description": "Integrated RP mean magnitude", "unit": "mag", "ucd": "phot.mag;em.opt.R", "utype": null},
+{"name": "bp_rp", "datatype": "float", "xtype": null, "arraysize": null, "description": "BP - RP colour", "unit": "mag", "ucd": "phot.color;em.opt.B;em.opt.R", "utype": null},
+{"name": "radial_velocity", "datatype": "float", "xtype": null, "arraysize": null, "description": "Radial velocity", "unit": "km.s**-1", "ucd": "spect.dopplerVeloc.opt;em.opt.I", "utype": "stc:AstroCoords.Velocity3D.Value3.C3"},
+{"name": "radial_velocity_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Radial velocity error", "unit": "km.s**-1", "ucd": "stat.error;spect.dopplerVeloc.opt;em.opt.I", "utype": "stc:AstroCoords.Velocity3D.Error3.C3"},
+{"name": "rv_nb_transits", "datatype": "short", "xtype": null, "arraysize": null, "description": "Number of transits used to compute the radial velocity", "unit": null, "ucd": "meta.number", "utype": null},
+{"name": "rv_amplitude_robust", "datatype": "float", "xtype": null, "arraysize": null, "description": "Total amplitude in the radial velocity time series after outlier removal", "unit": "km.s**-1", "ucd": "stat.error;spect.dopplerVeloc.opt;em.opt.I", "utype": null},
+{"name": "rv_chisq_pvalue", "datatype": "float", "xtype": null, "arraysize": null, "description": "P-value for constancy based on a chi-squared criterion", "unit": null, "ucd": "stat.fit.param", "utype": null},
+{"name": "teff_gspphot", "datatype": "float", "xtype": null, "arraysize": null, "description": "Effective temperature from GSP-Phot Aeneas best library using BP\/RP spectra", "unit": "K", "ucd": "phys.temperature.effective", "utype": null},
+{"name": "logg_gspphot", "datatype": "float", "xtype": null, "arraysize": null, "description": "Surface gravity from GSP-Phot Aeneas best library using BP\/RP spectra", "unit": "log(cm.s**-2)", "ucd": "phys.gravity", "utype": null},
+{"name": "mh_gspphot", "datatype": "float", "xtype": null, "arraysize": null, "description": "Iron abundance from GSP-Phot Aeneas best library using BP\/RP spectra", "unit": "'dex'", "ucd": "phys.abund.Z", "utype": null},
+{"name": "distance_gspphot", "datatype": "float", "xtype": null, "arraysize": null, "description": "Distance from GSP-Phot Aeneas best library using BP\/RP spectra", "unit": "pc", "ucd": "pos.distance;pos.eq", "utype": null},
+{"name": "azero_gspphot", "datatype": "float", "xtype": null, "arraysize": null, "description": "Monochromatic extinction $A_0$ at 547.7nm from GSP-Phot Aeneas best library using BP\/RP spectra", "unit": "mag", "ucd": "phys.absorption;em.opt", "utype": null},
+{"name": "has_xp_continuous", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Flag indicating the availability of mean BP\/RP spectrum in continuous representation for this source", "unit": null, "ucd": "meta.code.status", "utype": null},
+{"name": "has_rvs", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Flag indicating the availability of mean RVS spectrum for this source", "unit": null, "ucd": "meta.code.status", "utype": null},
+{"name": "has_epoch_photometry", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Flag indicating the availability of epoch photometry for this source", "unit": null, "ucd": "meta.code.status", "utype": null},
+{"name": "has_epoch_rv", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Flag indicating the availability of epoch radial velocity for this source", "unit": null, "ucd": "meta.code.status", "utype": null}
+],
+"data":
+[
+[1422202764222950912,265.5858378178633,57.452695670234675,-0.14028063959479278,0.16266784,-3.9179231222033843,0.25693652,5.119046000712632,0.22602594,1.0380318,0.0,0.0,0.03673942,0,0,0,19.007969,19.341232,18.565634,0.7755985,null,null,null,null,null,null,null,null,null,null,false,false,false,false],
+[1422202558064520192,265.5988718965358,57.44117440543947,1.2935617152221306,0.06068212,-5.045281679298106,0.09331678,-9.657121825593736,0.07901021,1.1070024,0.2329137,1.5558639,0.025751121,2,0,0,17.170578,17.985016,16.307142,1.6778736,null,null,null,null,null,4402.1885,4.6652,0.2212,850.3269,0.5892,true,false,false,false],
+[1422202558064520576,265.5943077779182,57.44776886535424,12.310256903967321,0.013211595,-8.145077918340116,0.018087517,-12.400117390382007,0.017203666,1.2801341,0.10678196,12.655971,0.01860284,0,0,0,12.678684,13.629961,11.716769,1.9131918,-3.8331046,0.8059796,17,10.283906,0.026093824,4161.956,4.6775,0.1332,81.5772,0.6977,true,true,false,false],
+[1422202558064520832,265.6042104984168,57.446674231895976,null,null,null,null,null,null,null,24.970324,144.2532,0.1499795,0,0,0,21.217924,20.342415,18.908842,1.4335728,null,null,null,null,null,null,null,null,null,null,false,false,false,false],
+[1422202489344410624,265.6034216779876,57.44206555161992,1.5602960064290912,2.044758,-7.324087356367196,2.4771194,1.3758706338869546,3.0432966,1.3026874,6.8642373,3.3150566,0.05838458,0,0,0,20.876034,21.14396,20.000067,1.1438942,null,null,null,null,null,null,null,null,null,null,false,false,false,false],
+[1422202558063304832,265.59967183181647,57.44237298777558,2.0607475502370876,0.052888133,-3.503591511552303,0.082383506,-2.91047824234441,0.07024689,1.0209879,0.061423067,0.12479273,0.022280322,0,0,0,17.053123,18.093979,16.059258,2.0347214,null,null,null,null,null,null,null,null,null,null,true,false,false,false]
+]
+}

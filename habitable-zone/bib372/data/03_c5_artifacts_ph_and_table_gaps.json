@@ -1,0 +1,1840 @@
+{
+  "generated_utc": "2026-12-14T08:51:59.961955+00:00",
+  "policy": "C5-only, blind to C6-C19 (esp. C18) and all TESS data; zero arxiv/OpenAlex/ESA TAP/NEA/ExoFOP/MAST; public C5 reports & epochs OK",
+  "part1_vizier_gaps_and_exact_ids": {
+    "meta_checks": {
+      "IV/34": [],
+      "II/335": [
+        {
+          "table": "II/335/table2",
+          "cols": [
+            "recno",
+            "ID",
+            "RAJ2000",
+            "DEJ2000",
+            "GLON",
+            "GLAT",
+            "R1",
+            "o_R1",
+            "R0",
+            "o_R0",
+            "Class",
+            "Bd",
+            "St",
+            "Type"
+          ]
+        },
+        {
+          "table": "II/335/table3",
+          "cols": [
+            "recno",
+            "ID",
+            "Type",
+            "RAJ2000",
+            "DEJ2000",
+            "GLON",
+            "GLAT",
+            "v3k",
+            "vlg",
+            "PosAng",
+            "Inc",
+            "D25",
+            "e_D25",
+            "R25",
+            "e_R25"
+          ]
+        },
+        {
+          "table": "II/335/table4",
+          "cols": [
+            "recno",
+            "ID",
+            "RAJ2000",
+            "DEJ2000",
+            "GLON",
+            "GLAT",
+            "FUVexp",
+            "NUVexp",
+            "CorV"
+          ]
+        },
+        {
+          "table": "II/335/table5",
+          "cols": [
+            "recno",
+            "C-ID",
+            "RAJ2000",
+            "DEJ2000",
+            "C-GLON",
+            "C-GLAT",
+            "C-FUVexp",
+            "C-NUVexp",
+            "V-ID",
+            "RAVdeg",
+            "DEVdeg",
+            "V-FUVexp",
+            "V-NUVexp",
+            "Dist",
+            "GUVcat"
+          ]
+        }
+      ]
+    },
+    "galex_ais": {
+      "ok": true,
+      "source": "II/335/table2",
+      "n_rows": 0,
+      "dropped": 0,
+      "rows": []
+    },
+    "erosita_coverage_ctrl": {
+      "ok": true,
+      "source": "J/A+A/682/A34/erass1-m",
+      "n_rows": 2,
+      "dropped": 0,
+      "rows": [
+        {
+          "_r": "347.903",
+          "IAUName": "1eRASS J082415.4+114537",
+          "DetLike0": "17.5807667",
+          "MLFlux1": "1.50901156e-13"
+        },
+        {
+          "_r": "339.190",
+          "IAUName": "1eRASS J082436.9+113935",
+          "DetLike0": "9.1144180",
+          "MLFlux1": "6.82204537e-14"
+        }
+      ]
+    },
+    "exact_epic_c5_checks": {
+      "Zink2020_C5_t3": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "212110888",
+              "m_EPIC": "01",
+              "Period": "2.995632",
+              "Rp/R*": "0.0915",
+              "Rp": "14.021",
+              "t0": "2308.351209",
+              "b": "0.869",
+              "tDur": "2.587",
+              "a/R*": "5.86",
+              "R*": "1.4030",
+              "u1": "0.358",
+              "u2": "0.280",
+              "MES": "543.301",
+              "K19": "1",
+              "PapI": "3",
+              "Prob": "Prob",
+              "Simbad": "Simbad",
+              "_RA": "127.57879",
+              "_DE": "+22.23591"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "Zink2021_C5_t1": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "212110888",
+              "CAMP": "5",
+              "CAND": "212110888.01",
+              "MUTI": "1",
+              "Score": "0.88",
+              "Per": "2.995635",
+              "Ratio": "0.0912",
+              "Rad": "13.973",
+              "t0": "2308.351170",
+              "b": "0.870",
+              "MajAxis": "5.85",
+              "tDur": "0.108",
+              "R*": "1.4030",
+              "M*": "1.210",
+              "Teff": "6139.0",
+              "logg": "4.2260",
+              "FeH": "0.023",
+              "SpT": "F9",
+              "VFlag": "KP"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "HU2020_C5_t3": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "212110888",
+              "ID": "212110888.01",
+              "Planet": "K2-34 b",
+              "Rp/R*": "0.09010",
+              "Per": "2.99563720",
+              "r_Per": "3",
+              "SpT": "F9",
+              "Teff": "6139",
+              "Rstar": "1.403",
+              "Mstar": "1.210",
+              "Lstar": "2.507",
+              "a": "0.043316",
+              "Fp": "1334.682",
+              "Rp": "13.762",
+              "PCat": "2",
+              "Simbad": "Simbad",
+              "_RA": "127.57877",
+              "_DE": "+22.23591"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "211916756",
+              "ID": "211916756.01",
+              "Planet": "K2-95 b",
+              "Rp/R*": "0.07770",
+              "Per": "10.13446000",
+              "r_Per": "3",
+              "SpT": "M3",
+              "Teff": "3576",
+              "Rstar": "0.415",
+              "Mstar": "0.405",
+              "Lstar": "0.025",
+              "a": "0.067849",
+              "Fp": "5.487",
+              "Rp": "3.483",
+              "PCat": "2",
+              "Simbad": "Simbad",
+              "_RA": "129.36274",
+              "_DE": "+18.97668"
+            }
+          ]
+        }
+      },
+      "HU2025_C5_t5": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "NEA": "NEA",
+              "EPIC": "212110888",
+              "Camp": "5",
+              "GaiaDR3": "665757593450097920",
+              "2MASS": "08301891+2214092",
+              "RAJ2000": "127.578789",
+              "e_RAJ2000": "0.379297",
+              "DEJ2000": "+22.235914",
+              "e_DEJ2000": "0.295155",
+              "Dist": "342.197327",
+              "e_Dist": "3.659729",
+              "E_Dist": "3.001739",
+              "Teff": "6082",
+              "e_Teff": "178",
+              "logg": "4.246",
+              "e_logg": "0.076",
+              "[Fe/H]": "0.027",
+              "e_[Fe/H]": "0.217",
+              "Lstar": "2.365875",
+              "e_Lstar": "0.189932",
+              "Rstar": "1.384",
+              "e_Rstar": "0.100",
+              "Mstar": "1.206",
+              "e_Mstar": "0.098",
+              "Np": "0",
+              "SimbadName": "EPIC 212110888"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "NEA": "NEA",
+              "EPIC": "211916756",
+              "Camp": "5",
+              "GaiaDR3": "659744295638254336",
+              "2MASS": "08372705+1858360",
+              "RAJ2000": "129.362735",
+              "e_RAJ2000": "1.041025",
+              "DEJ2000": "+18.976673",
+              "e_DEJ2000": "0.700585",
+              "Dist": "178.428253",
+              "e_Dist": "2.360779",
+              "E_Dist": "2.051590",
+              "Teff": "3382",
+              "e_Teff": "99",
+              "logg": "4.824",
+              "e_logg": "0.029",
+              "[Fe/H]": "-0.016",
+              "e_[Fe/H]": "0.217",
+              "Lstar": "0.022019",
+              "e_Lstar": "0.000906",
+              "Rstar": "0.412",
+              "e_Rstar": "0.013",
+              "Mstar": "0.408",
+              "e_Mstar": "0.014",
+              "Np": "1",
+              "SimbadName": "EPIC 211916756"
+            }
+          ]
+        }
+      },
+      "HU2025_C5_t6": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 50,
+          "rows": [
+            {
+              "NEA": "NEA",
+              "KIC": "1026957",
+              "KOI": "958.01",
+              "Rp": "2.457",
+              "e_Rp": "0.187",
+              "Per": "21.621",
+              "e_Per": "0.776",
+              "Sp": "13.445",
+              "e_Sp": "1.297",
+              "Simbad": "Simbad",
+              "_RA": "291.25446",
+              "_DE": "+36.74358"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1717722",
+              "KOI": "3145.01",
+              "Rp": "1.605",
+              "e_Rp": "0.280",
+              "Per": "4.561",
+              "e_Per": "0.131",
+              "Sp": "73.281",
+              "e_Sp": "41.229",
+              "Simbad": "Simbad",
+              "_RA": "290.61794",
+              "_DE": "+37.28908"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.02",
+              "Rp": "1.470",
+              "e_Rp": "0.350",
+              "Per": "12.962",
+              "e_Per": "0.318",
+              "Sp": "55.709",
+              "e_Sp": "5.989",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.01",
+              "Rp": "1.661",
+              "e_Rp": "0.275",
+              "Per": "21.854",
+              "e_Per": "0.588",
+              "Sp": "28.611",
+              "e_Sp": "3.078",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1721157",
+              "KOI": "4644.01",
+              "Rp": "1.088",
+              "e_Rp": "0.126",
+              "Per": "3.439",
+              "e_Per": "0.101",
+              "Sp": "163.134",
+              "e_Sp": "15.762",
+              "Simbad": "Simbad",
+              "_RA": "291.45735",
+              "_DE": "+37.20683"
+            }
+          ]
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 50,
+          "rows": [
+            {
+              "NEA": "NEA",
+              "KIC": "1026957",
+              "KOI": "958.01",
+              "Rp": "2.457",
+              "e_Rp": "0.187",
+              "Per": "21.621",
+              "e_Per": "0.776",
+              "Sp": "13.445",
+              "e_Sp": "1.297",
+              "Simbad": "Simbad",
+              "_RA": "291.25446",
+              "_DE": "+36.74358"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1717722",
+              "KOI": "3145.01",
+              "Rp": "1.605",
+              "e_Rp": "0.280",
+              "Per": "4.561",
+              "e_Per": "0.131",
+              "Sp": "73.281",
+              "e_Sp": "41.229",
+              "Simbad": "Simbad",
+              "_RA": "290.61794",
+              "_DE": "+37.28908"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.02",
+              "Rp": "1.470",
+              "e_Rp": "0.350",
+              "Per": "12.962",
+              "e_Per": "0.318",
+              "Sp": "55.709",
+              "e_Sp": "5.989",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.01",
+              "Rp": "1.661",
+              "e_Rp": "0.275",
+              "Per": "21.854",
+              "e_Per": "0.588",
+              "Sp": "28.611",
+              "e_Sp": "3.078",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1721157",
+              "KOI": "4644.01",
+              "Rp": "1.088",
+              "e_Rp": "0.126",
+              "Per": "3.439",
+              "e_Per": "0.101",
+              "Sp": "163.134",
+              "e_Sp": "15.762",
+              "Simbad": "Simbad",
+              "_RA": "291.45735",
+              "_DE": "+37.20683"
+            }
+          ]
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 50,
+          "rows": [
+            {
+              "NEA": "NEA",
+              "KIC": "1026957",
+              "KOI": "958.01",
+              "Rp": "2.457",
+              "e_Rp": "0.187",
+              "Per": "21.621",
+              "e_Per": "0.776",
+              "Sp": "13.445",
+              "e_Sp": "1.297",
+              "Simbad": "Simbad",
+              "_RA": "291.25446",
+              "_DE": "+36.74358"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1717722",
+              "KOI": "3145.01",
+              "Rp": "1.605",
+              "e_Rp": "0.280",
+              "Per": "4.561",
+              "e_Per": "0.131",
+              "Sp": "73.281",
+              "e_Sp": "41.229",
+              "Simbad": "Simbad",
+              "_RA": "290.61794",
+              "_DE": "+37.28908"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.02",
+              "Rp": "1.470",
+              "e_Rp": "0.350",
+              "Per": "12.962",
+              "e_Per": "0.318",
+              "Sp": "55.709",
+              "e_Sp": "5.989",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.01",
+              "Rp": "1.661",
+              "e_Rp": "0.275",
+              "Per": "21.854",
+              "e_Per": "0.588",
+              "Sp": "28.611",
+              "e_Sp": "3.078",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1721157",
+              "KOI": "4644.01",
+              "Rp": "1.088",
+              "e_Rp": "0.126",
+              "Per": "3.439",
+              "e_Per": "0.101",
+              "Sp": "163.134",
+              "e_Sp": "15.762",
+              "Simbad": "Simbad",
+              "_RA": "291.45735",
+              "_DE": "+37.20683"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 50,
+          "rows": [
+            {
+              "NEA": "NEA",
+              "KIC": "1026957",
+              "KOI": "958.01",
+              "Rp": "2.457",
+              "e_Rp": "0.187",
+              "Per": "21.621",
+              "e_Per": "0.776",
+              "Sp": "13.445",
+              "e_Sp": "1.297",
+              "Simbad": "Simbad",
+              "_RA": "291.25446",
+              "_DE": "+36.74358"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1717722",
+              "KOI": "3145.01",
+              "Rp": "1.605",
+              "e_Rp": "0.280",
+              "Per": "4.561",
+              "e_Per": "0.131",
+              "Sp": "73.281",
+              "e_Sp": "41.229",
+              "Simbad": "Simbad",
+              "_RA": "290.61794",
+              "_DE": "+37.28908"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.02",
+              "Rp": "1.470",
+              "e_Rp": "0.350",
+              "Per": "12.962",
+              "e_Per": "0.318",
+              "Sp": "55.709",
+              "e_Sp": "5.989",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1718189",
+              "KOI": "993.01",
+              "Rp": "1.661",
+              "e_Rp": "0.275",
+              "Per": "21.854",
+              "e_Per": "0.588",
+              "Sp": "28.611",
+              "e_Sp": "3.078",
+              "Simbad": "Simbad",
+              "_RA": "290.72867",
+              "_DE": "+37.25267"
+            },
+            {
+              "NEA": "NEA",
+              "KIC": "1721157",
+              "KOI": "4644.01",
+              "Rp": "1.088",
+              "e_Rp": "0.126",
+              "Per": "3.439",
+              "e_Per": "0.101",
+              "Sp": "163.134",
+              "e_Sp": "15.762",
+              "Simbad": "Simbad",
+              "_RA": "291.45735",
+              "_DE": "+37.20683"
+            }
+          ]
+        }
+      },
+      "HU2025_C5_t7": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "Kruse2019_C5_t7": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "212110888",
+              "m_EPIC": "1",
+              "C": "5",
+              "Per": "2.99563720",
+              "t0": "2141.351251",
+              "Dur": "2.4768",
+              "Depth": "7493.0",
+              "Rp/R*": "0.09010",
+              "Rp": "13.700",
+              "R*": "1.4000",
+              "a/R*": "6.515",
+              "Sinc": "1360.00",
+              "Simbad": "Simbad",
+              "_RA": "127.57879",
+              "_DE": "+22.23591"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "211916756",
+              "m_EPIC": "1",
+              "C": "5",
+              "Per": "10.13446000",
+              "t0": "2140.740400",
+              "Dur": "2.8500",
+              "Depth": "7050.0",
+              "Rp/R*": "0.07770",
+              "Rp": "1.920",
+              "R*": "0.2260",
+              "a/R*": "26.500",
+              "Sinc": "8.90",
+              "Simbad": "Simbad",
+              "_RA": "129.36273",
+              "_DE": "+18.97667"
+            }
+          ]
+        }
+      },
+      "Kruse2019_C5_t9": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "Petigura2018_C5_t2": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "Mayo2018_Planets": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "Barros2016_t3": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "Epic": "212110888",
+              "mag": "11.44",
+              "RAJ2000": "08 30 18.9048",
+              "DEJ2000": "+22 14 09.2688",
+              "Per": "2.99529334",
+              "Epoch": "7144.3485727",
+              "Depth": "0.731",
+              "e_Depth": "0.006",
+              "T1-4": "2.475",
+              "e_T1-4": "0.027",
+              "T1-2": "0.673",
+              "e_T1-2": "0.022",
+              "Sec": "-",
+              "Gra": "-",
+              "Simbad": "Simbad"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "Barros2016_t5": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        }
+      },
+      "Dattilo2019_C5_t3": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "212110888",
+              "Num": "1",
+              "Per": "2.995699968",
+              "Time": "2344.298520",
+              "Dur": "2.425574500",
+              "Label": "C",
+              "Camp": "5",
+              "Rp/R*": "0.083220173",
+              "IP": "7.0018e-01"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "211916756",
+              "Num": "1",
+              "Per": "10.134741750",
+              "Time": "2338.148224",
+              "Dur": "2.698176100",
+              "Label": "C",
+              "Camp": "5",
+              "Rp/R*": "0.073441183",
+              "IP": "8.9001e-01"
+            }
+          ]
+        }
+      },
+      "ReinholdHekker2020_C5": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 0,
+          "rows": []
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "211916756",
+              "Campaign": "5",
+              "Teff": "3501",
+              "logg": "5.05",
+              "Prot": "23.85",
+              "e_Prot": "3.27",
+              "HPeak": "0.55",
+              "Rvar": "1.52",
+              "Kpmag": "15.50",
+              "GMAG": "9.49",
+              "_RA": "129.36274",
+              "_DE": "+18.97668"
+            }
+          ]
+        }
+      },
+      "Zink2020_C5_t1": {
+        "target_211407372": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "211407372",
+              "Np": "0",
+              "CDPP10": "384.359",
+              "f_CDPP10": "",
+              "CDPP15": "332.937",
+              "f_CDPP15": "",
+              "CDPP20": "286.198",
+              "CDPP25": "283.045",
+              "CDPP30": "252.721",
+              "f_CDPP30": "",
+              "CDPP40": "238.894",
+              "f_CDPP40": "",
+              "CDPP50": "209.996",
+              "f_CDPP50": "",
+              "CDPP60": "202.730",
+              "f_CDPP60": "",
+              "CDPP70": "187.710",
+              "f_CDPP70": "",
+              "CDPP80": "186.711",
+              "f_CDPP80": "",
+              "CDPP90": "178.454",
+              "f_CDPP90": "",
+              "CDPP100": "172.866",
+              "_RA": "126.16297",
+              "_DE": "+11.75381"
+            }
+          ]
+        },
+        "ph_comp_211732823": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "211732823",
+              "Np": "0",
+              "CDPP10": "95.623",
+              "f_CDPP10": "",
+              "CDPP15": "86.201",
+              "f_CDPP15": "",
+              "CDPP20": "81.435",
+              "CDPP25": "77.105",
+              "CDPP30": "72.145",
+              "f_CDPP30": "",
+              "CDPP40": "68.808",
+              "f_CDPP40": "",
+              "CDPP50": "69.488",
+              "f_CDPP50": "",
+              "CDPP60": "66.275",
+              "f_CDPP60": "",
+              "CDPP70": "64.721",
+              "f_CDPP70": "",
+              "CDPP80": "61.472",
+              "f_CDPP80": "",
+              "CDPP90": "60.514",
+              "f_CDPP90": "",
+              "CDPP100": "58.037",
+              "_RA": "129.19667",
+              "_DE": "+16.36603"
+            }
+          ]
+        },
+        "ctrl_K2_34_212110888": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "212110888",
+              "Np": "1",
+              "CDPP10": "78.129",
+              "f_CDPP10": "",
+              "CDPP15": "64.160",
+              "f_CDPP15": "",
+              "CDPP20": "57.470",
+              "CDPP25": "49.584",
+              "CDPP30": "49.828",
+              "f_CDPP30": "",
+              "CDPP40": "44.384",
+              "f_CDPP40": "",
+              "CDPP50": "40.092",
+              "f_CDPP50": "",
+              "CDPP60": "36.559",
+              "f_CDPP60": "",
+              "CDPP70": "34.906",
+              "f_CDPP70": "",
+              "CDPP80": "33.454",
+              "f_CDPP80": "",
+              "CDPP90": "31.818",
+              "f_CDPP90": "",
+              "CDPP100": "31.335",
+              "_RA": "127.57877",
+              "_DE": "+22.23591"
+            }
+          ]
+        },
+        "ctrl_K2_95_211916756": {
+          "ok": true,
+          "n_rows": 1,
+          "rows": [
+            {
+              "EPIC": "211916756",
+              "Np": "0",
+              "CDPP10": "839.947",
+              "f_CDPP10": "",
+              "CDPP15": "711.455",
+              "f_CDPP15": "",
+              "CDPP20": "691.006",
+              "CDPP25": "567.749",
+              "CDPP30": "563.519",
+              "f_CDPP30": "",
+              "CDPP40": "494.073",
+              "f_CDPP40": "",
+              "CDPP50": "421.945",
+              "f_CDPP50": "",
+              "CDPP60": "386.673",
+              "f_CDPP60": "",
+              "CDPP70": "346.928",
+              "f_CDPP70": "",
+              "CDPP80": "331.327",
+              "f_CDPP80": "",
+              "CDPP90": "311.205",
+              "f_CDPP90": "",
+              "CDPP100": "297.775",
+              "_RA": "129.36274",
+              "_DE": "+18.97668"
+            }
+          ]
+        }
+      }
+    },
+    "epic_211732823": {},
+    "galex_coverage_ctrl_600arcsec": {
+      "ok": true,
+      "source": "II/335/table2",
+      "n_rows": 0,
+      "dropped": 0,
+      "rows": []
+    }
+  },
+  "part2_planethunters_c5": {
+    "board_threads_discovered": 98,
+    "skipped_later_campaign_threads": [
+      {
+        "did": "DPH0001ff3",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001fj3",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001fyy",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001ibm",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001ibn",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001ici",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001icw",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001id0",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001idt",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001ie0",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001ien",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001l3k",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001l5s",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001l6i",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001l71",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      },
+      {
+        "did": "DPH0001l84",
+        "title": "[LATER-CAMPAIGN-OR-TESS-REDACTED]"
+      }
+    ],
+    "selected_c5_or_general_threads": {
+      "DPH00002x1": "K2 mission data",
+      "DPH00005yc": "Questions about K2 data on Planet Hunters",
+      "DPH000079d": "The BKJD 1955 false transit data glitch",
+      "DPH00008gd": "K2 ET finds",
+      "DPH00008iz": "New K1 periodic transits",
+      "DPH00008lz": "K2 asteroid candidates",
+      "DPH0000jdq": "Transit/Flare",
+      "DPH0000t5g": "RR Lyrae & Cepheid variables in the Kepler K2 data set",
+      "DPH0000yf8": "Interesting LCs - Possible collision of comets or planetesimals and transitional disks?",
+      "DPH00019on": "C5 K2 Finds",
+      "DPH0001a3a": "Asteroid Flyby Kepler K2 Campaing 5 Epic212088849",
+      "DPH0001ajo": "Epic 211694449 Rare Double Mode RR Lyrae (RRd) in Campaign 5",
+      "DPH0001epn": "A K2 session at #aas227",
+      "DPH0001f9k": "A new web site devoted to the search for Earth-like planets around Proxima Centauri.",
+      "DPH0001ic9": "Q1-1 #Cepheid Transitingplanet",
+      "DPH0001icb": "Q1-1 #variable #transitingplanet",
+      "DPH0001idd": "A website for the WTF Star"
+    },
+    "dph00019on_deep_analysis": {
+      "title": "C5 K2 Finds",
+      "pages_scanned": 1,
+      "n_unique_c5_epics": 651,
+      "sample_c5_epics": [
+        "211230123",
+        "211305568",
+        "211307080",
+        "211307091",
+        "211307207",
+        "211307956",
+        "211308771",
+        "211309924",
+        "211309989",
+        "211310019",
+        "211310208",
+        "211310806"
+      ],
+      "target_211407372_hits": [],
+      "epic_211732823_contexts": [
+        {
+          "page": 1,
+          "snippet": "pth 0.0012, duration about 5 hours, U-shaped. EPIC 211682544 P=50.82 days, depth 0.0007, duration about 3.5 hours, transit at BKJD 2312.57 and 2363.39 EPIC 211685045 P=0.769 days, depth 0.025, starting at BKJD 2306.85 EPIC 211713099 P=8.56286 days, depth 0.0055, starting at 2308.15 , maybe TTV's present EPIC 211719362 P=0.20114 days, depth 0.004, duration about 5 hours, starting at 2306.876 EPIC 211719484 P=0.361 days, depth 0.006, starting at BKJD 2306.99 EPIC 211731027 Maybe single transit at BKJD 2309.35, depth 0.01, duration 5.5 hours. EPIC 211732823 Maybe long transit at BKJD 2311.3, depth 0.0007, duration 18 hours, another short one at BKJD 2365.2, depth 0.0007, duration about 2.5 hours. EPIC 211733267 P=8.658 days, depth 0.007, duration about 2.5 hours, starting at BKJD 2311.93 EPIC 211736671 P=4.7334 days, depth 0.0008, starting at BKJD 2307.4, probably TTV's present EPIC 211743521 Maybe single transit at BKJD 2342.66, depth 0.0006, duration about 5.5 hours. EPIC 211754321 maybe single transit at BKJD 2330.25 EPIC 211755473 Maybe period 26.24 days, starting at BKJD 2326.85, depth 0.0018, duration abo"
+        },
+        {
+          "page": 1,
+          "snippet": "Single transit at BKJD 2363.35, depth 0.0097, duration about 3.5 hours. EPIC 211611158 Period about 52.71 days, starting at BKJD 2326.17, depth 0.0007, duration about 5.5 hours. EPIC 211633458 Single long transit at BKJD 2368.78, depth 0.001, duration about 11 hours, U-shaped. EPIC 211643038 Single transit or glitch at BKJD 2343.4, depth 0.004, duration about 0.9 days. EPIC 211680698 Period 50.92 days, starting at BKJD 2327.49, depth 0.0012, duration about 5 hours, U-shaped. EPIC 211719362 Period 0.20114 days, depth 0.004, duration about 2 hours. EPIC 211732823 Maybe long transit at BKJD 2311.3, depth 0.0007, duration 18 hours, another short one at BKJD 2365.2, depth 0.0007, duration about 2.5 hours. EPIC 211743521 Maybe single transit at BKJD 2342.66, depth 0.0006, duration about 5.5 hours. EPIC 211755473 Maybe period 26.24 days, starting at BKJD 2326.85, depth 0.0018, duration about 3.5 hours. EPIC 211765775 Period about 43.12 days, starting at BKJD 2329.42, depth 0.0006, duration about 7.5 hours. Other dips seem to be present as well. EPIC 211770795 (mentioned already on page 1), actually seems to be a multiplanet syst"
+        }
+      ],
+      "bkjd_2364_2366_mentions": [
+        {
+          "page": 1,
+          "match": "2364.50",
+          "snippet": "p> 211418290 (P = 5.034) Could be showing signs of moon signals or starspots 211418729 (P = 11.356) 211420635 (T = 2339.44 BKJD) 211424769 (P = 5.177) 211432103 (P = 0.93) 211432167 (P = 5.813) 211442297 211490999 (P = 9.842) 211503363 (T = 2364.50 BKJD) 211509553 perhaps cont./EB 211525389 (P = 8.263) 211536223 EB maybe additional transit at ~2342.49 BKJD 211543770 Could be two signals Eclipsing Binary Candidates: 211309989 maybe additional transit at 2360.87 BKJD 2113108"
+        },
+        {
+          "page": 1,
+          "match": "2364.50",
+          "snippet": "rs, possible period around 49.88 days. EPIC 211496372 Maybe transit at BKJD 2335.75, depth 0.0009, duration about 12.5 hours. EPIC 211496731 Maybe transit at 2317.82 and 2362.85 , depth 0.0024, duration about 6.5 hours, possible period around 45.03 days. (Martti: 211503363 (T = 2364.50 BKJD)) EPIC 211503363 Obvious transit at BKJD 2364.52, depth 0.0039, duration about 0.93 days, nicely U-shaped. So this seems to be a good long period planet candidate.) EPIC 211503470 Maybe transit at BKJD 2353.13, depth 0.0003, duration about 3.5 hours, but probably contamination. E"
+        },
+        {
+          "page": 1,
+          "match": "2364.52",
+          "snippet": "496372 Maybe transit at BKJD 2335.75, depth 0.0009, duration about 12.5 hours. EPIC 211496731 Maybe transit at 2317.82 and 2362.85 , depth 0.0024, duration about 6.5 hours, possible period around 45.03 days. (Martti: 211503363 (T = 2364.50 BKJD)) EPIC 211503363 Obvious transit at BKJD 2364.52, depth 0.0039, duration about 0.93 days, nicely U-shaped. So this seems to be a good long period planet candidate.) EPIC 211503470 Maybe transit at BKJD 2353.13, depth 0.0003, duration about 3.5 hours, but probably contamination. EPIC 211505089 Period about 24.46 days, starting at BKJ"
+        },
+        {
+          "page": 1,
+          "match": "2365.2",
+          "snippet": "rting at 2306.876 EPIC 211719484 P=0.361 days, depth 0.006, starting at BKJD 2306.99 EPIC 211731027 Maybe single transit at BKJD 2309.35, depth 0.01, duration 5.5 hours. EPIC 211732823 Maybe long transit at BKJD 2311.3, depth 0.0007, duration 18 hours, another short one at BKJD 2365.2, depth 0.0007, duration about 2.5 hours. EPIC 211733267 P=8.658 days, depth 0.007, duration about 2.5 hours, starting at BKJD 2311.93 EPIC 211736671 P=4.7334 days, depth 0.0008, starting at BKJD 2307.4, probably TTV's present EPIC 211743521 Maybe single transit at BKJD 2342.66,"
+        },
+        {
+          "page": 1,
+          "match": "2366",
+          "snippet": "12115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitches: BKJD 2312.9 (examples: 212027371 212020391 ) BKJD 2315.09 (examples 211943037 211933861 ) BKJD 2334.9 dull glitch BKJD 2340.02 BKJD 2353.15 BKJD 2361.45 Posted <time datetim"
+        },
+        {
+          "page": 1,
+          "match": "2364.49",
+          "snippet": "r\" alt=\"JKD\" src=\"https://static.zooniverse.org/www.zooniverse.org/assets/simple-avatar.jpg\" width=20 height=20 /> by JKD 211503363 - already mentioned on page 1 as a PC It is another long-period PC - Signal: 2364.49 BKJD, Duration: 24.51 hrs, Signal Depth: 5073 ppm having an interesting tiny signal (Moon ?) at 2362.89 BKJD, Duration ~4.41 hrs and a Signal Depth of ~1387 ppm Posted November 22, 2015 2:04 PM <li id=56538528"
+        },
+        {
+          "page": 1,
+          "match": "2364.865",
+          "snippet": "n solar units min-max 0.645 1.08 period in days min-max 10.291 10.291 duration in hours min-max 3.159 3.335 Edit: these more blended transit ranges were remove from the P=10.29x fit: 2333.980 to 2334.1137 BJD 2354.570 to 2354.7037 BJD 2364.865 to 2364.9987 BJD Posted December 2, 2015 4:58 PM"
+        },
+        {
+          "page": 1,
+          "match": "2364.9987",
+          "snippet": "s min-max 0.645 1.08 period in days min-max 10.291 10.291 duration in hours min-max 3.159 3.335 Edit: these more blended transit ranges were remove from the P=10.29x fit: 2333.980 to 2334.1137 BJD 2354.570 to 2354.7037 BJD 2364.865 to 2364.9987 BJD Posted December 2, 2015 4:58 PM <l"
+        },
+        {
+          "page": 1,
+          "match": "2364.51",
+          "snippet": "by ajamyajax Re 211503363 from Martti's list: this one looks much like the other longer duration single transits posted. Same PC chances, too. So maybe a 5.28Re planet candidate here if a 0.73X R_sol star. s1=2364.51 p1=3489.44 d1=0.90 (21.6 hours) EPIC, 2MASS, J mag, H mag, K mag, J - H, H - K, (J-H spectral type, stellar mass est) (H-K spectral type, stellar mass est) 211503363 , 2MASS J08300163+1311116 , 11.788 , 11.262 , 11.249 , 0.526 , 0.013 , ('K3V', 0.81) , ('B8V', 3.4) Semi-Major A"
+        },
+        {
+          "page": 1,
+          "match": "2365.01",
+          "snippet": "nt\"> by JKD 211929741 - PC at Signal ~2365.01 BKJD Duration ~7.355 hrs Signal Depth: ~2700 ppm Posted December 20, 2015 6:34 PM <img class=\"avatar\" alt=\"a"
+        },
+        {
+          "page": 1,
+          "match": "2364.52",
+          "snippet": "ours, possible period around 49.88 days. EPIC 211496372 Maybe transit at BKJD 2335.75. EPIC 211496731 Maybe transit at 2317.82 and 2362.85, depth 0.0024, duration about 6.5 hours, possible period around 45.03 days. (As mentioned by Martti: EPIC 211503363 Obvious transit at BKJD 2364.52, depth 0.0039, duration about 0.93 days, nicely U-shaped. So this seems to be a good long period planet candidate.) EPIC 211503470 Maybe transit at BKJD 2353.13, depth 0.0003, duration about 3.5 hours, but probably contamination. EPIC 211505089 Period about 24.46 days, starting at BKJ"
+        },
+        {
+          "page": 1,
+          "match": "2365.2",
+          "snippet": "211680698 Period 50.92 days, starting at BKJD 2327.49, depth 0.0012, duration about 5 hours, U-shaped. EPIC 211719362 Period 0.20114 days, depth 0.004, duration about 2 hours. EPIC 211732823 Maybe long transit at BKJD 2311.3, depth 0.0007, duration 18 hours, another short one at BKJD 2365.2, depth 0.0007, duration about 2.5 hours. EPIC 211743521 Maybe single transit at BKJD 2342.66, depth 0.0006, duration about 5.5 hours. EPIC 211755473 Maybe period 26.24 days, starting at BKJD 2326.85, depth 0.0018, duration about 3.5 hours. EPIC 211765775 Period about 43.12 days"
+        },
+        {
+          "page": 1,
+          "match": "2365",
+          "snippet": "2 Per NEA, K2 Targets within search area: EPIC Number RA [decimal degrees] Dec [decimal degrees] Distance [arc sec] Kepler-band [mag] Campaign Number 211328748 130.2354 10.4224 0.08 9.947 5 211328433 130.2665 10.4162 112.36 14.063 5 211326602 130.2365 10.3820 145.41 16.505 5 Note this star designated BD+10 1849 on Simbad: Spectral type G5, Proper motions mas/yr : -47.8 23.2 Posted January 5, 2016 5:41 PM"
+        },
+        {
+          "page": 1,
+          "match": "2364.532082",
+          "snippet": "/p> The resulting transit times are given below: transit number | time (BJD - 2454833) (d) | error (d) 1 2309.003149 0.002 11 2335.438678 0.002 20 2359.233431 0.002 2 2311.646586 0.002 12 2338.086679 0.002 21 2361.883401 0.002 3 2314.298377 0.002 13 2340.726312 0.002 22 2364.532082 0.002 5 2319.583082 0.002 14 2343.371913 0.002 23 2367.185826 0.002 6 2322.222289 0.002 16 2348.662627 0.002 24 2369.826189 0.002 7 2324.869328 0.002 17 2351.304915 0.002 25 2372.483078 0.002 8 2327.511984 0.002 18 2353.945483 0.002 26 2375.133549 0.002 10 2332.79"
+        }
+      ],
+      "glitch_artifact_notes": [
+        {
+          "page": 1,
+          "match": "glitch",
+          "snippet": "2313.24. Another (different) transit at BKJD 2367.9. Also P3=18.4498 days, starting at BKJD 2324.775, duration 4.4 hours, depth 0.0024, P4=0.3956 days, starting at BKJD 2307.749, duration 1.4 hours, depth 0.0008. (EPIC 211307956 Probably bad glitch at BKJD 2343.5, also for EPIC 211230123) (Martti: 211309989 EB maybe additional transit at 2360.87 BKJD) EPIC 211311054 Very fast occuring dips, period about 0.145 days, depth only 0.0009. I assume contamination by a BGEB. (Martti: 211311380 Multi (T1 = 2309.00 BKJD), (T2 = 2319.27 BKJD), (T3 = 2353.94 BKJD) could be more or c"
+        },
+        {
+          "page": 1,
+          "match": "glitch",
+          "snippet": "7, duration about 5.5 hours. EPIC 211623903 P=0.808 days, depth 0.025, starting at BKJD 2306.86 EPIC 211633458 Single long transit at BKJD 2368.78, depth 0.001, duration about 11 hours, U-shaped. EPIC 211643038 Single transit or glitch at BKJD 2343.4, depth 0.004, duration about 0.9 days. EPIC 211680698 Period 50.92 days, starting at BKJD 2327.49, depth 0.0012, duration about 5 hours, U-shaped. EPIC 211682544 P=50.82 days, depth 0.0007, duration about 3.5 hours, transit at BKJD 2312.57 and 2363.39 EPIC 211685045 P=0.769 days, depth 0.025, starting at BKJD 23"
+        },
+        {
+          "page": 1,
+          "match": "glitch",
+          "snippet": "hours.. EPIC 211833449 P=0.2673 days, depth 0.03, starting at 2306.86 EPIC 211842983 maybe single transit at BKJD 2322.3, depth 0.0005 EPIC 211846823 P=40.12 days, depth 0.0003, starting at BKJD 2312.95 (although this might be a glitch, I've seen this feature on other stars as well, for example 211829827) EPIC 211886472 P=19.64 days, depth 0.0057, starting at BKJD 2319.38 EPIC 211892898 single long transit at BKJD 2356.4, depth 0.0075, duration about 2.5 days, U-shaped EPIC 211893543 Maybe period 29.25 days, starting at BKJD 2329.9, depth 0.0004, duration ab"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "p>211896553 HB (HeartBeat binary) 211911323 LPV 211932036 just pulsating, but nice weird looking pattern in the LC 211934173 looks like an EB, but the period is not constant, I don't know what's going on here??? 211973251 Asteroid crossings at BKJD 2314.97 211977950 Asteroid crossings at BKJD 2308.14 (earlier numbers not reported, no time for it, with some exceptions) 211994890 Asteroid crossings at BKJD 2316.75, 2319.24, 2322.79, 2324.78 211996783 Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "PV 211932036 just pulsating, but nice weird looking pattern in the LC 211934173 looks like an EB, but the period is not constant, I don't know what's going on here??? 211973251 Asteroid crossings at BKJD 2314.97 211977950 Asteroid crossings at BKJD 2308.14 (earlier numbers not reported, no time for it, with some exceptions) 211994890 Asteroid crossings at BKJD 2316.75, 2319.24, 2322.79, 2324.78 211996783 Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "s not constant, I don't know what's going on here??? 211973251 Asteroid crossings at BKJD 2314.97 211977950 Asteroid crossings at BKJD 2308.14 (earlier numbers not reported, no time for it, with some exceptions) 211994890 Asteroid crossings at BKJD 2316.75, 2319.24, 2322.79, 2324.78 211996783 Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 23"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "crossings at BKJD 2314.97 211977950 Asteroid crossings at BKJD 2308.14 (earlier numbers not reported, no time for it, with some exceptions) 211994890 Asteroid crossings at BKJD 2316.75, 2319.24, 2322.79, 2324.78 211996783 Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Aste"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "crossings at BKJD 2308.14 (earlier numbers not reported, no time for it, with some exceptions) 211994890 Asteroid crossings at BKJD 2316.75, 2319.24, 2322.79, 2324.78 211996783 Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Aste"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "ot reported, no time for it, with some exceptions) 211994890 Asteroid crossings at BKJD 2316.75, 2319.24, 2322.79, 2324.78 211996783 Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 jus"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "p> 211994890 Asteroid crossings at BKJD 2316.75, 2319.24, 2322.79, 2324.78 211996783 Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 just a few single points (but up to 4.0) 2120876"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "Asteroid crossings at BKJD 2354.56 211998489 Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 just a few single points (but up to 4.0) 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "Asteroid crossings at BKJD 2322.2 211998490 Asteroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 just a few single points (but up to 4.0) 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "steroid crossings at BKJD 2330.17 212006447 Asteroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 just a few single points (but up to 4.0) 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid cross"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "steroid crossings at BKJD 2320.0, 2336.73, 2347.76 (or comet breakup parts?) 212020650 Asteroid crossings at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 just a few single points (but up to 4.0) 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossi"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "gs at BKJD 2325.74 212021131 Asteroid crossings at BKJD 2335.68 212022229 Asteroid crossings at BKJD 2330.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 just a few single points (but up to 4.0) 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid c"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "0.33 212022746 Asteroid crossings at BKJD 2380.74 212028281 just a few single points (but up to 4.0) 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 236"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "212028281 just a few single points (but up to 4.0) 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitche"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "/p> 212087677 Asteroid crossings at BKJD 2327.53 212088849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitches: BKJD 2312.9 (examples: 212027371 2120"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "88849 interesting inverse transit at BKJD 2316.6 212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitches: BKJD 2312.9 (examples: 212027371 212020391 ) BKJD 2315.09 (examples 211943037 211933861 )"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "212104651 maybe Asteroid crossings at BKJD 2316.35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitches: BKJD 2312.9 (examples: 212027371 212020391 ) BKJD 2315.09 (examples 211943037 211933861 ) BKJD 2334.9 dull glitch BKJD 2340.02"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": ".35 and 2361.44 212115220 Asteroid crossing at BKJD 2350.25 212146679 Asteroid crossing at BKJD 2342.37 212171121 maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitches: BKJD 2312.9 (examples: 212027371 212020391 ) BKJD 2315.09 (examples 211943037 211933861 ) BKJD 2334.9 dull glitch BKJD 2340.02 BKJD 2353.15 BKJD 2361.45"
+        },
+        {
+          "page": 1,
+          "match": "Glitch",
+          "snippet": "maybe small Asteroid crossing at BKJD 2323.975 212174021 Asteroid crossing at BKJD 2312.03 212178048 Asteroid crossing at BKJD 2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitches: BKJD 2312.9 (examples: 212027371 212020391 ) BKJD 2315.09 (examples 211943037 211933861 ) BKJD 2334.9 dull glitch BKJD 2340.02 BKJD 2353.15 BKJD 2361.45 Posted November 3, 2015 8:37 PM <li id=56392d4e1cd228270b000069"
+        },
+        {
+          "page": 1,
+          "match": "glitch",
+          "snippet": "2342.49 228682493 maybe DN , around BKJD 2366 228682494 maybe DN , around BKJD 2347 Glitches: BKJD 2312.9 (examples: 212027371 212020391 ) BKJD 2315.09 (examples 211943037 211933861 ) BKJD 2334.9 dull glitch BKJD 2340.02 BKJD 2353.15 BKJD 2361.45 Posted November 3, 2015 8:37 PM <img class=\"avatar\" alt=\"JKD\" src=\"https://static.zooniverse.org/www.zooniverse.org/as"
+        },
+        {
+          "page": 1,
+          "match": "Asteroid",
+          "snippet": "/JKD\"> by JKD 211310208 - maybe an Asteroid crossing at 2326.65 BKJD Posted November 3, 2015 9:55 PM <img class=\"avatar\" alt=\"ajamyajax\" src=\"https://thumbnails.zooniverse.org/50x50/panoptes-uploads.zooniverse.org/pr"
+        },
+        {
+          "page": 1,
+          "match": "glitch",
+          "snippet": "211311380 from Martti's list and a possible MPC: is a tough one to figure. There is an intriguing possible transit overlap around 2353.9x that is causing a greater flux reduction than the depth of the first event. And others could be affect by glitches or the corrective software algorithm (note the possible inverted transit pictured below). The stellar parameters I get do vary however. Yet an estimate of ~12Re for the larger possible transit using a ~2.8X R_sol star seems reasonable. Maybe this is a brown dwarf system(?) Edit: of course that radius could mean a Jupiter also. The nea"
+        }
+      ]
+    },
+    "other_c5_threads_scanned": {
+      "DPH00002x1": {
+        "title": "K2 mission data",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH00005yc": {
+        "title": "Questions about K2 data on Planet Hunters",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH000079d": {
+        "title": "The BKJD 1955 false transit data glitch",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH00008gd": {
+        "title": "K2 ET finds",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH00008iz": {
+        "title": "New K1 periodic transits",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH00008lz": {
+        "title": "K2 asteroid candidates",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0000jdq": {
+        "title": "Transit/Flare",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0000t5g": {
+        "title": "RR Lyrae & Cepheid variables in the Kepler K2 data set",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 1,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0000yf8": {
+        "title": "Interesting LCs - Possible collision of comets or planetesimals and transitional disks?",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0001a3a": {
+        "title": "Asteroid Flyby Kepler K2 Campaing 5 Epic212088849",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 1,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0001ajo": {
+        "title": "Epic 211694449 Rare Double Mode RR Lyrae (RRd) in Campaign 5",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 1,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0001epn": {
+        "title": "A K2 session at #aas227",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0001f9k": {
+        "title": "A new web site devoted to the search for Earth-like planets around Proxima Centauri.",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0001ic9": {
+        "title": "Q1-1 #Cepheid Transitingplanet",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0001icb": {
+        "title": "Q1-1 #variable #transitingplanet",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      },
+      "DPH0001idd": {
+        "title": "A website for the WTF Star",
+        "pages_scanned": 1,
+        "n_unique_c5_epics": 0,
+        "target_hits": [],
+        "bkjd2365_or_ch53_mentions": []
+      }
+    }
+  },
+  "part3_c5_artifacts_drn_everest_ch53": {
+    "kepler_c5_drn": {
+      "keplergo_c5_drn_md": {
+        "url": "https://raw.githubusercontent.com/KeplerGO/KeplerScienceWebsite/master/content/pages/k2-data-release-notes.md",
+        "status": 404
+      },
+      "keplergo_c5_drn_html": {
+        "url": "https://keplerscience.arc.nasa.gov/k2-data-release-notes.html",
+        "status": 0
+      },
+      "keplergo_k2_fields": {
+        "url": "https://raw.githubusercontent.com/KeplerGO/KeplerScienceWebsite/master/content/pages/k2-fields.md",
+        "status": 404
+      },
+      "keplergo_focal_plane": {
+        "url": "https://raw.githubusercontent.com/KeplerGO/KeplerScienceWebsite/master/content/pages/the-kepler-space-telescope.md",
+        "status": 404
+      }
+    },
+    "everest_k2_code": {
+      "everest_k2_py": {
+        "url": "https://raw.githubusercontent.com/rodluger/everest/master/everest/missions/k2/k2.py",
+        "status": 200,
+        "bytes": 80040,
+        "relevant_excerpts": [
+          "raryFile\nimport random\nimport os\nimport sys\nimport shutil\nimport time\nimport logging\nlog = logging.getLogger(__name__)\n\n__all__ = ['Setup', 'Season', 'Breakpoints', 'GetData', 'GetNeighbors',\n           'Statistics', 'TargetDirectory', 'HasShortCadence', 'DVSFile',\n           'InjectionStatistics', 'HDUCards', 'CSVFile', 'FITSFile', 'FITSUrl',\n           'CDPP', 'GetTargetCBVs', 'FitCBVs', 'PlanetStatistics',\n           'StatsToCSV']\n\n\nd",
+          "args):\n    '''\n    Returns the campaign number for a given EPIC target.\n\n    '''\n\n    return Campaign(EPIC, **kwargs)\n\n\ndef Breakpoints(EPIC, season=None, cadence='lc', **kwargs):\n    '''\n\n    Returns the location of the breakpoints for a given target.\n\n    :param int EPIC: The EPIC ID number\n    :param str cadence: The light curve cadence. Default `lc`\n\n    .. note :: The number corresponding to a given breakpoint is the num",
+          "t.\n\n    '''\n\n    return Campaign(EPIC, **kwargs)\n\n\ndef Breakpoints(EPIC, season=None, cadence='lc', **kwargs):\n    '''\n\n    Returns the location of the breakpoints for a given target.\n\n    :param int EPIC: The EPIC ID number\n    :param str cadence: The light curve cadence. Default `lc`\n\n    .. note :: The number corresponding to a given breakpoint is the number \\\n              of cadences *since the beginning of the campaign*.",
+          "et: %s.\"\n                % campaign)\n    else:\n        campaign = season\n\n    # Select LC or SC\n    if cadence == 'lc':\n        breakpoints = {\n            0: [665],          # OK\n            1: [2210],         # OK\n            2: [2042],         # OK\n            3: [2140],         # OK\n            4: [520, 2153],    # OK\n            5: [1774],         # OK\n            6: [2143],         #",
+          "# OK\n            1: [2210],         # OK\n            2: [2042],         # OK\n            3: [2140],         # OK\n            4: [520, 2153],    # OK\n            5: [1774],         # OK\n            6: [2143],         # OK\n            7: [1192, 2319],   # OK\n            8: [1950],         # OK\n            91: [],\n            92: [],\n            101: [],           # NO DATA\n            102: [],",
+          "17: [1640],        # OK\n            18: []             # Short campaign\n        }\n    elif cadence == 'sc':\n        breakpoints = {\n            0: np.array([3753,  11259,  15012,  18765,  60048,            # OK\n                         63801,  67554,  71307, 75060,  78815,\n                         82566,  86319,  90072, 93825,  97578,\n                         101331, 105084, 108",
+          "# OK\n            18: []             # Short campaign\n        }\n    elif cadence == 'sc':\n        breakpoints = {\n            0: np.array([3753,  11259,  15012,  18765,  60048,            # OK\n                         63801,  67554,  71307, 75060,  78815,\n                         82566,  86319,  90072, 93825,  97578,\n                         101331, 105084, 108837]),\n            1: np.array([8044,   12066,  16088,  20135,  24132,  28154,",
+          "17: [],\n            18: []\n        }\n    else:\n        raise ValueError(\"Invalid value for the cadence.\")\n\n    # Return\n    if campaign in breakpoints:\n        return breakpoints[campaign]\n    else:\n        return None\n\n\ndef CDPP(flux, mask=[], cadence='lc'):\n    '''\n    Compute the proxy 6-hr CDPP metric.\n\n    :param array_like flux: The flux array to compute the CDPP for\n    :param array_like mas",
+          "}\n    else:\n        raise ValueError(\"Invalid value for the cadence.\")\n\n    # Return\n    if campaign in breakpoints:\n        return breakpoints[campaign]\n    else:\n        return None\n\n\ndef CDPP(flux, mask=[], cadence='lc'):\n    '''\n    Compute the proxy 6-hr CDPP metric.\n\n    :param array_like flux: The flux array to compute the CDPP for\n    :param array_like mask: The indices to be masked\n    :para",
+          "e.\")\n\n    # Return\n    if campaign in breakpoints:\n        return breakpoints[campaign]\n    else:\n        return None\n\n\ndef CDPP(flux, mask=[], cadence='lc'):\n    '''\n    Compute the proxy 6-hr CDPP metric.\n\n    :param array_like flux: The flux array to compute the CDPP for\n    :param array_like mask: The indices to be masked\n    :param str cadence: The light curve cadence. Default `lc`\n\n    '''\n\n    # 13",
+          "'):\n    '''\n    Compute the proxy 6-hr CDPP metric.\n\n    :param array_like flux: The flux array to compute the CDPP for\n    :param array_like mask: The indices to be masked\n    :param str cadence: The light curve cadence. Default `lc`\n\n    '''\n\n    # 13 cadences is 6.5 hours\n    rmswin = 13\n    # Smooth the data on a 2 day timescale\n    svgwin = 49\n\n    # If short cadence, need to downbin\n    if cadence == 'sc':",
+          "'):\n    '''\n    Compute the proxy 6-hr CDPP metric.\n\n    :param array_like flux: The flux array to compute the CDPP for\n    :param array_like mask: The indices to be masked\n    :param str cadence: The light curve cadence. Default `lc`\n\n    '''\n\n    # 13 cadences is 6.5 hours\n    rmswin = 13\n    # Smooth the data on a 2 day timescale\n    svgwin = 49\n\n    # If short cadence, need to downbin\n    if cadence == 'sc':",
+          "nbin\n    if cadence == 'sc':\n        newsize = len(flux) // 30\n        flux = Downbin(flux, newsize, operation='mean')\n\n    flux_savgol = SavGol(np.delete(flux, mask), win=svgwin)\n    if len(flux_savgol):\n        return Scatter(flux_savgol / np.nanmedian(flux_savgol),\n                       remove_outliers=True, win=rmswin)\n    else:\n        return np.nan\n\n\ndef GetData(EPIC, season=None, cadence='lc', clobber=False, delete_ra",
+          "sff_15', saturated_aperture_name='k2sff_19',\n            max_pixels=75, download_only=False, saturation_tolerance=-0.1,\n            bad_bits=[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17],\n            get_hires=True,\n            get_nearby=True, **kwargs):\n    '''\n    Returns a :py:obj:`DataContainer` instance with the\n    raw data for the target.\n\n    :param int EPIC: The EPIC ID number\n    :param int season: The observing season (ca",
+          "is considered saturated \\\n           if flux is within this fraction of the pixel well depth. \\\n           Default -0.1\n    :param array_like bad_bits: Flagged :py:obj`QUALITY` bits to consider \\\n           outliers when computing the model. \\\n           Default `[1,2,3,4,5,6,7,8,9,11,12,13,14,16,17]`\n    :param bool get_hires: Download a high resolution image of the target? \\\n           Default :py:obj:`True`\n    :param bool get_nearby: Ret",
+          "is considered saturated \\\n           if flux is within this fraction of the pixel well depth. \\\n           Default -0.1\n    :param array_like bad_bits: Flagged :py:obj`QUALITY` bits to consider \\\n           outliers when computing the model. \\\n           Default `[1,2,3,4,5,6,7,8,9,11,12,13,14,16,17]`\n    :param bool get_hires: Download a high resolution image of the target? \\\n           Default :py:obj:`True`\n    :param bool get_nearby: Ret",
+          "= np.array(qdata.field('FLUX'), dtype='float64')\n        fpix_err = np.array(qdata.field('FLUX_ERR'), dtype='float64')\n        qual = np.array(qdata.field('QUALITY'), dtype=int)\n\n        # Get rid of NaNs in the time array by interpolating\n        naninds = np.where(np.isnan(time))\n        time = Interpolate(np.arange(0, len(time)), naninds, time)\n\n        # Get the motion vectors (if available!)\n        pc1 = np.array(qdat",
+          "c_qdata.field('FLUX'), dtype='float64')\n            sc_fpix_err = np.array(sc_qdata.field('FLUX_ERR'), dtype='float64')\n            sc_qual = np.array(sc_qdata.field('QUALITY'), dtype=int)\n            sc_naninds = np.where(np.isnan(sc_time))\n            sc_time = Interpolate(\n                np.arange(0, len(sc_time)), sc_naninds, sc_time)\n            sc_pc1 = np.array(sc_qdata.field('POS_CORR1'), dtype='float64')\n            sc_pc2 =",
+          ", dtype='float64'), axis=1)\n        # Uncertainty of the median:\n        # http://davidmlane.com/hyperstat/A106993.html\n        bkg_err = 1.253 * np.nanmedian(np.array([e[binds] for e in fpix_err],\n                                       dtype='float64'), axis=1) \\\n            / np.sqrt(len(binds[0]))\n        bkg = bkg.reshape(-1, 1)\n        bkg_err = bkg_err.reshape(-1, 1)\n    else:\n        bkg = 0.\n        bkg_err = 0.\n\n    # Make everything",
+          "_err ** 2)\n    flux = np.sum(fpix, axis=1)\n    ferr = np.sqrt(np.sum(fpix_err ** 2, axis=1))\n\n    # Get NaN data points\n    nanmask = np.where(np.isnan(flux) | (flux == 0))[0]\n\n    # Get flagged data points -- we won't train our model on them\n    badmask = []\n    for b in bad_bits:\n        badmask += list(np.where(qual & 2 ** (b - 1))[0])\n\n    # Flag >10 sigma outliers -- same thing.\n    tmpmask = np.array(list(set(np.con"
+        ]
+      },
+      "everest_utils_py": {
+        "url": "https://raw.githubusercontent.com/rodluger/everest/master/everest/missions/k2/utils.py",
+        "status": 200,
+        "bytes": 20979,
+        "relevant_excerpts": [
+          "rt os\nimport subprocess\nimport logging\nimport k2plr as kplr\nlog = logging.getLogger(__name__)\nkplr_client = kplr.API()\n\n__all__ = ['Campaign', 'GetK2Stars', 'GetK2Campaign', 'Channel',\n           'RemoveBackground', 'GetNeighboringChannels', 'GetSources',\n           'GetHiResImage', 'GetCustomAperture',\n           'StatsPicker', 'SaturationFlux', 'Module', 'Channels']\n\n\ndef _range10_90(x):\n    '''\n    Returns the 10th-90th percent",
+          "logging.getLogger(__name__)\nkplr_client = kplr.API()\n\n__all__ = ['Campaign', 'GetK2Stars', 'GetK2Campaign', 'Channel',\n           'RemoveBackground', 'GetNeighboringChannels', 'GetSources',\n           'GetHiResImage', 'GetCustomAperture',\n           'StatsPicker', 'SaturationFlux', 'Module', 'Channels']\n\n\ndef _range10_90(x):\n    '''\n    Returns the 10th-90th percentile range of array :py:obj:`x`.\n\n    '''\n\n    x = np.delete(x, np.where",
+          "'RemoveBackground', 'GetNeighboringChannels', 'GetSources',\n           'GetHiResImage', 'GetCustomAperture',\n           'StatsPicker', 'SaturationFlux', 'Module', 'Channels']\n\n\ndef _range10_90(x):\n    '''\n    Returns the 10th-90th percentile range of array :py:obj:`x`.\n\n    '''\n\n    x = np.delete(x, np.where(np.isnan(x)))\n    i = np.argsort(x)\n    a = int(0.1 * len(x))\n    b = int(0.9 * len(x))\n    return x[i][b] - x[i][",
+          "gn, and each item in that list is in turn a list of the \\\n              following: **EPIC number** (:py:class:`int`), \\\n              **Kp magnitude** (:py:class:`float`), **CCD channel number** \\\n              (:py:class:`int`), and **short cadence available** \\\n              (:py:class:`bool`).\n\n    '''\n\n    # Download\n    if clobber:\n        print(\"Downloading K2 star list...\")\n        stars = kplr_client.k2_star_info()\n        print(\"Writ",
+          "with open(f, 'r') as file:\n                lines = file.readlines()\n                if len(lines[0].split(',')) == 4:\n                    # EPIC number, Kp magnitude, channel number,\n                    # short cadence available?\n                    stars = [[int(l.split(',')[0]),\n                              _float(l.split(',')[1]),\n                              int(l.split(',')[2]),\n                              eval(l.split(",
+          "aise Exception('Argument `subcampaign` must be an `int` ' +\n                        'or a `float` in the form `X.Y`')\n\n\ndef Channel(EPIC, campaign=None):\n    '''\n    Returns the channel number for a given EPIC target.\n\n    '''\n\n    if campaign is None:\n        campaign = Campaign(EPIC)\n    if hasattr(campaign, '__len__'):\n        raise AttributeError(\n            \"Please choose a campaign/season for",
+          "t be an `int` ' +\n                        'or a `float` in the form `X.Y`')\n\n\ndef Channel(EPIC, campaign=None):\n    '''\n    Returns the channel number for a given EPIC target.\n\n    '''\n\n    if campaign is None:\n        campaign = Campaign(EPIC)\n    if hasattr(campaign, '__len__'):\n        raise AttributeError(\n            \"Please choose a campaign/season for this target: %s.\" % campaign)\n    try:\n        stars = GetK2Star",
+          "campaign)\n    try:\n        stars = GetK2Stars()[campaign]\n    except KeyError:\n        # Not sure what else to do here!\n        log.warn(\"Unknown channel for target. Defaulting to channel 2.\")\n        return 2\n    i = np.argmax([s[0] == EPIC for s in stars])\n    return stars[i][2]\n\n\ndef Module(EPIC, campaign=None):\n    '''\n    Returns the module number for a given EPIC target.\n\n    '''\n\n    channel = Channel(EPIC, campaign=campaign)\n    n",
+          "campaign)\n    try:\n        stars = GetK2Stars()[campaign]\n    except KeyError:\n        # Not sure what else to do here!\n        log.warn(\"Unknown channel for target. Defaulting to channel 2.\")\n        return 2\n    i = np.argmax([s[0] == EPIC for s in stars])\n    return stars[i][2]\n\n\ndef Module(EPIC, campaign=None):\n    '''\n    Returns the module number for a given EPIC target.\n\n    '''\n\n    channel = Channel(EPIC, campaign=campaign)\n    n",
+          "stars[i][2]\n\n\ndef Module(EPIC, campaign=None):\n    '''\n    Returns the module number for a given EPIC target.\n\n    '''\n\n    channel = Channel(EPIC, campaign=campaign)\n    nums = {2: 1, 3: 5, 4: 9, 6: 13, 7: 17, 8: 21, 9: 25,\n            10: 29, 11: 33, 12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n    for c in [channel, channel - 1, channel",
+          "stars[i][2]\n\n\ndef Module(EPIC, campaign=None):\n    '''\n    Returns the module number for a given EPIC target.\n\n    '''\n\n    channel = Channel(EPIC, campaign=campaign)\n    nums = {2: 1, 3: 5, 4: 9, 6: 13, 7: 17, 8: 21, 9: 25,\n            10: 29, 11: 33, 12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n    for c in [channel, channel - 1, channel",
+          ")\n    nums = {2: 1, 3: 5, 4: 9, 6: 13, 7: 17, 8: 21, 9: 25,\n            10: 29, 11: 33, 12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n    for c in [channel, channel - 1, channel - 2, channel - 3]:\n        if c in nums.values():\n            for mod, chan in nums.items():\n                if chan == c:\n                    return mod\n    return None\n\n\ndef C",
+          "12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n    for c in [channel, channel - 1, channel - 2, channel - 3]:\n        if c in nums.values():\n            for mod, chan in nums.items():\n                if chan == c:\n                    return mod\n    return None\n\n\ndef Channels(module):\n    '''\n    Returns the channels contained in the given K2 module.\n\n    ''",
+          "12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n    for c in [channel, channel - 1, channel - 2, channel - 3]:\n        if c in nums.values():\n            for mod, chan in nums.items():\n                if chan == c:\n                    return mod\n    return None\n\n\ndef Channels(module):\n    '''\n    Returns the channels contained in the given K2 module.\n\n    ''",
+          "12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n    for c in [channel, channel - 1, channel - 2, channel - 3]:\n        if c in nums.values():\n            for mod, chan in nums.items():\n                if chan == c:\n                    return mod\n    return None\n\n\ndef Channels(module):\n    '''\n    Returns the channels contained in the given K2 module.\n\n    ''",
+          "12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n    for c in [channel, channel - 1, channel - 2, channel - 3]:\n        if c in nums.values():\n            for mod, chan in nums.items():\n                if chan == c:\n                    return mod\n    return None\n\n\ndef Channels(module):\n    '''\n    Returns the channels contained in the given K2 module.\n\n    ''",
+          "for mod, chan in nums.items():\n                if chan == c:\n                    return mod\n    return None\n\n\ndef Channels(module):\n    '''\n    Returns the channels contained in the given K2 module.\n\n    '''\n\n    nums = {2: 1, 3: 5, 4: 9, 6: 13, 7: 17, 8: 21, 9: 25,\n            10: 29, 11: 33, 12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22",
+          "s.items():\n                if chan == c:\n                    return mod\n    return None\n\n\ndef Channels(module):\n    '''\n    Returns the channels contained in the given K2 module.\n\n    '''\n\n    nums = {2: 1, 3: 5, 4: 9, 6: 13, 7: 17, 8: 21, 9: 25,\n            10: 29, 11: 33, 12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n\n    if module in nums:\n        r",
+          "nums = {2: 1, 3: 5, 4: 9, 6: 13, 7: 17, 8: 21, 9: 25,\n            10: 29, 11: 33, 12: 37, 13: 41, 14: 45, 15: 49,\n            16: 53, 17: 57, 18: 61, 19: 65, 20: 69, 22: 73,\n            23: 77, 24: 81}\n\n    if module in nums:\n        return [nums[module], nums[module] + 1,\n                nums[module] + 2, nums[module] + 3]\n    else:\n        return None\n\n\ndef KepMag(EPIC, campaign=None):\n    '''\n    Returns the *Kepler*",
+          "aign/season for this target: %s.\" % campaign)\n    if campaign < 3:\n        return True\n    else:\n        return False\n\n\ndef GetNeighboringChannels(channel):\n    '''\n    Returns all channels on the same module as :py:obj:`channel`.\n\n    '''\n\n    x = divmod(channel - 1, 4)[1]\n    return channel + np.array(range(-x, -x + 4), dtype=int)\n\n\ndef MASTRADec(ra, dec, darcsec, stars_only=False):\n    '''\n    Detect"
+        ]
+      },
+      "everest_sys_py": {
+        "url": "https://raw.githubusercontent.com/rodluger/everest/master/everest/missions/k2/sysrem.py",
+        "status": 200,
+        "bytes": 8495,
+        "relevant_excerpts": [
+          "print_function, absolute_import, \\\n     unicode_literals\nfrom ...config import EVEREST_DAT\nfrom ...utils import InitLog\nfrom .utils import GetK2Campaign, Campaign, Channels\nimport os\nimport numpy as np\nimport matplotlib.pyplot as pl\nfrom scipy.signal import savgol_filter\nimport logging\nlog = logging.getLogger(__name__)\n\n\ndef GetChunk(time, breakpoints, b, mask=[]):\n    '''\n    Returns the indices corresponding to a giv",
+          "mport matplotlib.pyplot as pl\nfrom scipy.signal import savgol_filter\nimport logging\nlog = logging.getLogger(__name__)\n\n\ndef GetChunk(time, breakpoints, b, mask=[]):\n    '''\n    Returns the indices corresponding to a given light curve chunk.\n\n    :param int b: The index of the chunk to return\n\n    '''\n\n    M = np.delete(np.arange(len(time)), mask, axis=0)\n    if b > 0:\n        res = M[(M > breakpoints[b - 1]) &",
+          "mport matplotlib.pyplot as pl\nfrom scipy.signal import savgol_filter\nimport logging\nlog = logging.getLogger(__name__)\n\n\ndef GetChunk(time, breakpoints, b, mask=[]):\n    '''\n    Returns the indices corresponding to a given light curve chunk.\n\n    :param int b: The index of the chunk to return\n\n    '''\n\n    M = np.delete(np.arange(len(time)), mask, axis=0)\n    if b > 0:\n        res = M[(M > breakpoints[b - 1]) &",
+          "s the indices corresponding to a given light curve chunk.\n\n    :param int b: The index of the chunk to return\n\n    '''\n\n    M = np.delete(np.arange(len(time)), mask, axis=0)\n    if b > 0:\n        res = M[(M > breakpoints[b - 1]) & (M <= breakpoints[b])]\n    else:\n        res = M[M <= breakpoints[b]]\n    return res\n\n\ndef GetStars(campaign, module, model='nPLD', **kwargs):\n    '''\n    Returns de-trended light curves for a",
+          "m int b: The index of the chunk to return\n\n    '''\n\n    M = np.delete(np.arange(len(time)), mask, axis=0)\n    if b > 0:\n        res = M[(M > breakpoints[b - 1]) & (M <= breakpoints[b])]\n    else:\n        res = M[M <= breakpoints[b]]\n    return res\n\n\ndef GetStars(campaign, module, model='nPLD', **kwargs):\n    '''\n    Returns de-trended light curves for all stars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the chan",
+          "m int b: The index of the chunk to return\n\n    '''\n\n    M = np.delete(np.arange(len(time)), mask, axis=0)\n    if b > 0:\n        res = M[(M > breakpoints[b - 1]) & (M <= breakpoints[b])]\n    else:\n        res = M[M <= breakpoints[b]]\n    return res\n\n\ndef GetStars(campaign, module, model='nPLD', **kwargs):\n    '''\n    Returns de-trended light curves for all stars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the chan",
+          "nge(len(time)), mask, axis=0)\n    if b > 0:\n        res = M[(M > breakpoints[b - 1]) & (M <= breakpoints[b])]\n    else:\n        res = M[M <= breakpoints[b]]\n    return res\n\n\ndef GetStars(campaign, module, model='nPLD', **kwargs):\n    '''\n    Returns de-trended light curves for all stars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the channel numbers\n    channels = Channels(module)",
+          "kwargs):\n    '''\n    Returns de-trended light curves for all stars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the channel numbers\n    channels = Channels(module)\n    assert channels is not None, \"No channels available on this module.\"\n\n    # Get the EPIC numbers\n    all = GetK2Campaign(campaign)\n    stars = np.array([s[0] for s in all if s[2] in channels and",
+          "e-trended light curves for all stars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the channel numbers\n    channels = Channels(module)\n    assert channels is not None, \"No channels available on this module.\"\n\n    # Get the EPIC numbers\n    all = GetK2Campaign(campaign)\n    stars = np.array([s[0] for s in all if s[2] in channels and\n                      os.path.exists(\n        os.p",
+          "e-trended light curves for all stars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the channel numbers\n    channels = Channels(module)\n    assert channels is not None, \"No channels available on this module.\"\n\n    # Get the EPIC numbers\n    all = GetK2Campaign(campaign)\n    stars = np.array([s[0] for s in all if s[2] in channels and\n                      os.path.exists(\n        os.p",
+          "tars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the channel numbers\n    channels = Channels(module)\n    assert channels is not None, \"No channels available on this module.\"\n\n    # Get the EPIC numbers\n    all = GetK2Campaign(campaign)\n    stars = np.array([s[0] for s in all if s[2] in channels and\n                      os.path.exists(\n        os.path.join(EVEREST_DAT, 'k2', 'c%02d' % int(campaign),",
+          "tars on a given module in\n    a given campaign.\n\n    '''\n\n    # Get the channel numbers\n    channels = Channels(module)\n    assert channels is not None, \"No channels available on this module.\"\n\n    # Get the EPIC numbers\n    all = GetK2Campaign(campaign)\n    stars = np.array([s[0] for s in all if s[2] in channels and\n                      os.path.exists(\n        os.path.join(EVEREST_DAT, 'k2', 'c%02d' % int(campaign),",
+          "nels is not None, \"No channels available on this module.\"\n\n    # Get the EPIC numbers\n    all = GetK2Campaign(campaign)\n    stars = np.array([s[0] for s in all if s[2] in channels and\n                      os.path.exists(\n        os.path.join(EVEREST_DAT, 'k2', 'c%02d' % int(campaign),\n                     ('%09d' % s[0])[:4] + '00000',\n                     ('%09d' % s[0])[4:], model + '.npz'))], dtype=int)\n    N = len(stars)",
+          "z')\n\n        # Get the data\n        data = np.load(nf)\n        t = data['time']\n        if n == 0:\n            time = t\n            breakpoints = data['breakpoints']\n\n        # Get de-trended light curve\n        y = data['fraw'] - data['model']\n        err = data['fraw_err']\n\n        # De-weight outliers and bad timestamps\n        m = np.array(list(set(np.concatenate([data['outmask'], data['badmask'],",
+          "z')\n\n        # Get the data\n        data = np.load(nf)\n        t = data['time']\n        if n == 0:\n            time = t\n            breakpoints = data['breakpoints']\n\n        # Get de-trended light curve\n        y = data['fraw'] - data['model']\n        err = data['fraw_err']\n\n        # De-weight outliers and bad timestamps\n        m = np.array(list(set(np.concatenate([data['outmask'], data['badmask'],",
+          "y = data['fraw'] - data['model']\n        err = data['fraw_err']\n\n        # De-weight outliers and bad timestamps\n        m = np.array(list(set(np.concatenate([data['outmask'], data['badmask'],\n                                              data['nanmask'],\n                                              data['transitmask']]))),\n                     dtype=int)\n\n        # Interpolate over the outliers\n        y = np.interp(t, np.delete(t, m),",
+          "y = data['fraw'] - data['model']\n        err = data['fraw_err']\n\n        # De-weight outliers and bad timestamps\n        m = np.array(list(set(np.concatenate([data['outmask'], data['badmask'],\n                                              data['nanmask'],\n                                              data['transitmask']]))),\n                     dtype=int)\n\n        # Interpolate over the outliers\n        y = np.interp(t, np.delete(t, m),",
+          "# De-weight outliers and bad timestamps\n        m = np.array(list(set(np.concatenate([data['outmask'], data['badmask'],\n                                              data['nanmask'],\n                                              data['transitmask']]))),\n                     dtype=int)\n\n        # Interpolate over the outliers\n        y = np.interp(t, np.delete(t, m), np.delete(y, m))\n        err = np.interp(t, np.delete(t, m), np",
+          "st(set(np.concatenate([data['outmask'], data['badmask'],\n                                              data['nanmask'],\n                                              data['transitmask']]))),\n                     dtype=int)\n\n        # Interpolate over the outliers\n        y = np.interp(t, np.delete(t, m), np.delete(y, m))\n        err = np.interp(t, np.delete(t, m), np.delete(err, m))\n\n        # Append to our running lists\n        fluxes.",
+          "d to our running lists\n        fluxes.append(y)\n        errors.append(err)\n        kpars.append(data['kernel_params'])\n\n    return time, breakpoints, np.array(fluxes), \\\n           np.array(errors), np.array(kpars)\n\n\ndef SysRem(time, flux, err, ncbv=5, niter=50, sv_win=999,\n           sv_order=3, **kwargs):\n    '''\n    Applies :py:obj:`SysRem` to a given set of light curves.\n\n    :param array_like time: The time arr"
+        ]
+      },
+      "everest_config_py": {
+        "url": "https://raw.githubusercontent.com/rodluger/everest/master/everest/config.py",
+        "status": 200,
+        "bytes": 2158,
+        "relevant_excerpts": [
+          "RF\")))\n\n#: The MAST url where the light curves are published\nMAST_ROOT = 'https://archive.stsci.edu/hlsps/everest/v2/'\n\n#: Everest quality bit: masked because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_R",
+          "RF\")))\n\n#: The MAST url where the light curves are published\nMAST_ROOT = 'https://archive.stsci.edu/hlsps/everest/v2/'\n\n#: Everest quality bit: masked because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_R",
+          "T_ROOT = 'https://archive.stsci.edu/hlsps/everest/v2/'\n\n#: Everest quality bit: masked because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everes",
+          "/archive.stsci.edu/hlsps/everest/v2/'\n\n#: Everest quality bit: masked because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN =",
+          "/archive.stsci.edu/hlsps/everest/v2/'\n\n#: Everest quality bit: masked because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN =",
+          "ality bit: masked because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "because a Kepler flag was raised\nQUALITY_BAD = 23\n#: Everest quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "st quality bit: masked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "asked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "asked because data was NaN\nQUALITY_NAN = 24\n#: Everest quality bit: masked because data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "ause data was an outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          "outlier\nQUALITY_OUT = 25\n#: Everest quality bit: masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27",
+          ": masked in the original model (for recursive PLD only)\nQUALITY_REC = 26\n#: Everest quality bit: masked transit cadence\nQUALITY_TRN = 27"
+        ]
+      },
+      "repo_k2_files": [
+        "docs/everest_k2sff.jpg",
+        "docs/k2-14b_chains.png",
+        "docs/k2-14b_corner.png",
+        "docs/k2.rst",
+        "docs/k2_download.rst",
+        "docs/k2_init.rst",
+        "docs/k2_k2.rst",
+        "docs/k2_pbs.rst",
+        "docs/k2_pipelines.rst",
+        "docs/k2_run.rst",
+        "docs/k2_sysrem.rst",
+        "docs/k2_utils.rst",
+        "docs/masksolve.rst",
+        "everest/masksolve.py",
+        "everest/missions/k2",
+        "everest/missions/k2/__init__.py",
+        "everest/missions/k2/download.pbs",
+        "everest/missions/k2/download.sh",
+        "everest/missions/k2/k2.py",
+        "everest/missions/k2/pbs.py",
+        "everest/missions/k2/pipelines.py",
+        "everest/missions/k2/publish.pbs",
+        "everest/missions/k2/publish.sh",
+        "everest/missions/k2/run.pbs",
+        "everest/missions/k2/run.sh",
+        "everest/missions/k2/slurm.py",
+        "everest/missions/k2/sysrem.py",
+        "everest/missions/k2/tables",
+        "everest/missions/k2/tables/c00.stars",
+        "everest/missions/k2/tables/c00_everest1.cdpp",
+        "everest/missions/k2/tables/c00_everest1.out",
+        "everest/missions/k2/tables/c00_k2sff.cdpp",
+        "everest/missions/k2/tables/c00_k2sff.out",
+        "everest/missions/k2/tables/c00_nPLD.cdpp",
+        "everest/missions/k2/tables/c00_nPLD.sc.cdpp",
+        "everest/missions/k2/tables/c01.stars",
+        "everest/missions/k2/tables/c01_everest1.cdpp",
+        "everest/missions/k2/tables/c01_everest1.out",
+        "everest/missions/k2/tables/c01_k2sff.cdpp",
+        "everest/missions/k2/tables/c01_k2sff.out",
+        "everest/missions/k2/tables/c01_nPLD.cdpp",
+        "everest/missions/k2/tables/c01_nPLD.sc.cdpp",
+        "everest/missions/k2/tables/c02.stars",
+        "everest/missions/k2/tables/c02_everest1.cdpp",
+        "everest/missions/k2/tables/c02_everest1.out",
+        "everest/missions/k2/tables/c02_k2sff.cdpp",
+        "everest/missions/k2/tables/c02_k2sff.out",
+        "everest/missions/k2/tables/c02_nPLD.cdpp",
+        "everest/missions/k2/tables/c02_nPLD.sc.cdpp",
+        "everest/missions/k2/tables/c03.stars",
+        "everest/missions/k2/tables/c03_everest1.cdpp",
+        "everest/missions/k2/tables/c03_everest1.out",
+        "everest/missions/k2/tables/c03_k2sc.cdpp",
+        "everest/missions/k2/tables/c03_k2sc.out",
+        "everest/missions/k2/tables/c03_k2sff.cdpp",
+        "everest/missions/k2/tables/c03_k2sff.out",
+        "everest/missions/k2/tables/c03_nPLD.cdpp",
+        "everest/missions/k2/tables/c03_nPLD.sc.cdpp",
+        "everest/missions/k2/tables/c04.stars",
+        "everest/missions/k2/tables/c04_everest1.cdpp"
+      ]
+    },
+    "keplergo_docs": {
+      "matching_paths": [
+        "content/data/campaigns/c5",
+        "content/data/campaigns/c5/GO5001_Kilic.docx",
+        "content/data/campaigns/c5/GO5001_Kilic.pdf",
+        "content/data/campaigns/c5/GO5002_RodriguezLopez.docx",
+        "content/data/campaigns/c5/GO5002_RodriguezLopez.pdf",
+        "content/data/campaigns/c5/GO5003_Schaefer.docx",
+        "content/data/campaigns/c5/GO5003_Schaefer.pdf",
+        "content/data/campaigns/c5/GO5004_Schaefer.docx",
+        "content/data/campaigns/c5/GO5004_Schaefer.pdf",
+        "content/data/campaigns/c5/GO5006_Schlieder.docx",
+        "content/data/campaigns/c5/GO5006_Schlieder.pdf",
+        "content/data/campaigns/c5/GO5007_Winn.docx",
+        "content/data/campaigns/c5/GO5007_Winn.pdf",
+        "content/data/campaigns/c5/GO5011_Beichman.docx",
+        "content/data/campaigns/c5/GO5011_Beichman.pdf",
+        "content/data/campaigns/c5/GO5012_Wright.docx",
+        "content/data/campaigns/c5/GO5012_Wright.pdf",
+        "content/data/campaigns/c5/GO5017_Kawaler.docx",
+        "content/data/campaigns/c5/GO5017_Kawaler.pdf",
+        "content/data/campaigns/c5/GO5018_Cochran.docx",
+        "content/data/campaigns/c5/GO5018_Cochran.pdf",
+        "content/data/campaigns/c5/GO5019_Giampapa.docx",
+        "content/data/campaigns/c5/GO5019_Giampapa.pdf",
+        "content/data/campaigns/c5/GO5020_Stello.docx",
+        "content/data/campaigns/c5/GO5020_Stello.pdf",
+        "content/data/campaigns/c5/GO5021_Cochran.docx",
+        "content/data/campaigns/c5/GO5021_Cochran.pdf",
+        "content/data/campaigns/c5/GO5022_Burke.docx",
+        "content/data/campaigns/c5/GO5022_Burke.pdf",
+        "content/data/campaigns/c5/GO5023_Dhital.docx",
+        "content/data/campaigns/c5/GO5023_Dhital.pdf",
+        "content/data/campaigns/c5/GO5024_Lodieu.docx",
+        "content/data/campaigns/c5/GO5024_Lodieu.pdf",
+        "content/data/campaigns/c5/GO5026_Scholz.docx",
+        "content/data/campaigns/c5/GO5026_Scholz.pdf",
+        "content/data/campaigns/c5/GO5027_Scaringi.docx",
+        "content/data/campaigns/c5/GO5027_Scaringi.pdf",
+        "content/data/campaigns/c5/GO5029_Charbonneau.docx",
+        "content/data/campaigns/c5/GO5029_Charbonneau.pdf",
+        "content/data/campaigns/c5/GO5030_Patience.docx",
+        "content/data/campaigns/c5/GO5030_Patience.pdf",
+        "content/data/campaigns/c5/GO5031_Mathieu.docx",
+        "content/data/campaigns/c5/GO5031_Mathieu.pdf",
+        "content/data/campaigns/c5/GO5032_Stauffer.docx",
+        "content/data/campaigns/c5/GO5032_Stauffer.pdf",
+        "content/data/campaigns/c5/GO5033_Howard.docx",
+        "content/data/campaigns/c5/GO5033_Howard.pdf",
+        "content/data/campaigns/c5/GO5034_Peterson.docx",
+        "content/data/campaigns/c5/GO5034_Peterson.pdf",
+        "content/data/campaigns/c5/GO5035_Murphy.docx",
+        "content/data/campaigns/c5/GO5035_Murphy.pdf",
+        "content/data/campaigns/c5/GO5036_Gizis.docx",
+        "content/data/campaigns/c5/GO5036_Gizis.pdf",
+        "content/data/campaigns/c5/GO5037_Schaefer.docx",
+        "content/data/campaigns/c5/GO5037_Schaefer.pdf",
+        "content/data/campaigns/c5/GO5038_Edelson.docx",
+        "content/data/campaigns/c5/GO5038_Edelson.pdf",
+        "content/data/campaigns/c5/GO5039_Ramsay.docx",
+        "content/data/campaigns/c5/GO5039_Ramsay.pdf",
+        "content/data/campaigns/c5/GO5040_BarceloForteza.docx"
+      ]
+    },
+    "github_c5_artifact_search": {
+      "gh_issues_211407372": {
+        "status": 200,
+        "total_count": 2,
+        "kept": [
+          {
+            "title_or_repo": "Failing Import of wind Data by Igtimi",
+            "url": "https://github.com/aksajhfduwafe/bugzilla-to-github-issues-test/issues/5745",
+            "snippet": "| Field | Value |\n|---|---|\n| **Reporter** | Fabu (`fabian.kallenbach@sap.com`) |\n| **Assignee** | @axeluhl |\n| **Product** | Sailing Race Analytics |\n| **Component** | Admin Console |\n| **Version** | unspecified |\n| **H"
+          },
+          {
+            "title_or_repo": "Failing Import of wind Data by Igtimi",
+            "url": "https://github.com/eclipse-sailing-analytics/sailing-analytics/issues/5745",
+            "snippet": "| Field | Value |\n|---|---|\n| **Reporter** | Fabu (`fabian.kallenbach@sap.com`) |\n| **Assignee** | @axeluhl |\n| **Product** | Sailing Race Analytics |\n| **Component** | Admin Console |\n| **Version** | unspecified |\n| **H"
+          }
+        ]
+      },
+      "gh_issues_211732823": {
+        "status": 200,
+        "total_count": 0,
+        "kept": []
+      },
+      "gh_issues_LC110421": {
+        "status": 200,
+        "total_count": 77,
+        "kept": [
+          {
+            "title_or_repo": "fix: default loopDetection.enabled to true",
+            "url": "https://github.com/openclaw/openclaw/pull/110421",
+            "snippet": "[Bob] Fix #110337 \u2014 default `loopDetection.enabled` to `true`.\n\n### Problem\nAgents on expensive models ($3/1M input) can burn $30-50/hour stuck in tool retry loops when `loopDetection.enabled` defaults to `false`.\n\n### C"
+          },
+          {
+            "title_or_repo": "Spelling librustdoc",
+            "url": "https://github.com/rust-lang/rust/pull/110421",
+            "snippet": "This is split from https://github.com/rust-lang/rust/pull/110392\n\nThere's one change to src/tools/rustdoc-gui/tester.js which feels like a reasonable thing to piggy-back here."
+          },
+          {
+            "title_or_repo": "Trigger Run 9ffd242a6dfde9f4bd48de41a5224ebe32d30d7a",
+            "url": "https://github.com/TingluoHuang/proxy-test/issues/110421",
+            "snippet": ""
+          },
+          {
+            "title_or_repo": "gh-109888: Fix test_os _kill_with_event() on Windows",
+            "url": "https://github.com/python/cpython/pull/110421",
+            "snippet": "Replace os.kill() with proc.kill() which catchs PermissionError.\n\nRewrite _kill_with_event():\n\n* Use subprocess context manager (\"with proc:\").\n* Use sleeping_retry() to wait until the child process is ready.\n* Rep"
+          },
+          {
+            "title_or_repo": "stay.lnk.to",
+            "url": "https://github.com/AdguardTeam/AdguardFilters/issues/110421",
+            "snippet": "\n### Issue URL (Annoyance)\n [https://stay.lnk.to/TheKidLAROIJustinBieber](https://adguardteam.github.io/AnonymousRedirect/redirect.html?url=https%3A%2F%2Fstay.lnk.to%2FTheKidLAROIJustinBieber)\n\n### Screenshots\n<deta"
+          },
+          {
+            "title_or_repo": "Spring Crash [105.1.1-2511-g747f18b] ",
+            "url": "https://github.com/ZeroK-RTS/CrashReports/issues/110421",
+            "snippet": ""
+          },
+          {
+            "title_or_repo": "eBay Italie : Dreamcast Adattatore HDMI, Convertitore Plug & Play con Supporto VGA e RGBS",
+            "url": "https://github.com/Aur-Dev-re/veille-jeux-retro/issues/110421",
+            "snippet": "![photo](https://i.ebayimg.com/images/g/mhMAAeSw5spq9t6x/s-l225.jpg)\n\n**Plateforme :** eBay Italie\n**Recherche :** Dreamcast\n**Cat\u00e9gorie eBay :** Cables & Adapters\n**Prix :** 57.96 EUR\n**Score de pertinence :** 2.0\n**Mot"
+          },
+          {
+            "title_or_repo": "Update milanote from 2.2.48 to 2.3.0",
+            "url": "https://github.com/Homebrew/homebrew-cask/pull/110421",
+            "snippet": "Created with `brew bump-cask-pr`."
+          }
+        ]
+      },
+      "gh_repos_k2_c5_pope": {
+        "status": 200,
+        "total_count": 0,
+        "kept": []
+      }
+    }
+  }
+}

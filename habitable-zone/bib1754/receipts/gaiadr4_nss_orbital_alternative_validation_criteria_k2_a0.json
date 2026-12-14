@@ -1,0 +1,37 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Source Identifier (DR4)", "unit": null, "ucd": "meta.id;meta.main", "utype": null},
+{"name": "solution_type", "datatype": "char", "xtype": null, "arraysize": "*", "description": "NSS model adopted", "unit": null, "ucd": "meta.note", "utype": null},
+{"name": "solution_origin", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Origin of the solution in the archive", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "model_type", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Type of the selected model (K2A0)", "unit": null, "ucd": "meta.code.class", "utype": null},
+{"name": "strict_sample", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Whether the target belongs to the strict sample", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "dbic_k0", "datatype": "float", "xtype": null, "arraysize": null, "description": "min(BIC K0A*H*) - BIC model", "unit": null, "ucd": "stat.fit", "utype": null},
+{"name": "dbic_k1", "datatype": "float", "xtype": null, "arraysize": null, "description": "min(BIC K1A*H*) - BIC model", "unit": null, "ucd": "stat.fit", "utype": null},
+{"name": "dbic_k1_hp", "datatype": "float", "xtype": null, "arraysize": null, "description": "min(BIC K1A*H+) - BIC model", "unit": null, "ucd": "stat.fit", "utype": null},
+{"name": "dbic_k2_hp", "datatype": "float", "xtype": null, "arraysize": null, "description": "min(BIC K2A0H+) - BIC model", "unit": null, "ucd": "stat.fit", "utype": null},
+{"name": "periodogram_period", "datatype": "float", "xtype": null, "arraysize": null, "description": "Period of the highest peak in the first periodogram", "unit": "d", "ucd": "time.period", "utype": null},
+{"name": "periodogram_log10fap", "datatype": "float", "xtype": null, "arraysize": null, "description": "False alarm probability (log10) of the first periodogram", "unit": null, "ucd": "stat.probability", "utype": null},
+{"name": "periodogram2_period", "datatype": "float", "xtype": null, "arraysize": null, "description": "Period of the highest peak in the second periodogram", "unit": "d", "ucd": "time.period", "utype": null},
+{"name": "periodogram2_log10fap", "datatype": "float", "xtype": null, "arraysize": null, "description": "False alarm probability (log10) of the second periodogram", "unit": null, "ucd": "stat", "utype": null},
+{"name": "reduced_chi2_with_jitter", "datatype": "float", "xtype": null, "arraysize": null, "description": "Reduced chi2 of the model, including the jitter term in the uncertainties", "unit": null, "ucd": "stat.fit.goodness", "utype": null},
+{"name": "reduced_chi2_without_jitter", "datatype": "float", "xtype": null, "arraysize": null, "description": "Reduced chi2 of the model, without the jitter term in the uncertainties", "unit": null, "ucd": "stat.fit.goodness", "utype": null},
+{"name": "dfreq_h3", "datatype": "double", "xtype": null, "arraysize": null, "description": "Frequency difference between the highest peaks in the first periodogram", "unit": "d**-1", "ucd": "stat.value", "utype": null},
+{"name": "dfreq2_h3", "datatype": "double", "xtype": null, "arraysize": null, "description": "Frequency difference between the highest peaks in the second periodogram", "unit": "d**-1", "ucd": "stat.value", "utype": null},
+{"name": "scanangle_ampl_h3", "datatype": "float", "xtype": null, "arraysize": null, "description": "Fitted amplitude of the scan-angle 3rd harmonics in the model", "unit": "mas", "ucd": "stat.param", "utype": null},
+{"name": "scanangle_ampl_h3_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Uncertainty on the amplitude of the scan-angle 3rd harmonics", "unit": "mas", "ucd": "stat.error", "utype": null},
+{"name": "semi_major_axis_h3", "datatype": "float", "xtype": null, "arraysize": null, "description": "Semi-major axis of the first Keplerian in the model", "unit": "mas", "ucd": "stat.param", "utype": null},
+{"name": "semi_major_axis_h3_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Uncertainty on the semi-major axis of the first Keplerian in the scan-angle 3rd harmonics model", "unit": "mas", "ucd": "stat.error", "utype": null},
+{"name": "semi_major_axis2_h3", "datatype": "float", "xtype": null, "arraysize": null, "description": "Semi-major axis of the second Keplerian in the model", "unit": "mas", "ucd": "stat.param", "utype": null},
+{"name": "semi_major_axis2_h3_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Uncertainty on the semi-major axis of the second Keplerian in the scan-angle 3rd harmonics model", "unit": "mas", "ucd": "stat.error", "utype": null},
+{"name": "mass_inner", "datatype": "float", "xtype": null, "arraysize": null, "description": "Mass used for the inner companion to compute the Hill stability criterion", "unit": "solMass", "ucd": "phys.mass", "utype": null},
+{"name": "mass_inner_origin", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Origin of the mass used for the inner companion to compute the Hill stability criterion", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "mass_outer", "datatype": "float", "xtype": null, "arraysize": null, "description": "Mass used for the outer companion to compute the Hill stability criterion", "unit": "solMass", "ucd": "phys.mass", "utype": null},
+{"name": "mass_outer_origin", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Origin of the mass used for the outer companion to compute the Hill stability criterion", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "hill_ratio", "datatype": "float", "xtype": null, "arraysize": null, "description": "Hill stability criterion", "unit": null, "ucd": "phys", "utype": null},
+{"name": "mutual_inclination_posterior", "datatype": "float", "xtype": null, "arraysize": "*", "description": "Posterior probability for the mutual inclination between both orbits.", "unit": null, "ucd": "stat", "utype": null}
+],
+"data":
+[
+
+]
+}

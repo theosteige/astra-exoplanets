@@ -1,0 +1,53 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:09:03 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:09:03	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F692%2FA206&-c=265.59431+%2B57.447771&-c.rs=15&-out.max=5	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=15.	
+#Constraint -out.max=5
+
+#RESOURCE=yCat_36920206
+#Name: J/A+A/692/A206
+#Title: CARMENES input cat. of M dwarfs VIII (Cortes-Contreras+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/692/a206	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/692/a206	    IVOID of underlying data collection
+#INFO	creator=Cortes-Contreras M.	    First author or institution
+#INFO	cites=bibcode:2024A&A...692A.206C	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/692/A206	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36920206	    Dataset identifier that can be used for citation
+#INFO	publication_date=2025-02-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_692_A206_tableb1:
+#Name: J/A+A/692/A206/tableb1
+#Title: Identifiers, spectral types and astrometric data
+#Column	Karmn	(A11)	Karmn identifier	[ucd=meta.id;meta.main]
+#Column	Name	(a24)	Common Name	[ucd=meta.id]
+#Column	GaiaEDR3	(I19)	Gaia EDR3 source identifier	[ucd=meta.id]
+#Column	SpType	(A7)	Spectral type	[ucd=src.spType]
+#Column	r_SpType	(a7)	Reference for spectral type	[ucd=meta.ref;pos.frame]
+#Column	RAJ2000	(A11)	Right ascension (J2000.0)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A11)	Declination (J2000.0)	[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F9.3)	Proper motion in right ascension	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	Proper motion error in right ascension	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	Proper motion in right declination	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	Proper motion error in right declination	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	r_pm	(a8)	Reference for proper motion, in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	Dist	(F8.4)	Distance	[ucd=pos.distance]
+#Column	e_Dist	(F7.4)	Distance error	[ucd=stat.error]
+#Column	r_Dist	(a7)	Reference for distance, in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+Karmn	Name	GaiaEDR3	SpType	r_SpType	RAJ2000	DEJ2000	pmRA	e_pmRA	pmDE	e_pmDE	r_pm	Dist	e_Dist	r_Dist	SimbadName
+ 	 	 	 	 	"h:m:s"	"d:m:s"	mas/yr	mas/yr	mas/yr	mas/yr	 	pc	pc	 	
+-----------	------------------------	-------------------	-------	-------	-----------	-----------	---------	------	---------	------	--------	--------	-------	-------	-----------------------------
+J17423+574 	 2MASSJ17422264+5726521 	1422202558064520576	m0V    	Karmn  	17 42 22.65	+57 26 52.2	   -8.145	 0.018	  -12.400	 0.017	DR3     	 81.2330	 0.0870	DR3    	 2MASSJ17422264+5726521
+

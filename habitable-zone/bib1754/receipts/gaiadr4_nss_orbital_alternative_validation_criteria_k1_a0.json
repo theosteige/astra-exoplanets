@@ -1,0 +1,39 @@
+{"metadata":
+[
+{"name": "source_id", "datatype": "long", "xtype": null, "arraysize": null, "description": "Source Identifier (DR4)", "unit": null, "ucd": "meta.id;meta.main", "utype": null},
+{"name": "solution_type", "datatype": "char", "xtype": null, "arraysize": "*", "description": "NSS model adopted", "unit": null, "ucd": "meta.note", "utype": null},
+{"name": "solution_origin", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Origin of the solution in the archive", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "model_type", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Type of the selected model (K1A0)", "unit": null, "ucd": "meta.code.class", "utype": null},
+{"name": "strict_sample", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Whether the target belongs to the strict sample", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "gold_sample", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Whether the target belongs to the gold sample", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "gaia_candidate_id", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Gaia candidate ID in the format Gaia-ASOI-NNNNN", "unit": null, "ucd": "meta.id", "utype": null},
+{"name": "white_dwarf_candidate", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Whether the companion is a white dwarf candidate", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "dbic_k0", "datatype": "float", "xtype": null, "arraysize": null, "description": "min(BIC K0A*H*) - BIC model", "unit": null, "ucd": "stat.fit", "utype": null},
+{"name": "dbic_k1", "datatype": "float", "xtype": null, "arraysize": null, "description": "min(BIC K1A*H*) - BIC model", "unit": null, "ucd": "stat.fit", "utype": null},
+{"name": "dbic_k1_hp", "datatype": "float", "xtype": null, "arraysize": null, "description": "min(BIC K1A*H+) - BIC model", "unit": null, "ucd": "stat.fit", "utype": null},
+{"name": "periodogram_period", "datatype": "float", "xtype": null, "arraysize": null, "description": "Period of the highest peak in the periodogram", "unit": "d", "ucd": "time.period", "utype": null},
+{"name": "periodogram_log10fap", "datatype": "float", "xtype": null, "arraysize": null, "description": "False alarm probability (log10) of the periodogram", "unit": null, "ucd": "stat.probability", "utype": null},
+{"name": "reduced_chi2_with_jitter", "datatype": "float", "xtype": null, "arraysize": null, "description": "Reduced chi2 of the model, including the jitter term in the uncertainties", "unit": null, "ucd": "stat.fit.goodness", "utype": null},
+{"name": "reduced_chi2_without_jitter", "datatype": "float", "xtype": null, "arraysize": null, "description": "Reduced chi2 of the model, without the jitter term in the uncertainties", "unit": null, "ucd": "stat.fit.goodness", "utype": null},
+{"name": "dfreq_h3", "datatype": "double", "xtype": null, "arraysize": null, "description": "Frequency difference between the highest peaks in the periodogram", "unit": "d**-1", "ucd": "stat.value", "utype": null},
+{"name": "scanangle_ampl_h3", "datatype": "float", "xtype": null, "arraysize": null, "description": "Fitted amplitude of the scan-angle 3rd harmonics in the model", "unit": "mas", "ucd": "stat.param", "utype": null},
+{"name": "scanangle_ampl_h3_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Uncertainty on the amplitude of the scan-angle 3rd harmonics", "unit": "mas", "ucd": "stat.error", "utype": null},
+{"name": "semi_major_axis_h3", "datatype": "float", "xtype": null, "arraysize": null, "description": "Semi-major axis of the Keplerian in the model", "unit": "mas", "ucd": "stat.param", "utype": null},
+{"name": "semi_major_axis_h3_error", "datatype": "float", "xtype": null, "arraysize": null, "description": "Uncertainty on the semi-major axis of the Keplerian in the scan-angle 3rd harmonics model", "unit": "mas", "ucd": "stat.error", "utype": null},
+{"name": "spectral_range", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Colour-based spectral range over which the mixture model is built", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "tier", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Tier (companion mass range) to which the companion belongs", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "metallicity_conditionned", "datatype": "boolean", "xtype": null, "arraysize": null, "description": "Whether the GSP-Spec metallicity has been used for this source to build the mixture model", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "p_dark", "datatype": "float", "xtype": null, "arraysize": null, "description": "Fraction of systems with the same magnitude shift from the main sequence", "unit": null, "ucd": "stat", "utype": null},
+{"name": "c_bright", "datatype": "float", "xtype": null, "arraysize": null, "description": "Fraction of systems fainter than the source that belong to the bright component of the mixture model- capped in the data-poor residual tails", "unit": null, "ucd": "stat", "utype": null},
+{"name": "spectral_type_eem", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Spectral Type from interpolation in EEM(G-Rp)", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "m1_g_rp_eem", "datatype": "float", "xtype": null, "arraysize": null, "description": "Primary mass from interpolation in EEM(G-Rp)", "unit": "solMass", "ucd": "phys.mass", "utype": null},
+{"name": "m1_origin", "datatype": "char", "xtype": null, "arraysize": "*", "description": "Origin of the primary mass used to compute dark-inversion companion mass", "unit": null, "ucd": "meta.record", "utype": null},
+{"name": "m2_dark", "datatype": "float", "xtype": null, "arraysize": null, "description": "Dark-inversion companion mass using photocentric mass function", "unit": "jupiterMass", "ucd": "phys.mass", "utype": null},
+{"name": "p_dark_raw", "datatype": "float", "xtype": null, "arraysize": null, "description": "Fraction of systems with the same magnitude shift from the main sequence", "unit": null, "ucd": "stat", "utype": null},
+{"name": "c_bright_raw", "datatype": "float", "xtype": null, "arraysize": null, "description": "Fraction of systems fainter than the source that belong to the bright component", "unit": null, "ucd": "stat", "utype": null}
+],
+"data":
+[
+
+]
+}

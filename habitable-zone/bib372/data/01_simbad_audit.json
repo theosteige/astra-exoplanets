@@ -1,0 +1,251 @@
+{
+  "generated_utc": "2026-12-14T08:45:00.356342+00:00",
+  "policy": "SIMBAD TAP static metadata only; C18/C16/TESS scrubbed; zero RV/LC/epochs/prohibited hosts",
+  "simbad_mirrors": {
+    "CDS_Strasbourg": {
+      "endpoint": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
+      "ok": false,
+      "elapsed_s": 0.81,
+      "k2_95_recovered": false,
+      "row0": null,
+      "error": "HTTP 404: Not Found"
+    },
+    "CfA_Harvard": {
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "ok": true,
+      "elapsed_s": 0.53,
+      "k2_95_recovered": true,
+      "row0": {
+        "oid": 1091045,
+        "main_id": "K2-95",
+        "otype": "*",
+        "otype_txt": "*",
+        "ra": 129.36273459689,
+        "dec": 18.97667255634,
+        "nbref": 82,
+        "matched_id": "EPIC 211916756"
+      },
+      "error": null
+    }
+  },
+  "positive_control_k2_95": {
+    "oid": 1091045,
+    "n_refs_clean": 77,
+    "n_refs_redacted": 5
+  },
+  "target_epic_211407372": {
+    "direct_id_lookup": {
+      "ok": true,
+      "mirror": "CfA_Harvard",
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "n_rows": 3,
+      "rows": [
+        {
+          "oid": 27049864,
+          "main_id": "UCAC4 509-045751",
+          "otype": "PM*",
+          "otype_txt": "PM*",
+          "ra": 126.16296899333959,
+          "dec": 11.753821856926667,
+          "pmra": -54.667,
+          "pmdec": -50.253,
+          "plx_value": 9.3779,
+          "sp_type": null,
+          "nbref": 2,
+          "matched_id": "2MASS J08243911+1145137"
+        },
+        {
+          "oid": 27049864,
+          "main_id": "UCAC4 509-045751",
+          "otype": "PM*",
+          "otype_txt": "PM*",
+          "ra": 126.16296899333959,
+          "dec": 11.753821856926667,
+          "pmra": -54.667,
+          "pmdec": -50.253,
+          "plx_value": 9.3779,
+          "sp_type": null,
+          "nbref": 2,
+          "matched_id": "Gaia DR3 649234098348072448"
+        },
+        {
+          "oid": 27049864,
+          "main_id": "UCAC4 509-045751",
+          "otype": "PM*",
+          "otype_txt": "PM*",
+          "ra": 126.16296899333959,
+          "dec": 11.753821856926667,
+          "pmra": -54.667,
+          "pmdec": -50.253,
+          "plx_value": 9.3779,
+          "sp_type": null,
+          "nbref": 2,
+          "matched_id": "UCAC4 509-045751"
+        }
+      ]
+    },
+    "cone_180arcsec": {
+      "ok": true,
+      "mirror": "CfA_Harvard",
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "n_rows": 4,
+      "rows": [
+        {
+          "oid": 27049864,
+          "main_id": "UCAC4 509-045751",
+          "otype": "PM*",
+          "otype_txt": "PM*",
+          "ra": 126.16296899333959,
+          "dec": 11.753821856926667,
+          "pmra": -54.667,
+          "pmdec": -50.253,
+          "plx_value": 9.3779,
+          "sp_type": null,
+          "nbref": 2,
+          "sep_arcsec": 1.1881475659089018
+        },
+        {
+          "oid": 30759077,
+          "main_id": "SDSS J082435.91+114530.8",
+          "otype": "G",
+          "otype_txt": "G",
+          "ra": 126.149627,
+          "dec": 11.758562999999999,
+          "pmra": null,
+          "pmdec": null,
+          "plx_value": null,
+          "sp_type": null,
+          "nbref": 1,
+          "sep_arcsec": 49.48880844043124
+        },
+        {
+          "oid": 27049871,
+          "main_id": "UCAC4 509-045753",
+          "otype": "*",
+          "otype_txt": "*",
+          "ra": 126.17728138011876,
+          "dec": 11.73632180843,
+          "pmra": -10.619,
+          "pmdec": -17.507,
+          "plx_value": 1.8186,
+          "sp_type": null,
+          "nbref": 2,
+          "sep_arcsec": 80.63594154518925
+        },
+        {
+          "oid": 6471643,
+          "main_id": "2MASS J08243076+1143355",
+          "otype": "AB?",
+          "otype_txt": "AB?",
+          "ra": 126.12816174721,
+          "dec": 11.72656724659,
+          "pmra": -3.419,
+          "pmdec": -1.559,
+          "plx_value": 0.3216,
+          "sp_type": "M0.0III",
+          "nbref": 4,
+          "sep_arcsec": 155.90831281366096
+        }
+      ]
+    },
+    "target_oids": [
+      27049864
+    ],
+    "neighbor_oids_60arcsec": [
+      30759077
+    ],
+    "target_idents": {
+      "ok": true,
+      "mirror": "CfA_Harvard",
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "n_rows": 5,
+      "rows": [
+        {
+          "oidref": 27049864,
+          "id": "2MASS J08243911+1145137"
+        },
+        {
+          "oidref": 27049864,
+          "id": "AP J08243911+1145137"
+        },
+        {
+          "oidref": 27049864,
+          "id": "Gaia DR3 649234098348072448"
+        },
+        {
+          "oidref": 27049864,
+          "id": "UCAC4 509-045751"
+        },
+        {
+          "oidref": 27049864,
+          "id": "WISE J082439.08+114513.3"
+        }
+      ]
+    },
+    "target_hierarchy": {
+      "ok": true,
+      "mirror": "CfA_Harvard",
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "n_rows": 0,
+      "rows": []
+    },
+    "target_bibliography": {
+      "ok": true,
+      "n_refs": 2,
+      "n_redacted": 0,
+      "refs": [
+        {
+          "oidbib": 413745,
+          "bibcode": "2022ApJS..259...35A",
+          "title": "The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar, and APOGEE-2 Data."
+        },
+        {
+          "oidbib": 412227,
+          "bibcode": "2022AJ....163..152S",
+          "title": "APOGEE Net: An Expanded Spectral Model of Both Low-mass and High-mass Stars."
+        }
+      ]
+    },
+    "neighbor_idents_60arcsec": {
+      "ok": true,
+      "mirror": "CfA_Harvard",
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "n_rows": 1,
+      "rows": [
+        {
+          "oidref": 30759077,
+          "id": "SDSS J082435.91+114530.8"
+        }
+      ]
+    },
+    "neighbor_bibliography_60arcsec": {
+      "ok": true,
+      "n_refs": 1,
+      "n_redacted": 0,
+      "refs": [
+        {
+          "oidbib": 408546,
+          "bibcode": "2022MNRAS.509.3966W",
+          "title": "Galaxy Zoo DECaLS: Detailed visual morphology measurements from volunteers and deep learning for 314 000 galaxies."
+        }
+      ]
+    }
+  },
+  "galactic_kinematics_no_rv": {
+    "l_deg": 212.63309,
+    "b_deg": 25.94959,
+    "pml_cosb_mas_yr": 22.925,
+    "pmb_mas_yr": -70.709,
+    "sep_to_M44_Praesepe_deg": 8.775,
+    "sep_to_M67_deg": 6.522
+  },
+  "comparison_epic_211732823": {
+    "direct_id_lookup": {
+      "ok": true,
+      "mirror": "CfA_Harvard",
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "n_rows": 0,
+      "rows": []
+    }
+  }
+}

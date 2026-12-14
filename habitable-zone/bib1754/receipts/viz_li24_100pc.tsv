@@ -1,0 +1,71 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:08:35 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:08:35	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F533%2F395&-c=265.59431+%2B57.447771&-c.rs=10&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=265.594310+57.447771,rs=10.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_75330395
+#Name: J/MNRAS/533/395
+#Title: Nearby main-sequence stars abundances (Lopez-Valdivia+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/533/395	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/533/395	    IVOID of underlying data collection
+#INFO	creator=Lopez-Valdivia R.	    First author or institution
+#INFO	cites=bibcode:2024MNRAS.533..395L	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/533/395	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.75330395	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-03-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_533_395_table5:
+#Name: J/MNRAS/533/395/table5
+#Title: Stellar parameters and chemical abundances determined in this work
+#Column	Name	(A18)	2MASS identification number	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Teff25	(I4)	Effective temperature at 25 percentile	[ucd=phys.temperature.effective]
+#Column	Teff50	(I4)	Effective temperature at 50 percentile	[ucd=phys.temperature.effective]
+#Column	Teff75	(I4)	Effective temperature at 75 percentile	[ucd=phys.temperature.effective]
+#Column	logg25	(F5.2)	Surface gravity at 25 percentile	[ucd=phys.gravity]
+#Column	logg50	(F5.2)	Surface gravity at 50 percentile	[ucd=phys.gravity]
+#Column	logg75	(F5.2)	Surface gravity at 75 percentile	[ucd=phys.gravity]
+#Column	[M/H]25	(F5.2)	Overall metallicity at 25 percentile	[ucd=phys.abund.Fe]
+#Column	[M/H]50	(F5.2)	Overall metallicity at 50 percentile	[ucd=phys.abund.Fe]
+#Column	[M/H]75	(F5.2)	Overall metallicity at 75 percentile	[ucd=phys.abund.Fe]
+#Column	a25	(F5.2)	alpha elements enhancement at 25 percentile	[ucd=phys.abund]
+#Column	a50	(F5.2)	alpha elements enhancement at 50 percentile	[ucd=phys.abund]
+#Column	a75	(F5.2)	alpha elements enhancement at 75 percentile	[ucd=phys.abund]
+#Column	v25	(F4.1)	Projected rotational velocity at 25 percentile	[ucd=phys.veloc.rotat]
+#Column	v50	(F4.1)	Projected rotational velocity at 50 percentile	[ucd=phys.veloc.rotat]
+#Column	v75	(F4.1)	Projected rotational velocity at 75 percentile	[ucd=phys.veloc.rotat]
+#Column	Mg	(F5.2)	? Mg abundance	[ucd=phys.abund]
+#Column	e_Mg	(F5.2)	? Error on Mg abundance	[ucd=stat.error]
+#Column	o_Mg	(F4.1)	? Number of lines used in abundance determination	[ucd=meta.number]
+#Column	Al	(F5.2)	? Al abundance	[ucd=phys.abund]
+#Column	e_Al	(F5.2)	? Error on Al abundance	[ucd=stat.error]
+#Column	o_Al	(F4.1)	? Number of lines used in abundance determination	[ucd=meta.number]
+#Column	Si	(F5.2)	? Si abundance	[ucd=phys.abund]
+#Column	e_Si	(F5.2)	? Error on Si abundance	[ucd=stat.error]
+#Column	o_Si	(F5.1)	? Number of lines used in abundance determination	[ucd=meta.number]
+#Column	Ca	(F5.2)	? Ca abundance	[ucd=phys.abund]
+#Column	e_Ca	(F5.2)	? Error on Ca abundance	[ucd=stat.error]
+#Column	o_Ca	(F4.1)	? Number of lines used in abundance determination	[ucd=meta.number]
+#Column	Fe	(F5.2)	? Fe abundance	[ucd=phys.abund.Fe]
+#Column	e_Fe	(F5.2)	? Error on Fe abundance	[ucd=stat.error;phys.abund.Fe]
+#Column	o_Fe	(F5.1)	? Number of lines used in abundance determination	[ucd=meta.number]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+Name	RAJ2000	DEJ2000	Teff25	Teff50	Teff75	logg25	logg50	logg75	[M/H]25	[M/H]50	[M/H]75	a25	a50	a75	v25	v50	v75	Mg	e_Mg	o_Mg	Al	e_Al	o_Al	Si	e_Si	o_Si	Ca	e_Ca	o_Ca	Fe	e_Fe	o_Fe	Simbad
+ 	deg	deg	K	K	K	[cm/s2]	[cm/s2]	[cm/s2]	 	 	 	 	 	 	km/s	km/s	km/s	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	
+------------------	----------	----------	----	----	----	-----	-----	-----	-----	-----	-----	-----	-----	-----	----	----	----	-----	-----	----	-----	-----	----	-----	-----	-----	-----	-----	----	-----	-----	-----	------
+2M17422264+5726521	265.594347	+57.447823	4091	4122	4157	 4.74	 4.83	 4.89	-0.12	-0.09	-0.06	 0.02	 0.05	 0.10	 9.8	10.2	10.8	-0.38	 0.16	 2.0	-0.13	 0.12	 3.0	-0.18	 0.14	  8.0	 0.00	 0.07	 3.0	-0.08	 0.10	 14.0	Simbad
+
