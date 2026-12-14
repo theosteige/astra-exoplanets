@@ -1,0 +1,124 @@
+{
+  "outputs": {
+    "eight.csv": "c80b39fd81a49c71ac196da5d68a34d571d1c96edc2eb4ee4e90be6e74b591dc",
+    "exclusions.csv": "379fb9566b64e2a2ee7e40f060473de9832aaebee72f546bbbb66d144696a814",
+    "valid.csv.gz": "6c04f6751383aa07114246832bf7ad7ae140ed46bf055479b2f96ad0a38db788"
+  },
+  "repair": "07bb8e87f1b76b28d146f59c8ee5c818f9f5aad4a608d4d6646f2c3fde55cd9d",
+  "scope": {
+    "parent": "d7598375313296aa79289f061b7f376d4a46fea09188d0cc849cacf8be6fc440",
+    "repair": {
+      "columns": [
+        "target_catname",
+        "obs_start_mjd",
+        "date_night",
+        "file_rootname"
+      ],
+      "filter_missing": "obs_start_mjd",
+      "n": 8,
+      "table": "rv_coord/data/dace_harpn_meta.parquet",
+      "targets": [
+        "K00072",
+        "K00087"
+      ],
+      "valid_n": 2888
+    },
+    "repeat": {
+      "clock": "obs_start_mjd",
+      "columns": [
+        "target_catname",
+        "obs_start_mjd"
+      ],
+      "filters": {
+        "target_catname": [
+          "EP201367065",
+          "EP201713348",
+          "EP210894022",
+          "EP211682544",
+          "EP220709978",
+          "EP60021410",
+          "HD219134",
+          "K00069",
+          "K00070",
+          "K00072",
+          "K00082",
+          "K00084",
+          "K00087",
+          "K00245",
+          "K00365",
+          "K01925"
+        ]
+      },
+      "id": "guard_C2",
+      "n": 2896,
+      "path": "rv_coord/data/dace_harpn_meta.parquet"
+    },
+    "unchanged": [
+      {
+        "clock": "BJD",
+        "columns": [
+          "Target",
+          "BJD"
+        ],
+        "filters": {
+          "Target": [
+            "GJ1074",
+            "GJ119A",
+            "GJ150.1B",
+            "GJ15A",
+            "GJ16",
+            "GJ162",
+            "GJ2",
+            "GJ26",
+            "GJ3822",
+            "GJ3942",
+            "GJ399",
+            "GJ3997",
+            "GJ3998",
+            "GJ4057",
+            "GJ408",
+            "GJ412A",
+            "GJ4306",
+            "GJ450",
+            "GJ47",
+            "GJ49",
+            "GJ521A",
+            "GJ552",
+            "GJ625",
+            "GJ685",
+            "GJ686",
+            "GJ694.2",
+            "GJ720A",
+            "GJ740",
+            "GJ9404",
+            "GJ9440",
+            "GJ9689",
+            "V*BRPsc"
+          ]
+        },
+        "id": "guard_D",
+        "n": 3431,
+        "path": "rv_coord/data/hades_bjd_meta_only.parquet"
+      },
+      {
+        "clock": "BJD",
+        "columns": [
+          "recno",
+          "Target",
+          "BJD"
+        ],
+        "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "id": "gaps",
+        "n": 147,
+        "params": {
+          "-out": "recno,Target,BJD",
+          "-out.form": "TSV",
+          "-out.max": "148",
+          "-source": "J/A+A/677/A122/mjump",
+          "recno": "131..277"
+        }
+      }
+    ]
+  },
+  "utc": "2026-12-14T12:39:53.180348+00:00"
+}
