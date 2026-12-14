@@ -1,0 +1,172 @@
+{
+  "generated_utc": "2026-12-14T09:10:22.814833+00:00",
+  "scope": "Retrospective adversarial calibration of Gaia DR4 RVS spectra for EPIC 211904757 (candidate only; not a new independent test or validation claim).",
+  "resource_compliance": {
+    "retained_bytes": 50860495,
+    "retained_mb": 50.86,
+    "retained_limit_mb": 100.0,
+    "retained_ok": true,
+    "free_disk_gib": 12.479,
+    "free_disk_limit_gib": 12.0,
+    "free_disk_ok": true,
+    "total_model_transfer_mb": 345.77,
+    "transfer_limit_mb": 650.0,
+    "transfer_ok": true,
+    "n_pyc_files": 0
+  },
+  "input_sha256": {
+    "src/epic211_sb_physics.py": "3bf1a04274be1d411da9f277ee9fb7060a530916606c4b7e439b7e34f10a3f6d",
+    "src/epic211_sb_report.py": "e9fcd0ca7c875d5bbd9542072e09e1d1812ee87b68c40e5f9140e72f97f44f02",
+    "src/epic211_sb_sample.py": "1cb3705bd5e0618d7e57822afca6aa52706ed9b5bcf6366e707f7656b7ad9fe1",
+    "src/epic211_alternating.py": "f6743f0710fa17476416d2c2cc65c685cca49dc84b019dd39b90db7e6cc07a81",
+    "rvs211/raw/bhumi_dr4_rvs_epoch_spectra.json": "672d46a323e3d0fdb011226f8f046046231db7b8fb0d1aa34a734a41921363d3",
+    "rvs211/raw/bhumi_dr4_rvs_mean.json": "bd8fbf0b9548c0096ee369ac458f82fe108686300a9be05fbf90f4b58bd629b3",
+    "rvs211/raw/bhumi_dr4_source.json": "68589d19c48f1b2749debc5be5a12c3aeacaa54b4c82856ccca881e58a5baf65",
+    "rvs211/results/epoch_rvs_comparison.csv": "05473ec6de9d33be510638f19aec0c8d08b2d7337379a39787f82a987a131cef",
+    "rvs211/templates/phoenix_rvs_templates.npz": "42b629b4b55e015e27de84befabdf533c8e6f87afde0c805dcdf0f93a25b3b26",
+    "sed211/results/lr_vs_q.csv": "d88dad709725b848164dca484ac842976eb2a08047e15722d14007ba6cd3559a",
+    "sed211/results/empirical_model.npz": "37853919f03210e789364e3216e63895f28a1ea97e42eb8eb22f905904c69f6d",
+    "ultra211/results/ucd_contrasts_mass_age.csv": "21602a4bb7b7b6c3e644334ddb6affc17ce251afa3bb1411db01e36331fec515",
+    "astrom211/data/mamajek_mlr.txt": "1de2edeec17bb3346e0e4e70b999de5ee29947df38474e64cddb7cfacc164b7f",
+    "external_pixels/211904757/eb_joint/values_base.parquet": "b99a9041645992f5610a4e742bf09f45b6dc62b8b31ca7d06384ce9271fff260",
+    "external_pixels/211904757/eb_joint/values_blend.parquet": "ed7450cbb347c8b845ff437c2aee87e861ff13bfe7b817ef504ecf05cdce8b87"
+  },
+  "output_files": {
+    "01_fetch_phoenix_grid.py": {
+      "sha256": "949fec9b966ab0cc55e942afec1cad8157323fa3dda4b2ffa62360685bce95c0",
+      "bytes": 9907
+    },
+    "02_static_and_physics_audit.py": {
+      "sha256": "1ea42da509a2ef85306ad2ab5d84549c780c3814385492f37da5c044277a737e",
+      "bytes": 10142
+    },
+    "03_validate_engine.py": {
+      "sha256": "890cb05e2f597b7f36fd0afc5f6da0956ff2096d32773453030df084cb2ec720",
+      "bytes": 15580
+    },
+    "04_run_26d_paired_and_adversarial.py": {
+      "sha256": "8de261bf3f3836a94308055c48ae3058018d3092a31848d9b1e90cd4118cd8f3",
+      "bytes": 24884
+    },
+    "04b_single_factor_ablations_and_leaveout.py": {
+      "sha256": "6bfd97796be220bc30c2b2867166649429fd868a07bf3862a34974674e40acbc",
+      "bytes": 24573
+    },
+    "05_run_2p_circular_check.py": {
+      "sha256": "1dcf929da100f52e3cb456bed31f8c86c545d0d6f19f0d995c3305eb24ecd37e",
+      "bytes": 19101
+    },
+    "06_correlated_null_and_injections.py": {
+      "sha256": "9eddd7ed8347cd2b64613f9723d08a0a30b066a98c28c463c4002e8683be620f",
+      "bytes": 28612
+    },
+    "07_make_figures_and_package.py": {
+      "sha256": "8844e4d7c57e995b7ed49255f7401d7b0482b0a682c101508a895d111d18053e",
+      "bytes": 17549
+    },
+    "REPORT.md": {
+      "sha256": "b857a9c54527d2c05acf80913becc8eec67db1225fc6338e4f49a8335eabc720",
+      "bytes": 32553
+    },
+    "figures/fig1_phoenix_grid_static_vs_dyn.png": {
+      "sha256": "f74d0531a93593f7c4da9f287a8b1a1dbde3f1e3bf27abd9e32c8eb4a168c4f8",
+      "bytes": 219647
+    },
+    "figures/fig2_26d_conditional_lr_comparison.png": {
+      "sha256": "f2c60d0513d068ac06e563a1d680a29221d9d22d6c137f3f6a18457564114112",
+      "bytes": 201544
+    },
+    "figures/fig3_single_factor_ablations_and_leaveout.png": {
+      "sha256": "d6f958798142b20bec32d7a4acf6b2b579a814cda144b33d0fa85d7305f68102",
+      "bytes": 244795
+    },
+    "figures/fig4_correlated_residual_calibration.png": {
+      "sha256": "0c05a464b67eda6aa3f900602d5539e02ce8a12b8c181ec7a312ee41cb22935a",
+      "bytes": 150758
+    },
+    "results/ablation_26d_single_factors.csv": {
+      "sha256": "3a09d0c4cd8708ab3dcdc31fbf5d6447117c351524d630dd427eff9c273c5a6b",
+      "bytes": 10578
+    },
+    "results/activity_infill_audit.csv": {
+      "sha256": "e9e19d16ea6329282220c176450234f6ffe0ecabe353d0a08e7b781e4a911ea9",
+      "bytes": 3121
+    },
+    "results/engine_validation.json": {
+      "sha256": "94e68cb15e3ce9c8416aeb1bb2756c412bd01125985b64a7805c33b2d0fd60a2",
+      "bytes": 2123
+    },
+    "results/jitter_26d_pcool.csv": {
+      "sha256": "554469748bc468e070752834bd778c72ef3fcbff9674fc4f942d31003f9e0f0d",
+      "bytes": 320
+    },
+    "results/leaveout_26d_pcool.csv": {
+      "sha256": "9a66af748ea0b721673a0857ef6dae3815e019741e972fad6d33fb1ace1ee594",
+      "bytes": 1827
+    },
+    "results/mc_26d_conditional_controls.csv": {
+      "sha256": "ba9d926cbfd347f57eb2036f00b9307d6078c968059f5292650724c8a35d2318",
+      "bytes": 7675
+    },
+    "results/mc_2p_circular_controls.csv": {
+      "sha256": "1de445599d7fde355d7d112e4ca89a8e4d65904d796b71f9b9972c8210629ca1",
+      "bytes": 6027
+    },
+    "results/mc_calibration_meta.json": {
+      "sha256": "507dd23be39c455c5790aea17ae5a94f4d4fb2ec9998a80a11ead773968b274c",
+      "bytes": 1530
+    },
+    "results/qknot_interp_validation.json": {
+      "sha256": "ebe7c63fe087d3c5907fd2f002dad5b72ca79316a08ec8e1eb63ecdb07047b36",
+      "bytes": 267
+    },
+    "results/scenario_component_relations.csv": {
+      "sha256": "dd4948d3d32cb43a063b39a2cb3907be14a29491fe541d1111f077fe248a395d",
+      "bytes": 16270
+    },
+    "results/static_phoenix_single_fits.csv": {
+      "sha256": "e5dac26773764dde01795bf1d6c9693ed4f2daf8d3cd911d12129acf22d1948f",
+      "bytes": 29087
+    },
+    "results/summary_26d_all_reductions.csv": {
+      "sha256": "d8c378338b39fe0083e9adb404eef32c117e0955493dcce346534c15e286c81c",
+      "bytes": 161960
+    },
+    "results/summary_26d_by_qbin.csv": {
+      "sha256": "d7924bf68c329096bc527e1bee5055323a5c293a0072bdc6afe2c287917e6eae",
+      "bytes": 63836
+    },
+    "results/twop_circular_adversarial_suite.csv": {
+      "sha256": "3a3150bdbecc37454e7dfa278a2c6b8da8d0542fed20992d11d5a5ecc189c686",
+      "bytes": 6308
+    },
+    "results/twop_circular_atmosphere_grid.csv": {
+      "sha256": "56ae3ff25bacbd691fbb56b3888558e3f936603e9bde83d896a7c3c301672241",
+      "bytes": 5010
+    },
+    "results/twop_circular_leaveout.csv": {
+      "sha256": "068aa0b185d3a712f503c3499e1e7410758d4c7216a2d78aa29c92b56dbf7ff9",
+      "bytes": 4418
+    },
+    "results/values_rvsgrid.parquet": {
+      "sha256": "9f5424915530f01b781e9d74592037dd10c77ca65ae89200d30d2c9544930701",
+      "bytes": 40994206
+    },
+    "rvsgrid_engine.py": {
+      "sha256": "ceecd67e482182054db2078835db9213eebd94ecd02ed381f28ec3a00f72669f",
+      "bytes": 38167
+    },
+    "templates/grid_receipts.json": {
+      "sha256": "03be1aa289553cbe6a63ac14ca9a1eb98c3d2bc23065643d9ca17019e6b0c803",
+      "bytes": 57958
+    },
+    "templates/phoenix_rvsgrid_hires.npz": {
+      "sha256": "51eacbab1a13e5541121a8bebe5dfcd7bba6b49e21649a594b437c277c318c07",
+      "bytes": 8446227
+    },
+    "verify_rvsgrid211.py": {
+      "sha256": "4af9eb7ae39660dfeee0c875b6203090f3e11dd5575ffff44979ce16c6906b9c",
+      "bytes": 3935
+    }
+  }
+}
