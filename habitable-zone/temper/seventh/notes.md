@@ -1,0 +1,7 @@
+# Additional discovery reviews from positions 0 through 1399
+
+Restoring discovery quarters by their existing digests completed the local fits for the previously uncached rows. In all, 1,075 stars supplied 5,336 ranked signals. There were 36 dimming selections and 34 inverted selections. The first three tests already used 19 of the 36 stars. The new forecasts use the remaining 17 stars only, with one dimming and one brightening each. See partition.json for the disjoint IDs.
+
+A public mirror returned incomplete VizieR tables on KIC 9138436 and 6293855, and initially timed out on KIC 11193578. The required identity checks stopped the first pass. We restarted all 17 static crossmatches with MAST TIC cones, then verified their IDs with ExoFOP. The two NASA archive string hits identify the known 81.315 d Kepler-1101 b on KIC 9225395, also catalogued as KOI-2107.01. Its ExoFOP files comprise imaging, source catalogs, reconnaissance spectra and a classification. Their descriptions mention no 188 d signal. The known 81 d transits were masked. Additional searches for Kepler-1101 with 188 days, KOI-2107.02 and KIC 9225395 showed no competing period claim.
+
+A seven-digit hit for 9203353 in the [white dwarf study](https://arxiv.org/abs/2405.17667) has no identified connection to this transit hypothesis. Ambiguous numeric matches, the uninspected contents of attachments, partial literature indexing, timeouts and unreliable empty counts from SciX remain limitations. Any surviving test requires an expanded audit.
