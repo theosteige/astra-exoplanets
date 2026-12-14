@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "fill_access.py", line 291, in <module>
+    restore(Path(sys.argv[3]))
+  File "fill_access.py", line 278, in restore
+    for entry,data,info in control_pixels(root):print('pixel control',entry['tic'],entry['sector'],flush=True)
+                           ^^^^^^^^^^^^^^^^^^^^
+  File "fill_access.py", line 236, in control_pixels
+    assert info['physical']==entry['physical']and info['quality0']==entry['quality0']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
