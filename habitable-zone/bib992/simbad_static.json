@@ -1,0 +1,2150 @@
+{
+  "results": {
+    "schema": [
+      {
+        "table_name": "basic",
+        "column_name": "coo_bibcode",
+        "datatype": "CHAR",
+        "description": "Coordinate reference"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "coo_err_angle",
+        "datatype": "SMALLINT",
+        "description": "Coordinate error angle"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "coo_err_maj",
+        "datatype": "REAL",
+        "description": "Coordinate error major axis"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "coo_err_maj_prec",
+        "datatype": "SMALLINT",
+        "description": "Coordinate error major axis precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "coo_err_min",
+        "datatype": "REAL",
+        "description": "Coordinate error minor axis"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "coo_err_min_prec",
+        "datatype": "SMALLINT",
+        "description": "Coordinate error minor axis precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "coo_qual",
+        "datatype": "CHAR",
+        "description": "Coordinate quality"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "coo_wavelength",
+        "datatype": "CHAR",
+        "description": "Wavelength class for the origin of the coordinates (R,I,V,U,X,G)"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "dec",
+        "datatype": "DOUBLE",
+        "description": "Declination"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "dec_prec",
+        "datatype": "SMALLINT",
+        "description": "Declination precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_angle",
+        "datatype": "SMALLINT",
+        "description": "Galaxy ellipse angle"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_bibcode",
+        "datatype": "CHAR",
+        "description": "Galaxy dimension reference"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_majaxis",
+        "datatype": "REAL",
+        "description": "Angular size major axis"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_majaxis_prec",
+        "datatype": "SMALLINT",
+        "description": "Angular size major axis precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_minaxis",
+        "datatype": "REAL",
+        "description": "Angular size minor axis"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_minaxis_prec",
+        "datatype": "SMALLINT",
+        "description": "Angular size minor axis precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_qual",
+        "datatype": "CHAR",
+        "description": "Galaxy dimension quality"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "galdim_wavelength",
+        "datatype": "CHAR",
+        "description": "Wavelength class for the origin of the Galaxy dimension"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "hpx",
+        "datatype": "BIGINT",
+        "description": "Healpix number at ORDER=10"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "main_id",
+        "datatype": "VARCHAR",
+        "description": "Main identifier for an object"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "morph_bibcode",
+        "datatype": "CHAR",
+        "description": "morphological type reference"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "morph_qual",
+        "datatype": "CHAR",
+        "description": "Morphological type quality"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "morph_type",
+        "datatype": "VARCHAR",
+        "description": "Morphological type"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "nbref",
+        "datatype": "INTEGER",
+        "description": "number of references"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "oid",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "otype",
+        "datatype": "VARCHAR",
+        "description": "Object type"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "otype_txt",
+        "datatype": "VARCHAR",
+        "description": "Object type"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "plx_bibcode",
+        "datatype": "CHAR",
+        "description": "Parallax reference"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "plx_err",
+        "datatype": "REAL",
+        "description": "Parallax error"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "plx_err_prec",
+        "datatype": "SMALLINT",
+        "description": "Parallax error precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "plx_prec",
+        "datatype": "SMALLINT",
+        "description": "Parallax precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "plx_qual",
+        "datatype": "CHAR",
+        "description": "Parallax quality"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "plx_value",
+        "datatype": "DOUBLE",
+        "description": "Parallax"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pm_bibcode",
+        "datatype": "CHAR",
+        "description": "Proper motion reference"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pmdec",
+        "datatype": "DOUBLE",
+        "description": "Proper motion in DEC"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pmdec_prec",
+        "datatype": "SMALLINT",
+        "description": "Proper motion in DEC precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pm_err_angle",
+        "datatype": "SMALLINT",
+        "description": "Proper motion error angle"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pm_err_maj",
+        "datatype": "REAL",
+        "description": "Proper motion error major axis"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pm_err_maj_prec",
+        "datatype": "SMALLINT",
+        "description": "Proper motion error major axis precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pm_err_min",
+        "datatype": "REAL",
+        "description": "Proper motion error minor axis"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pm_err_min_prec",
+        "datatype": "SMALLINT",
+        "description": "Proper motion error minor axis precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pm_qual",
+        "datatype": "CHAR",
+        "description": "Proper motion quality"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pmra",
+        "datatype": "DOUBLE",
+        "description": "Proper motion in RA"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "pmra_prec",
+        "datatype": "SMALLINT",
+        "description": "Proper motion in RA precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "ra",
+        "datatype": "DOUBLE",
+        "description": "Right ascension"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "ra_prec",
+        "datatype": "SMALLINT",
+        "description": "Right ascension precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_bibcode",
+        "datatype": "CHAR",
+        "description": "Radial velocity / redshift reference"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_err",
+        "datatype": "REAL",
+        "description": "Radial velocity / redshift error"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_err_prec",
+        "datatype": "SMALLINT",
+        "description": "Radial velocity / redshift error precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_nature",
+        "datatype": "CHAR",
+        "description": "velocity / redshift nature"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_qual",
+        "datatype": "CHAR",
+        "description": "Radial velocity / redshift quality"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_radvel",
+        "datatype": "DOUBLE",
+        "description": "Radial Velocity"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_radvel_prec",
+        "datatype": "SMALLINT",
+        "description": "Radial velocity precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_redshift",
+        "datatype": "DOUBLE",
+        "description": "redshift"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_redshift_prec",
+        "datatype": "SMALLINT",
+        "description": "redshift precision"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_type",
+        "datatype": "CHAR",
+        "description": "Radial velocity / redshift type"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "rvz_wavelength",
+        "datatype": "CHAR",
+        "description": "Wavelength class for the origin of the radial velocity/reshift"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "sp_bibcode",
+        "datatype": "CHAR",
+        "description": "spectral type reference"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "sp_qual",
+        "datatype": "CHAR",
+        "description": "Spectral type quality"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "sp_type",
+        "datatype": "VARCHAR",
+        "description": "MK spectral type"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "update_date",
+        "datatype": "VARCHAR",
+        "description": "Date of last modification"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "vlsr",
+        "datatype": "DOUBLE",
+        "description": "velocity in Local Standard of Rest reference frame"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "vlsr_bibcode",
+        "datatype": "CHAR",
+        "description": "Reference for the origin of the LSR velocity"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "vlsr_err",
+        "datatype": "DOUBLE",
+        "description": "Error incertainty of the VLSR velocity"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "vlsr_max",
+        "datatype": "REAL",
+        "description": "Maximum for the mean value of the LSR velocity"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "vlsr_min",
+        "datatype": "REAL",
+        "description": "Minimum for the mean value of the LSR velocity"
+      },
+      {
+        "table_name": "basic",
+        "column_name": "vlsr_wavelength",
+        "datatype": "CHAR",
+        "description": "Wavelength class for the origin of the LSR velocity"
+      },
+      {
+        "table_name": "has_ref",
+        "column_name": "obj_freq",
+        "datatype": "SMALLINT",
+        "description": "flag"
+      },
+      {
+        "table_name": "has_ref",
+        "column_name": "oidbibref",
+        "datatype": "BIGINT",
+        "description": "Bibcode internal identifier"
+      },
+      {
+        "table_name": "has_ref",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "has_ref",
+        "column_name": "ref_flag",
+        "datatype": "SMALLINT",
+        "description": "flag"
+      },
+      {
+        "table_name": "has_ref",
+        "column_name": "ref_raw_id",
+        "datatype": "VARCHAR",
+        "description": "id like it appears in the article"
+      },
+      {
+        "table_name": "h_link",
+        "column_name": "child",
+        "datatype": "BIGINT",
+        "description": "child oid"
+      },
+      {
+        "table_name": "h_link",
+        "column_name": "link_bibcode",
+        "datatype": "CHAR",
+        "description": "link reference"
+      },
+      {
+        "table_name": "h_link",
+        "column_name": "membership",
+        "datatype": "SMALLINT",
+        "description": "membership probability"
+      },
+      {
+        "table_name": "h_link",
+        "column_name": "parent",
+        "datatype": "BIGINT",
+        "description": "parent oid"
+      },
+      {
+        "table_name": "ident",
+        "column_name": "id",
+        "datatype": "VARCHAR",
+        "description": "Identifier"
+      },
+      {
+        "table_name": "ident",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "ids",
+        "column_name": "ids",
+        "datatype": "VARCHAR",
+        "description": "List of all identifiers concatenated with pipe"
+      },
+      {
+        "table_name": "ids",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "bibcode",
+        "datatype": "CHAR",
+        "description": "measurement bibcode"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "diameter",
+        "datatype": "DOUBLE",
+        "description": "Diameter value"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "diameter_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column diameter"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "error",
+        "datatype": "DOUBLE",
+        "description": "Error"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "error_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column error"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "filter",
+        "datatype": "CHAR",
+        "description": "filter or wavelength"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "mespos",
+        "datatype": "SMALLINT",
+        "description": "Position of a measurement in a list of measurements"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "method",
+        "datatype": "CHAR",
+        "description": "calculation method"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "qual",
+        "datatype": "CHAR",
+        "description": "Quality"
+      },
+      {
+        "table_name": "mesDiameter",
+        "column_name": "unit",
+        "datatype": "CHAR",
+        "description": "Unit (mas/km)"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "bibcode",
+        "datatype": "CHAR",
+        "description": "measurement bibcode"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "catno",
+        "datatype": "CHAR",
+        "description": "Star in the Cayrel et al. (1997A&AS..124..299C) compilation"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "compstar",
+        "datatype": "CHAR",
+        "description": "Designates the comparison star from which the [Fe/H] value was obtained"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "fe_h",
+        "datatype": "REAL",
+        "description": "Metallicity index relative to the Sun"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "fe_h_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column fe_h"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "flag",
+        "datatype": "CHAR",
+        "description": "Flag on the [Fe/H] value"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "log_g",
+        "datatype": "REAL",
+        "description": "Decimal logarithm of the surface gravity"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "log_g_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column log_g"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "mespos",
+        "datatype": "SMALLINT",
+        "description": "Position of a measurement in a list of measurements"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "mesFe_h",
+        "column_name": "teff",
+        "datatype": "INTEGER",
+        "description": "Effective Temperature"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "bibcode",
+        "datatype": "CHAR",
+        "description": "measurement bibcode"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "mespos",
+        "datatype": "SMALLINT",
+        "description": "Position of a measurement in a list of measurements"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "nbmes",
+        "datatype": "SMALLINT",
+        "description": "Number of measurements"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "qual",
+        "datatype": "CHAR",
+        "description": "Quality"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "upvsini",
+        "datatype": "CHAR",
+        "description": "Upper value of Vsini"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "vsini",
+        "datatype": "REAL",
+        "description": "V sini"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "vsini_err",
+        "datatype": "REAL",
+        "description": "error"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "vsini_err_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column vsini_err"
+      },
+      {
+        "table_name": "mesRot",
+        "column_name": "vsini_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column vsini"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "bibcode",
+        "datatype": "CHAR",
+        "description": "measurement bibcode"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "epoch",
+        "datatype": "DOUBLE",
+        "description": "Epoch of maximum or minimum"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "epoch_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column epoch"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "lowvmax",
+        "datatype": "CHAR",
+        "description": "Upper limit flag for Vmax"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "magtyp",
+        "datatype": "CHAR",
+        "description": "Magnitude type"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "mespos",
+        "datatype": "SMALLINT",
+        "description": "Position of a measurement in a list of measurements"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "period",
+        "datatype": "DOUBLE",
+        "description": "Period"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "period_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column period"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "raisingtime",
+        "datatype": "REAL",
+        "description": "Raising time for all other variable types"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "raisingtime_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column raisingTime"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "r_epoch",
+        "datatype": "CHAR",
+        "description": "Uncertainty on epoch (:)"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "r_period",
+        "datatype": "CHAR",
+        "description": "Uncertainty flag on period (:)"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "r_raisingtime",
+        "datatype": "CHAR",
+        "description": "Uncertainty flag on raising time"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "r_vmax",
+        "datatype": "CHAR",
+        "description": "Uncertainty flag"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "r_vmin",
+        "datatype": "CHAR",
+        "description": "Uncertainty flag for Vmin"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "upperiod",
+        "datatype": "CHAR",
+        "description": "Lower limit flag for the period"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "uppvmin",
+        "datatype": "CHAR",
+        "description": "Lower limit flag for Vmin"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "vartyp",
+        "datatype": "CHAR",
+        "description": "Type of variability"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "vmax",
+        "datatype": "REAL",
+        "description": "Maximum of brightness"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "vmax_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column vmax"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "vmin",
+        "datatype": "REAL",
+        "description": "Minimum of brightness"
+      },
+      {
+        "table_name": "mesVar",
+        "column_name": "vmin_prec",
+        "datatype": "SMALLINT",
+        "description": "Precision (# of decimal positions) associated with the column vmin"
+      },
+      {
+        "table_name": "otypes",
+        "column_name": "oidref",
+        "datatype": "BIGINT",
+        "description": "Object internal identifier"
+      },
+      {
+        "table_name": "otypes",
+        "column_name": "origin",
+        "datatype": "VARCHAR(30)",
+        "description": "explanation of origin of this type"
+      },
+      {
+        "table_name": "otypes",
+        "column_name": "otype",
+        "datatype": "VARCHAR",
+        "description": "Object type"
+      },
+      {
+        "table_name": "otypes",
+        "column_name": "otype_txt",
+        "datatype": "VARCHAR(10)",
+        "description": "Object type"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "abstract",
+        "datatype": "UNICODECHAR",
+        "description": "(revisited) Abstract of published paper"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "bibcode",
+        "datatype": "CHAR",
+        "description": "Bibcode"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "doi",
+        "datatype": "VARCHAR",
+        "description": "DOI designation"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "journal",
+        "datatype": "VARCHAR",
+        "description": "Abbreviation for the journal"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "last_page",
+        "datatype": "INTEGER",
+        "description": "Last page number"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "nbobject",
+        "datatype": "INTEGER",
+        "description": "Number of objects studied in"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "oidbib",
+        "datatype": "BIGINT",
+        "description": "Bibcode internal identifier"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "page",
+        "datatype": "INTEGER",
+        "description": "page number"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "title",
+        "datatype": "UNICODECHAR",
+        "description": "Title"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "volume",
+        "datatype": "INTEGER",
+        "description": "volume number"
+      },
+      {
+        "table_name": "ref",
+        "column_name": "\"year\"",
+        "datatype": "SMALLINT",
+        "description": "Publication year"
+      }
+    ],
+    "ident_matches": [
+      {
+        "oidref": 8045063,
+        "id": "TIC 164723619",
+        "main_id": "Kepler-992",
+        "otype": "*",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": "K3V",
+        "nbref": 46
+      },
+      {
+        "oidref": 8045063,
+        "id": "Gaia DR3 2131432706679279104",
+        "main_id": "Kepler-992",
+        "otype": "*",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": "K3V",
+        "nbref": 46
+      },
+      {
+        "oidref": 8045063,
+        "id": "2MASS J18574326+4738304",
+        "main_id": "Kepler-992",
+        "otype": "*",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": "K3V",
+        "nbref": 46
+      },
+      {
+        "oidref": 8045063,
+        "id": "KOI-1877",
+        "main_id": "Kepler-992",
+        "otype": "*",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": "K3V",
+        "nbref": 46
+      },
+      {
+        "oidref": 8996029,
+        "id": "KOI-1877.01",
+        "main_id": "Kepler-992b",
+        "otype": "Pl",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": null,
+        "nbref": 24
+      },
+      {
+        "oidref": 8996029,
+        "id": "Kepler-992b",
+        "main_id": "Kepler-992b",
+        "otype": "Pl",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": null,
+        "nbref": 24
+      },
+      {
+        "oidref": 8045063,
+        "id": "Kepler-992",
+        "main_id": "Kepler-992",
+        "otype": "*",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": "K3V",
+        "nbref": 46
+      },
+      {
+        "oidref": 8045063,
+        "id": "KIC 10454632",
+        "main_id": "Kepler-992",
+        "otype": "*",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "plx_err": 0.0112,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": "K3V",
+        "nbref": 46
+      }
+    ],
+    "matched_oids": [
+      8045063,
+      8996029
+    ],
+    "all_idents": [
+      {
+        "oidref": 8045063,
+        "id": "2MASS J18574326+4738304"
+      },
+      {
+        "oidref": 8045063,
+        "id": "Gaia DR2 2131432706679279104"
+      },
+      {
+        "oidref": 8045063,
+        "id": "Gaia DR3 2131432706679279104"
+      },
+      {
+        "oidref": 8045063,
+        "id": "Kepler-992"
+      },
+      {
+        "oidref": 8045063,
+        "id": "KIC 10454632"
+      },
+      {
+        "oidref": 8045063,
+        "id": "KOI-1877"
+      },
+      {
+        "oidref": 8045063,
+        "id": "LAMOST J185743.23+473831.4"
+      },
+      {
+        "oidref": 8045063,
+        "id": "LAMOST J185743.27+473830.4"
+      },
+      {
+        "oidref": 8045063,
+        "id": "TIC 164723619"
+      },
+      {
+        "oidref": 8996029,
+        "id": "Kepler-992b"
+      },
+      {
+        "oidref": 8996029,
+        "id": "KOI-1877.01"
+      }
+    ],
+    "h_links": [
+      {
+        "parent": 8045063,
+        "parent_id": "Kepler-992",
+        "parent_otype": "*",
+        "child": 8996029,
+        "child_id": "Kepler-992b",
+        "child_otype": "Pl",
+        "membership": null
+      }
+    ],
+    "all_related_oids": [
+      8045063,
+      8996029
+    ],
+    "otypes": [
+      {
+        "oidref": 8045063,
+        "otype": "*"
+      },
+      {
+        "oidref": 8045063,
+        "otype": "NIR"
+      },
+      {
+        "oidref": 8045063,
+        "otype": "Opt"
+      },
+      {
+        "oidref": 8045063,
+        "otype": "Ro*"
+      },
+      {
+        "oidref": 8045063,
+        "otype": "Ro*"
+      },
+      {
+        "oidref": 8996029,
+        "otype": "Pl"
+      },
+      {
+        "oidref": 8996029,
+        "otype": "Pl?"
+      }
+    ],
+    "mesFe_h": [
+      {
+        "oidref": 8045063,
+        "teff": null,
+        "log_g": null,
+        "fe_h": 0.34,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2016AJ....152..187M"
+      },
+      {
+        "oidref": 8045063,
+        "teff": 5016,
+        "log_g": 4.61,
+        "fe_h": 0.08,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2016A&A...594A..39F"
+      },
+      {
+        "oidref": 8045063,
+        "teff": 4913,
+        "log_g": 4.63,
+        "fe_h": 0.016,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2017AJ....154..107P"
+      },
+      {
+        "oidref": 8045063,
+        "teff": 4979,
+        "log_g": 4.72,
+        "fe_h": 0.01,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2018ApJ...861..149F"
+      },
+      {
+        "oidref": 8045063,
+        "teff": 4926,
+        "log_g": 4.49,
+        "fe_h": null,
+        "compstar": null,
+        "catno": null,
+        "bibcode": "2019ApJ...875...29M"
+      },
+      {
+        "oidref": 8045063,
+        "teff": null,
+        "log_g": null,
+        "fe_h": -0.04,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2021ApJ...920...19G"
+      },
+      {
+        "oidref": 8045063,
+        "teff": 4890,
+        "log_g": null,
+        "fe_h": 0.03,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2022AJ....163..179P"
+      },
+      {
+        "oidref": 8045063,
+        "teff": 4931,
+        "log_g": 4.65,
+        "fe_h": 0.02,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2022A&A...663A...4S"
+      },
+      {
+        "oidref": 8045063,
+        "teff": 4913,
+        "log_g": 4.63,
+        "fe_h": 0.02,
+        "compstar": "SUN      ",
+        "catno": null,
+        "bibcode": "2024A&A...691A..53S"
+      }
+    ],
+    "mesRot": [
+      {
+        "oidref": 8045063,
+        "vsini": 2.8,
+        "vsini_err": 1,
+        "mespos": 2,
+        "bibcode": "2017AJ....154..107P"
+      },
+      {
+        "oidref": 8045063,
+        "vsini": 2.8,
+        "vsini_err": 1,
+        "mespos": 1,
+        "bibcode": "2022AJ....163..179P"
+      }
+    ],
+    "mesVar": [
+      {
+        "oidref": 8045063,
+        "vartyp": "ROT",
+        "period": 25.82,
+        "bibcode": "2013MNRAS.436.1883W"
+      },
+      {
+        "oidref": 8045063,
+        "vartyp": "ROT",
+        "period": 13.3841,
+        "bibcode": "2013A&A...560A...4R"
+      },
+      {
+        "oidref": 8045063,
+        "vartyp": "ROT",
+        "period": 25.953,
+        "bibcode": "2013ApJ...775L..11M"
+      },
+      {
+        "oidref": 8045063,
+        "vartyp": "ROT",
+        "period": 25.77,
+        "bibcode": "2015ApJ...801....3M"
+      },
+      {
+        "oidref": 8045063,
+        "vartyp": "ROT",
+        "period": 26.126501,
+        "bibcode": "2018MNRAS.474.2094A"
+      },
+      {
+        "oidref": 8045063,
+        "vartyp": "ROT",
+        "period": 25.58,
+        "bibcode": "2019ApJS..244...21S"
+      }
+    ],
+    "mesDiameter": [],
+    "references": [
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2025ApJS..276...29L",
+        "journal": "ApJS",
+        "volume": 276,
+        "page": 29,
+        "last_page": null,
+        "title": "Ultraviolet Photometry and Habitable Zones of over 2700 Planet-hosting Stars.",
+        "doi": "10.3847/1538-4365/ad9011"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2025ApJS..276...29L",
+        "journal": "ApJS",
+        "volume": 276,
+        "page": 29,
+        "last_page": null,
+        "title": "Ultraviolet Photometry and Habitable Zones of over 2700 Planet-hosting Stars.",
+        "doi": "10.3847/1538-4365/ad9011"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2025ApJ...986..178Q",
+        "journal": "ApJ",
+        "volume": 986,
+        "page": 178,
+        "last_page": null,
+        "title": "Revisiting the Li Abundances of Stars with and without Detected Planets from High-resolution Spectroscopy.",
+        "doi": "10.3847/1538-4357/addac3"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2025AJ....169..234J",
+        "journal": "AJ",
+        "volume": 169,
+        "page": 234,
+        "last_page": null,
+        "title": "Precise Parameters from Bayesian Spectral Energy Distribution Fitting Indicate Thermally Driven Mass Loss Likely Driver of Radius Valley.",
+        "doi": "10.3847/1538-3881/adbe30"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2024MNRAS.533.1290S",
+        "journal": "MNRAS",
+        "volume": 533,
+        "page": 1290,
+        "last_page": 1299,
+        "title": "The impact of stellar metallicity on rotation and activity evolution in the Kepler field using gyro-kinematic ages.",
+        "doi": "10.1093/mnras/stae1828"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2024ApJ...961...85I",
+        "journal": "ApJ",
+        "volume": 961,
+        "page": 85,
+        "last_page": null,
+        "title": "The California-Kepler Survey. XI. A Survey of Chromospheric Activity through the Lens of Precise Stellar Properties.",
+        "doi": "10.3847/1538-4357/ad077b"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2024A&A...691A..53S",
+        "journal": "A&A",
+        "volume": 691,
+        "page": 53,
+        "last_page": null,
+        "title": "SWEET-Cat: A view on the planetary mass-radius relation.",
+        "doi": "10.1051/0004-6361/202451704"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2024A&A...689A.250C",
+        "journal": "A&A",
+        "volume": 689,
+        "page": 250,
+        "last_page": null,
+        "title": "Mapping the exo-Neptunian landscape A ridge between the desert and savanna.",
+        "doi": "10.1051/0004-6361/202450957"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2023NatAs...7..900C",
+        "journal": "NatAs",
+        "volume": 7,
+        "page": 900,
+        "last_page": 900,
+        "title": "On the behaviour of spin-orbit connection of exoplanets.",
+        "doi": "10.1038/s41550-023-01976-0"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2023ApJ...952..131M",
+        "journal": "ApJ",
+        "volume": 952,
+        "page": 131,
+        "last_page": null,
+        "title": "Magnetic Activity Evolution of Solar-like Stars. I. {\\em S}_ph_-Age Relation Derived from Kepler Observations.",
+        "doi": "10.3847/1538-4357/acd118"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2023AJ....165..168O",
+        "journal": "AJ",
+        "volume": 165,
+        "page": 168,
+        "last_page": null,
+        "title": "The Demographics of Terrestrial Planets in the Venus Zone.",
+        "doi": "10.3847/1538-3881/acbfaf"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2023AJ....165..125A",
+        "journal": "AJ",
+        "volume": 165,
+        "page": 125,
+        "last_page": null,
+        "title": "Planetary Orbit Eccentricity Trends (POET). I. The Eccentricity-Metallicity Trend for Small Planets Revealed by the LAMOST-Gaia-Kepler Sample.",
+        "doi": "10.3847/1538-3881/acb533"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2023AJ....165...61S",
+        "journal": "AJ",
+        "volume": 165,
+        "page": 61,
+        "last_page": null,
+        "title": "A Green Bank Telescope Search for Narrowband Technosignatures between 1.1 and 1.9 GHz During 12 Kepler Planetary Transits.",
+        "doi": "10.3847/1538-3881/aca907"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2023A&A...679L..12G",
+        "journal": "A&A",
+        "volume": 679,
+        "page": 12,
+        "last_page": null,
+        "title": "Stellar spectral-type (mass) dependence of the dearth of close-in planets around fast-rotating stars Architecture of {\\em Kepler} confirmed single-exoplanet systems compared to star-planet evolution models.",
+        "doi": "10.1051/0004-6361/202346933"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2022MNRAS.510.3449B",
+        "journal": "MNRAS",
+        "volume": 510,
+        "page": 3449,
+        "last_page": 3459,
+        "title": "Exoplanets in the Galactic context: planet occurrence rates in the thin disc, thick disc, and stellar halo of Kepler stars.",
+        "doi": "10.1093/mnras/stab3596"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2022ApJS..261...26S",
+        "journal": "ApJS",
+        "volume": 261,
+        "page": 26,
+        "last_page": null,
+        "title": "Magnetic Activity and Physical Parameters of Exoplanet Host Stars Based on LAMOST DR7, TESS, Kepler, and K2 Surveys.",
+        "doi": "10.3847/1538-4365/ac7151"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2022AJ....163..179P",
+        "journal": "AJ",
+        "volume": 163,
+        "page": 179,
+        "last_page": 179,
+        "title": "The California-Kepler Survey. X. The Radius Gap as a Function of Stellar Mass, Metallicity, and Age.",
+        "doi": "10.3847/1538-3881/ac51e3"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2022AJ....163..179P",
+        "journal": "AJ",
+        "volume": 163,
+        "page": 179,
+        "last_page": 179,
+        "title": "The California-Kepler Survey. X. The Radius Gap as a Function of Stellar Mass, Metallicity, and Age.",
+        "doi": "10.3847/1538-3881/ac51e3"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2022A&A...663A...4S",
+        "journal": "A&A",
+        "volume": 663,
+        "page": 4,
+        "last_page": 4,
+        "title": "Assessment of [Fe/H] determinations for FGK stars in spectroscopic surveys.",
+        "doi": "10.1051/0004-6361/202142409"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2021MNRAS.504.5327A",
+        "journal": "MNRAS",
+        "volume": 504,
+        "page": 5327,
+        "last_page": 5344,
+        "title": "Exoplanet validation with machine learning: 50 new validated Kepler planets.",
+        "doi": "10.1093/mnras/staa2498"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2021ApJ...920...19G",
+        "journal": "ApJ",
+        "volume": 920,
+        "page": 19,
+        "last_page": 19,
+        "title": "A spectroscopic analysis of the California-Kepler Survey sample. II. Correlations of stellar metallicities with planetary architectures.",
+        "doi": "10.3847/1538-4357/ac14c3"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2021ApJ...909..115C",
+        "journal": "ApJ",
+        "volume": 909,
+        "page": 115,
+        "last_page": 115,
+        "title": "Planets Across Space and Time (PAST). I. Characterizing the memberships of Galactic components and stellar ages: revisiting the kinematic methods and applying to planet host stars.",
+        "doi": "10.3847/1538-4357/abd5be"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2020ApJ...890...23L",
+        "journal": "ApJ",
+        "volume": 890,
+        "page": 23,
+        "last_page": 23,
+        "title": "Current population statistics do not favor photoevaporation over core-powered mass loss as the dominant cause of the exoplanet radius gap.",
+        "doi": "10.3847/1538-4357/ab6605"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2020AJ....160..108B",
+        "journal": "AJ",
+        "volume": 160,
+        "page": 108,
+        "last_page": 108,
+        "title": "The Gaia-Kepler stellar properties catalog. II. Planet radius demographics as a function of stellar mass and age.",
+        "doi": "10.3847/1538-3881/aba18a"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2020AJ....160..108B",
+        "journal": "AJ",
+        "volume": 160,
+        "page": 108,
+        "last_page": 108,
+        "title": "The Gaia-Kepler stellar properties catalog. II. Planet radius demographics as a function of stellar mass and age.",
+        "doi": "10.3847/1538-3881/aba18a"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2020AJ....159..239G",
+        "journal": "AJ",
+        "volume": 159,
+        "page": 239,
+        "last_page": 239,
+        "title": "Updated parameters and a new transmission spectrum of HD 97658b.",
+        "doi": "10.3847/1538-3881/ab8815"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2019RAA....19...41G",
+        "journal": "RAA",
+        "volume": 19,
+        "page": 41,
+        "last_page": 41,
+        "title": "Transit timing variations and linear ephemerides of confirmed Kepler transiting exoplanets.",
+        "doi": "10.1088/1674-4527/19/3/41"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2019ApJS..244...21S",
+        "journal": "ApJS",
+        "volume": 244,
+        "page": 21,
+        "last_page": 21,
+        "title": "Surface rotation and photometric activity for Kepler targets. I. M and K main-sequence stars.",
+        "doi": "10.3847/1538-4365/ab3b56"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2019ApJ...875...29M",
+        "journal": "ApJ",
+        "volume": 875,
+        "page": 29,
+        "last_page": 29,
+        "title": "A spectroscopic analysis of the California-Kepler Survey sample. I. Stellar parameters, planetary radii, and a slope in the radius gap.",
+        "doi": "10.3847/1538-4357/ab0d93"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2019ApJ...875...29M",
+        "journal": "ApJ",
+        "volume": 875,
+        "page": 29,
+        "last_page": 29,
+        "title": "A spectroscopic analysis of the California-Kepler Survey sample. I. Stellar parameters, planetary radii, and a slope in the radius gap.",
+        "doi": "10.3847/1538-4357/ab0d93"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2019AJ....157..171K",
+        "journal": "AJ",
+        "volume": 157,
+        "page": 171,
+        "last_page": 171,
+        "title": "Visual analysis and demographics of Kepler transit timing variations.",
+        "doi": "10.3847/1538-3881/ab0d91"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2018MNRAS.474.2094A",
+        "journal": "MNRAS",
+        "volume": 474,
+        "page": 2094,
+        "last_page": 2108,
+        "title": "Inferring probabilistic stellar rotation periods using Gaussian processes.",
+        "doi": "10.1093/mnras/stx2109"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2018ApJ...866...99B",
+        "journal": "ApJ",
+        "volume": 866,
+        "page": 99,
+        "last_page": 99,
+        "title": "Revised radii of Kepler stars and planet's using Gaia Data Release 2.",
+        "doi": "10.3847/1538-4357/aada83"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2018ApJ...866...99B",
+        "journal": "ApJ",
+        "volume": 866,
+        "page": 99,
+        "last_page": 99,
+        "title": "Revised radii of Kepler stars and planet's using Gaia Data Release 2.",
+        "doi": "10.3847/1538-4357/aada83"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2018ApJ...861..149F",
+        "journal": "ApJ",
+        "volume": 861,
+        "page": 149,
+        "last_page": 149,
+        "title": "The Kepler Follow-up Observation Program. II. Stellar parameters from medium- and high-resolution spectroscopy.",
+        "doi": "10.3847/1538-4357/aaca34"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2018ApJ...855..115B",
+        "journal": "ApJ",
+        "volume": 855,
+        "page": 115,
+        "last_page": 115,
+        "title": "Identifying young Kepler planet host stars from Keck-HIRES spectra of lithium.",
+        "doi": "10.3847/1538-4357/aab154"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2018AJ....156..264F",
+        "journal": "AJ",
+        "volume": 156,
+        "page": 264,
+        "last_page": 264,
+        "title": "The California-Kepler Survey. VII. Precise planet radii leveraging Gaia DR2 reveal the stellar mass dependence of the Planet radius gap.",
+        "doi": "10.3847/1538-3881/aae828"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2018AJ....156..254W",
+        "journal": "AJ",
+        "volume": 156,
+        "page": 254,
+        "last_page": 254,
+        "title": "The California-Kepler Survey. VI. Kepler multis and singles have similar planet and stellar properties indicating a common origin.",
+        "doi": "10.3847/1538-3881/aae70a"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2017MNRAS.465.2634A",
+        "journal": "MNRAS",
+        "volume": 465,
+        "page": 2634,
+        "last_page": 2642,
+        "title": "Transit shapes and self-organizing maps as a tool for ranking planetary candidates: application to Kepler and K2.",
+        "doi": "10.1093/mnras/stw2881"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2017AJ....154..108J",
+        "journal": "AJ",
+        "volume": 154,
+        "page": 108,
+        "last_page": 108,
+        "title": "The California-Kepler Survey. II. Precise physical properties of 2025 Kepler planets and their host stars.",
+        "doi": "10.3847/1538-3881/aa80e7"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2017AJ....154..108J",
+        "journal": "AJ",
+        "volume": 154,
+        "page": 108,
+        "last_page": 108,
+        "title": "The California-Kepler Survey. II. Precise physical properties of 2025 Kepler planets and their host stars.",
+        "doi": "10.3847/1538-3881/aa80e7"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2017AJ....154..107P",
+        "journal": "AJ",
+        "volume": 154,
+        "page": 107,
+        "last_page": 107,
+        "title": "The California-Kepler Survey. I. High-resolution spectroscopy of 1305 stars hosting Kepler transiting planets.",
+        "doi": "10.3847/1538-3881/aa80de"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2017AJ....153...71F",
+        "journal": "AJ",
+        "volume": 153,
+        "page": 71,
+        "last_page": 71,
+        "title": "The Kepler follow-up observation program. I. A catalog of companions to Kepler stars from high-resolution imaging.",
+        "doi": "10.3847/1538-3881/153/2/71"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2017A&A...603A..30S",
+        "journal": "A&A",
+        "volume": 603,
+        "page": 30,
+        "last_page": 30,
+        "title": "Observational evidence for two distinct giant planet populations.",
+        "doi": "10.1051/0004-6361/201730761"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2016ApJS..225....9H",
+        "journal": "ApJS",
+        "volume": 225,
+        "page": 9,
+        "last_page": 9,
+        "title": "Transit timing observations from Kepler. IX. Catalog of the full long-cadence data set.",
+        "doi": "10.3847/0067-0049/225/1/9"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2016ApJ...822...86M",
+        "journal": "ApJ",
+        "volume": 822,
+        "page": 86,
+        "last_page": 86,
+        "title": "False positive probabilities for all Kepler objects of interest: 1284 newly validated planets and 428 likely false positives.",
+        "doi": "10.3847/0004-637X/822/2/86"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2016AJ....152..187M",
+        "journal": "AJ",
+        "volume": 152,
+        "page": 187,
+        "last_page": 187,
+        "title": "A super-solar metallicity for stars with hot rocky exoplanets.",
+        "doi": "10.3847/0004-6256/152/6/187"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2016AJ....152..181H",
+        "journal": "AJ",
+        "volume": 152,
+        "page": 181,
+        "last_page": 181,
+        "title": "SETI observations of exoplanets with the Allen Telescope Array.",
+        "doi": "10.3847/0004-6256/152/6/181"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2016AJ....152..158T",
+        "journal": "AJ",
+        "volume": 152,
+        "page": 158,
+        "last_page": 158,
+        "title": "Detection of potential transit signals in 17 quarters of Kepler data: results of the final Kepler mission transiting planet search (DR25).",
+        "doi": "10.3847/0004-6256/152/6/158"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2016AJ....152...18B",
+        "journal": "AJ",
+        "volume": 152,
+        "page": 18,
+        "last_page": 18,
+        "title": "Robo-AO Kepler planetary candidate survey. II. Adaptive optics imaging of 969 Kepler exoplanet candidate host stars.",
+        "doi": "10.3847/0004-6256/152/1/18"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2016AJ....152....8K",
+        "journal": "AJ",
+        "volume": 152,
+        "page": 8,
+        "last_page": 8,
+        "title": "The impact of stellar multiplicity on planetary systems. I. The ruinous influence of close binary companions.",
+        "doi": "10.3847/0004-6256/152/1/8"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2016A&A...594A..39F",
+        "journal": "A&A",
+        "volume": 594,
+        "page": 39,
+        "last_page": 39,
+        "title": "Activity indicators and stellar parameters of the Kepler targets. An application of the ROTFIT pipeline to LAMOST-Kepler stellar spectra.",
+        "doi": "10.1051/0004-6361/201628337"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2015ApJS..217...16R",
+        "journal": "ApJS",
+        "volume": 217,
+        "page": 16,
+        "last_page": null,
+        "title": "Planetary candidates observed by Kepler. V. Planet sample from Q1-Q12 (36 months).",
+        "doi": "10.1088/0067-0049/217/1/16"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2015ApJS..217...16R",
+        "journal": "ApJS",
+        "volume": 217,
+        "page": 16,
+        "last_page": null,
+        "title": "Planetary candidates observed by Kepler. V. Planet sample from Q1-Q12 (36 months).",
+        "doi": "10.1088/0067-0049/217/1/16"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2015ApJ...814..130M",
+        "journal": "ApJ",
+        "volume": 814,
+        "page": 130,
+        "last_page": null,
+        "title": "An increase in the mass of planetary systems around lower-mass stars.",
+        "doi": "10.1088/0004-637X/814/2/130"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2015ApJ...809....8B",
+        "journal": "ApJ",
+        "volume": 809,
+        "page": 8,
+        "last_page": null,
+        "title": "Terrestrial planet occurrence rates for the Kepler GK dwarf sample.",
+        "doi": "10.1088/0004-637X/809/1/8"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2015ApJ...807..170H",
+        "journal": "ApJ",
+        "volume": 807,
+        "page": 170,
+        "last_page": null,
+        "title": "Time variation of Kepler transits induced by stellar Spots--A way to distinguish between prograde and retrograde motion. II. Application to KOIs.",
+        "doi": "10.1088/0004-637X/807/2/170"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2015ApJ...801....3M",
+        "journal": "ApJ",
+        "volume": 801,
+        "page": 3,
+        "last_page": null,
+        "title": "Photometric amplitude distribution of stellar rotation of KOIs--Indication for spin-orbit alignment of cool stars and high obliquity for hot stars.",
+        "doi": "10.1088/0004-637X/801/1/3"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2014ApJS..210...19B",
+        "journal": "ApJS",
+        "volume": 210,
+        "page": 19,
+        "last_page": null,
+        "title": "Planetary candidates observed by Kepler IV: planet sample from Q1-Q8 (22 months).",
+        "doi": "10.1088/0067-0049/210/2/19"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2014ApJS..210...19B",
+        "journal": "ApJS",
+        "volume": 210,
+        "page": 19,
+        "last_page": null,
+        "title": "Planetary candidates observed by Kepler IV: planet sample from Q1-Q8 (22 months).",
+        "doi": "10.1088/0067-0049/210/2/19"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2014AJ....147..119C",
+        "journal": "AJ",
+        "volume": 147,
+        "page": 119,
+        "last_page": null,
+        "title": "Contamination in the Kepler field. Identification of 685 KOIs as false positives via ephemeris matching based on Q1-Q12 data.",
+        "doi": "10.1088/0004-6256/147/5/119"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2013MNRAS.436.1883W",
+        "journal": "MNRAS",
+        "volume": 436,
+        "page": 1883,
+        "last_page": 1895,
+        "title": "Rotation periods, variability properties and ages for Kepler exoplanet  candidate host stars.",
+        "doi": "10.1093/mnras/stt1700"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2013ApJS..208...16M",
+        "journal": "ApJS",
+        "volume": 208,
+        "page": 16,
+        "last_page": null,
+        "title": "Transit timing observations from Kepler. VIII. Catalog of transit timing  measurements of the first twelve quarters.",
+        "doi": "10.1088/0067-0049/208/2/16"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2013ApJS..204...24B",
+        "journal": "ApJS",
+        "volume": 204,
+        "page": 24,
+        "last_page": null,
+        "title": "Planetary candidates observed by Kepler. III. Analysis of the first 16  months of data.",
+        "doi": "10.1088/0067-0049/204/2/24"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2013ApJS..204...24B",
+        "journal": "ApJS",
+        "volume": 204,
+        "page": 24,
+        "last_page": null,
+        "title": "Planetary candidates observed by Kepler. III. Analysis of the first 16  months of data.",
+        "doi": "10.1088/0067-0049/204/2/24"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2013ApJ...775L..11M",
+        "journal": "ApJ",
+        "volume": 775,
+        "page": 11,
+        "last_page": null,
+        "title": "Stellar rotation periods of the Kepler Objects of Interest: a dearth of close-in planets around fast rotators.",
+        "doi": "10.1088/2041-8205/775/1/L11"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2013A&A...560A...4R",
+        "journal": "A&A",
+        "volume": 560,
+        "page": 4,
+        "last_page": 4,
+        "title": "Rotation and differential rotation of active Kepler stars.",
+        "doi": "10.1051/0004-6361/201321970"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2012ApJS..199...24T",
+        "journal": "ApJS",
+        "volume": 199,
+        "page": 24,
+        "last_page": null,
+        "title": "Detection of potential transit signals in the first three quarters of  Kepler mission data.",
+        "doi": "10.1088/0067-0049/199/1/24"
+      },
+      {
+        "oidref": 8045063,
+        "main_id": "Kepler-992",
+        "bibcode": "2012ApJ...756..185F",
+        "journal": "ApJ",
+        "volume": 756,
+        "page": 185,
+        "last_page": null,
+        "title": "Transit timing observations from Kepler. V. Transit timing variation  candidates in the first sixteen months from polynomial models.",
+        "doi": "10.1088/0004-637X/756/2/185"
+      },
+      {
+        "oidref": 8996029,
+        "main_id": "Kepler-992b",
+        "bibcode": "2011PASP..123..412W",
+        "journal": "PASP",
+        "volume": 123,
+        "page": 412,
+        "last_page": 422,
+        "title": "The Exoplanet Orbit Database.",
+        "doi": "10.1086/659427"
+      }
+    ],
+    "simbad_cone_60arcsec": [
+      {
+        "main_id": "Kepler-992b",
+        "otype": "Pl",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": null,
+        "sep_arcsec": 0
+      },
+      {
+        "main_id": "Kepler-992",
+        "otype": "*",
+        "ra": 284.43029866866,
+        "dec": 47.64173884864,
+        "plx_value": 3.8227,
+        "pmra": 17.19,
+        "pmdec": -18.003,
+        "sp_type": "K3V",
+        "sep_arcsec": 0
+      },
+      {
+        "main_id": "LEDA 2301769",
+        "otype": "G",
+        "ra": 284.44577365316786,
+        "dec": 47.641628447299176,
+        "plx_value": null,
+        "pmra": null,
+        "pmdec": null,
+        "sp_type": null,
+        "sep_arcsec": 37.53751298346758
+      },
+      {
+        "main_id": "2MASS J18573821+4738238",
+        "otype": "*",
+        "ra": 284.40924486215,
+        "dec": 47.63991307872999,
+        "plx_value": 1.5683,
+        "pmra": 7.085,
+        "pmdec": 5.464,
+        "sp_type": null,
+        "sep_arcsec": 51.489221863884254
+      }
+    ]
+  },
+  "network_log": [
+    {
+      "label": "simbad_schema",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 9803,
+      "status": 200,
+      "adql": "SELECT table_name, column_name, datatype, description FROM TAP_SCHEMA.columns WHERE table_name IN ('basic', 'ident', 'ids', 'otypes', 'ref', 'has_ref', 'mesFe_h', 'mesRot', 'mesVar', 'mesDiameter', 'h_link') ORDER BY table_name, column_name"
+    },
+    {
+      "label": "simbad_ident_matches",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 2700,
+      "status": 200,
+      "adql": "SELECT i.oidref, i.id, b.main_id, b.otype, b.ra, b.dec, b.plx_value, b.plx_err, b.pmra, b.pmdec, b.sp_type, b.nbref FROM ident AS i JOIN basic AS b ON i.oidref = b.oid WHERE i.id LIKE 'Kepler-992%'    OR i.id LIKE 'KOI-1877%'    OR i.id LIKE 'KIC 10454632%'    OR i.id LIKE 'TIC 164723619%'    OR i.id LIKE 'Gaia DR3 2131432706679279104%'    OR i.id LIKE '2MASS J18574326+4738304%'    OR i.id LIKE 'KOI 1877%'"
+    },
+    {
+      "label": "simbad_all_idents",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 552,
+      "status": 200,
+      "adql": "SELECT oidref, id FROM ident WHERE oidref IN (8045063,8996029) ORDER BY oidref, id"
+    },
+    {
+      "label": "simbad_h_link",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 1053,
+      "status": 200,
+      "adql": "SELECT h.parent, bp.main_id AS parent_id, bp.otype AS parent_otype, h.child, bc.main_id AS child_id, bc.otype AS child_otype, h.membership FROM h_link AS h JOIN basic AS bp ON h.parent = bp.oid JOIN basic AS bc ON h.child = bc.oid WHERE h.parent IN (8045063,8996029) OR h.child IN (8045063,8996029)"
+    },
+    {
+      "label": "simbad_otypes",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 328,
+      "status": 200,
+      "adql": "SELECT oidref, otype FROM otypes WHERE oidref IN (8045063,8996029) ORDER BY oidref, otype"
+    },
+    {
+      "label": "simbad_mesFe_h",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 1486,
+      "status": 200,
+      "adql": "SELECT oidref, teff, log_g, fe_h, compstar, catno, bibcode FROM mesFe_h WHERE oidref IN (8045063,8996029)"
+    },
+    {
+      "label": "simbad_mesRot",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 621,
+      "status": 200,
+      "adql": "SELECT oidref, vsini, vsini_err, mespos, bibcode FROM mesRot WHERE oidref IN (8045063,8996029)"
+    },
+    {
+      "label": "simbad_mesVar",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 716,
+      "status": 200,
+      "adql": "SELECT oidref, vartyp, period, bibcode FROM mesVar WHERE oidref IN (8045063,8996029)"
+    },
+    {
+      "label": "simbad_mesDiameter",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 738,
+      "status": 200,
+      "adql": "SELECT oidref, diameter, error, unit, filter, method, bibcode FROM mesDiameter WHERE oidref IN (8045063,8996029)"
+    },
+    {
+      "label": "simbad_references",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 14654,
+      "status": 200,
+      "adql": "SELECT hr.oidref, b.main_id, r.bibcode, r.journal, r.volume, r.page, r.last_page, r.title, r.doi FROM has_ref AS hr JOIN basic AS b ON hr.oidref = b.oid JOIN ref AS r ON hr.oidbibref = r.oidbib WHERE hr.oidref IN (8045063,8996029)"
+    },
+    {
+      "label": "simbad_cone_60arcsec",
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "bytes": 1798,
+      "status": 200,
+      "adql": "SELECT main_id, otype, ra, dec, plx_value, pmra, pmdec, sp_type, DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 284.43029866866, 47.64173884864)) * 3600.0 AS sep_arcsec FROM basic WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 284.43029866866, 47.64173884864, 0.016666666666666666)) = 1 ORDER BY sep_arcsec"
+    }
+  ]
+}

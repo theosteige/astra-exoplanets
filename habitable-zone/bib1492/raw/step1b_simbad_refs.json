@@ -1,0 +1,398 @@
+{
+  "receipts": [
+    {
+      "label": "simbad_refs_full",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT h.oidref, h.ref_raw_id, h.ref_flag, r.bibcode,\n               r.journal, r.title, r.doi\n        FROM has_ref h\n        JOIN ref r ON h.oidbibref = r.oidbib\n        WHERE h.oidref IN (8989910,10118715)\n        ORDER BY bibcode DESC\n        ",
+      "timestamp_utc": "2026-12-14T11:36:58.160295+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.674,
+      "nrows": 36
+    },
+    {
+      "label": "simbad_fluxes_full",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, filter, flux, flux_err, bibcode FROM flux WHERE oidref IN (8989910,10118715) ORDER BY oidref, filter",
+      "timestamp_utc": "2026-12-14T11:36:59.445387+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.498,
+      "nrows": 4
+    }
+  ],
+  "refs": {
+    "columns": [
+      "oidref",
+      "ref_raw_id",
+      "ref_flag",
+      "bibcode",
+      "journal",
+      "title",
+      "doi"
+    ],
+    "rows": [
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table1:Name= Kepler-1492",
+        "ref_flag": 32,
+        "bibcode": "2025ApJS..276...29L",
+        "journal": "ApJS",
+        "title": "Ultraviolet Photometry and Habitable Zones of over 2700 Planet-hosting Stars.",
+        "doi": "10.3847/1538-4365/ad9011"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "table4:ID= Kepler-1492 b",
+        "ref_flag": 32,
+        "bibcode": "2025AJ....169..234J",
+        "journal": "AJ",
+        "title": "Precise Parameters from Bayesian Spectral Energy Distribution Fitting Indicate Thermally Driven Mass Loss Likely Driver of Radius Valley.",
+        "doi": "10.3847/1538-3881/adbe30"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "Kepler-1492",
+        "ref_flag": 32,
+        "bibcode": "2024A&A...691A..53S",
+        "journal": "A&A",
+        "title": "SWEET-Cat: A view on the planetary mass-radius relation.",
+        "doi": "10.1051/0004-6361/202451704"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table1:Simbad= KOI-03412",
+        "ref_flag": 32,
+        "bibcode": "2024A&A...689A.250C",
+        "journal": "A&A",
+        "title": "Mapping the exo-Neptunian landscape A ridge between the desert and savanna.",
+        "doi": "10.1051/0004-6361/202450957"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table1:ID= KIC 5780930",
+        "ref_flag": 32,
+        "bibcode": "2023NatAs...7..900C",
+        "journal": "NatAs",
+        "title": "On the behaviour of spin-orbit connection of exoplanets.",
+        "doi": "10.1038/s41550-023-01976-0"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table1:KIC= 5780930;table3:KIC= 5780930",
+        "ref_flag": 32,
+        "bibcode": "2023ApJ...952..131M",
+        "journal": "ApJ",
+        "title": "Magnetic Activity Evolution of Solar-like Stars. I. {\\em S}_ph_-Age Relation Derived from Kepler Observations.",
+        "doi": "10.3847/1538-4357/acd118"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table2:Star= Kepler-1492",
+        "ref_flag": 32,
+        "bibcode": "2023AJ....165..168O",
+        "journal": "AJ",
+        "title": "The Demographics of Terrestrial Planets in the Venus Zone.",
+        "doi": "10.3847/1538-3881/acbfaf"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table1:KIC= 5780930",
+        "ref_flag": 32,
+        "bibcode": "2023A&A...679L..12G",
+        "journal": "A&A",
+        "title": "Stellar spectral-type (mass) dependence of the dearth of close-in planets around fast-rotating stars Architecture of {\\em Kepler} confirmed single-exoplanet systems compared to star-planet evolution models.",
+        "doi": "10.1051/0004-6361/202346933"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "K03412.01",
+        "ref_flag": 32,
+        "bibcode": "2022AJ....163..179P",
+        "journal": "AJ",
+        "title": "The California-Kepler Survey. X. The Radius Gap as a Function of Stellar Mass, Metallicity, and Age.",
+        "doi": "10.3847/1538-3881/ac51e3"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KOI 3412",
+        "ref_flag": 32,
+        "bibcode": "2022AJ....163..179P",
+        "journal": "AJ",
+        "title": "The California-Kepler Survey. X. The Radius Gap as a Function of Stellar Mass, Metallicity, and Age.",
+        "doi": "10.3847/1538-3881/ac51e3"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "K03412.01",
+        "ref_flag": 32,
+        "bibcode": "2021MNRAS.504.5327A",
+        "journal": "MNRAS",
+        "title": "Exoplanet validation with machine learning: 50 new validated Kepler planets.",
+        "doi": "10.1093/mnras/staa2498"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KIC  5780930",
+        "ref_flag": 32,
+        "bibcode": "2021ApJS..255...17S",
+        "journal": "ApJS",
+        "title": "Surface rotation and photometric activity for Kepler targets. II. G and F main-sequence stars and cool subgiant stars.",
+        "doi": "10.3847/1538-4365/ac033f"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table1:Host= Kepler-1492",
+        "ref_flag": 32,
+        "bibcode": "2020ApJ...890...23L",
+        "journal": "ApJ",
+        "title": "Current population statistics do not favor photoevaporation over core-powered mass loss as the dominant cause of the exoplanet radius gap.",
+        "doi": "10.3847/1538-4357/ab6605"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KIC  5780930",
+        "ref_flag": 32,
+        "bibcode": "2020AJ....160..108B",
+        "journal": "AJ",
+        "title": "The Gaia-Kepler stellar properties catalog. II. Planet radius demographics as a function of stellar mass and age.",
+        "doi": "10.3847/1538-3881/aba18a"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "KOI 3412.01",
+        "ref_flag": 32,
+        "bibcode": "2020AJ....160..108B",
+        "journal": "AJ",
+        "title": "The Gaia-Kepler stellar properties catalog. II. Planet radius demographics as a function of stellar mass and age.",
+        "doi": "10.3847/1538-3881/aba18a"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "table11:Name= Kepler-1492 b",
+        "ref_flag": 32,
+        "bibcode": "2020AJ....159..239G",
+        "journal": "AJ",
+        "title": "Updated parameters and a new transmission spectrum of HD 97658b.",
+        "doi": "10.3847/1538-3881/ab8815"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "table1:Name= Kepler-1492 b",
+        "ref_flag": 32,
+        "bibcode": "2019RAA....19...41G",
+        "journal": "RAA",
+        "title": "Transit timing variations and linear ephemerides of confirmed Kepler transiting exoplanets.",
+        "doi": "10.1088/1674-4527/19/3/41"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "KOI 3412.01;Kepler-1492b",
+        "ref_flag": 32,
+        "bibcode": "2019AJ....157..171K",
+        "journal": "AJ",
+        "title": "Visual analysis and demographics of Kepler transit timing variations.",
+        "doi": "10.3847/1538-3881/ab0d91"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": null,
+        "ref_flag": 32,
+        "bibcode": "2018ApJ...866...99B",
+        "journal": "ApJ",
+        "title": "Revised radii of Kepler stars and planet's using Gaia Data Release 2.",
+        "doi": "10.3847/1538-4357/aada83"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": null,
+        "ref_flag": 32,
+        "bibcode": "2018ApJ...866...99B",
+        "journal": "ApJ",
+        "title": "Revised radii of Kepler stars and planet's using Gaia Data Release 2.",
+        "doi": "10.3847/1538-4357/aada83"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table2:KIC= 5780930",
+        "ref_flag": 32,
+        "bibcode": "2017MNRAS.465.2634A",
+        "journal": "MNRAS",
+        "title": "Transit shapes and self-organizing maps as a tool for ranking planetary candidates: application to Kepler and K2.",
+        "doi": "10.1093/mnras/stw2881"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table2:KOI= 3412",
+        "ref_flag": 32,
+        "bibcode": "2017AJ....153...71F",
+        "journal": "AJ",
+        "title": "The Kepler follow-up observation program. I. A catalog of companions to Kepler stars from high-resolution imaging.",
+        "doi": "10.3847/1538-3881/153/2/71"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table9:KOI= K03412",
+        "ref_flag": 32,
+        "bibcode": "2017AJ....153...66Z",
+        "journal": "AJ",
+        "title": "Robo-AO Kepler Planetary Candidate Survey. III. Adaptive optics imaging of 1629 Kepler exoplanet candidate host stars.",
+        "doi": "10.3847/1538-3881/153/2/66"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table:Star= Kepler-1492",
+        "ref_flag": 32,
+        "bibcode": "2017A&A...603A..30S",
+        "journal": "A&A",
+        "title": "Observational evidence for two distinct giant planet populations.",
+        "doi": "10.1051/0004-6361/201730761"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KIC 5780930; KOI-3412",
+        "ref_flag": 32,
+        "bibcode": "2016ApJS..225....9H",
+        "journal": "ApJS",
+        "title": "Transit timing observations from Kepler. IX. Catalog of the full long-cadence data set.",
+        "doi": "10.3847/0067-0049/225/1/9"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KOI 3412",
+        "ref_flag": 32,
+        "bibcode": "2016ApJ...822...86M",
+        "journal": "ApJ",
+        "title": "False positive probabilities for all Kepler objects of interest: 1284 newly validated planets and 428 likely false positives.",
+        "doi": "10.3847/0004-637X/822/2/86"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "table3:KOI= 3412.01",
+        "ref_flag": 32,
+        "bibcode": "2016AJ....152..158T",
+        "journal": "AJ",
+        "title": "Detection of potential transit signals in 17 quarters of Kepler data: results of the final Kepler mission transiting planet search (DR25).",
+        "doi": "10.3847/0004-6256/152/6/158"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KOI-3412",
+        "ref_flag": 32,
+        "bibcode": "2015ApJS..217...16R",
+        "journal": "ApJS",
+        "title": "Planetary candidates observed by Kepler. V. Planet sample from Q1-Q12 (36 months).",
+        "doi": "10.1088/0067-0049/217/1/16"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "KOI-3412.01",
+        "ref_flag": 32,
+        "bibcode": "2015ApJS..217...16R",
+        "journal": "ApJS",
+        "title": "Planetary candidates observed by Kepler. V. Planet sample from Q1-Q12 (36 months).",
+        "doi": "10.1088/0067-0049/217/1/16"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table1:KOI= 03412.01",
+        "ref_flag": 32,
+        "bibcode": "2015ApJ...814..130M",
+        "journal": "ApJ",
+        "title": "An increase in the mass of planetary systems around lower-mass stars.",
+        "doi": "10.1088/0004-637X/814/2/130"
+      },
+      {
+        "oidref": 10118715,
+        "ref_raw_id": "KOI-3412.01",
+        "ref_flag": 32,
+        "bibcode": "2015ApJ...809....8B",
+        "journal": "ApJ",
+        "title": "Terrestrial planet occurrence rates for the Kepler GK dwarf sample.",
+        "doi": "10.1088/0004-637X/809/1/8"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "table2:KOI= 3412.01",
+        "ref_flag": 32,
+        "bibcode": "2015ApJ...807..170H",
+        "journal": "ApJ",
+        "title": "Time variation of Kepler transits induced by stellar Spots--A way to distinguish between prograde and retrograde motion. II. Application to KOIs.",
+        "doi": "10.1088/0004-637X/807/2/170"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KOI-3412;KIC  5780930",
+        "ref_flag": 32,
+        "bibcode": "2015ApJ...801....3M",
+        "journal": "ApJ",
+        "title": "Photometric amplitude distribution of stellar rotation of KOIs--Indication for spin-orbit alignment of cool stars and high obliquity for hot stars.",
+        "doi": "10.1088/0004-637X/801/1/3"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KIC 5780930",
+        "ref_flag": 32,
+        "bibcode": "2014ApJ...794L...5K",
+        "journal": "ApJ",
+        "title": "On the frequency of potential Venus analogs from Kepler data.",
+        "doi": "10.1088/2041-8205/794/1/L5"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KOI-3412;KIC 005780930",
+        "ref_flag": 32,
+        "bibcode": "2014AJ....147..119C",
+        "journal": "AJ",
+        "title": "Contamination in the Kepler field. Identification of 685 KOIs as false positives via ephemeris matching based on Q1-Q12 data.",
+        "doi": "10.1088/0004-6256/147/5/119"
+      },
+      {
+        "oidref": 8989910,
+        "ref_raw_id": "KIC  5780930",
+        "ref_flag": 32,
+        "bibcode": "2013A&A...560A...4R",
+        "journal": "A&A",
+        "title": "Rotation and differential rotation of active Kepler stars.",
+        "doi": "10.1051/0004-6361/201321970"
+      }
+    ]
+  },
+  "fluxes": {
+    "columns": [
+      "oidref",
+      "filter",
+      "flux",
+      "flux_err",
+      "bibcode"
+    ],
+    "rows": [
+      {
+        "oidref": 8989910,
+        "filter": "G",
+        "flux": 14.482591,
+        "flux_err": 0.002766,
+        "bibcode": "2020yCat.1350....0G"
+      },
+      {
+        "oidref": 8989910,
+        "filter": "H",
+        "flux": 12.26,
+        "flux_err": 0.022,
+        "bibcode": "2003yCat.2246....0C"
+      },
+      {
+        "oidref": 8989910,
+        "filter": "J",
+        "flux": 12.804,
+        "flux_err": 0.02,
+        "bibcode": "2003yCat.2246....0C"
+      },
+      {
+        "oidref": 8989910,
+        "filter": "K",
+        "flux": 12.158,
+        "flux_err": 0.021,
+        "bibcode": "2003yCat.2246....0C"
+      }
+    ]
+  }
+}

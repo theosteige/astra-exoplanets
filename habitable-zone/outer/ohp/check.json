@@ -1,0 +1,204 @@
+{
+  "CLS": {
+    "CPS": "95735",
+    "SimbadName": "HD 95735",
+    "dec_deg": 35.96988,
+    "ep2_has_apf": true,
+    "ep2_insts": "apf,j",
+    "mass": 0.392,
+    "n_ep1_meta": 232,
+    "n_ep2_meta": 232,
+    "p_hz_in_cons": 36.62473854319639,
+    "p_hz_in_opt": 25.691497943187414,
+    "p_hz_out_cons": 97.52921345505784,
+    "p_hz_out_opt": 105.64998942500844,
+    "ra_deg": 165.83414,
+    "rad": 0.369,
+    "span_ep1_d": 10185.0,
+    "span_ep2_d": 1810.0,
+    "split_bjd": 2457144.0,
+    "teff": 3719.9,
+    "vmag": 10.4586
+  },
+  "CLS_prior": [
+    {
+      "CPS": "95735",
+      "P_pred": "79.795",
+      "SimbadName": "HD 95735",
+      "holdout_set": "CLS_EP2",
+      "tier": "primary_clean"
+    },
+    {
+      "CPS": "95735",
+      "P_pred": "79.795",
+      "SimbadName": "HD 95735",
+      "holdout_set": "APF_ONLY",
+      "tier": "primary_clean"
+    },
+    {
+      "CPS": "95735",
+      "P_pred": "52.656",
+      "SimbadName": "HD 95735",
+      "holdout_set": "CLS_EP2",
+      "tier": "secondary_caution"
+    },
+    {
+      "CPS": "95735",
+      "P_pred": "52.656",
+      "SimbadName": "HD 95735",
+      "holdout_set": "APF_ONLY",
+      "tier": "secondary_caution"
+    },
+    {
+      "CPS": "95735",
+      "P_pred": "12.9357",
+      "SimbadName": "HD 95735",
+      "holdout_set": "CLS_EP2",
+      "tier": "positive_control"
+    },
+    {
+      "CPS": "95735",
+      "P_pred": "12.9357",
+      "SimbadName": "HD 95735",
+      "holdout_set": "APF_ONLY",
+      "tier": "positive_control"
+    }
+  ],
+  "Gaia_pc": 2.546129760549736,
+  "HWO": {
+    "HD": "95735",
+    "Inst": "CARMENES, HIRES-post, HIRES-pre, Hamilton, Levy, SOPHIE",
+    "OName1": "Lalande 21185",
+    "OName2": "",
+    "Ref": "28, 19, 31, 22",
+    "SimbadName": "HD 95735",
+    "Teff": "3601",
+    "_DE": "+35.96988",
+    "_RA": "165.83414",
+    "nRV": "921",
+    "nSAI": "848"
+  },
+  "additional": [
+    {
+      "ids": 0,
+      "n": 12,
+      "sep": 293790.6623226855,
+      "sha": "e1d6f2947cae8edfd59bcf800b582901ef30f992b037009a60232f8ce575691c",
+      "source": "../ttv/remnant/proposal.csv"
+    },
+    {
+      "ids": 0,
+      "n": 22,
+      "sep": 109913.22548387802,
+      "sha": "bfd2e018cdc51285e75742790e31be997e0e5979b415f02061c343a72e27481d",
+      "source": "../k2/tmp/twovisit/member.csv"
+    }
+  ],
+  "catalog_discrepancy_pc": 5.675773,
+  "gaia": [
+    {
+      "dec16": 35.948653032660104,
+      "parallax": 392.75296,
+      "pmdec": -4776.589,
+      "pmra": -580.05707,
+      "ra16": 165.83095967577933,
+      "ruwe": 0.9638494,
+      "source_id": 762815470562110464,
+      "tic": 166646191,
+      "tmag": 5.7
+    },
+    {
+      "dec16": 35.948653032660104,
+      "parallax": 392.75296,
+      "pmdec": -4776.589,
+      "pmra": -580.05707,
+      "ra16": 165.83095967577933,
+      "ruwe": 0.9638494,
+      "source_id": 762815470562110464,
+      "tic": 353969903,
+      "tmag": 5.65
+    }
+  ],
+  "inventory": "f8dffbf27a5698c4436bc95db8a9a42a8ae49797e371babdd6500ebaf0c86506",
+  "nominal_HZ": [
+    25.770384450860426,
+    36.737194983056874,
+    97.8352824847588,
+    105.98154623894898
+  ],
+  "perspective_m_s_yr": 1.3546406734964036,
+  "roles": [
+    {
+      "aliases": "GJ411 TIC166646191",
+      "name": "GJ 411",
+      "sep": "2.174",
+      "source": "kpf/hosts.csv"
+    },
+    {
+      "aliases": "GJ411 TIC166646191",
+      "name": "GJ 411",
+      "sep": "5.6204",
+      "source": "cheops/hosts.csv"
+    },
+    {
+      "aliases": "GJ411",
+      "name": "GJ 411",
+      "sep": "",
+      "source": "IR-registered"
+    },
+    {
+      "aliases": "HD95735",
+      "name": "GJ 411",
+      "sep": "0.0149",
+      "source": "coord-prongF_cls_northern_lock"
+    },
+    {
+      "aliases": "J11033359 LALANDE21185",
+      "name": "GJ 411",
+      "sep": "0.0149",
+      "source": "../rv_neon/reports/carmenes_hz_candidates_all.csv"
+    },
+    {
+      "aliases": "HD95735",
+      "name": "GJ 411",
+      "sep": "0.0149",
+      "source": "prior-stars"
+    },
+    {
+      "aliases": "",
+      "name": "GJ 411",
+      "sep": "0.0149",
+      "source": "rv-forecasts"
+    },
+    {
+      "aliases": "TIC166646191",
+      "name": "GJ 411",
+      "sep": "",
+      "source": "new-cheops/tess.csv"
+    },
+    {
+      "aliases": "TIC166646191",
+      "name": "GJ 411",
+      "sep": "5.5162",
+      "source": "inventory-quiet/hosts"
+    },
+    {
+      "aliases": "J11033359 LALANDE21185",
+      "name": "GJ 411",
+      "sep": "0.0149",
+      "source": "full-DR1-catalog"
+    },
+    {
+      "aliases": "GAIADR3762815470562110464 TIC166646191",
+      "name": "GJ 411",
+      "sep": "0.0",
+      "source": "HW-control-mask"
+    },
+    {
+      "aliases": "GAIADR3762815470562110464 TIC166646191",
+      "name": "GJ 411",
+      "sep": "0.0",
+      "source": "ND-4"
+    }
+  ]
+}

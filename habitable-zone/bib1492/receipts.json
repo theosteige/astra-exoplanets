@@ -1,0 +1,2180 @@
+{
+  "target": {
+    "kepler": "Kepler-1492",
+    "koi": "KOI-3412",
+    "kic": 5780930,
+    "tic": 121660826,
+    "gaia_dr3": "2102111102390564864",
+    "twomass": "2MASS J19142330+4102111",
+    "simbad_host_oid": 8989910,
+    "simbad_planet_b_oid": 10118715
+  },
+  "policy_compliance": {
+    "kepler_only_static_metadata": true,
+    "forbidden_domains_accessed": 0,
+    "time_series_or_pixels_accessed": false,
+    "transit_lists_or_ttv_numerical_accessed": false,
+    "rv_measurements_accessed": false,
+    "tess_or_observing_calendars_accessed": false,
+    "confirmation_claim": false
+  },
+  "total_requests": 224,
+  "hosts_contacted": [
+    "api.crossref.org",
+    "simbad.cfa.harvard.edu",
+    "talk.planethunters.org",
+    "talk.zooniverse.org",
+    "vizier.cfa.harvard.edu",
+    "www.planethunters.org",
+    "www.zooniverse.org"
+  ],
+  "receipts": [
+    {
+      "label": "simbad_resolve",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n    SELECT i.id AS matched_id, b.oid, b.main_id, b.ra, b.dec, b.otype,\n           b.sp_type, b.plx_value, b.plx_err, b.pmra, b.pmdec, b.nbref\n    FROM ident i\n    JOIN basic b ON i.oidref = b.oid\n    WHERE i.id IN (\n        'Kepler-1492', 'Kepler-1492 b', 'Kepler-1492b', 'KOI-3412', 'KOI-3412.01',\n        'KIC 5780930', '2MASS J19142330+4102111',\n        'Gaia DR3 2102111102390564864', 'Gaia DR2 2102111102390564864'\n    )\n    ",
+      "timestamp_utc": "2026-12-14T11:35:10.702946+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.606,
+      "nrows": 8,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_idents",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, id FROM ident WHERE oidref IN (8989910,10118715) ORDER BY oidref, id",
+      "timestamp_utc": "2026-12-14T11:35:12.011009+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.495,
+      "nrows": 9,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_otypes",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, otype FROM otypes WHERE oidref IN (8989910,10118715) ORDER BY oidref, otype",
+      "timestamp_utc": "2026-12-14T11:35:13.209777+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.286,
+      "nrows": 5,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_refs",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT h.oidref, r.bibcode, r.year, r.journal, r.title, r.doi, r.abstract\n        FROM has_ref h\n        JOIN ref r ON h.oidbibref = r.oidbib\n        WHERE h.oidref IN (8989910,10118715)\n        ORDER BY r.year DESC, r.bibcode\n        ",
+      "timestamp_utc": "2026-12-14T11:35:15.205522+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query:  Encountered \"year\". Was expecting one of: \"\\\"\" &lt;REGULAR_IDENTIFIER_CANDIDATE&gt; &lt;REGULAR_IDENTIFIER_CANDIDATE&gt; \"\\\"\" &lt;REGULAR_IDENT",
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_schema_check",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT table_name, column_name FROM TAP_SCHEMA.columns WHERE table_name IN ('ref','has_ref','flux','h_link','otypes')",
+      "timestamp_utc": "2026-12-14T11:35:16.192367+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.303,
+      "nrows": 33,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_refs_retry",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n            SELECT h.oidref, r.bibcode, r.journal, r.title, r.doi\n            FROM has_ref h\n            JOIN ref r ON h.oidbibref = r.oidbib\n            WHERE h.oidref IN (8989910,10118715)\n            ORDER BY r.bibcode\n            ",
+      "timestamp_utc": "2026-12-14T11:35:17.205228+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query:  Encountered \".\". Was expecting one of: &lt;EOF&gt; \",\" \";\" \"ASC\" \"DESC\" </INFO>\n<INFO name=\"PROVIDER\" value=\"CDS\">SIMBAD TAP Service</INFO>\n<IN",
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_allfluxes_check",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, filter, flux, flux_err, flux_bibcode FROM allfluxes WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:18.195070+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query: 4 unresolved identifiers: filter [l.1 c.16 - l.1 c.22], flux [l.1 c.24 - l.1 c.28], flux_err [l.1 c.30 - l.1 c.38], flux_bibcode [l.1 c.40 - l.1",
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_fluxes",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, filter, flux, flux_err, flux_bibcode FROM flux WHERE oidref IN (8989910,10118715) ORDER BY oidref, filter",
+      "timestamp_utc": "2026-12-14T11:35:18.993375+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query: 1 unresolved identifiers: flux_bibcode [l.1 c.40 - l.1 c.52]!\n  - Unknown column \"flux_bibcode\" !</INFO>\n<INFO name=\"PROVIDER\" value=\"CDS\">SIMBA",
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesPlx",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesPlx WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:20.177347+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.672,
+      "nrows": 2,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesSpT",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesSpT WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:21.559706+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.587,
+      "nrows": 0,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesVar",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesVar WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:22.856830+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.603,
+      "nrows": 3,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesFe_h",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesFe_h WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:24.170007+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.533,
+      "nrows": 2,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesRot",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesRot WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:25.410772+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.698,
+      "nrows": 0,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesDistance",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesDistance WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:26.815270+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.48,
+      "nrows": 2,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesDiameter",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesDiameter WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:27.997600+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.753,
+      "nrows": 0,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_mesPM",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesPM WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:29.456877+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.986,
+      "nrows": 2,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_h_link",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT l.parent, p.main_id AS parent_id, l.child, c.main_id AS child_id, l.membership\n        FROM h_link l\n        JOIN basic p ON l.parent = p.oid\n        JOIN basic c ON l.child = c.oid\n        WHERE l.parent IN (8989910,10118715) OR l.child IN (8989910,10118715)\n        ",
+      "timestamp_utc": "2026-12-14T11:35:31.150612+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.486,
+      "nrows": 1,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_cone_60arcsec",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT b.oid, b.main_id, b.ra, b.dec, b.otype, b.sp_type,\n               b.plx_value, b.pmra, b.pmdec, b.nbref,\n               DISTANCE(POINT('ICRS', b.ra, b.dec), POINT('ICRS', 288.59712428133, 41.03644654033)) * 3600.0 AS sep_arcsec\n        FROM basic b\n        WHERE CONTAINS(POINT('ICRS', b.ra, b.dec), CIRCLE('ICRS', 288.59712428133, 41.03644654033, 0.016666666666666666)) = 1\n        ORDER BY sep_arcsec ASC\n        ",
+      "timestamp_utc": "2026-12-14T11:35:32.342347+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.496,
+      "nrows": 2,
+      "raw_file": "raw/step1_simbad.json"
+    },
+    {
+      "label": "simbad_refs_full",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT h.oidref, h.ref_raw_id, h.ref_flag, r.bibcode,\n               r.journal, r.title, r.doi\n        FROM has_ref h\n        JOIN ref r ON h.oidbibref = r.oidbib\n        WHERE h.oidref IN (8989910,10118715)\n        ORDER BY bibcode DESC\n        ",
+      "timestamp_utc": "2026-12-14T11:36:58.160295+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.674,
+      "nrows": 36,
+      "raw_file": "raw/step1b_simbad_refs.json"
+    },
+    {
+      "label": "simbad_fluxes_full",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, filter, flux, flux_err, bibcode FROM flux WHERE oidref IN (8989910,10118715) ORDER BY oidref, filter",
+      "timestamp_utc": "2026-12-14T11:36:59.445387+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.498,
+      "nrows": 4,
+      "raw_file": "raw/step1b_simbad_refs.json"
+    },
+    {
+      "label": "viz_gaiadr3_primary",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&Source=2102111102390564864&-out=Source%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CRPlx%2CPM%2CpmRA%2Ce_pmRA%2CpmDE%2Ce_pmDE%2CRUWE%2Cepsi%2Csepsi%2CIPDfmp%2CIPDfow%2CDup%2CGmag%2Ce_Gmag%2CBPmag%2Ce_BPmag%2CRPmag%2Ce_RPmag%2CBP-RP%2CTeff%2Clogg%2C%5BFe%2FH%5D%2CDist%2CAG%2CE%28BP-RP%29%2CNSS%2CVarFlag%2CGal%2CQSO%2Co_Gmag%2CNper%2CSolved%2CgofAL%2Cchi2AL&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:38:07.943710+00:00",
+      "http_status": 200,
+      "elapsed_s": 4.709,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_gaiadr3_cone_60arcsec",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=288.59712428%2B41.03644654&-c.rs=60&-out=_r%2CSource%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CpmRA%2CpmDE%2CGmag%2CBP-RP%2CRUWE%2CIPDfmp%2CNSS%2CVarFlag%2CTeff%2Clogg&-sort=_r&-out.max=200",
+      "timestamp_utc": "2026-12-14T11:38:13.164674+00:00",
+      "http_status": 200,
+      "elapsed_s": 4.474,
+      "ntables": 1,
+      "nrows": 29,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_gaiadr3_comoving_180arcsec",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=288.59712428%2B41.03644654&-c.rs=180&Plx=1.005..5.005&-out=_r%2CSource%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CpmRA%2CpmDE%2CGmag%2CBP-RP%2CRUWE%2CIPDfmp%2CNSS%2CVarFlag%2CTeff%2Clogg&-sort=_r&-out.max=100",
+      "timestamp_utc": "2026-12-14T11:38:18.149364+00:00",
+      "http_status": 200,
+      "elapsed_s": 4.917,
+      "ntables": 1,
+      "nrows": 36,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_gaiadr3_paramp",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fparamp&Source=2102111102390564864&-out=Source%2CTeff%2Cb_Teff%2CB_Teff%2Clogg%2Cb_logg%2CB_logg%2C%5BM%2FH%5D%2CDist%2CAG%2CE%28BP-RP%29%2CRad%2CRad-Flame%2Cb_Rad-Flame%2CB_Rad-Flame%2CLum-Flame%2CMass-Flame%2CAge-Flame%2CEvol%2CSpType-ELS%2CFlag-Flame&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:38:23.571779+00:00",
+      "http_status": 200,
+      "elapsed_s": 3.249,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_gaiadr3_nss",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F357&Source=2102111102390564864&-out=Source&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:38:27.325259+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.695,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_gaiadr3_var",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358&Source=2102111102390564864&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:38:28.530130+00:00",
+      "error": "The read operation timed out",
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_kic_cone_60arcsec",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F133%2Fkic&-c=288.59712428%2B41.03644654&-c.rs=60&-out=_r%2CKIC%2CRAJ2000%2CDEJ2000%2Ckepmag%2Cgmag%2Crmag%2Cimag%2Czmag%2CJmag%2CHmag%2CKmag%2CTeff%2Clogg%2C%5BFe%2FH%5D%2CRad%2CE%28B-V%29%2CCont%2Cg-r&-sort=_r&-out.max=100",
+      "timestamp_utc": "2026-12-14T11:39:14.254496+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.495,
+      "ntables": 1,
+      "nrows": 25,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_twomass_15arcsec",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=288.59712428%2B41.03644654&-c.rs=15&-out=_r%2C2MASS%2CRAJ2000%2CDEJ2000%2CJmag%2Ce_Jmag%2CHmag%2Ce_Hmag%2CKmag%2Ce_Kmag%2CQflg%2CRflg%2CBflg%2CCflg%2CXflg%2CAflg&-sort=_r&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:39:16.256824+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.62,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_allwise_15arcsec",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F328%2Fallwise&-c=288.59712428%2B41.03644654&-c.rs=15&-out=_r%2CAllWISE%2CRAJ2000%2CDEJ2000%2CW1mag%2Ce_W1mag%2CW2mag%2Ce_W2mag%2CW3mag%2Ce_W3mag%2CW4mag%2Cccf%2Cex%2Cvar%2Cqph&-sort=_r&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:39:18.382300+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.746,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_huber2014_q1q16",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F211%2F2&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:20.636974+00:00",
+      "http_status": 200,
+      "elapsed_s": 22.311,
+      "ntables": 1,
+      "nrows": 10,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_huber2016_kisp",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F224%2F2&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:43.458067+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.648,
+      "ntables": 1,
+      "nrows": 10,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_mathur2017_dr25_stellar",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F229%2F30&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:44.616356+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.537,
+      "ntables": 1,
+      "nrows": 10,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_berger2018_dr2_radii",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F866%2F99&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:45.653943+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.452,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_berger2020_gkspc_star",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:46.616585+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.666,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_berger2020_gkspc_planet",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F160%2F108&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:47.784464+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.425,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_petigura2017_cks1",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F154%2F107&-c=288.59712428%2B41.03644654&-c.rs=5&-out=_r%2CKOI%2CTeff%2Clogg%2C%5BFe%2FH%5D%2Cvsini%2CVmag%2CKpmag&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:48.714028+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.404,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_johnson2017_cks2",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F154%2F108&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:49.628597+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.453,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_fulton2018_cks7",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F264&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:50.591457+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.436,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_petigura2022_cks10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F163%2F179&KOI=%2A3412%2A&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:51.537550+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.44,
+      "ntables": 1,
+      "nrows": 10,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_lamost_decat2015",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F220%2F19&-c=288.59712428%2B41.03644654&-c.rs=5&-out=_r%2CKIC%2CSpT%2CTeff%2Clogg%2C%5BFe%2FH%5D&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:52.486833+00:00",
+      "http_status": 200,
+      "elapsed_s": 5.24,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_lamost_zong2018",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F237%2F38&-c=288.59712428%2B41.03644654&-c.rs=5&-out=_r%2CKIC%2CSpT%2CTeff%2Clogg%2C%5BFe%2FH%5D&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:58.228829+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.066,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_lamost_fu2020",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F247%2F28&-c=288.59712428%2B41.03644654&-c.rs=5&-out=_r%2CKIC%2CSpT%2CTeff%2Clogg%2C%5BFe%2FH%5D&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:39:59.798345+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.726,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_lamost_zong2020",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F251%2F15&-c=288.59712428%2B41.03644654&-c.rs=5&-out=_r%2CKIC%2CSpT%2CTeff%2Clogg%2C%5BFe%2FH%5D&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:01.027908+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.567,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_sweetcat_2024",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F691%2FA53&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:02.098229+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.451,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_lu2025_uv_hz",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F276%2F29&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:03.056973+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.425,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_j2025_sed_valley",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F169%2F234&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:03.982503+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.454,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_mcquillan2014_rot",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F211%2F24&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:04.944820+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.453,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_reinhold2013_rot",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F560%2FA4&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:05.907398+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.479,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_mazeh2015_koi_rot",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F801%2F3&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:06.893388+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.432,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_santos2019_rot_mk",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F244%2F21&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:07.830321+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.414,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_santos2021_rot_gf",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F255%2F17&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:08.751122+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.474,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_mathur2023_sph",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F952%2F131&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:09.734550+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.608,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_garcia2023_single",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F679%2FL12&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:10.845209+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.513,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_davenport2016_flares",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F232%2F26&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:11.868250+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.848,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_yang2019_flares",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F241%2F29&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:40:14.225994+00:00",
+      "http_status": 200,
+      "elapsed_s": 6.329,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step2_vizier_core.json"
+    },
+    {
+      "label": "viz_mathur2017_dr25_stellar",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F229%2F30%2Fdr25&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:41:46.005525+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.549,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_huber2014_q1q16_stellar",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F211%2F2%2Fkicq1_16&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:41:47.014926+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.603,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_berger2018_dr2_alltables",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F866%2F99&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:41:48.074068+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.496,
+      "ntables": 2,
+      "nrows": 2,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_petigura2022_cks10_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F163%2F179&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:41:49.026809+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.428,
+      "ntables": 2,
+      "nrows": 2,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_gaiadr3_paramp_cone3",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fparamp&-c=288.59712428%2B41.03644654&-c.rs=3&-out=_r%2CSource%2CTeff%2Cb_Teff%2CB_Teff%2Clogg%2Cb_logg%2CB_logg%2C%5BM%2FH%5D%2CDist%2CAG%2CE%28BP-RP%29%2CRad%2CRad-Flame%2Cb_Rad-Flame%2CB_Rad-Flame%2CLum-Flame%2CMass-Flame%2CAge-Flame%2CEvol%2CSpType-ELS%2CFlag-Flame&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:41:49.911664+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.264,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_gaiadr3_varisum_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvarisum&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:41:51.626904+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.296,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_gaiadr3_vclassre_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvclassre&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:41:53.375365+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.561,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_thompson2018_dr25_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:41:54.396562+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.568,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_thompson2018_dr25_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:41:57.416714+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.391,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_coughlin2016_dr24_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F224%2F12&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:41:58.268123+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.759,
+      "ntables": 2,
+      "nrows": 21,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_mullally2015_q1q16_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F217%2F31&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:41:59.487521+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.415,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_rowe2015_q1q12_t1",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F217%2F16%2Ftable1&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:00.361563+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.525,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_burke2014_q1q8_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F210%2F19&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:01.336743+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.552,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_batalha2013_q1q6_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F204%2F24&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:02.349380+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.285,
+      "ntables": 3,
+      "nrows": 60,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_twicken2016_dr25_tps_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F152%2F158&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:04.094833+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.49,
+      "ntables": 2,
+      "nrows": 21,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_twicken2016_dr25_tps_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F152%2F158&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:05.040561+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.824,
+      "ntables": 2,
+      "nrows": 2,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_morton2016_vespa_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:06.321951+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.423,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_coughlin2014_ephem_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F147%2F119&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:07.204836+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.436,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_coughlin2014_ephem_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F147%2F119&KIC=5780930&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:08.094000+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.461,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_valizadegan2022_exominer",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F926%2F120&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:09.009424+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.475,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_armstrong2021_ml_val",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F504%2F5327&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:09.944326+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.481,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_armstrong2017_som",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F465%2F2634&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:10.885173+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.406,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_shallue2018_astronet",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F155%2F94&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:11.748390+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.458,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_caceres2019_arps",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F158%2F58&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:12.660781+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.113,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_kunimoto2020_kepler",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F248&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:15.224374+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.474,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_castrogonzalez2024_ridge",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F689%2FA250&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:42:16.155849+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.431,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_ostberg2023_venus",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F165%2F168&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:42:17.039485+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.404,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_wang2015_ph8_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F815%2F127&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:17.904074+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.462,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_uehara2016_single_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F2&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:18.826518+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.49,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_foremanmackey2016_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F831%2F64&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:19.768612+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.409,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_kawahara2019_snowline_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F157%2F248&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:20.629654+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.485,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_herman2019_longp_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F157%2F218&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:21.566509+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.443,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_schmitt2014_ph6_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F148%2F28&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:22.469984+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.481,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_wang2013_ph5_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F776%2F10&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:23.411105+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.467,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_lintott2013_ph4_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F145%2F145&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:24.329495+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.553,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_schwamb2012_ph3_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F428%2F1077&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:25.333129+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.52,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_ofir2013_indep_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F555%2FA58&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:26.312430+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.458,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_huang2013_newcand_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F429%2F2001&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:27.223138+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.468,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_jackson2013_usp_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F779%2F165&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:28.151463+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.576,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_furlan2017_kfop_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F71&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:29.181033+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.456,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_furlan2017_kfop_koi",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F71&KOI=3412&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:30.088950+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.84,
+      "ntables": 3,
+      "nrows": 13,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_ziegler2017_roboao3_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F66&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:31.388467+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.442,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_ziegler2017_roboao3_koi",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F66&KOI=%2A3412%2A&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:32.287054+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.444,
+      "ntables": 2,
+      "nrows": 27,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_ziegler2018a_roboao4_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F155%2F161&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:33.188742+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.426,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_ziegler2018b_roboao5_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F83&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:34.073154+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.414,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_baranec2016_roboao2_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F152%2F18&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:34.947293+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.407,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_law2014_roboao1_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F791%2F35&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:35.814222+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.402,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_kraus2016_nirc2_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F152%2F8&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:36.676789+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.407,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_hirsch2017_comp_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F117&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:37.538567+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.57,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_matson2019_speckle_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F157%2F211&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:38.566066+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.461,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_colton2021_dssi_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F161%2F21&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:39.478351+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.847,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_lillobox2014_astralux_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F566%2FA103&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:40.785736+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.252,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_lillobox2012_astralux_cone10",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F546%2FA10&-c=288.59712428%2B41.03644654&-c.rs=10&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:42.489712+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.252,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_wds_60arcsec",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fwds%2Fwds&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:44.200677+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.461,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_int4_30arcsec",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VI%2F120&-c=288.59712428%2B41.03644654&-c.rs=30&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:45.112406+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.403,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_elbadry2021_widebin",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F506%2F2269&-c=288.59712428%2B41.03644654&-c.rs=30&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:45.973359+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.686,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_tokovinin_msc_60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F6&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=20",
+      "timestamp_utc": "2026-12-14T11:42:47.119978+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.434,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_kirk2016_kebc_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F151%2F68&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:48.005325+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.405,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_slawson2011_kebc_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F142%2F160&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:48.865829+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.407,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_vsx_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:49.731291+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.426,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_asassn_var_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:50.615741+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.226,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_ztf_var_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:52.295790+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.591,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "viz_atlas_var_cone60",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F241&-c=288.59712428%2B41.03644654&-c.rs=60&-out.max=30",
+      "timestamp_utc": "2026-12-14T11:42:53.338599+00:00",
+      "http_status": 200,
+      "elapsed_s": 10.268,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step3_vizier_planets_ao_eb.json"
+    },
+    {
+      "label": "crossref_kepler_1492",
+      "url": "https://api.crossref.org/works?query.bibliographic=%22Kepler-1492%22&rows=15&select=DOI%2Ctitle%2Cauthor%2Cpublished-print%2Cpublished-online%2Ccontainer-title%2Ctype%2Cscore",
+      "timestamp_utc": "2026-12-14T11:43:31.848824+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.233,
+      "bytes": 8346,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "crossref_koi_3412_hyphen",
+      "url": "https://api.crossref.org/works?query.bibliographic=%22KOI-3412%22&rows=15&select=DOI%2Ctitle%2Cauthor%2Cpublished-print%2Cpublished-online%2Ccontainer-title%2Ctype%2Cscore",
+      "timestamp_utc": "2026-12-14T11:43:34.787305+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.169,
+      "bytes": 7753,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "crossref_koi_3412_space",
+      "url": "https://api.crossref.org/works?query.bibliographic=%22KOI+3412%22&rows=15&select=DOI%2Ctitle%2Cauthor%2Cpublished-print%2Cpublished-online%2Ccontainer-title%2Ctype%2Cscore",
+      "timestamp_utc": "2026-12-14T11:43:37.659548+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.708,
+      "bytes": 7843,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "crossref_kic_5780930",
+      "url": "https://api.crossref.org/works?query.bibliographic=%22KIC+5780930%22&rows=15&select=DOI%2Ctitle%2Cauthor%2Cpublished-print%2Cpublished-online%2Ccontainer-title%2Ctype%2Cscore",
+      "timestamp_utc": "2026-12-14T11:43:40.076184+00:00",
+      "http_status": 200,
+      "elapsed_s": 3.233,
+      "bytes": 13967,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "crossref_k03412",
+      "url": "https://api.crossref.org/works?query.bibliographic=%22K03412%22&rows=15&select=DOI%2Ctitle%2Cauthor%2Cpublished-print%2Cpublished-online%2Ccontainer-title%2Ctype%2Cscore",
+      "timestamp_utc": "2026-12-14T11:43:44.019856+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.512,
+      "bytes": 187,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_projects_ph",
+      "url": "https://www.zooniverse.org/api/projects?search=Planet+Hunters&page_size=20",
+      "timestamp_utc": "2026-12-14T11:43:46.242413+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.866,
+      "bytes": 63027,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-26_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-26&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:47.819833+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.72,
+      "bytes": 409,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-26_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-26&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:49.246436+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.277,
+      "bytes": 409,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-26_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-26&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:50.228377+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.299,
+      "bytes": 409,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-2731_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-2731&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:51.237316+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.453,
+      "bytes": 12871,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-2731_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-2731&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:52.400732+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.435,
+      "bytes": 12871,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-2731_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-2731&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:53.547475+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.437,
+      "bytes": 12871,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-4790_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-4790&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:54.693699+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.328,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-4790_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-4790&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:55.723077+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.293,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-4790_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-4790&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:56.723983+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.298,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-5282_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-5282&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:57.731746+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.322,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-5282_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-5282&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:58.763897+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.303,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-5282_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-5282&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:43:59.768751+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.299,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-9990_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-9990&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:00.769614+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.32,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-9990_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-9990&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:01.792875+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.274,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-9990_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-9990&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:02.775580+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.373,
+      "bytes": 413,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-11435_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-11435&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:03.851901+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.655,
+      "bytes": 14066,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-11435_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-11435&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:05.217628+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.481,
+      "bytes": 14066,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-11435_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-11435&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:06.408895+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.476,
+      "bytes": 14066,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-22096_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-22096&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:07.589720+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.374,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-22096_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-22096&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:08.664740+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.283,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-22096_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-22096&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:09.658192+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.296,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-23238_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-23238&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:10.664364+00:00",
+      "http_status": 200,
+      "elapsed_s": 2.342,
+      "bytes": 15199,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-23238_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-23238&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:13.709278+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.643,
+      "bytes": 15199,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-23238_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-23238&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:15.058875+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.379,
+      "bytes": 15199,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-24367_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-24367&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:16.147856+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.342,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-24367_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-24367&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:17.190572+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.284,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-24367_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-24367&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:18.184596+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.292,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-31985_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-31985&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:19.186270+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.431,
+      "bytes": 13902,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-31985_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-31985&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:20.327352+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.428,
+      "bytes": 13902,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-31985_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-31985&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:21.465993+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.433,
+      "bytes": 13902,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-35519_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-35519&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:22.603908+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.312,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-35519_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-35519&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:23.624094+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.278,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-35519_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-35519&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:24.604637+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.327,
+      "bytes": 415,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-2575_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-2575&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:25.641749+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.37,
+      "bytes": 12986,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-2575_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-2575&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:26.714331+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.514,
+      "bytes": 12986,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-2575_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-2575&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:27.935190+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.492,
+      "bytes": 12986,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-10105_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-10105&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:29.137248+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.311,
+      "bytes": 1604,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-10105_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-10105&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:30.158701+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.296,
+      "bytes": 1604,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-10105_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-10105&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:31.164765+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.307,
+      "bytes": 1604,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-724_5780930",
+      "url": "https://talk.zooniverse.org/comments?section=project-724&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:32.179861+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.456,
+      "bytes": 13620,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-724_3412",
+      "url": "https://talk.zooniverse.org/comments?section=project-724&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:33.346224+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.573,
+      "bytes": 13620,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "zooniverse_talk_project-724_Kepler-1492",
+      "url": "https://talk.zooniverse.org/comments?section=project-724&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:44:34.625099+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.606,
+      "bytes": 13620,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "ph_legacy_kic",
+      "url": "https://talk.planethunters.org/objects/APH0000000",
+      "timestamp_utc": "2026-12-14T11:44:35.941069+00:00",
+      "http_status": 404,
+      "error": "<!DOCTYPE html><html><head><title>WebContentNotFound</title></head><body><h1>The requested content does not exist.</h1><p><ul><li>HttpStatusCode: 404</li><li>ErrorCode: WebContentNotFound</li><li>RequestId : 46836436-001e-0035-75c0-8b5b31000000</li><li>TimeStamp : 2026-12-14T11:44:36.2675946Z</li></",
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "ph_legacy_search_kic",
+      "url": "https://talk.planethunters.org/searches.json?query=5780930",
+      "timestamp_utc": "2026-12-14T11:44:36.892523+00:00",
+      "http_status": 404,
+      "error": "<!DOCTYPE html><html><head><title>WebContentNotFound</title></head><body><h1>The requested content does not exist.</h1><p><ul><li>HttpStatusCode: 404</li><li>ErrorCode: WebContentNotFound</li><li>RequestId : 119ae61f-101e-000d-55c0-8b4865000000</li><li>TimeStamp : 2026-12-14T11:44:37.1613685Z</li></",
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "ph_www_root",
+      "url": "https://www.planethunters.org/",
+      "timestamp_utc": "2026-12-14T11:44:37.792059+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.221,
+      "bytes": 107023,
+      "raw_file": "raw/step4_crossref_zooniverse.json"
+    },
+    {
+      "label": "readme_J/AJ/163/179",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/AJ/163/179/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:54.220842+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "readme_J/AJ/153/66",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/AJ/153/66/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:54.979153+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "readme_J/AJ/147/119",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/AJ/147/119/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:55.735078+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "readme_J/ApJS/255/17",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/ApJS/255/17/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:56.506029+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "readme_J/ApJS/229/30",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/ApJS/229/30/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:57.261665+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "readme_J/ApJS/235/38",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/ApJS/235/38/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:58.010334+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "readme_J/ApJ/822/86",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/ApJ/822/86/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:58.758858+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "readme_J/AJ/159/280",
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/J/AJ/159/280/ReadMe",
+      "timestamp_utc": "2026-12-14T11:44:59.515831+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_mathur2017_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F229%2F30&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:00.267284+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.512,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_huber2014_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F211%2F2&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:01.230385+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.433,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_berger2020_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:02.123571+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.465,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_thompson2018_kic_all",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:03.045766+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.474,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_thompson2018_koi_all",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38&KOI=%2A3412%2A&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:03.975012+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.578,
+      "ntables": 4,
+      "nrows": 40,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_mullally2015_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F217%2F31&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:05.010614+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.49,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_burke2014_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F210%2F19&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:05.953119+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.526,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_batalha2013_cone5",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F204%2F24&-c=288.59712428%2B41.03644654&-c.rs=5&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:06.929664+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.436,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_morton2016_koi_all",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86&KOI=%2A3412%2A&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:07.816466+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.456,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_armstrong2021_koi",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F504%2F5327&KOI=%2A3412%2A&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:08.726684+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.5,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_armstrong2021_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F504%2F5327&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:09.684004+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.656,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_valizadegan2022_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F926%2F120&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:10.799506+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.491,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_shallue2018_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F155%2F94&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:11.745831+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.501,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_kunimoto2020_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F248&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:12.706039+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.53,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_uehara2016_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F2&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:13.686802+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.503,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_kawahara2019_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F157%2F248&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:14.649445+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.54,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_herman2019_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F157%2F218&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:15.647619+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.43,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_foremanmackey2016_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F831%2F64&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:16.529408+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.487,
+      "ntables": 2,
+      "nrows": 20,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_wang2015_ph8_kic",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F815%2F127&KIC=5780930&-out.max=10",
+      "timestamp_utc": "2026-12-14T11:45:17.472202+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.536,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_gaiadr3_paramp_src",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fparamp&Source=2102111102390564864&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:45:18.460902+00:00",
+      "http_status": 200,
+      "elapsed_s": 3.46,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step5_vizier_details.json"
+    },
+    {
+      "label": "viz_petigura2022_t1_meta",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F163%2F179%2Ftable1&-c=288.59712428%2B41.03644654&-c.rs=5&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:13.531057+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.446,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_petigura2022_t1_sample",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F163%2F179%2Ftable1&-out=KOI%2CTeff%2Cprov%2CSB2%2CCXM&-out.max=15",
+      "timestamp_utc": "2026-12-14T11:46:14.429247+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.448,
+      "ntables": 1,
+      "nrows": 15,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_ziegler2017_t9_meta",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F66%2Ftable9&-c=288.59712428%2B41.03644654&-c.rs=5&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:15.337758+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.51,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_ziegler2017_tables",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F66&-out.max=1",
+      "timestamp_utc": "2026-12-14T11:46:16.307763+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.512,
+      "ntables": 6,
+      "nrows": 6,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_furlan2017_t2_meta",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F71%2Ftable2&-c=288.59712428%2B41.03644654&-c.rs=5&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:17.272111+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.443,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_furlan2017_t3_meta",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F71%2Ftable3&KIC=5780930&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:18.171538+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.451,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_coughlin2014_tables",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F147%2F119&-out.max=1",
+      "timestamp_utc": "2026-12-14T11:46:19.081252+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.443,
+      "ntables": 2,
+      "nrows": 2,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_coughlin2014_t2_check",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F147%2F119%2Ftable2&KIC=5780930&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:19.976400+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.45,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_coughlin2014_t3_check",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F147%2F119%2Ftable3&KIC=5780930&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:20.886767+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.564,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_santos2021_meta",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F255%2F17&KIC=5780930&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:21.910944+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.51,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_berger2020_t2_full",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable2&KIC=5780930&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:22.876796+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.489,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_mathur2017_full",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F229%2F30%2Fcatalog&-c=288.59712428%2B41.03644654&-c.rs=5&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:23.819553+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.466,
+      "ntables": 1,
+      "nrows": 1,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_morton2016_tables",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86&-out.max=1",
+      "timestamp_utc": "2026-12-14T11:46:24.745805+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.466,
+      "ntables": 3,
+      "nrows": 3,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_morton2016_t7_check",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86%2Ftable7&KOI=K03412.01&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:25.671777+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.495,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_morton2016_t7_check2",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86%2Ftable7&KOI=3412.01&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:26.620998+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.487,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_thompson2018_tables",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38&-out.max=1",
+      "timestamp_utc": "2026-12-14T11:46:27.562894+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.505,
+      "ntables": 6,
+      "nrows": 6,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_armstrong2021_tables",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F504%2F5327&-out.max=1",
+      "timestamp_utc": "2026-12-14T11:46:28.524639+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.503,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_armstrong2021_k03412",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F504%2F5327&KOI=K03412.01&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:46:29.482999+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.479,
+      "ntables": 0,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "zooniverse_search_p26_5780930",
+      "url": "https://talk.zooniverse.org/searches?section=project-26&query=5780930&page_size=10",
+      "timestamp_utc": "2026-12-14T11:46:30.414060+00:00",
+      "http_status": 200,
+      "elapsed_s": 3.831,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "zooniverse_search_p26_3412",
+      "url": "https://talk.zooniverse.org/searches?section=project-26&query=3412&page_size=10",
+      "timestamp_utc": "2026-12-14T11:46:34.755244+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.988,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "zooniverse_search_p26_Kepler-1492",
+      "url": "https://talk.zooniverse.org/searches?section=project-26&query=Kepler-1492&page_size=10",
+      "timestamp_utc": "2026-12-14T11:46:36.253817+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.314,
+      "nrows": 0,
+      "raw_file": "raw/step6_meta_verify.json"
+    },
+    {
+      "label": "viz_morton2016_t6_fpp",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86%2Ftable6&KOI=3412.01&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:14.344060+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.453,
+      "nrows": 1,
+      "raw_file": "raw/step6b_final_receipts.json"
+    },
+    {
+      "label": "viz_morton2016_t3_hz",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86%2Ftable3&KOI=3412.01&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:15.247574+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.521,
+      "nrows": 0,
+      "raw_file": "raw/step6b_final_receipts.json"
+    },
+    {
+      "label": "viz_ziegler2017_comp_t4_t7",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F66%2Ftable4%2CJ%2FAJ%2F153%2F66%2Ftable5%2CJ%2FAJ%2F153%2F66%2Ftable6%2CJ%2FAJ%2F153%2F66%2Ftable7&KOI=%2A3412%2A&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:16.227516+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.48,
+      "nrows": 0,
+      "raw_file": "raw/step6b_final_receipts.json"
+    },
+    {
+      "label": "viz_thompson2018_t8_ephem_fp",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38%2Ftable8&KIC=5780930&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:17.167310+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.428,
+      "nrows": 0,
+      "raw_file": "raw/step6b_final_receipts.json"
+    },
+    {
+      "label": "viz_thompson2018_t7_hz",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38%2Ftable7&KIC=5780930&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:18.055235+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.432,
+      "nrows": 0,
+      "raw_file": "raw/step6b_final_receipts.json"
+    },
+    {
+      "label": "viz_gaia_dr3_varisum_src",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvarisum&Source=2102111102390564864&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:18.947105+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.56,
+      "nrows": 0,
+      "raw_file": "raw/step6b_final_receipts.json"
+    }
+  ]
+}

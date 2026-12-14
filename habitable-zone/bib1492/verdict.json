@@ -1,0 +1,50 @@
+{
+  "target": {
+    "kepler": "Kepler-1492",
+    "koi": "KOI-3412",
+    "kic": 5780930,
+    "tic": 121660826,
+    "gaia_dr3": "2102111102390564864",
+    "twomass": "2MASS J19142330+4102111",
+    "ra_deg": 288.59712428133,
+    "dec_deg": 41.03644654033,
+    "simbad_host_oid": 8989910,
+    "simbad_planet_b_oid": 10118715
+  },
+  "known_planet_b": {
+    "name": "Kepler-1492 b",
+    "koi": "KOI-3412.01",
+    "period_d": 16.75255,
+    "vespa_fpp": "4e-5 +/- 7e-6 (Morton+ 2016, J/ApJ/822/86/table6)",
+    "post_gaia_rp_rearth": "1.16-1.36 (Petigura+ 2022: 1.16; Berger+ 2018: 1.26; Berger+ 2020: 1.32; 2025AJ....169..234J: 1.361)"
+  },
+  "exploratory_clock": {
+    "period_d": 120.15194166436,
+    "epoch_bkjd": 838.42617981,
+    "duration_h": 5.39,
+    "status": "unvalidated_exploratory_failed_gates",
+    "confirmation_claim": false
+  },
+  "audit_verdicts": {
+    "prior_report_second_planet_or_single_transit": "none_found",
+    "citizen_science_report": "none_found_with_legacy_talk_404_gap",
+    "positional_alias_or_ephemeris_match_fp": "none_found_very_isolated_nearest_gaia_18.99_arcsec",
+    "eb_status": "not_eb_zero_hits_60arcsec",
+    "variable_activity_status": "active_rotating_K_dwarf_Prot_14.09d_Sph_2441ppm_no_flares",
+    "high_res_imaging_ao": "single_2014_RoboAO_LP600_PSF_0.15arcsec_Q_medium_M5_limit_Nc_0_no_NIR_AO_or_speckle",
+    "spectroscopic_and_astrometric_singleness": "clean_CKS_HIRES_SB2_eq_1_CXM_eq_1_Gaia_DR3_RUWE_0.976_NSS_0_zero_comoving_180arcsec",
+    "host_radius_discrepancy_1.802_vs_0.653": "resolved_unambiguously_K_dwarf_0.653_to_0.66_Rsun_DR25_1.802_obsolete_KIC_photometric_logg_bias"
+  },
+  "explicit_gaps": [
+    "SciX/ADS, OpenAlex, arxiv.org, ESA, MAST, NEA, ExoFOP excluded per lane/policy",
+    "Legacy Planet Hunters Ouroboros talk.planethunters.org returns HTTP 404 (retired)",
+    "No published NIR AO (Keck/NIRC2, Palomar/PHARO) or sub-0.1 arcsec speckle beyond 2014 Robo-AO LP600",
+    "No unpublished data, time series, transit lists (including b), TTV numerical tables, RVs, images/pixels, TESS, or follow-up files accessed"
+  ],
+  "artifacts": {
+    "report": "REPORT.md",
+    "receipts": "receipts.json",
+    "scripts_dir": "scripts",
+    "raw_dir": "raw"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "citations": [
+    {
+      "channel": "CfA SIMBAD TAP",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "scope": "Static identifiers, h_link, otypes, mesFe_h, mesRot, mesVar, 61 unique bibliographic references, 60\" cone",
+      "file": "./bib992/simbad_static.json"
+    },
+    {
+      "channel": "CfA VizieR VOTable (-out.max=0)",
+      "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/votable",
+      "scope": "Schema verification (0 rows) across 185 tables in 64 catalogs",
+      "file": "./bib992/vizier_schemas.json"
+    },
+    {
+      "channel": "CfA VizieR ASU-TSV (allowlisted static columns)",
+      "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "scope": "146 static queries across Gaia DR3 (I/355/gaiadr3), Gaia DR3 NSS (I/357/*), Bailer-Jones+ 2021 (I/352/gedr3dis), TIC v8.2 (IV/39/tic82), KIC (V/133/kic), 2MASS (II/246/out), Kepler KOI/TCE/FPP/ExoMiner/EB/single-transit/rotation/imaging/spectroscopy catalogs",
+      "files": [
+        "./bib992/vizier_static_results.json",
+        "./bib992/vizier_static_followup.json"
+      ]
+    },
+    {
+      "channel": "Zooniverse Talk API & Panoptes",
+      "endpoint": "https://talk.zooniverse.org/searches",
+      "scope": "Sanitized ID checks across Planet Hunters (project-26), Planet Hunters TESS (project-7929), Exoplanet Explorers (project-4605), and PHT discussion 2169555",
+      "files": [
+        "./bib992/step6_verify_details.json",
+        "./bib992/step7_zooniverse_and_readmes.json",
+        "./bib992/step8_final_checks.json"
+      ]
+    },
+    {
+      "channel": "Crossref Works API",
+      "endpoint": "https://api.crossref.org/works",
+      "scope": "Journal title/abstract priority checks for Kepler-992 / KOI-1877 / KIC 10454632 and DOIs of unindexed single-transit/ML papers",
+      "files": [
+        "./bib992/step5_priority_and_readmes.json",
+        "./bib992/step6_verify_details.json"
+      ]
+    },
+    {
+      "channel": "Open Exoplanet Catalogue (static XML)",
+      "endpoint": "https://raw.githubusercontent.com/OpenExoplanetCatalogue/open_exoplanet_catalogue/master/systems/Kepler-992.xml",
+      "scope": "Public planet inventory check (Kepler-992 b only)",
+      "file": "./bib992/priority_channels.json"
+    },
+    {
+      "channel": "Foreman-Mackey+ 2016 & Uehara+ 2016 static tables (dfm/peerless GitHub)",
+      "endpoint": "https://api.github.com/repos/dfm/peerless",
+      "scope": "Static ID check on long-period/single-transit candidate, rejected, EB, and uehara.csv tables",
+      "file": "./bib992/step8_final_checks.json"
+    },
+    {
+      "bibcode": "2016ApJ...822...86M",
+      "doi": "10.3847/0004-637X/822/2/86",
+      "vizier": "J/ApJ/822/86",
+      "note": "Morton et al. 2016 \u2014 validated Kepler-992 b (KOI-1877.01, P=20.160 d, FPP=2e-5); Np=1"
+    },
+    {
+      "bibcode": "2016AJ....152..158T",
+      "doi": "10.3847/0004-6256/152/6/158",
+      "vizier": "J/AJ/152/158",
+      "note": "Twicken et al. 2016 \u2014 DR25 TPS: Ntce=1 for KIC 10454632, matching KOI-1877.01"
+    },
+    {
+      "bibcode": "2016ApJS..224...12C",
+      "doi": "10.3847/0067-0049/224/1/12",
+      "vizier": "J/ApJS/224/12",
+      "note": "Coughlin et al. 2016 \u2014 DR24 TCE/KOI: only KOI-1877.01 (P=20.16031 d)"
+    },
+    {
+      "bibcode": "2023AJ....166...28V",
+      "doi": "10.3847/1538-3881/acd344",
+      "vizier": "J/AJ/166/28",
+      "note": "Valizadegan et al. 2023 \u2014 ExoMiner V1.2: only TCE 1 / K01877.01 (P=20.1603 d)"
+    },
+    {
+      "bibcode": "2019AJ....157..218K",
+      "doi": "10.3847/1538-3881/ab1013",
+      "vizier": "J/AJ/157/218",
+      "note": "Kawahara & Masuda 2019 \u2014 long-period/single-transit Kepler catalog: 0 hits on KIC 10454632 or 15\" cone"
+    },
+    {
+      "bibcode": "2020AJ....159..124K",
+      "doi": "10.3847/1538-3881/ab6a12",
+      "vizier": "J/AJ/159/124",
+      "note": "Kunimoto et al. 2020 \u2014 Kepler search: 0 hits on KIC 10454632"
+    },
+    {
+      "bibcode": "2016AJ....152....8K",
+      "doi": "10.3847/0004-6256/152/1/8",
+      "vizier": "J/AJ/152/8",
+      "note": "Kraus et al. 2016 \u2014 Keck NIRC2 NRM + AO imaging of KOI-1877: 0 companions, dK'=2.71..4.68 (15-160 mas), 4.9..8.0 (150-2000 mas)"
+    },
+    {
+      "bibcode": "2016AJ....152...18B",
+      "doi": "10.3847/0004-6256/152/1/18",
+      "vizier": "J/AJ/152/18",
+      "note": "Baranec et al. 2016 \u2014 Robo-AO II imaging of KOI-1877.01: 0 companions"
+    },
+    {
+      "bibcode": "2017AJ....153...71F",
+      "doi": "10.3847/1538-3881/153/2/71",
+      "vizier": "J/AJ/153/71",
+      "note": "Furlan et al. 2017 \u2014 KFOP I compilation: Nobs=4 (Keck NIRC2 Kp + Robo-AO i'/LP600), Nc=0"
+    },
+    {
+      "bibcode": "2017AJ....154..107P",
+      "doi": "10.3847/1538-3881/aa80de",
+      "vizier": "J/AJ/154/107",
+      "note": "Petigura et al. 2017 \u2014 CKS I Keck-HIRES spectroscopy: Teff=4914 K, logg=4.63, [Fe/H]=+0.016, vsini=2.8 km/s"
+    },
+    {
+      "bibcode": "2018AJ....156..264F",
+      "doi": "10.3847/1538-3881/aae828",
+      "vizier": "J/AJ/156/264",
+      "note": "Fulton & Petigura 2018 \u2014 CKS VII Gaia-updated: M=0.784 Msun, R=0.719-0.727 Rsun, RCF=1.002"
+    },
+    {
+      "bibcode": "2022AJ....163..179P",
+      "doi": "10.3847/1538-3881/ac51e3",
+      "vizier": "J/AJ/163/179",
+      "note": "Petigura et al. 2022 \u2014 CKS X: M=0.77 Msun, R=0.75 Rsun, SB2=1 (clean single star, 1669/1715), CXM=1"
+    },
+    {
+      "bibcode": "2024ApJ...961...85I",
+      "doi": "10.3847/1538-4357/ad077b",
+      "vizier": "J/ApJ/961/85",
+      "note": "Isaacson et al. 2024 \u2014 CKS XI: S=0.476, logR'HK=-4.548, Protph=26.13 d"
+    },
+    {
+      "bibcode": "2020AJ....159..280B",
+      "doi": "10.3847/1538-3881/ab8235",
+      "vizier": "J/AJ/159/280",
+      "note": "Berger et al. 2020 \u2014 GKSPC I: Teff=4762 K, M=0.752 Msun, R=0.735 Rsun, RUWE=0.9489, Ncomp=0"
+    },
+    {
+      "bibcode": "2024A&A...691A..53S",
+      "doi": "10.1051/0004-6361/202451704",
+      "vizier": "J/A+A/691/A53",
+      "note": "SWEET-Cat 2024: Teff=4913 K, logg=4.63, [Fe/H]=+0.02, M=0.744 Msun, R=0.718 Rsun"
+    },
+    {
+      "bibcode": "2025AJ....169..234J",
+      "doi": "10.3847/1538-3881/adbe30",
+      "vizier": "J/AJ/169/234",
+      "note": "2025 Bayesian SED: Kepler-992 b only (P=20.16034 d, Rp=1.44 REarth, Ms=0.80 Msun)"
+    },
+    {
+      "bibcode": "2019ApJS..244...21S",
+      "doi": "10.3847/1538-4365/ab3b56",
+      "vizier": "J/ApJS/244/21",
+      "note": "Santos et al. 2019 \u2014 Prot=25.58+/-1.85 d, Sph=3402+/-89 ppm"
+    },
+    {
+      "bibcode": "2015ApJ...801....3M",
+      "doi": "10.1088/0004-637X/801/1/3",
+      "vizier": "J/ApJ/801/3",
+      "note": "Mazeh et al. 2015 \u2014 Prot=25.77+/-0.25 d, Rvar=12413 ppm"
+    },
+    {
+      "bibcode": "2013A&A...560A...4R",
+      "doi": "10.1051/0004-6361/201321970",
+      "vizier": "J/A+A/560/A4",
+      "note": "Reinhold et al. 2013 \u2014 differential rotation half-harmonics P1=13.3841 d, P2=12.0276 d"
+    },
+    {
+      "bibcode": "2023A&A...678A..24R",
+      "doi": "10.1051/0004-6361/202346789",
+      "vizier": "J/A+A/678/A24",
+      "note": "Reinhold et al. 2023 \u2014 ProtACF=25.71 d, ProtGPS=23.85 d, Rvar6h=1.231%"
+    },
+    {
+      "bibcode": "2023ApJ...952..131M",
+      "doi": "10.3847/1538-4357/acd118",
+      "vizier": "J/ApJ/952/131",
+      "note": "Mathur et al. 2023 \u2014 Sph-Age=2.60-3.79 Gyr, flBin=0"
+    },
+    {
+      "bibcode": "2024MNRAS.533.1290S",
+      "doi": "10.1093/mnras/stae1828",
+      "vizier": "J/MNRAS/533/1290",
+      "note": "See et al. 2024 \u2014 gyro-kinematic Age=4.05 Gyr, Prot=25.58 d"
+    },
+    {
+      "bibcode": "2018ApJ...855..115B",
+      "doi": "10.3847/1538-4357/aab154",
+      "vizier": "J/ApJ/855/115",
+      "note": "Berger et al. 2018 \u2014 Keck-HIRES Li: EW(Li)=3.5+/-4.1 mA, A(Li)<0.09 (Li-depleted mature dwarf)"
+    },
+    {
+      "bibcode": "2021MNRAS.506.2269E",
+      "doi": "10.1093/mnras/stab1778",
+      "vizier": "J/MNRAS/506/2269",
+      "note": "El-Badry et al. 2021 \u2014 Gaia eDR3 wide binaries: 0 matches within 30\""
+    },
+    {
+      "bibcode": "2016AJ....151...68K",
+      "doi": "10.3847/0004-6256/151/3/68",
+      "vizier": "J/AJ/151/68",
+      "note": "Kirk et al. 2016 \u2014 Kepler Eclipsing Binaries: 0 matches on KIC 10454632 or within 15\""
+    }
+  ],
+  "network_requests_count": 373
+}

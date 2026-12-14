@@ -1,0 +1,282 @@
+{
+  "receipts": [
+    {
+      "label": "viz_morton2016_t6_fpp",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86%2Ftable6&KOI=3412.01&-out.all=1&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:14.344060+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.453,
+      "nrows": 1
+    },
+    {
+      "label": "viz_morton2016_t3_hz",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F86%2Ftable3&KOI=3412.01&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:15.247574+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.521,
+      "nrows": 0
+    },
+    {
+      "label": "viz_ziegler2017_comp_t4_t7",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F153%2F66%2Ftable4%2CJ%2FAJ%2F153%2F66%2Ftable5%2CJ%2FAJ%2F153%2F66%2Ftable6%2CJ%2FAJ%2F153%2F66%2Ftable7&KOI=%2A3412%2A&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:16.227516+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.48,
+      "nrows": 0
+    },
+    {
+      "label": "viz_thompson2018_t8_ephem_fp",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38%2Ftable8&KIC=5780930&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:17.167310+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.428,
+      "nrows": 0
+    },
+    {
+      "label": "viz_thompson2018_t7_hz",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F235%2F38%2Ftable7&KIC=5780930&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:18.055235+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.432,
+      "nrows": 0
+    },
+    {
+      "label": "viz_gaia_dr3_varisum_src",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvarisum&Source=2102111102390564864&-out.max=5",
+      "timestamp_utc": "2026-12-14T11:47:18.947105+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.56,
+      "nrows": 0
+    }
+  ],
+  "data": {
+    "morton2016_t6_fpp": {
+      "tables": {
+        "table_0": {
+          "columns": [
+            "recno",
+            "KOI",
+            "HZ",
+            "Per",
+            "TTV?",
+            "Rp",
+            "SNR",
+            "dsec",
+            "f_dsec",
+            "rexcl",
+            "PrEB",
+            "PrEB2",
+            "PrHEB",
+            "PrHEB2",
+            "PrBEB",
+            "PrBEB2",
+            "Prboxy",
+            "Prlong",
+            "fp",
+            "pos",
+            "sos",
+            "Disp",
+            "FPP",
+            "e_FPP",
+            "Fail",
+            "Kepler"
+          ],
+          "units": [
+            "",
+            "",
+            "",
+            "d",
+            "",
+            "Rgeo",
+            "",
+            "ppm",
+            "",
+            "arcsec",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "rows": [
+            {
+              "recno": "4126",
+              "KOI": "3412.01",
+              "HZ": "",
+              "Per": "16.753",
+              "TTV?": "N",
+              "Rp": "1.49",
+              "SNR": "19.6",
+              "dsec": "86",
+              "f_dsec": "",
+              "rexcl": "0.57",
+              "PrEB": "0e+00",
+              "PrEB2": "0e+00",
+              "PrHEB": "0e+00",
+              "PrHEB2": "0e+00",
+              "PrBEB": "3e-05",
+              "PrBEB2": "0e+00",
+              "Prboxy": "5e-06",
+              "Prlong": "0.0e+00",
+              "fp": "0.141",
+              "pos": "1.00",
+              "sos": "1.00",
+              "Disp": "CA",
+              "FPP": "4e-05",
+              "e_FPP": "7e-06",
+              "Fail": "",
+              "Kepler": "1492b"
+            }
+          ]
+        }
+      },
+      "comments": [
+        "#Title: False positive probabilities for Q1-Q17 DR24 KOIs (Morton+, 2016)",
+        "#Table\tJ_ApJ_822_86_table6:",
+        "#Title: False positive probability results",
+        "#Column\trecno\t(I8)\tRecord number assigned by the VizieR team. Should Not be used for identification.\t[ucd=meta.record]",
+        "#Column\tKOI\t(F7.2)\tKepler Object of Interest identifier\t[ucd=meta.id;meta.main]",
+        "#Column\tHZ\t(A1)\tNewly validated planet in the optimistic habitable zone\t[ucd=meta.ref.url]",
+        "#Column\tPer\t(F7.3)\t[0.3/678] Period\t[ucd=time.period]",
+        "#Column\tTTV?\t(A1)\t[NY] Transit timing variations? (1)\t[ucd=meta.code]",
+        "#Column\tRp\t(F7.2)\t[0.1/8948]? Planetary radius\t[ucd=phys.size.radius]",
+        "#Column\tSNR\t(F8.1)\t[7/167992] Signal-to-Noise\t[ucd=stat.snr]",
+        "#Column\tdsec\t(I6)\t[1/871169]? Maximum secondary eclipse depth allowed\t[ucd=phys.absorption.opticalDepth;stat.max]",
+        "#Column\tf_dsec\t(A1)\t[i] i = Infinite\t[ucd=meta.code]",
+        "#Column\trexcl\t(F5.2)\t[0.5/16.5]? Exclusion radius (2)\t[ucd=phys.angSize;src]",
+        "#Column\tPrEB\t(F7)\t? EB false positive probability (3)\t[ucd=stat.fit.goodness]",
+        "#Column\tPrEB2\t(F7)\t? EB2 false positive probability (3)\t[ucd=stat.fit.goodness]",
+        "#Column\tPrHEB\t(F7)\t? HEB false positive probability (3)\t[ucd=stat.fit.goodness]",
+        "#Column\tPrHEB2\t(F7)\t? HEB2 false positive probability (3)\t[ucd=stat.fit.goodness]",
+        "#Column\tPrBEB\t(F7)\t? BEB false positive probability (3)\t[ucd=stat.fit.goodness]",
+        "#Column\tPrBEB2\t(F7)\t? BEB2 false positive probability (3)\t[ucd=stat.fit.goodness]",
+        "#Column\tPrboxy\t(F7)\t? Artificial boxy model probability (4)\t[ucd=stat.fit.goodness]",
+        "#Column\tPrlong\t(A7)\t? Artificial long model probability (4)\t[ucd=stat.fit.goodness]",
+        "#Column\tfp\t(F6.3)\t[0.001/0.3]? Assumed specific planet occurrence rate\t[ucd=stat.fit.goodness]",
+        "#Column\tpos\t(F5.2)\t? Probability of signal to be on target star (5)\t[ucd=stat.fit.goodness]",
+        "#Column\tsos\t(F5.2)\tPositional probability score (6)\t[ucd=stat.fit.goodness]",
+        "#Column\tDisp\t(A2)\tExoplanet Archive disposition code (7)\t[ucd=meta.code]",
+        "#Column\tFPP\t(F7)\t? False positive probability (8)\t[ucd=stat.fit.goodness]",
+        "#Column\te_FPP\t(F7)\t[0/0.5]? Uncertainty in FPP (9)\t[ucd=stat.error]",
+        "#Column\tFail\t(I1)\t[1/7]? Reason for failure (10)\t[ucd=meta.code]",
+        "#Column\tKepler\t(A5)\tKepler number assigned, if validated (11)\t[ucd=meta.id]"
+      ]
+    },
+    "morton2016_t3_hz": {
+      "tables": {},
+      "comments": [
+        "#Title: False positive probabilities for Q1-Q17 DR24 KOIs (Morton+, 2016)",
+        "#Table\tJ_ApJ_822_86_table3:",
+        "#Title: *Newly validated planets in the optimistic habitable zone",
+        "#Column\tKOI\t(F7.2)\tKOI number\t[ucd=meta.id;meta.main]",
+        "#Column\tKepler\t(A13)\tKepler name\t[ucd=meta.id]",
+        "#Column\tPer\t(F7.3)\t[18.4/259.4] Period\t[ucd=time.period]",
+        "#Column\tRp\t(F5.2)\t[1/2] Planetary radius\t[ucd=phys.size.radius]",
+        "#Column\tFp\t(F5.2)\t[0.2/1.5] Insolation flux received by planet (in Earth flux)\t[ucd=phot.flux;arith.ratio]",
+        "#Column\tTeff\t(I4)\t[3387/5906] Stellar effective temperature\t[ucd=phys.temperature.effective]",
+        "#Column\tlogg\t(F5.2)\t[4.4/5] Log stellar surface gravity\t[ucd=phys.gravity]",
+        "#Column\tR*\t(F5.2)\t[0.3/0.9] Stellar radius\t[ucd=phys.size.radius]",
+        "#Column\tM*\t(F5.2)\t[0.3/0.9] Stellar mass\t[ucd=phys.mass]",
+        "#Column\tSimbad\t(a6)\tSimbad column added by the CDS\t[ucd=meta.ref.url]",
+        "#Column\t_RA\t(F9.5)\tRight Ascension (J2000) from SIMBAD (not part of the original data)\t[ucd=pos.eq.ra;meta.main]",
+        "#Column\t_DE\t(F9.5)\tDeclination (J2000) from SIMBAD (not part of the original data)\t[ucd=pos.eq.dec;meta.main]"
+      ]
+    },
+    "ziegler2017_comp_t4_t7": {
+      "tables": {},
+      "comments": [
+        "#Title:"
+      ]
+    },
+    "thompson2018_t8_ephem_fp": {
+      "tables": {},
+      "comments": [
+        "#Title: Kepler planetary cand. VIII. DR25 reliability (Thompson+, 2018)",
+        "#Table\tJ_ApJS_235_38_table8:",
+        "#Title: The 1859 Q1-Q17 DR25 threshold crossing events (TCEs) identified as false positives (FPs) due to ephemeris matches",
+        "#Column\tKIC\t(I9)\t[1433962/12644774] Kepler Input Catalog identifier\t[ucd=meta.id.part;meta.main]",
+        "#Column\tPl\t(A2)\t[1/7] Planet number (G1)\t[ucd=meta.id.part;meta.main]",
+        "#Column\tParent\t(a16)\tMost likely parent (1)\t[ucd=meta.id.parent]",
+        "#Column\tPrat\t(A4)\tPeriod ratio between child and parent\t[ucd=time.period;arith.ratio]",
+        "#Column\tSep\t(F7.1)\t[2/41462] Distance between the child and parent\t[ucd=pos.angDistance]",
+        "#Column\tDRow\t(I4)\t[-833/942] Row offset between the child and parent\t[ucd=pos;arith.diff]",
+        "#Column\tDCol\t(I4)\t[-509/509] Column offset between child and parent\t[ucd=pos;arith.diff]",
+        "#Column\tKpmag\t(F5.2)\t[5.7/19.4]? Kepler magnitude of the parent\t[ucd=phot.mag;em.opt]",
+        "#Column\tDmag\t(F5.2)\t[-7.3/10.3]? Magnitude difference between the child and parent\t[ucd=meta.id.parent;phot.mag;arith.diff]",
+        "#Column\tDrat\t(E10.3)\t[0.02/623300] Depth ratio of the child and parent\t[ucd=stat.fit.omc]",
+        "#Column\tMech\t(A11)\tMechanism of contamination\t[ucd=meta.note]",
+        "#Column\tFlag\t(I1)\t[0/3] Flag (2)\t[ucd=meta.code.error]"
+      ]
+    },
+    "thompson2018_t7_hz": {
+      "tables": {},
+      "comments": [
+        "#Title: Kepler planetary cand. VIII. DR25 reliability (Thompson+, 2018)",
+        "#Table\tJ_ApJS_235_38_table7:",
+        "#Title: Habitable zone terrestrial-sized planet candidates",
+        "#Column\tKOI\t(F7.2)\t[172.02/8174.01] Kepler object of interest planet identifier\t[ucd=meta.id;meta.main]",
+        "#Column\tf_KOI\t(A1)\tFlag on KOI (1)\t[ucd=meta.code]",
+        "#Column\tKIC\t(I9)\t[2973386/12885212] Kepler input catalog ID\t[ucd=meta.id.parent]",
+        "#Column\tKepler\t(A6)\tKepler planet identifier\t[ucd=meta.id]",
+        "#Column\tPer\t(F9.5)\t[8.6/395.2] Period of the planet\t[ucd=time.period]",
+        "#Column\tRp\t(F5.2)\t[0.4/2.3] Planet radius\t[ucd=phys.size.radius]",
+        "#Column\tE_Rp\t(F5.2)\t[0/0.5] Upper uncertainty in Rp\t[ucd=stat.error;stat.max]",
+        "#Column\te_Rp\t(F5.2)\t[0/0.4] Lower uncertainty in Rp\t[ucd=stat.error]",
+        "#Column\tSp\t(F5.2)\t[0.2/3.1] Planet insolation flux; in units of the Earth's insolation flux\t[ucd=phot.flux;arith.ratio]",
+        "#Column\tE_Sp\t(F5.2)\t[0/2.3] Upper uncertainty in Sp\t[ucd=stat.error;stat.max]",
+        "#Column\te_Sp\t(F5.2)\t[0/1.7] Lower uncertainty in Sp\t[ucd=stat.error;src.spType]",
+        "#Column\tTstar\t(I4)\t[2703/6086] Stellar effective temperature\t[ucd=phys.temperature.effective]",
+        "#Column\tE_Tstar\t(I3)\t[0/219] Upper uncertainty in Tstar\t[ucd=stat.error;stat.max]",
+        "#Column\te_Tstar\t(I3)\t[0/219] Lower uncertainty in Tstar\t[ucd=stat.error]",
+        "#Column\tRstar\t(F5.2)\t[0.1/1.3] Stellar radius\t[ucd=phys.size.radius]",
+        "#Column\tE_Rstar\t(F5.2)\t[0/0.3] Upper uncertainty in Rstar\t[ucd=stat.error;stat.max]",
+        "#Column\te_Rstar\t(F5.2)\t[0/0.2] Lower uncertainty in Rstar\t[ucd=stat.error]",
+        "#Column\tMES\t(F5.2)\t[7.2/78] Multiple Event Statistic (2)\t[ucd=stat.fit.goodness]",
+        "#Column\tScore\t(F6.3)\t[0/1] Disposition score (1=best confidence that TCE is a planet candidate; see section 3.2)\t[ucd=stat.fit.goodness]"
+      ]
+    },
+    "gaia_dr3_varisum_src": {
+      "tables": {},
+      "comments": [
+        "#Title: Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)",
+        "#Table\tI_358_varisum:",
+        "#Title: Information on where a source_id can be found in the different Variability tables and statistical parameters of time series, using only transits not rejected (11754237 sources) (vari_summary)",
+        "#Column\tSource\t(I19)\tUnique source identifier (SolID=375316653866487564) (source_id)\t[ucd=meta.id;meta.main]",
+        "#Column\tRA_ICRS\t(F15.11)\tRight ascension (ICRS) at Ep=2016.0 (ra)\t[ucd=pos.eq.ra;meta.main]",
+        "#Column\tDE_ICRS\t(F15.11)\tDeclination (ICRS) at Ep=2016.0 (dec)\t[ucd=pos.eq.dec;meta.main]",
+        "#Column\tTimeG\t(F11.6)\tMean observation time for G FoV transits JD-2455197.5 (mean_obs_time_g_fov)\t[ucd=time.epoch;stat.mean]",
+        "#Column\tDurG\t(F11.6)\t? Time duration of the time series for G FoV transits (time_duration_g_fov)\t[ucd=time.duration]",
+        "#Column\tGmagmean\t(F9.6)\tMean G FoV magnitude (mean_mag_g_fov)\t[ucd=phot.mag;stat.mean]",
+        "#Column\tTimeBP\t(F11.6)\t? Mean observation time for BP observations JD-2455197.5 (mean_obs_time_bp)\t[ucd=time.epoch;stat.mean]",
+        "#Column\tDurBP\t(F11.6)\t? Time duration of the BP time series (time_duration_bp)\t[ucd=time.duration]",
+        "#Column\tBPmagmean\t(F9.6)\t? Mean BP magnitude (mean_mag_bp)\t[ucd=phot.mag;stat.mean]",
+        "#Column\tTimeRP\t(F11.6)\t? Mean observation time for RP observations JD-2455197.5 (mean_obs_time_rp)\t[ucd=time.epoch;stat.mean]",
+        "#Column\tDurRP\t(F11.6)\t? Time duration of the RP time series (time_duration_rp)\t[ucd=time.duration]",
+        "#Column\tRPmagmean\t(F9.6)\t? Mean RP magnitude (mean_mag_rp)\t[ucd=phot.mag;stat.mean]",
+        "#Column\tVCR\t(I1)\t[0/1] Source is present in vclassre.dat file (in_vari_classification_result)\t[ucd=meta.record]",
+        "#Column\tVRRLyr\t(I1)\t[0/1] Source is present in vrrlyr.dat file (in_vari_rrlyrae)\t[ucd=meta.record]",
+        "#Column\tVCep\t(I1)\t[0/1] Source is present in vceph.dat file (in_vari_cepheid)\t[ucd=meta.record]",
+        "#Column\tVPN\t(I1)\t[0/1] Source is present in vpltrans.dat file (in_vari_planetary_transit)\t[ucd=meta.record]",
+        "#Column\tVST\t(I1)\t[0/1] Source is present in vst.dat file (in_vari_short_timescale)\t[ucd=meta.record]",
+        "#Column\tVLPV\t(I1)\t[0/1] Source is present in vlpv.dat file (in_vari_long_period_variable)\t[ucd=meta.record]",
+        "#Column\tVEB\t(I1)\t[0/1] Source is present in veb.dat file (in_vari_eclipsing_binary)\t[ucd=meta.record]",
+        "#Column\tVRM\t(I1)\t[0/1] Source is present in vrmo.dat file (in_vari_rotation_modulation)\t[ucd=meta.record]",
+        "#Column\tVMSO\t(I1)\t[0/1] Source is present in vmsosc.dat file (in_vari_ms_oscillator)\t[ucd=meta.record]",
+        "#Column\tVAGN\t(I1)\t[0/1] Source is present in vagn.dat file (in_vari_agn)\t[ucd=meta.record]",
+        "#Column\tVmicro\t(I1)\t[0/1] Source is present in vmicro.dat file (in_vari_microlensing)\t[ucd=meta.record]",
+        "#Column\tVCC\t(I1)\t[0/1] Source is present in vcc.dat file (in_vari_compact_companion)\t[ucd=meta.record]"
+      ]
+    }
+  }
+}

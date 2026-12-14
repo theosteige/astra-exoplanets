@@ -1,0 +1,889 @@
+{
+  "receipts": [
+    {
+      "label": "simbad_resolve",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n    SELECT i.id AS matched_id, b.oid, b.main_id, b.ra, b.dec, b.otype,\n           b.sp_type, b.plx_value, b.plx_err, b.pmra, b.pmdec, b.nbref\n    FROM ident i\n    JOIN basic b ON i.oidref = b.oid\n    WHERE i.id IN (\n        'Kepler-1492', 'Kepler-1492 b', 'Kepler-1492b', 'KOI-3412', 'KOI-3412.01',\n        'KIC 5780930', '2MASS J19142330+4102111',\n        'Gaia DR3 2102111102390564864', 'Gaia DR2 2102111102390564864'\n    )\n    ",
+      "timestamp_utc": "2026-12-14T11:35:10.702946+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.606,
+      "nrows": 8
+    },
+    {
+      "label": "simbad_idents",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, id FROM ident WHERE oidref IN (8989910,10118715) ORDER BY oidref, id",
+      "timestamp_utc": "2026-12-14T11:35:12.011009+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.495,
+      "nrows": 9
+    },
+    {
+      "label": "simbad_otypes",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, otype FROM otypes WHERE oidref IN (8989910,10118715) ORDER BY oidref, otype",
+      "timestamp_utc": "2026-12-14T11:35:13.209777+00:00",
+      "http_status": 200,
+      "elapsed_s": 1.286,
+      "nrows": 5
+    },
+    {
+      "label": "simbad_refs",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT h.oidref, r.bibcode, r.year, r.journal, r.title, r.doi, r.abstract\n        FROM has_ref h\n        JOIN ref r ON h.oidbibref = r.oidbib\n        WHERE h.oidref IN (8989910,10118715)\n        ORDER BY r.year DESC, r.bibcode\n        ",
+      "timestamp_utc": "2026-12-14T11:35:15.205522+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query:  Encountered \"year\". Was expecting one of: \"\\\"\" &lt;REGULAR_IDENTIFIER_CANDIDATE&gt; &lt;REGULAR_IDENTIFIER_CANDIDATE&gt; \"\\\"\" &lt;REGULAR_IDENT"
+    },
+    {
+      "label": "simbad_schema_check",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT table_name, column_name FROM TAP_SCHEMA.columns WHERE table_name IN ('ref','has_ref','flux','h_link','otypes')",
+      "timestamp_utc": "2026-12-14T11:35:16.192367+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.303,
+      "nrows": 33
+    },
+    {
+      "label": "simbad_refs_retry",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n            SELECT h.oidref, r.bibcode, r.journal, r.title, r.doi\n            FROM has_ref h\n            JOIN ref r ON h.oidbibref = r.oidbib\n            WHERE h.oidref IN (8989910,10118715)\n            ORDER BY r.bibcode\n            ",
+      "timestamp_utc": "2026-12-14T11:35:17.205228+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query:  Encountered \".\". Was expecting one of: &lt;EOF&gt; \",\" \";\" \"ASC\" \"DESC\" </INFO>\n<INFO name=\"PROVIDER\" value=\"CDS\">SIMBAD TAP Service</INFO>\n<IN"
+    },
+    {
+      "label": "simbad_allfluxes_check",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, filter, flux, flux_err, flux_bibcode FROM allfluxes WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:18.195070+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query: 4 unresolved identifiers: filter [l.1 c.16 - l.1 c.22], flux [l.1 c.24 - l.1 c.28], flux_err [l.1 c.30 - l.1 c.38], flux_bibcode [l.1 c.40 - l.1"
+    },
+    {
+      "label": "simbad_fluxes",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT oidref, filter, flux, flux_err, flux_bibcode FROM flux WHERE oidref IN (8989910,10118715) ORDER BY oidref, filter",
+      "timestamp_utc": "2026-12-14T11:35:18.993375+00:00",
+      "http_status": 400,
+      "error": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query: 1 unresolved identifiers: flux_bibcode [l.1 c.40 - l.1 c.52]!\n  - Unknown column \"flux_bibcode\" !</INFO>\n<INFO name=\"PROVIDER\" value=\"CDS\">SIMBA"
+    },
+    {
+      "label": "simbad_mesPlx",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesPlx WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:20.177347+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.672,
+      "nrows": 2
+    },
+    {
+      "label": "simbad_mesSpT",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesSpT WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:21.559706+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.587,
+      "nrows": 0
+    },
+    {
+      "label": "simbad_mesVar",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesVar WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:22.856830+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.603,
+      "nrows": 3
+    },
+    {
+      "label": "simbad_mesFe_h",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesFe_h WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:24.170007+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.533,
+      "nrows": 2
+    },
+    {
+      "label": "simbad_mesRot",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesRot WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:25.410772+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.698,
+      "nrows": 0
+    },
+    {
+      "label": "simbad_mesDistance",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesDistance WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:26.815270+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.48,
+      "nrows": 2
+    },
+    {
+      "label": "simbad_mesDiameter",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesDiameter WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:27.997600+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.753,
+      "nrows": 0
+    },
+    {
+      "label": "simbad_mesPM",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "SELECT * FROM mesPM WHERE oidref IN (8989910,10118715)",
+      "timestamp_utc": "2026-12-14T11:35:29.456877+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.986,
+      "nrows": 2
+    },
+    {
+      "label": "simbad_h_link",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT l.parent, p.main_id AS parent_id, l.child, c.main_id AS child_id, l.membership\n        FROM h_link l\n        JOIN basic p ON l.parent = p.oid\n        JOIN basic c ON l.child = c.oid\n        WHERE l.parent IN (8989910,10118715) OR l.child IN (8989910,10118715)\n        ",
+      "timestamp_utc": "2026-12-14T11:35:31.150612+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.486,
+      "nrows": 1
+    },
+    {
+      "label": "simbad_cone_60arcsec",
+      "endpoint": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "adql": "\n        SELECT b.oid, b.main_id, b.ra, b.dec, b.otype, b.sp_type,\n               b.plx_value, b.pmra, b.pmdec, b.nbref,\n               DISTANCE(POINT('ICRS', b.ra, b.dec), POINT('ICRS', 288.59712428133, 41.03644654033)) * 3600.0 AS sep_arcsec\n        FROM basic b\n        WHERE CONTAINS(POINT('ICRS', b.ra, b.dec), CIRCLE('ICRS', 288.59712428133, 41.03644654033, 0.016666666666666666)) = 1\n        ORDER BY sep_arcsec ASC\n        ",
+      "timestamp_utc": "2026-12-14T11:35:32.342347+00:00",
+      "http_status": 200,
+      "elapsed_s": 0.496,
+      "nrows": 2
+    }
+  ],
+  "data": {
+    "resolve": {
+      "columns": [
+        "matched_id",
+        "oid",
+        "main_id",
+        "ra",
+        "dec",
+        "otype",
+        "sp_type",
+        "plx_value",
+        "plx_err",
+        "pmra",
+        "pmdec",
+        "nbref"
+      ],
+      "rows": [
+        {
+          "matched_id": "2MASS J19142330+4102111",
+          "oid": 8989910,
+          "main_id": "Kepler-1492",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "*",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 26
+        },
+        {
+          "matched_id": "Gaia DR2 2102111102390564864",
+          "oid": 8989910,
+          "main_id": "Kepler-1492",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "*",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 26
+        },
+        {
+          "matched_id": "Gaia DR3 2102111102390564864",
+          "oid": 8989910,
+          "main_id": "Kepler-1492",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "*",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 26
+        },
+        {
+          "matched_id": "Kepler-1492",
+          "oid": 8989910,
+          "main_id": "Kepler-1492",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "*",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 26
+        },
+        {
+          "matched_id": "Kepler-1492b",
+          "oid": 10118715,
+          "main_id": "Kepler-1492b",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "Pl",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 10
+        },
+        {
+          "matched_id": "KIC 5780930",
+          "oid": 8989910,
+          "main_id": "Kepler-1492",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "*",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 26
+        },
+        {
+          "matched_id": "KOI-3412",
+          "oid": 8989910,
+          "main_id": "Kepler-1492",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "*",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 26
+        },
+        {
+          "matched_id": "KOI-3412.01",
+          "oid": 10118715,
+          "main_id": "Kepler-1492b",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "Pl",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "plx_err": 0.0151,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 10
+        }
+      ]
+    },
+    "idents": {
+      "columns": [
+        "oidref",
+        "id"
+      ],
+      "rows": [
+        {
+          "oidref": 8989910,
+          "id": "2MASS J19142330+4102111"
+        },
+        {
+          "oidref": 8989910,
+          "id": "Gaia DR2 2102111102390564864"
+        },
+        {
+          "oidref": 8989910,
+          "id": "Gaia DR3 2102111102390564864"
+        },
+        {
+          "oidref": 8989910,
+          "id": "Kepler-1492"
+        },
+        {
+          "oidref": 8989910,
+          "id": "KIC 5780930"
+        },
+        {
+          "oidref": 8989910,
+          "id": "KOI-3412"
+        },
+        {
+          "oidref": 8989910,
+          "id": "TIC 121660826"
+        },
+        {
+          "oidref": 10118715,
+          "id": "Kepler-1492b"
+        },
+        {
+          "oidref": 10118715,
+          "id": "KOI-3412.01"
+        }
+      ]
+    },
+    "otypes": {
+      "columns": [
+        "oidref",
+        "otype"
+      ],
+      "rows": [
+        {
+          "oidref": 8989910,
+          "otype": "*"
+        },
+        {
+          "oidref": 8989910,
+          "otype": "NIR"
+        },
+        {
+          "oidref": 8989910,
+          "otype": "Ro*"
+        },
+        {
+          "oidref": 10118715,
+          "otype": "Pl"
+        },
+        {
+          "oidref": 10118715,
+          "otype": "Pl?"
+        }
+      ]
+    },
+    "refs": {
+      "error": "HTTP 400: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query:  Encountered \".\". Was expecting one of: &lt;EOF&gt; \",\" \";\" \"ASC\" \"DESC\" </INFO>\n<INFO name=\"PROVIDER\" value=\"CDS\">SIMBAD TAP Service</INFO>\n<IN",
+      "columns": [],
+      "rows": []
+    },
+    "schema_check": {
+      "columns": [
+        "table_name",
+        "column_name"
+      ],
+      "rows": [
+        {
+          "table_name": "flux",
+          "column_name": "system"
+        },
+        {
+          "table_name": "otypes",
+          "column_name": "oidref"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "oidref"
+        },
+        {
+          "table_name": "otypes",
+          "column_name": "origin"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "filter"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "flux_prec"
+        },
+        {
+          "table_name": "has_ref",
+          "column_name": "oidbibref"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "oidbib"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "bibcode"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "nbobject"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "title"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "flux_err_prec"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "doi"
+        },
+        {
+          "table_name": "has_ref",
+          "column_name": "ref_raw_id"
+        },
+        {
+          "table_name": "has_ref",
+          "column_name": "ref_flag"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "\"year\""
+        },
+        {
+          "table_name": "ref",
+          "column_name": "journal"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "page"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "last_page"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "volume"
+        },
+        {
+          "table_name": "has_ref",
+          "column_name": "oidref"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "flux"
+        },
+        {
+          "table_name": "h_link",
+          "column_name": "link_bibcode"
+        },
+        {
+          "table_name": "h_link",
+          "column_name": "membership"
+        },
+        {
+          "table_name": "h_link",
+          "column_name": "child"
+        },
+        {
+          "table_name": "h_link",
+          "column_name": "parent"
+        },
+        {
+          "table_name": "has_ref",
+          "column_name": "obj_freq"
+        },
+        {
+          "table_name": "otypes",
+          "column_name": "otype"
+        },
+        {
+          "table_name": "ref",
+          "column_name": "abstract"
+        },
+        {
+          "table_name": "otypes",
+          "column_name": "otype_txt"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "flux_err"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "qual"
+        },
+        {
+          "table_name": "flux",
+          "column_name": "bibcode"
+        }
+      ]
+    },
+    "fluxes": {
+      "error": "HTTP 400: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.3\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.3.xsd\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Incorrect ADQL query: 1 unresolved identifiers: flux_bibcode [l.1 c.40 - l.1 c.52]!\n  - Unknown column \"flux_bibcode\" !</INFO>\n<INFO name=\"PROVIDER\" value=\"CDS\">SIMBA",
+      "columns": [],
+      "rows": []
+    },
+    "mesPlx": {
+      "columns": [
+        "bibcode",
+        "obscode",
+        "plx",
+        "plx_err",
+        "plx_prec",
+        "oidref",
+        "mespos"
+      ],
+      "rows": [
+        {
+          "bibcode": "2018yCat.1345....0G",
+          "obscode": null,
+          "plx": 2.9873,
+          "plx_err": 0.0209,
+          "plx_prec": 4,
+          "oidref": 8989910,
+          "mespos": 2
+        },
+        {
+          "bibcode": "2020yCat.1350....0G",
+          "obscode": null,
+          "plx": 3.005,
+          "plx_err": 0.0151,
+          "plx_prec": 3,
+          "oidref": 8989910,
+          "mespos": 1
+        }
+      ]
+    },
+    "mesSpT": {
+      "columns": [
+        "bibcode",
+        "dispsystem",
+        "mssnote",
+        "sptype",
+        "oidref",
+        "mespos"
+      ],
+      "rows": []
+    },
+    "mesVar": {
+      "columns": [
+        "oidref",
+        "mespos",
+        "vartyp",
+        "lowvmax",
+        "vmax",
+        "vmax_prec",
+        "r_vmax",
+        "magtyp",
+        "uppvmin",
+        "vmin",
+        "vmin_prec",
+        "r_vmin",
+        "upperiod",
+        "period",
+        "period_prec",
+        "r_period",
+        "epoch",
+        "epoch_prec",
+        "r_epoch",
+        "raisingtime",
+        "raisingtime_prec",
+        "r_raisingtime",
+        "bibcode"
+      ],
+      "rows": [
+        {
+          "oidref": 8989910,
+          "mespos": 3,
+          "vartyp": "ROT",
+          "lowvmax": null,
+          "vmax": null,
+          "vmax_prec": null,
+          "r_vmax": null,
+          "magtyp": null,
+          "uppvmin": null,
+          "vmin": null,
+          "vmin_prec": null,
+          "r_vmin": null,
+          "upperiod": null,
+          "period": 14.3555,
+          "period_prec": 4,
+          "r_period": null,
+          "epoch": null,
+          "epoch_prec": null,
+          "r_epoch": null,
+          "raisingtime": null,
+          "raisingtime_prec": null,
+          "r_raisingtime": null,
+          "bibcode": "2013A&A...560A...4R"
+        },
+        {
+          "oidref": 8989910,
+          "mespos": 2,
+          "vartyp": "ROT",
+          "lowvmax": null,
+          "vmax": null,
+          "vmax_prec": null,
+          "r_vmax": null,
+          "magtyp": "R",
+          "uppvmin": null,
+          "vmin": null,
+          "vmin_prec": null,
+          "r_vmin": null,
+          "upperiod": null,
+          "period": 14.15,
+          "period_prec": 2,
+          "r_period": null,
+          "epoch": null,
+          "epoch_prec": null,
+          "r_epoch": null,
+          "raisingtime": null,
+          "raisingtime_prec": null,
+          "r_raisingtime": null,
+          "bibcode": "2015ApJ...801....3M"
+        },
+        {
+          "oidref": 8989910,
+          "mespos": 1,
+          "vartyp": "ROT",
+          "lowvmax": null,
+          "vmax": null,
+          "vmax_prec": 32767,
+          "r_vmax": null,
+          "magtyp": null,
+          "uppvmin": null,
+          "vmin": null,
+          "vmin_prec": 32767,
+          "r_vmin": null,
+          "upperiod": null,
+          "period": 14.09,
+          "period_prec": 2,
+          "r_period": null,
+          "epoch": null,
+          "epoch_prec": 32767,
+          "r_epoch": null,
+          "raisingtime": null,
+          "raisingtime_prec": 32767,
+          "r_raisingtime": null,
+          "bibcode": "2021ApJS..255...17S"
+        }
+      ]
+    },
+    "mesFe_h": {
+      "columns": [
+        "oidref",
+        "mespos",
+        "teff",
+        "log_g",
+        "log_g_prec",
+        "fe_h",
+        "fe_h_prec",
+        "flag",
+        "compstar",
+        "catno",
+        "bibcode"
+      ],
+      "rows": [
+        {
+          "oidref": 8989910,
+          "mespos": 2,
+          "teff": 4510,
+          "log_g": null,
+          "log_g_prec": 32767,
+          "fe_h": -0.05,
+          "fe_h_prec": 2,
+          "flag": null,
+          "compstar": "SUN      ",
+          "catno": null,
+          "bibcode": "2022AJ....163..179P"
+        },
+        {
+          "oidref": 8989910,
+          "mespos": 1,
+          "teff": 4712,
+          "log_g": 4.62,
+          "log_g_prec": 3,
+          "fe_h": 0.06,
+          "fe_h_prec": 3,
+          "flag": null,
+          "compstar": "SUN      ",
+          "catno": null,
+          "bibcode": "2024A&A...691A..53S"
+        }
+      ]
+    },
+    "mesRot": {
+      "columns": [
+        "bibcode",
+        "nbmes",
+        "qual",
+        "upvsini",
+        "vsini",
+        "vsini_err",
+        "vsini_err_prec",
+        "vsini_prec",
+        "oidref",
+        "mespos"
+      ],
+      "rows": []
+    },
+    "mesDistance": {
+      "columns": [
+        "bibcode",
+        "dist",
+        "dist_prec",
+        "method",
+        "minus_err",
+        "minus_err_prec",
+        "plus_err",
+        "plus_err_prec",
+        "qual",
+        "unit",
+        "oidref",
+        "mespos"
+      ],
+      "rows": [
+        {
+          "bibcode": "2018yCat.1345....0G",
+          "dist": 334.75,
+          "dist_prec": 2,
+          "method": "paral   ",
+          "minus_err": -2.342,
+          "minus_err_prec": 4,
+          "plus_err": 2.342,
+          "plus_err_prec": 4,
+          "qual": null,
+          "unit": "pc  ",
+          "oidref": 8989910,
+          "mespos": 2
+        },
+        {
+          "bibcode": "2020yCat.1350....0G",
+          "dist": 332.779,
+          "dist_prec": 3,
+          "method": "paral   ",
+          "minus_err": -1.6722,
+          "minus_err_prec": 4,
+          "plus_err": 1.6722,
+          "plus_err_prec": 4,
+          "qual": null,
+          "unit": "pc  ",
+          "oidref": 8989910,
+          "mespos": 1
+        }
+      ]
+    },
+    "mesDiameter": {
+      "columns": [
+        "bibcode",
+        "diameter",
+        "diameter_prec",
+        "error",
+        "error_prec",
+        "filter",
+        "method",
+        "qual",
+        "unit",
+        "oidref",
+        "mespos"
+      ],
+      "rows": []
+    },
+    "mesPM": {
+      "columns": [
+        "bibcode",
+        "coosystem",
+        "pmde",
+        "pmde_err",
+        "pmde_err_prec",
+        "pmde_prec",
+        "pmra",
+        "pmra_err",
+        "pmra_err_prec",
+        "pmra_prec",
+        "oidref",
+        "mespos"
+      ],
+      "rows": [
+        {
+          "bibcode": "2018yCat.1345....0G",
+          "coosystem": "ICRS",
+          "pmde": -28.155,
+          "pmde_err": 0.041,
+          "pmde_err_prec": 3,
+          "pmde_prec": 3,
+          "pmra": -9.651,
+          "pmra_err": 0.042,
+          "pmra_err_prec": 3,
+          "pmra_prec": 3,
+          "oidref": 8989910,
+          "mespos": 2
+        },
+        {
+          "bibcode": "2020yCat.1350....0G",
+          "coosystem": "ICRS",
+          "pmde": -28.144,
+          "pmde_err": 0.018,
+          "pmde_err_prec": 3,
+          "pmde_prec": 3,
+          "pmra": -9.604,
+          "pmra_err": 0.017,
+          "pmra_err_prec": 3,
+          "pmra_prec": 3,
+          "oidref": 8989910,
+          "mespos": 1
+        }
+      ]
+    },
+    "h_link": {
+      "columns": [
+        "parent",
+        "parent_id",
+        "child",
+        "child_id",
+        "membership"
+      ],
+      "rows": [
+        {
+          "parent": 8989910,
+          "parent_id": "Kepler-1492",
+          "child": 10118715,
+          "child_id": "Kepler-1492b",
+          "membership": null
+        }
+      ]
+    },
+    "cone_60arcsec": {
+      "columns": [
+        "oid",
+        "main_id",
+        "ra",
+        "dec",
+        "otype",
+        "sp_type",
+        "plx_value",
+        "pmra",
+        "pmdec",
+        "nbref",
+        "sep_arcsec"
+      ],
+      "rows": [
+        {
+          "oid": 10118715,
+          "main_id": "Kepler-1492b",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "Pl",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 10,
+          "sep_arcsec": 0
+        },
+        {
+          "oid": 8989910,
+          "main_id": "Kepler-1492",
+          "ra": 288.59712428133,
+          "dec": 41.03644654033,
+          "otype": "*",
+          "sp_type": null,
+          "plx_value": 3.005,
+          "pmra": -9.604,
+          "pmdec": -28.144,
+          "nbref": 26,
+          "sep_arcsec": 0
+        }
+      ]
+    }
+  }
+}
