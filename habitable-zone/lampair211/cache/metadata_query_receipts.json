@@ -1,0 +1,61 @@
+{
+  "exclusion_arcsec": 360.0,
+  "min_sep_cat_arcsec": 511.25177038713895,
+  "min_sep_mst_arcsec": 511.25177038713895,
+  "plates": [
+    {
+      "tag": "P1",
+      "planid": "KII083141N185915B01",
+      "lmjd": 58124,
+      "target_spid": 6,
+      "target_fiberid": 52
+    },
+    {
+      "tag": "P2",
+      "planid": "KII083141N185915B03",
+      "lmjd": 58494,
+      "target_spid": 6,
+      "target_fiberid": 52
+    },
+    {
+      "tag": "P3",
+      "planid": "HD084620N203659B03",
+      "lmjd": 59617,
+      "target_spid": 2,
+      "target_fiberid": 189
+    },
+    {
+      "tag": "P4",
+      "planid": "HD084620N203659B02",
+      "lmjd": 59647,
+      "target_spid": 2,
+      "target_fiberid": 189
+    }
+  ],
+  "receipts": [
+    {
+      "label": "four_plates_catalogue_meta",
+      "portal": "LAMOST DR12 v2.0 TAP",
+      "endpoint": "https://www.lamost.org/dr12/v2.0/voservice/tap/sync",
+      "adql": "SELECT obsid, uid, planid, lmjd, mjd, spid, fiberid, ra, dec, snrg, snrr, snri, snrz, class, subclass, fibermask, fibertype, gaia_g_mean_mag, mag_ps_g, mag_ps_r, mag_ps_i, mag_ps_z FROM \"public\".catalogue WHERE ((planid='KII083141N185915B01' AND lmjd=58124) OR (planid='KII083141N185915B03' AND lmjd=58494) OR (planid='HD084620N203659B03' AND lmjd=59617) OR (planid='HD084620N203659B02' AND lmjd=59647)) AND class='STAR' AND fibermask=0 AND fibertype='Obj' AND (NOT (ra BETWEEN 130.026711 AND 130.266711 AND dec BETWEEN 18.686492 AND 18.906492))",
+      "http_status": 200,
+      "bytes": 1862954,
+      "sha256_raw": "8c49c264af617d520c932ad20a1eda211b71906ac91bf165800ef82d1aec8ef1",
+      "rows_returned": 5051,
+      "utc_start": "2026-12-14T09:48:10.727348+00:00",
+      "utc_end": "2026-12-14T09:48:15.630296+00:00"
+    },
+    {
+      "label": "four_plates_mstellar_meta",
+      "portal": "LAMOST DR12 v2.0 TAP",
+      "endpoint": "https://www.lamost.org/dr12/v2.0/voservice/tap/sync",
+      "adql": "SELECT obsid, uid, planid, lmjd, spid, fiberid, ra, dec, subclass, snrg, snrr, snri, snrz, teff, logg, m_h, ewha, tio5, cah2, cah3, na, zeta FROM \"public\".mstellar WHERE ((planid='KII083141N185915B01' AND lmjd=58124) OR (planid='KII083141N185915B03' AND lmjd=58494) OR (planid='HD084620N203659B03' AND lmjd=59617) OR (planid='HD084620N203659B02' AND lmjd=59647)) AND (NOT (ra BETWEEN 130.026711 AND 130.266711 AND dec BETWEEN 18.686492 AND 18.906492))",
+      "http_status": 200,
+      "bytes": 312421,
+      "sha256_raw": "ef5684e4a12efa221e143f5f96a41243db279874ae77da340b440b53d5c408c1",
+      "rows_returned": 845,
+      "utc_start": "2026-12-14T09:48:16.943218+00:00",
+      "utc_end": "2026-12-14T09:48:18.625518+00:00"
+    }
+  ]
+}

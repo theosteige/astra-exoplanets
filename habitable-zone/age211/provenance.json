@@ -1,0 +1,333 @@
+{
+  "utc_generated": "2026-12-14T10:06:25.335732+00:00",
+  "target": {
+    "epic": 211904757,
+    "tic": 175264879,
+    "gaia_dr4_source_id": "660995883467817472",
+    "candidate_only_no_validation_claims": true
+  },
+  "policy_and_resource_compliance": {
+    "writes_strictly_inside_age211": true,
+    "relative_paths_only": true,
+    "static_primary_only_no_companion_reweighting": true,
+    "no_time_series_lc_spectra_rvlists_imaging_opened": true,
+    "no_forbidden_endpoints_used": true,
+    "rate_limit_le_1_req_s": true,
+    "total_age211_mib": 8.468,
+    "limit_retained_mib": 75.0,
+    "total_network_transfer_mib": 0.83,
+    "limit_transfer_mib": 700.0,
+    "script06_peak_rss_mib": 193.73,
+    "limit_rss_mib": 700.0,
+    "disk_free_gib": 14.495,
+    "limit_disk_free_gib": 12.2
+  },
+  "readonly_workspace_input_sha256": {
+    "refs/gaia_fields/211904757/sources.csv": "4c80a63f9b286c01650b1da767f1e34e8a01af3019366a530ded3451222c83c3",
+    "refs/fields/211904757/gaia.csv": "cebcf25337f1a6e4c7b7f4145cb9ea9b11a4d8e4cc3cdbcdfc994f6d2e432d1f",
+    "external_pixels/211904757/extra/esa/ap_xp.csv": "c70c3622eaf23b2ed78460fd6177b0ef59718832e7059a5a3729b1312887438b",
+    "astra-exoplanets/habitable-zone/reports/epic211904757/physical/stellar_inputs.json": "c7f0100fc7017c3243f9cd40a927a1e2364102226ad9b4903afb1d28d2648bfa",
+    "sed211/data/gaia_lamost_2mass_wise.csv.gz": "0959d0aecc8f500952d80693a130c40a50b37f0e441448d590e9938110de1933",
+    "sed211/data/gaia_dr3_nearby_raw.csv.gz": "89eeb30858b05d614bafa5711b2f4f37a4bd5790cf873b2478fe5032882bdc2d",
+    "sed211/data/birky20_table6.csv": "90285ebf8056f437e291d196f3a651f4bde860e98a9842f3727b840e4a66f0d4",
+    "sed211/results/step2_calibration.json": "381bd2f8cde829a02c41a2d6a66583062370f94221c42c9482132cd5200c44a0",
+    "sed211/REPORT.md": "fbcd06891f8a9b4c0a23c5613bf23f6f9327f1868eb1363a3a654ac9fdb09f1e",
+    "ultra211/REPORT.md": "dec7d668b691df638a71c6a5006474db0de27879eb860281b97a3137b2044d65"
+  },
+  "archival_queries": [
+    {
+      "label": "bensby14_tablec3.csv.gz",
+      "source": "J/A+A/562/A71/tablec3",
+      "cached": true,
+      "rows": 714,
+      "sha256": "6b6ef6668d5430fdce6c439b6dfc175b850d61f2c4ffa5e4a6a9503ac5036aef"
+    },
+    {
+      "label": "casagrande11_gcs.csv.gz",
+      "source": "J/A+A/530/A138/catalog",
+      "cached": true,
+      "rows": 16682,
+      "sha256": "a97acab0a7d8b26a0207bb503573ff48841e31dd9ba91f67388459df3f7dafca"
+    },
+    {
+      "label": "holmberg09_gcs3.csv.gz",
+      "source": "V/130/gcs3",
+      "cached": true,
+      "rows": 16682,
+      "sha256": "87ce32b066a7b2e182ed41632213c1c839f2a9500c4231f1dec94a76773e7272"
+    },
+    {
+      "label": "heintz22_wd_binaries.csv.gz",
+      "source": "J/ApJ/934/148/tablea1",
+      "cached": true,
+      "rows": 1591,
+      "sha256": "861f8db83c9b9fc71891bd6f7b8712a4f733e4df2505d33c67883aeffc5c9014"
+    },
+    {
+      "label": "raddi22_table2.csv.gz",
+      "source": "J/A+A/658/A22/table2",
+      "cached": true,
+      "rows": 3151,
+      "sha256": "574762d9f550ec1f99b29481d240e4daad15892c43bf40de264d8068e83cc761"
+    },
+    {
+      "label": "raddi22_table4.csv.gz",
+      "source": "J/A+A/658/A22/table4",
+      "cached": true,
+      "rows": 1108,
+      "sha256": "ef1a3993dd48c02ad446aa80b30041637763a1fa14c72ea103be6aee85c967da"
+    },
+    {
+      "label": "vizier:J/A+A/658/A22/table5",
+      "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "params": {
+        "-source": "J/A+A/658/A22/table5",
+        "-out.all": "1",
+        "-out.max": "5000"
+      },
+      "utc": "2026-12-14T09:48:29.503089+00:00",
+      "elapsed_s": 0.96,
+      "bytes": 686843
+    },
+    {
+      "label": "vizier:J/A+A/658/A22/table6",
+      "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "params": {
+        "-source": "J/A+A/658/A22/table6",
+        "-out.all": "1",
+        "-out.max": "5000"
+      },
+      "utc": "2026-12-14T09:48:31.541834+00:00",
+      "elapsed_s": 0.68,
+      "bytes": 183158
+    },
+    {
+      "label": "fouesneau19_wdms.csv.gz",
+      "source": "J/ApJ/870/9/table1",
+      "cached": true,
+      "rows": 92,
+      "sha256": "0d2ded87a045dca458b14d43a75bbaa33616b0712b9690af20e85345665e7cf9"
+    },
+    {
+      "label": "medina22_mdwarfs.csv.gz",
+      "source": "J/ApJ/935/104/table1",
+      "cached": true,
+      "rows": 219,
+      "sha256": "fd040b1b80e9d000c59519784ccaa418701466afe92446df0bb84d4654d9d75b"
+    },
+    {
+      "label": "kiman21_halpha.csv.gz",
+      "source": "J/AJ/161/277/table3",
+      "cached": true,
+      "rows": 45,
+      "sha256": "4214d882934177dd8aad87e5c909feac05d5ec20bb57a690bbfd0dc19cd2999e"
+    },
+    {
+      "label": "gagne18_banyan_members.csv.gz",
+      "source": "J/ApJ/856/23/members",
+      "cached": true,
+      "rows": 1406,
+      "sha256": "98630545fadc4785d66beffbafa8c96d4d72fba79894d99587144aa159672217"
+    },
+    {
+      "label": "cantatgaudin20_clusters.csv.gz",
+      "source": "J/A+A/640/A1/table1",
+      "cached": true,
+      "rows": 2017,
+      "sha256": "acfa29c3c5aa24a21c61cc34f634f27a9d011dfde23061e2583c3ecba3b6b920"
+    },
+    {
+      "label": "newton17_mdwarfs.csv.gz",
+      "source": "J/ApJ/834/85/table1",
+      "cached": true,
+      "rows": 2000,
+      "sha256": "97d3d7a71e4a46782c12386c3245a7c4076777b96bf12f7b66a83638ec157dcd"
+    }
+  ],
+  "generated_outputs": {
+    "age211/01_acquire_age_data.py": {
+      "bytes": 14853,
+      "sha256": "f437ab83e38d10f0436e8eb57ea768a22554fa84cf5a2d5fcf1efb07479593d9"
+    },
+    "age211/02_kinematics_and_actions.py": {
+      "bytes": 37085,
+      "sha256": "1f3aea949967e03dc23cc6a4d2ae13f483e6a11a0d36a0323b4296ab630ddace"
+    },
+    "age211/03_calibrate_age_populations.py": {
+      "bytes": 35858,
+      "sha256": "686ae4c332e2e98b15104f75e5624338d61eb0be4a2288fc36996d2d6fdc2482"
+    },
+    "age211/04_age_likelihood_and_sensitivity.py": {
+      "bytes": 38016,
+      "sha256": "8c5fd4de7502126a58873cdcd8bd18e4240e06ae142de9a5882fb45db681106a"
+    },
+    "age211/05_mock_host_calibration.py": {
+      "bytes": 15368,
+      "sha256": "08d1a516b21b9e1825de0bf39917d1a12868d15fe1b273a4b747f3bd44afbb89"
+    },
+    "age211/06_make_figures_and_provenance.py": {
+      "bytes": 21474,
+      "sha256": "be32fb6083b73ef95ed84391374a18d0bb49154684525aaab4d55475dcb7051f"
+    },
+    "age211/REPORT.md": {
+      "bytes": 33660,
+      "sha256": "1ef90eda909cae41bdd0eb86599233edc56aeb07ad03221184a4e52637fa047c"
+    },
+    "age211/data/acquire_provenance.json": {
+      "bytes": 3455,
+      "sha256": "b4ba5d90f9124f5ebaa8d5d79f4e76e693294e944a33fd6544bab229de0d4194"
+    },
+    "age211/data/bensby14_tablec3.csv.gz": {
+      "bytes": 136550,
+      "sha256": "6b6ef6668d5430fdce6c439b6dfc175b850d61f2c4ffa5e4a6a9503ac5036aef"
+    },
+    "age211/data/cantatgaudin20_clusters.csv.gz": {
+      "bytes": 125745,
+      "sha256": "acfa29c3c5aa24a21c61cc34f634f27a9d011dfde23061e2583c3ecba3b6b920"
+    },
+    "age211/data/casagrande11_gcs.csv.gz": {
+      "bytes": 1861539,
+      "sha256": "a97acab0a7d8b26a0207bb503573ff48841e31dd9ba91f67388459df3f7dafca"
+    },
+    "age211/data/erass1_local_60arcmin.csv.gz": {
+      "bytes": 6015,
+      "sha256": "f519574e466e22eb136743f06877eeb6f33e22630c41c438757e1d9c7a26309c"
+    },
+    "age211/data/fouesneau19_wdms.csv.gz": {
+      "bytes": 31113,
+      "sha256": "0d2ded87a045dca458b14d43a75bbaa33616b0712b9690af20e85345665e7cf9"
+    },
+    "age211/data/gagne18_banyan_members.csv.gz": {
+      "bytes": 87424,
+      "sha256": "98630545fadc4785d66beffbafa8c96d4d72fba79894d99587144aa159672217"
+    },
+    "age211/data/heintz22_wd_binaries.csv.gz": {
+      "bytes": 530981,
+      "sha256": "861f8db83c9b9fc71891bd6f7b8712a4f733e4df2505d33c67883aeffc5c9014"
+    },
+    "age211/data/holmberg09_gcs3.csv.gz": {
+      "bytes": 861731,
+      "sha256": "87ce32b066a7b2e182ed41632213c1c839f2a9500c4231f1dec94a76773e7272"
+    },
+    "age211/data/kiman21_halpha.csv.gz": {
+      "bytes": 1751,
+      "sha256": "4214d882934177dd8aad87e5c909feac05d5ec20bb57a690bbfd0dc19cd2999e"
+    },
+    "age211/data/medina22_mdwarfs.csv.gz": {
+      "bytes": 25082,
+      "sha256": "fd040b1b80e9d000c59519784ccaa418701466afe92446df0bb84d4654d9d75b"
+    },
+    "age211/data/newton17_mdwarfs.csv.gz": {
+      "bytes": 87288,
+      "sha256": "97d3d7a71e4a46782c12386c3245a7c4076777b96bf12f7b66a83638ec157dcd"
+    },
+    "age211/data/raddi22_table2.csv.gz": {
+      "bytes": 142054,
+      "sha256": "574762d9f550ec1f99b29481d240e4daad15892c43bf40de264d8068e83cc761"
+    },
+    "age211/data/raddi22_table4.csv.gz": {
+      "bytes": 12613,
+      "sha256": "ef1a3993dd48c02ad446aa80b30041637763a1fa14c72ea103be6aee85c967da"
+    },
+    "age211/data/raddi22_table5.csv.gz": {
+      "bytes": 170659,
+      "sha256": "38b8a2b922cb48324b80df272f303560c05323be5ecf178044aae4a1cd1711fa"
+    },
+    "age211/data/raddi22_table6.csv.gz": {
+      "bytes": 43228,
+      "sha256": "89da0a2412c92487ddc241df9500f3840c99df7cc52ffde46f8d78d8c0348601"
+    },
+    "age211/data/target_static_catalogs.json": {
+      "bytes": 16771,
+      "sha256": "1d683bb0725be6a2d04c722ffbc0f177181f26ed41ae1c93d2af91a0aaf7c59e"
+    },
+    "age211/figures/fig1_kinematics_and_actions.png": {
+      "bytes": 805263,
+      "sha256": "af45f5ed249a65d9792974d4655924a905ba7db3d37e5b9a0c0e603224f080fe"
+    },
+    "age211/figures/fig2_age_likelihood_sensitivity.png": {
+      "bytes": 387004,
+      "sha256": "9c180d9d7d694f78147fe266e6fc4a52456ab74270d3f5f8a03a9cd90ab488d9"
+    },
+    "age211/figures/fig3_validation_and_mock_calibration.png": {
+      "bytes": 182263,
+      "sha256": "e0d25dacf7a42b6fc49237f193807aa0cd7fbbdd6826cd2d47a75dbe8c8d4e77"
+    },
+    "age211/results/age_likelihood_sensitivity_all.csv": {
+      "bytes": 23861,
+      "sha256": "8f4a38e5e48f882a99e01ebf8841ae40356498e4cfda97ef21756f9b13d07a24"
+    },
+    "age211/results/age_posteriors_fine.npz": {
+      "bytes": 94234,
+      "sha256": "62b0147f0a8eea04b935f3ba4cc8fa9ab511742f4a3c882b3c0dcfe2c9308e0a"
+    },
+    "age211/results/bensby14_actions.csv.gz": {
+      "bytes": 177843,
+      "sha256": "b2fc064651e00e93bab502d76baab983c96c1e295f1cdcd58c4346cbf97f486e"
+    },
+    "age211/results/calib_gcs_basti_bins.csv": {
+      "bytes": 3554,
+      "sha256": "eb2d21a9b3def765f7448819cf5075c4de438e5e9c6c2b2e6697458c870339a2"
+    },
+    "age211/results/calib_gcs_padova_bins.csv": {
+      "bytes": 1113,
+      "sha256": "de8af9214ad7f995ec44353db8f0bcd11bcb8103cb3804572fdd8b55eb52640b"
+    },
+    "age211/results/calib_heintz22_wd_vtan.csv": {
+      "bytes": 784,
+      "sha256": "b2eb49ff44020bfc9336697a23126caad25b517b4187613bd5a32600424e987b"
+    },
+    "age211/results/gcs_basti_actions.csv.gz": {
+      "bytes": 2146739,
+      "sha256": "e32e87d8a4ec4e649c7270198c4d9d2f6a5e81506dea627620df77eff76113fc"
+    },
+    "age211/results/local_m23_kinematics.csv.gz": {
+      "bytes": 665458,
+      "sha256": "195689740261f149a1e3078ade2e579565ad8fe806b587f388f6e252eae1f6ae"
+    },
+    "age211/results/non_coeval_moving_groups.csv": {
+      "bytes": 2498,
+      "sha256": "6bad003dc625ffc1b103437c843bd068f83f2527d688e8645ae282277b5a716a"
+    },
+    "age211/results/non_coeval_open_clusters.csv": {
+      "bytes": 1844,
+      "sha256": "dca4b6f2e5e2e53b40ab6734bd54c9d7483246324d03f9ad2229bcdbaf05ed2b"
+    },
+    "age211/results/raddi22_wdm_6d_actions.csv": {
+      "bytes": 12709,
+      "sha256": "65385ed25d3bf5dbc03780bb94fc27290b394f7c570658f14b49b0a557f270d2"
+    },
+    "age211/results/step2_kinematics_summary.json": {
+      "bytes": 4569,
+      "sha256": "def924277379b7f9ba413d3df3d591bc86eea0c5a0dd806860942fbe7e764111"
+    },
+    "age211/results/step3_calibration_summary.json": {
+      "bytes": 5749,
+      "sha256": "82a80a4e8ffe8f028050251af4440f264bbdf70a4f24db6e6073095cc692474a"
+    },
+    "age211/results/step4_likelihood_summary.json": {
+      "bytes": 1878,
+      "sha256": "5a20403d023d0b10e600337d9c9923f2524d430c2d382cfdc3323548fd797aa1"
+    },
+    "age211/results/step5_validation_summary.json": {
+      "bytes": 9565,
+      "sha256": "53213a32406f9e0a7b46a0c6b63fc60b5f5b60028d4775e66e5b4f5ba736280f"
+    },
+    "age211/results/target_kinematics_sensitivity.csv": {
+      "bytes": 6427,
+      "sha256": "d5a9ceea40c9aca92386be1ec52c59ff0e21c428dfc7d9ef74aeee67d81039bc"
+    },
+    "age211/results/validation_blind_raddi22_wdm.csv": {
+      "bytes": 2502,
+      "sha256": "31dc6865d44a56ab8388a9144c34ad5b99607c238e2ca1a8966859ecabba0f2a"
+    },
+    "age211/results/validation_heldout_gcs.csv": {
+      "bytes": 2147,
+      "sha256": "4fe9e0bccf6ab703f62604ee8c91a4a68eab34f4bad0a80a875f72fead68a2dc"
+    },
+    "age211/results/validation_mock_hosts.csv": {
+      "bytes": 1070,
+      "sha256": "5bec9244667eb5867dcd718efcd48ace97a01aa1fb87afff61b6a1985fc653d6"
+    }
+  }
+}

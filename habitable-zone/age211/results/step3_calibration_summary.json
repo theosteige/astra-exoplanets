@@ -1,0 +1,171 @@
+{
+  "bensby14_alpha_audit": {
+    "n_total": 714,
+    "note_selection_bias": "Bensby+14 intentionally oversampled thick-disk/high-velocity stars; raw high-alpha fraction is an upper bound on volume-complete solar-neighborhood thick-disk contamination.",
+    "met_slice_m036_m006": {
+      "N": 230,
+      "N_low_alpha_TiLe010": 150,
+      "N_high_alpha_TiGt010": 80,
+      "raw_high_alpha_frac_b14": 0.34782608695652173,
+      "low_alpha_age_p16_p50_p84": [
+        3.384,
+        5.95,
+        9.695999999999998
+      ],
+      "low_alpha_frac_age_le_2gyr": 0.04666666666666667,
+      "low_alpha_frac_age_le_3gyr": 0.12,
+      "high_alpha_age_p16_p50_p84": [
+        8.6,
+        11.8,
+        14.6
+      ],
+      "high_alpha_frac_age_le_2gyr": 0.0,
+      "low_alpha_med_Jz": 2.3413648179929245,
+      "high_alpha_med_Jz": 2.8795393941520624,
+      "low_alpha_med_Vlsr": -13.0,
+      "high_alpha_med_Vlsr": -49.0
+    },
+    "kinematic_analogs_highU_zeroV_modW": {
+      "N": 64,
+      "age_p16_p50_p84": [
+        3.416,
+        6.05,
+        10.567999999999998
+      ],
+      "frac_age_le_2gyr": 0.015625,
+      "frac_age_le_3gyr": 0.09375,
+      "frac_high_alpha_TiGt010": 0.21875,
+      "med_FeH": -0.19
+    }
+  },
+  "wd_binaries_calibration": {
+    "target_vtan_lsr_kms": 37.92565481533255,
+    "heintz22_n": 877,
+    "raddi22_wdm_6d_n": 21,
+    "raddi22_wdm_6d_young_le2_n": 1,
+    "raddi22_wdm_6d_young_med_Jz": 4.460845051970496,
+    "raddi22_wdm_6d_old_ge5_med_Jz": 1.3791290982366322,
+    "raddi22_met_n": 250,
+    "raddi22_met_le2_mean_sd": [
+      -0.06099999999999999,
+      0.23465513782541642
+    ],
+    "raddi22_met_ge5_mean_sd": [
+      -0.019285714285714288,
+      0.24747346702852183
+    ]
+  },
+  "local_mdwarf_benchmarks": {
+    "local_gaia_m23_n": 12576,
+    "local_gaia_m23_actions_n": 7998,
+    "local_m23_ellipsoid": {
+      "mean_U_V_W_lsr": [
+        1.9677904315714063,
+        -10.162636170499663,
+        -0.23655949719105873
+      ],
+      "sig_U_V_W": [
+        39.0875622820763,
+        28.15366252804587,
+        21.45441128713087
+      ],
+      "mad_U_V_W": [
+        35.83664723866161,
+        23.50771519408943,
+        17.498248054661737
+      ],
+      "nu_t_U_W": [
+        9.841393648969936,
+        4.418221125055207
+      ],
+      "mean_med_Jz": [
+        4.523899990091094,
+        1.1022975803099526
+      ],
+      "mean_med_JR": [
+        35.99168438312631,
+        18.985705675276876
+      ]
+    },
+    "target_percentiles_in_local_m23": {
+      "pct_absU_le_tgt": 95.18924936386769,
+      "pct_absW_le_tgt": 77.1867048346056,
+      "pct_vlsr_le_tgt": 90.04452926208651,
+      "pct_Jz_le_tgt": 76.76919229807451,
+      "pct_JR_le_tgt": 89.7474368592148,
+      "pct_Zmax_le_tgt": 80.19504876219055
+    },
+    "lamost_m23_halpha": {
+      "n_m23": 1948,
+      "ewha_quantiles_p5_16_50_84_90_95": [
+        -0.00896135,
+        0.0603198,
+        0.149057,
+        0.31140520000000005,
+        0.6336752999999999,
+        2.5798296999999923
+      ],
+      "target_lamost_ewha": 0.148,
+      "target_ewha_percentile": 49.38398357289528,
+      "n_inactive_lt05": 1732,
+      "n_active_ge10": 172,
+      "active_fraction_ge10": 0.08829568788501027,
+      "inactive_sig_U_V_W": [
+        33.91327529187642,
+        22.66255094313814,
+        19.852127460773158
+      ],
+      "active_sig_U_V_W": [
+        21.022155896851753,
+        13.425766941780406,
+        9.519845921560597
+      ],
+      "inactive_corr_mh_vlsr": -0.0008580943157972921,
+      "inactive_corr_mh_absW": -0.018698683911885113,
+      "inactive_mp_sigW": 19.92135515857154,
+      "inactive_mr_sigW": 22.548102214880352,
+      "inactive_mp_med_vlsr": 37.95334904476945,
+      "inactive_mr_med_vlsr": 40.74899378893393
+    },
+    "newton17_midM_028_037Msun": {
+      "n_total": 340,
+      "n_active": 72,
+      "n_inactive": 268,
+      "active_fraction": 0.21176470588235294
+    },
+    "gaia_dr3_rvs_vs_medina22_zp": {
+      "n_matched": 33,
+      "med_gaia_minus_medina_kms": -0.27691999999998984,
+      "mad_kms": 0.4156246709999697,
+      "iqr_kms": [
+        -0.5253200000000007,
+        0.003414999999989732
+      ]
+    }
+  },
+  "xray_uv_and_gaia_ap_audit": {
+    "L_bol_lsun": 0.015238669470947932,
+    "L_bol_cgs": 5.833362673478869e+31,
+    "erass1_local_flux_p05_cgs": 4.2285587279999995e-14,
+    "erass1_local_flux_med_cgs": 7.1113986e-14,
+    "erass1_Lx_upper_p05_cgs": 3.157602836677849e+28,
+    "erass1_Lx_upper_med_cgs": 5.310313474758695e+28,
+    "erass1_log_Lx_Lbol_upper_p05": -3.2665614748068155,
+    "erass1_log_Lx_Lbol_upper_med": -3.040798819538933,
+    "erass1_verdict": "Non-detection in eRASS1 (shallow 76 s ecliptic-equator exposure at d=79 pc) only constrains log(Lx/Lbol) <= -3.26 (p05) to -3.04 (median), sitting near the M-dwarf X-ray saturation floor (~ -3.0). Rules out hyper-active PMS/saturated youth (<=0.2-0.3 Gyr) only; provides essentially zero independent leverage at 0.5-10 Gyr.",
+    "galex_verdict": "Zero GALEX AIS/MIS/GR5 sources within 60 arcmin (no coverage near ecliptic equator); UV unconstrained.",
+    "gaia_dr4_ap_audit": {
+      "age_gspphot_gyr": 3.4962306,
+      "age_flame_gyr": 9.544889,
+      "age_flame_lower_gyr": 4.90177,
+      "age_flame_upper_gyr": 12.560051,
+      "ag_gspphot": 0.4522,
+      "av_gspphot": 0.638,
+      "teff_flame_model": 3699.4312,
+      "mass_flame": 0.38180065,
+      "ew_espels_halpha": -0.6767654,
+      "ew_espels_halpha_prob": 0.034,
+      "verdict": "REJECTED as an independent age constraint: GSP-Phot fits a bogus A_V=0.638 mag (rejected at >6 sigma by sed211 Local-Bubble twins & S&F dust), inflating FLAME luminosity/mass (0.382 Msun vs true 0.323 Msun) on an M-dwarf main sequence that does not evolve measurably in L-Teff over 0.5-10 Gyr."
+    }
+  }
+}

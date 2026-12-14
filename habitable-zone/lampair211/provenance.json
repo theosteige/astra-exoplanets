@@ -1,0 +1,75 @@
+{
+  "generated_utc": "2026-12-14T10:13:43.204818+00:00",
+  "scope": "Retrospective diagnostic on 4 already-measured LAMOST DR12 low-resolution spectra of EPIC 211904757; not a new blind test or validation.",
+  "target_identifiers": {
+    "epic": 211904757,
+    "tic": 175264879,
+    "gaia_dr4_source_id": "660995883467817472",
+    "lamost_uid": "G16333774512303",
+    "lamost_obsids_readonly": [
+      627806052,
+      714406052,
+      980002189,
+      995602189
+    ],
+    "target_fits_sha256": {
+      "627806052": "b06fc83a865d3b64739f817615d1249048121275bb2f642e41b6ba5fe06c2f27",
+      "714406052": "e77bde1bec188076fc800cbb5123cc61ed21eb7fa52a82427c1d8757dcef6bae",
+      "980002189": "6c0713d0a83a282f83f05349cae273b00aae692a8b2b7c8d483dafca290c8c24",
+      "995602189": "a32d7258969d3c831f11b3794dcf04b87a4756678f980736d752f34329039bda"
+    }
+  },
+  "external_portal_access": {
+    "portal": "LAMOST DR12 v2.0 (https://www.lamost.org/dr12/v2.0/)",
+    "target_new_queries": 0,
+    "other_archives_or_arxiv_queries": 0,
+    "min_calibrator_separation_arcsec": 511.25177038713895,
+    "tap_queries": [
+      {
+        "label": "four_plates_catalogue_meta",
+        "endpoint": "https://www.lamost.org/dr12/v2.0/voservice/tap/sync",
+        "http_status": 200,
+        "bytes": 1862954,
+        "sha256_raw": "8c49c264af617d520c932ad20a1eda211b71906ac91bf165800ef82d1aec8ef1",
+        "rows_returned": 5051,
+        "utc_start": "2026-12-14T09:48:10.727348+00:00",
+        "utc_end": "2026-12-14T09:48:15.630296+00:00"
+      },
+      {
+        "label": "four_plates_mstellar_meta",
+        "endpoint": "https://www.lamost.org/dr12/v2.0/voservice/tap/sync",
+        "http_status": 200,
+        "bytes": 312421,
+        "sha256_raw": "ef5684e4a12efa221e143f5f96a41243db279874ae77da340b440b53d5c408c1",
+        "rows_returned": 845,
+        "utc_start": "2026-12-14T09:48:16.943218+00:00",
+        "utc_end": "2026-12-14T09:48:18.625518+00:00"
+      }
+    ],
+    "control_fits_count": 134,
+    "control_unique_stars": 56,
+    "control_fits_transfer_bytes": 7054501,
+    "control_fits_receipts_file": "lampair211/cache/fetch_receipts.json",
+    "control_manifest_file": "lampair211/cache/control_manifest.csv",
+    "control_manifest_sha256": "ab50bb6dd629f672d1bbd73f2c4b3f0a6cb604f7d0cbcfc907b6c4a3c82f44d9"
+  },
+  "frozen_design_seal": {
+    "design_log_file": "lampair211/design_log.json",
+    "design_log_sha256": "462e39d9a3e60684a4d10dd92487740d83deed5835d2b1fcb646274a68df5253",
+    "engine_file": "lampair211/lamost_engine.py",
+    "engine_sha256": "7446459cf6de4cb487cf14ae6a622f5cc1937e37a98206772bcce42560c24ef4"
+  },
+  "resource_compliance": {
+    "cache_bytes": 7639631,
+    "cache_mb": 7.286,
+    "cache_limit_mb": 80.0,
+    "lampair211_total_mb": 38.019,
+    "disk_free_gib": 14.298,
+    "disk_free_min_gib": 12.3
+  },
+  "outputs": {
+    "matched_parquet": "lampair211/results/values_lampair211.parquet",
+    "parquet_rows": 267022,
+    "parquet_bytes": 31145711
+  }
+}
