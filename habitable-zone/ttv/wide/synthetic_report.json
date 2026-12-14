@@ -1,0 +1,152 @@
+{
+ "descriptive_only": true,
+ "references": [
+  "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-138",
+  "https://github.com/kdeck/TTVFast",
+  "https://doi.org/10.1088/0004-637X/787/2/132"
+ ],
+ "random_seed": 8745505,
+ "phase_samples": 128,
+ "ordering": [
+  "b",
+  "c",
+  "d",
+  "e",
+  "trial"
+ ],
+ "masses_earth": [
+  [
+   0.07,
+   2.3,
+   2.1,
+   0.43,
+   0.15
+  ],
+  [
+   0.13,
+   4.1,
+   3.9,
+   1.06,
+   1.0
+  ],
+  [
+   0.13,
+   4.1,
+   3.9,
+   4.0,
+   1.0
+  ],
+  [
+   0.13,
+   4.1,
+   3.9,
+   10.0,
+   1.0
+  ]
+ ],
+ "periods": [
+  10.3134,
+  13.7815,
+  23.0923,
+  38.23,
+  73.91167903264324
+ ],
+ "statistics": [
+  {
+   "mass_e": 0.43,
+   "rms_minutes": [
+    5.060994379948028,
+    7.051568611739822,
+    8.28143489876723
+   ],
+   "fit_minutes": [
+    7.581162748703769,
+    9.682789172886071,
+    11.208101832576629
+   ],
+   "span_minutes": [
+    15.113574487196502,
+    20.956388971778548,
+    25.980118828449577
+   ]
+  },
+  {
+   "mass_e": 1.06,
+   "rms_minutes": [
+    16.767964038544044,
+    27.866643381863867,
+    63.80750410432372
+   ],
+   "fit_minutes": [
+    24.33253178787274,
+    36.92339501060675,
+    81.58593361078798
+   ],
+   "span_minutes": [
+    50.909315079695716,
+    92.79956866889187,
+    205.0149231729688
+   ]
+  },
+  {
+   "mass_e": 4.0,
+   "rms_minutes": [
+    60.70200039353823,
+    117.61212868396754,
+    295.738495361423
+   ],
+   "fit_minutes": [
+    84.62424870385692,
+    142.55770457812474,
+    376.4984280632687
+   ],
+   "span_minutes": [
+    179.9640721926903,
+    379.98269856095084,
+    942.2487222330687
+   ]
+  },
+  {
+   "mass_e": 10.0,
+   "rms_minutes": [
+    156.70945162249103,
+    248.1651392160826,
+    595.5949795680308
+   ],
+   "fit_minutes": [
+    219.98408187065667,
+    350.76474588724847,
+    777.8238877704936
+   ],
+   "span_minutes": [
+    465.28672811617525,
+    818.6921687010056,
+    1946.2665854362
+   ]
+  }
+ ],
+ "cycles": [
+  -10,
+  -7,
+  -6,
+  -4,
+  -3,
+  -1,
+  0,
+  1,
+  3,
+  7,
+  8,
+  9
+ ],
+ "reported_quantiles": [
+  0.5,
+  0.95,
+  1.0
+ ],
+ "comparison": {
+  "delta_rms_max": 0.0017377529454165597,
+  "delta_fit_max": 0.001974427008121893
+ },
+ "caveats": "Synthetic initial phases only. Jacobi Keplerian initial elements are approximate. This short integration does not assess long-term stability, including secular forcing. The two high-mass cases are sensitivity illustrations. The alias hypotheses have different architectures. No fit to measured times, posterior or physical exclusion."
+}
