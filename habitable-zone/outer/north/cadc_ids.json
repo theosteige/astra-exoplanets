@@ -1,0 +1,7 @@
+{
+  "nbytes": 9458,
+  "sha256": "c2b8e1999a99091fc5c3f39b9135fa770a5feb7108686402be8905928e23499b",
+  "status": 200,
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+o.target_name%2Cp.productID+FROM+caom2.Observation+AS+o+JOIN+caom2.Plane+AS+p+ON+o.obsID%3Dp.obsID+WHERE+o.collection%3D%27CFHT%27+AND+o.instrument_name%3D%27SPIRou%27+AND+p.productID+LIKE+%27%25v%27+AND+p.dataRelease+%3C%3D+%272026-12-13%27+AND+o.target_name+IN+%28%27TOI4438%27%2C%27TOI-4438%27%2C%27TOI-1452%27%2C%27TOI1452%27%29",
+  "utc": "2026-12-14T03:21:19.393767+00:00"
+}
