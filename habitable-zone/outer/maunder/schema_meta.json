@@ -1,0 +1,20 @@
+{
+  "columns": [
+    "target_name",
+    "instrument_name",
+    "target_catname",
+    "ra_deg",
+    "dec_deg",
+    "has_rv"
+  ],
+  "matches": 0,
+  "n": 5425,
+  "sha_identity": "6abff04b9c63b03aca936c09b8c49cb259f0310c9c8b6006084946333fd4fbd1",
+  "source": "dace_harpn_meta.parquet",
+  "tap": {
+    "error": "ConnectTimeout",
+    "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+300+table_name%2Cdescription+FROM+TAP_SCHEMA.tables+WHERE+table_name+LIKE+%27%25J%2FMNRAS%2F543%2F1974%25%27+OR+table_name+LIKE+%27%25J%2FMNRAS%2F525%2F1687%25%27+OR+description+LIKE+%27%25166620%25%27+OR+description+LIKE+%27%25GJ+706%25%27",
+    "utc": "2026-12-14T10:53:44.704993+00:00"
+  },
+  "utc": "2026-12-14T10:53:44.695944+00:00"
+}

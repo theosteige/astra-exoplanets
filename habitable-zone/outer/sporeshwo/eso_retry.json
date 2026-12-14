@@ -1,0 +1,9 @@
+{
+  "nbytes": 303,
+  "projected": "998c735f85ffce30b07848b60449e38f73e289c473484844f8d2f67f4b45f37a",
+  "sha256": "19cdca88e0d11ba986029dfd80677e18f2a24e5a4f996e1583bccc47e902d9ab",
+  "sql": "SELECT instrument_name,obs_collection,target_name,count(*) as n,count(distinct floor(t_min-0.5)) as nights,max(t_min)-min(t_min) as span,avg(s_ra) as ra,avg(s_dec) as dec FROM ivoa.ObsCore WHERE dataproduct_type='spectrum' AND calib_level>=2 AND instrument_name in ('HARPS','ESPRESSO','NIRPS') AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' AND 1=CONTAINS(POINT('ICRS',s_ra,s_dec),CIRCLE('ICRS',230.4397757,-48.3188557,0.0292)) GROUP BY instrument_name,obs_collection,target_name",
+  "status": 200,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+instrument_name%2Cobs_collection%2Ctarget_name%2Ccount%28%2A%29+as+n%2Ccount%28distinct+floor%28t_min-0.5%29%29+as+nights%2Cmax%28t_min%29-min%28t_min%29+as+span%2Cavg%28s_ra%29+as+ra%2Cavg%28s_dec%29+as+dec+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27spectrum%27+AND+calib_level%3E%3D2+AND+instrument_name+in+%28%27HARPS%27%2C%27ESPRESSO%27%2C%27NIRPS%27%29+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C230.4397757%2C-48.3188557%2C0.0292%29%29+GROUP+BY+instrument_name%2Cobs_collection%2Ctarget_name&MAXREC=200",
+  "utc": "2026-12-14T11:03:12.177779+00:00"
+}
