@@ -1,0 +1,59 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T10:37:46 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T10:37:46	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F508%2F3877%2Fmaincat&-out.max=18&-out=WDJname%2CGaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPwd%2CTeffH%2Ce_TeffH%2CloggH%2CMassH%2CchisqH%2CTeffHe%2Ce_TeffHe%2CloggHe%2CMassHe%2CchisqHe&GaiaEDR3=661256399005907456%2C3623233040812235904%2C3618657732410663808%2C2437760730687096192%2C2438100376701205504%2C2631876970245863552%2C2631967439437024384%2C2632799529220460416%2C2657332519855170688	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_75083877
+#Name: J/MNRAS/508/3877
+#Title: Catalogue of white dwarfs in Gaia EDR3 (Gentile+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/508/3877	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/508/3877	    IVOID of underlying data collection
+#INFO	creator=Gentile Fusillo N.P.	    First author or institution
+#INFO	cites=bibcode:2021MNRAS.508.3877G	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/508/3877	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.75083877	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-21	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_MNRAS_508_3877_maincat:
+#Name: J/MNRAS/508/3877/maincat
+#Title: White dwarf main catalog
+#Column	WDJname	(A23)	WD name (JHHMMSS.ss+DDMMSS.ss) equinox and epoch 2000 (G1)	[ucd=meta.id;meta.main]
+#Column	GaiaEDR3	(I19)	Gaia EDR3 source_id (source_id)	[ucd=meta.id]
+#Column	RA_ICRS	(F15.11)	Gaia EDR3 Barycentric right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Gaia EDR3 Barycentric declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Pwd	(F9.6)	The probability of being a white dwarf (Pwd)	[ucd=stat.fit.goodness]
+#Column	TeffH	(F9.2)	? Effective temperature from fitting the dereddened G, BP, and RP absolute fluxes with pure-H model atmospheres (teff_H)	[ucd=phys.temperature.effective]
+#Column	e_TeffH	(F8.2)	? Uncertainty on teff_H (eteff_H)	[ucd=stat.error]
+#Column	loggH	(F9.6)	? Log of surface gravity from fitting the dereddened G, BP, and RP absolute fluxes with pure-H model atmospheres (logg_H)	[ucd=phys.gravity]
+#Column	MassH	(F9.6)	? Stellar mass resulting from the adopted mass-radius relation and best fit parameters (mass_H)	[ucd=phys.mass]
+#Column	chisqH	(D12.5)	? chi square value of the fit (pure-H) (chisq_H)	[ucd=stat.fit.chi2]
+#Column	TeffHe	(F9.2)	? Effective temperature from fitting the dereddened G, BP, and RP absolute fluxes with pure-He model atmospheres (teff_He)	[ucd=phys.temperature.effective]
+#Column	e_TeffHe	(F8.2)	? Uncertainty on teff_He (eteff_He)	[ucd=stat.error]
+#Column	loggHe	(F9.6)	? Log of surface gravity from fitting the dereddened G, BP, and RP absolute fluxes (logg_He)	[ucd=phys.gravity]
+#Column	MassHe	(F9.6)	? Stellar mass resulting from the adopted mass-radius relationand best fit parameters (mass_He)	[ucd=phys.mass]
+#Column	chisqHe	(D12.5)	? chi square value of the fit (pure-He) (chisq_He)	[ucd=stat.fit.chi2]
+WDJname	GaiaEDR3	RA_ICRS	DE_ICRS	Pwd	TeffH	e_TeffH	loggH	MassH	chisqH	TeffHe	e_TeffHe	loggHe	MassHe	chisqHe
+ 	 	deg	deg	 	K	K	[cm/s2]	Msun	 	K	K	[cm/s2]	Msun	
+-----------------------	-------------------	---------------	---------------	---------	---------	--------	---------	---------	------------	---------	--------	---------	---------	------------
+WDJ231425.18-063247.88 	2631876970245863552	348.60340453593	-06.54738912947	 0.993038	  8125.88	   76.47	 8.243258	 0.747539	 2.20569e+00	  7956.84	   72.62	 8.180325	 0.689057	 3.12957e+00
+WDJ231845.99+012322.16 	2657332519855170688	349.69176125905	+01.38948657148	 0.982580	 10474.14	 1009.11	 7.764962	 0.473820	 2.67032e-02	 10411.37	 1090.61	 7.714078	 0.457655	 3.48449e-01
+WDJ231902.04-084500.11 	2438100376701205504	349.75832533840	-08.75004703879	 0.988488	  9907.40	  498.10	 7.773864	 0.476293	 2.91862e-01	  9836.73	  542.20	 7.730035	 0.461741	 2.23195e-03
+WDJ231909.52-061249.96 	2631967439437024384	349.78695015291	-06.22094447603	 0.992752	  4563.08	   89.41	 7.806630	 0.475914	 1.33008e+00	  4613.16	   69.75	 7.814799	 0.461830	 1.35992e+00
+WDJ232505.71-054028.40 	2632799529220460416	351.27406427521	-05.67468029597	 0.408318	         	        	         	         	            	         	        	         	         	
+WDJ232554.35-093622.45 	2437760730687096192	351.47671072297	-09.60634493030	 0.987270	  8209.42	  190.59	 7.963303	 0.573732	 8.10634e+00	  8054.32	  190.32	 7.895607	 0.516086	 8.91618e+00
+WDJ083845.86+191416.78 	 661256399005907456	129.69114261426	+19.23779036789	 0.383503	         	        	         	         	            	         	        	         	         	
+WDJ131747.24-112106.03 	3623233040812235904	199.44619521104	-11.35163297526	 0.993502	  9052.13	   91.90	 8.040295	 0.621810	 2.30812e+01	  8855.33	   90.19	 7.959465	 0.554227	 3.42222e+01
+WDJ135315.53-091633.37 	3618657732410663808	208.31631313531	-09.27753106339	 0.994651	  8880.64	   81.38	 8.324299	 0.802280	 1.09831e+01	  8663.59	   77.12	 8.254306	 0.738594	 1.72542e+01
+
