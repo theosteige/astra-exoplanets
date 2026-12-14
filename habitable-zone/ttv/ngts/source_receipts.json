@@ -1,0 +1,1529 @@
+{
+ "release154": {
+  "source": "https://www.eso.org/rm/api/v1/public/releaseDescriptions/154",
+  "url": "https://www.eso.org/rm/api/v1/public/releaseDescriptions/154",
+  "size": 2817152,
+  "sha256": "da7ad3776fa27e33486fa0d14754f32ac1b3038a53384acc02396774cc65e0f4",
+  "date": "2026-12-14T04:13:37.199377+00:00"
+ },
+ "eso342": {
+  "url": "https://www.eso.org/qi/catalog/show/342",
+  "source": "eso342",
+  "status": 200,
+  "received": "2026-12-14T04:13:12.566188+00:00",
+  "bytes": 21691,
+  "sha256": "33d3887e8a53e723de9131154541fa5273b8f164daac265106c78b902e2b08b1"
+ },
+ "npts": {
+  "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+NPTS_TOTAL%2CCOUNT%281%29+AS+n%2CMIN%28RA_NGTS%29+AS+a%2CMAX%28RA_NGTS%29+AS+b%2CMIN%28DEC_NGTS%29+AS+c%2CMAX%28DEC_NGTS%29+AS+d+FROM+safcat.NGTS_SOURCE_CAT_V2+GROUP+BY+NPTS_TOTAL",
+  "source": "npts",
+  "status": 200,
+  "received": "2026-12-14T04:08:53.970960+00:00",
+  "bytes": 6472,
+  "sha256": "50c83949c61c4498eb835df172bf580cea9d49069282dae17def32f637bebe2d"
+ },
+ "safcat.NGTS_SOURCE_CAT_V2Columns": {
+  "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name%2Cdatatype%2Cdescription+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27safcat.NGTS_SOURCE_CAT_V2%27",
+  "source": "safcat.NGTS_SOURCE_CAT_V2Columns",
+  "status": 200,
+  "received": "2026-12-14T04:07:14.296874+00:00",
+  "bytes": 1470,
+  "sha256": "0fcaf74e1dea63e93830c6a6e1f1c4c7b105fb3887b0c1d7f9a5cfab361af838"
+ },
+ "safcat.NGTS_LC_V2Columns": {
+  "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name%2Cdatatype%2Cdescription+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27safcat.NGTS_LC_V2%27",
+  "source": "safcat.NGTS_LC_V2Columns",
+  "status": 200,
+  "received": "2026-12-14T04:07:14.517018+00:00",
+  "bytes": 252,
+  "sha256": "dd8e953449a8ce6579676e8af91cb974982516ab962dcdbe4e39bc5fcf92c716"
+ },
+ "npts000": {
+  "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+SOURCE_ID%2CRA_NGTS%2CDEC_NGTS%2CNPTS%2CNPTS_TOTAL%2CGAIA_DR2_ID%2CTWOMASS_ID+FROM+safcat.NGTS_SOURCE_CAT_V2+WHERE+SOURCE_ID+IN+%28%27NGTSJ000154.2-304201%27%2C%27NGTSJ000513.5-295527%27%2C%27NGTSJ000541.3-294233%27%2C%27NGTSJ000850.9-300913%27%2C%27NGTSJ035003.8-310539%27%2C%27NGTSJ043948.9-302405%27%2C%27NGTSJ044544.4-321757%27%2C%27NGTSJ044818.9-300141%27%2C%27NGTSJ045159.8-301308%27%2C%27NGTSJ045202.0-345940%27%2C%27NGTSJ045408.2-355947%27%2C%27NGTSJ045546.4-394433%27%2C%27NGTSJ045628.1-350813%27%2C%27NGTSJ045637.8-330356%27%2C%27NGTSJ045719.0-303113%27%2C%27NGTSJ045736.3-394402%27%2C%27NGTSJ045750.0-335820%27%2C%27NGTSJ045846.2-323600%27%2C%27NGTSJ045920.7-351803%27%2C%27NGTSJ050026.3-345344%27%2C%27NGTSJ050229.7-355300%27%2C%27NGTSJ050452.1-355628%27%2C%27NGTSJ050459.5-332521%27%2C%27NGTSJ050506.9-315657%27%2C%27NGTSJ050820.1-375436%27%2C%27NGTSJ050821.4-330735%27%2C%27NGTSJ050920.5-331913%27%2C%27NGTSJ050941.0-340307%27%2C%27NGTSJ050950.8-334336%27%2C%27NGTSJ051107.6-320615%27%2C%27NGTSJ051108.1-344158%27%2C%27NGTSJ051438.1-331721%27%2C%27NGTSJ051846.8-372235%27%2C%27NGTSJ051912.1-312149%27%2C%27NGTSJ051958.1-362035%27%2C%27NGTSJ052252.7-263257%27%2C%27NGTSJ052620.9-373139%27%2C%27NGTSJ052630.3-084654%27%2C%27NGTSJ052641.7-092920%27%2C%27NGTSJ052752.2-072609%27%2C%27NGTSJ052806.1-353156%27%2C%27NGTSJ052811.1-301200%27%2C%27NGTSJ053051.4-363751%27%2C%27NGTSJ053145.0-075235%27%2C%27NGTSJ053318.6-063542%27%2C%27NGTSJ053625.5-364216%27%2C%27NGTSJ055652.0-334856%27%2C%27NGTSJ055706.7-313623%27%2C%27NGTSJ055721.0-330604%27%2C%27NGTSJ055823.7-304842%27%29",
+  "source": "npts000",
+  "status": 200,
+  "received": "2026-12-14T04:17:15.559606+00:00",
+  "bytes": 5670,
+  "sha256": "8d216e97ffec2091cc6fd7c158c2e456c1a9bb279f5b77202ad6984324ce9273"
+ },
+ "npts050": {
+  "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+SOURCE_ID%2CRA_NGTS%2CDEC_NGTS%2CNPTS%2CNPTS_TOTAL%2CGAIA_DR2_ID%2CTWOMASS_ID+FROM+safcat.NGTS_SOURCE_CAT_V2+WHERE+SOURCE_ID+IN+%28%27NGTSJ060209.8-333003%27%2C%27NGTSJ060649.4-364105%27%2C%27NGTSJ060651.7-331007%27%2C%27NGTSJ060750.1-370638%27%2C%27NGTSJ060917.0-361727%27%2C%27NGTSJ061144.6-654933%27%2C%27NGTSJ061415.4-351425%27%2C%27NGTSJ061602.3-250152%27%2C%27NGTSJ062823.0-653443%27%2C%27NGTSJ091040.0-180117%27%2C%27NGTSJ093201.5-203729%27%2C%27NGTSJ093216.2-202641%27%2C%27NGTSJ113547.8-254521%27%2C%27NGTSJ121917.1-364133%27%2C%27NGTSJ131154.0-281611%27%2C%27NGTSJ131421.4-292005%27%2C%27NGTSJ131728.5-282549%27%2C%27NGTSJ132524.8-455549%27%2C%27NGTSJ133706.6-334636%27%2C%27NGTSJ134121.1-344333%27%2C%27NGTSJ134250.1-322042%27%2C%27NGTSJ140403.2-300050%27%2C%27NGTSJ140633.7-294641%27%2C%27NGTSJ140750.5-302428%27%2C%27NGTSJ141230.7-332134%27%2C%27NGTSJ141236.1-261319%27%2C%27NGTSJ141334.9-350121%27%2C%27NGTSJ141607.5-310218%27%2C%27NGTSJ141625.0-294142%27%2C%27NGTSJ141651.4-242511%27%2C%27NGTSJ141717.7-240524%27%2C%27NGTSJ141855.6-350239%27%2C%27NGTSJ142009.6-301955%27%2C%27NGTSJ142111.8-305811%27%2C%27NGTSJ142138.7-243902%27%2C%27NGTSJ142241.2-320837%27%2C%27NGTSJ142248.6-254339%27%2C%27NGTSJ142252.7-251442%27%2C%27NGTSJ142317.0-252335%27%2C%27NGTSJ142332.8-241513%27%2C%27NGTSJ142526.4-325909%27%2C%27NGTSJ142643.1-341551%27%2C%27NGTSJ142655.9-242718%27%2C%27NGTSJ142751.7-302854%27%2C%27NGTSJ142931.7-252143%27%2C%27NGTSJ143228.4-292724%27%2C%27NGTSJ143242.4-255444%27%2C%27NGTSJ143639.3-321408%27%2C%27NGTSJ143704.4-312640%27%2C%27NGTSJ143709.3-313835%27%29",
+  "source": "npts050",
+  "status": 200,
+  "received": "2026-12-14T04:17:16.981420+00:00",
+  "bytes": 5716,
+  "sha256": "7b210188ed4ebce424b3b969e3ba83aff780c9bfde1407df51b8b87cf2a81ac3"
+ },
+ "npts100": {
+  "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+SOURCE_ID%2CRA_NGTS%2CDEC_NGTS%2CNPTS%2CNPTS_TOTAL%2CGAIA_DR2_ID%2CTWOMASS_ID+FROM+safcat.NGTS_SOURCE_CAT_V2+WHERE+SOURCE_ID+IN+%28%27NGTSJ143946.9-280301%27%2C%27NGTSJ144102.8-271049%27%2C%27NGTSJ144417.4-294355%27%2C%27NGTSJ144509.8-311411%27%2C%27NGTSJ144719.5-304938%27%2C%27NGTSJ144730.9-274906%27%2C%27NGTSJ144828.1-320159%27%2C%27NGTSJ144828.8-275834%27%2C%27NGTSJ151504.8-264231%27%2C%27NGTSJ151523.0-264425%27%2C%27NGTSJ151638.6-251451%27%2C%27NGTSJ152039.6-255138%27%2C%27NGTSJ200037.0-101841%27%2C%27NGTSJ200234.3-103344%27%2C%27NGTSJ200747.0-113327%27%2C%27NGTSJ200759.8-114247%27%2C%27NGTSJ202744.0-254542%27%2C%27NGTSJ202801.6-254624%27%2C%27NGTSJ202806.7-253825%27%2C%27NGTSJ202850.4-254912%27%2C%27NGTSJ204932.9-015833%27%2C%27NGTSJ205010.4-035636%27%2C%27NGTSJ205350.4-032558%27%2C%27NGTSJ205728.4-013219%27%2C%27NGTSJ205941.6-030956%27%2C%27NGTSJ210233.8-031508%27%2C%27NGTSJ210340.8-041156%27%2C%27NGTSJ212556.4-080741%27%2C%27NGTSJ213021.0-070601%27%2C%27NGTSJ213144.2-310613%27%2C%27NGTSJ213224.3-300000%27%2C%27NGTSJ213256.8%2B032842%27%2C%27NGTSJ213430.9-294022%27%2C%27NGTSJ213432.3-073323%27%2C%27NGTSJ213500.4-374306%27%2C%27NGTSJ213517.4%2B013521%27%2C%27NGTSJ213735.4%2B073731%27%2C%27NGTSJ213735.6-320018%27%2C%27NGTSJ213838.1-044659%27%2C%27NGTSJ213858.6-343453%27%2C%27NGTSJ213938.1-054850%27%2C%27NGTSJ214042.2-043409%27%2C%27NGTSJ214048.7%2B084712%27%2C%27NGTSJ214048.9%2B080136%27%2C%27NGTSJ214113.2-314428%27%2C%27NGTSJ214143.9-064739%27%2C%27NGTSJ214346.2-310159%27%2C%27NGTSJ214407.8-345741%27%2C%27NGTSJ214533.6%2B093955%27%2C%27NGTSJ214555.1-383528%27%29",
+  "source": "npts100",
+  "status": 200,
+  "received": "2026-12-14T04:17:18.397836+00:00",
+  "bytes": 5701,
+  "sha256": "69156dceed8dca4bc9e9b08df746c837467984a561110654719c9d02fc77c63e"
+ },
+ "npts150": {
+  "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+SOURCE_ID%2CRA_NGTS%2CDEC_NGTS%2CNPTS%2CNPTS_TOTAL%2CGAIA_DR2_ID%2CTWOMASS_ID+FROM+safcat.NGTS_SOURCE_CAT_V2+WHERE+SOURCE_ID+IN+%28%27NGTSJ214752.3-365308%27%2C%27NGTSJ214925.2-044529%27%2C%27NGTSJ215048.1-403016%27%2C%27NGTSJ215049.8-332110%27%2C%27NGTSJ215107.5-332815%27%2C%27NGTSJ215144.1-341312%27%2C%27NGTSJ215221.8-322757%27%2C%27NGTSJ215224.7-331906%27%2C%27NGTSJ215347.4-404401%27%2C%27NGTSJ215410.2-390642%27%2C%27NGTSJ215514.4-334428%27%2C%27NGTSJ215706.6-350729%27%2C%27NGTSJ215713.7-191755%27%2C%27NGTSJ220042.2-271235%27%2C%27NGTSJ220119.0-334831%27%2C%27NGTSJ220210.5-345206%27%2C%27NGTSJ220432.1-200023%27%2C%27NGTSJ220449.4-265747%27%2C%27NGTSJ220529.0-265637%27%2C%27NGTSJ220548.5-271110%27%2C%27NGTSJ220902.0-280744%27%2C%27NGTSJ221107.4-274717%27%2C%27NGTSJ224714.9-004302%27%2C%27NGTSJ224814.8%2B002818%27%2C%27NGTSJ224827.2-012218%27%2C%27NGTSJ225001.7%2B031227%27%2C%27NGTSJ225044.2%2B004610%27%2C%27NGTSJ225046.5%2B023333%27%2C%27NGTSJ225157.5%2B035745%27%2C%27NGTSJ225215.1-005638%27%2C%27NGTSJ225233.8%2B020521%27%2C%27NGTSJ225309.1%2B022052%27%2C%27NGTSJ225324.7-011115%27%2C%27NGTSJ225624.3%2B013705%27%2C%27NGTSJ225740.6-010646%27%2C%27NGTSJ232704.8-382301%27%2C%27NGTSJ233831.4-401419%27%2C%27NGTSJ234533.5-371621%27%2C%27NGTSJ235228.0-360919%27%29",
+  "source": "npts150",
+  "status": 200,
+  "received": "2026-12-14T04:17:19.646515+00:00",
+  "bytes": 4460,
+  "sha256": "68ff7d1a5e2be6faabeaa8cfae38b32c8fbd8c2ae87b58ac7df7ad66e4a4c730"
+ },
+ "tic_cone_6572726549154291712": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A328.44754549%2C%22dec%22%3A-40.73382457%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6572726549154291712",
+  "status": 200,
+  "received": "2026-12-14T04:19:41.104321+00:00",
+  "bytes": 12780,
+  "sha256": "73fb0231d3181da130df48d51ac86be466d363c576f30030c05bd54283bf1427"
+ },
+ "tic_cone_4824978943367323648": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A74.11709171%2C%22dec%22%3A-35.13703042%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4824978943367323648",
+  "status": 200,
+  "received": "2026-12-14T04:19:56.980484+00:00",
+  "bytes": 12660,
+  "sha256": "cc4784c615cc8af5c3a9b4cfc9e6e245bd312bc0fe2492f8e739a74553378f73"
+ },
+ "tic_cone_2649997540346725504": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A344.41926201%2C%22dec%22%3A-1.11264695%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2649997540346725504",
+  "status": 200,
+  "received": "2026-12-14T04:19:57.270726+00:00",
+  "bytes": 13018,
+  "sha256": "94478134f8c67d04c24608411d666f9b31b49caf71fb28dd7d4c6dd4e2cc3d66"
+ },
+ "tic_cone_6217718571250163840": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A221.83135028%2C%22dec%22%3A-30.82730513%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6217718571250163840",
+  "status": 200,
+  "received": "2026-12-14T04:20:00.106846+00:00",
+  "bytes": 32110,
+  "sha256": "02f8e03883375eff697d49d24e809ac22b6930dd046aa1da1214c16ff6c017a2"
+ },
+ "tic_cone_6785069697908285696": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A322.93454871%2C%22dec%22%3A-31.10373492%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6785069697908285696",
+  "status": 200,
+  "received": "2026-12-14T04:19:59.356651+00:00",
+  "bytes": 21334,
+  "sha256": "6b33593f0bdc8a6fbe1799cb08b3cfac41578e8148973675b5001ba425cb27e9"
+ },
+ "tic_cone_6847964408719746176": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A306.93373311%2C%22dec%22%3A-25.76172464%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6847964408719746176",
+  "status": 200,
+  "received": "2026-12-14T04:20:02.453387+00:00",
+  "bytes": 34030,
+  "sha256": "a330373424fa7387f1b806f1d1556d94284f5d53ceac27c6dd9d14bd0a979329"
+ },
+ "tic_cone_6216984269272035456": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A219.2686334%2C%22dec%22%3A-31.44446593%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6216984269272035456",
+  "status": 200,
+  "received": "2026-12-14T04:20:03.393590+00:00",
+  "bytes": 19327,
+  "sha256": "9cceb96713d99181f9fc2c6263d85f007f4d6eda654703e64c824715ad932958"
+ },
+ "tic_cone_6584976998473398912": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A328.54244463%2C%22dec%22%3A-39.11197627%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6584976998473398912",
+  "status": 200,
+  "received": "2026-12-14T04:20:04.871974+00:00",
+  "bytes": 8637,
+  "sha256": "2d1a2c71cefff0e81ff8604cec2d2db7c9f6f6ddf894ba180289f974cd912c34"
+ },
+ "tic_cone_6916408938826214272": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A313.46018366%2C%22dec%22%3A-3.43285923%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6916408938826214272",
+  "status": 200,
+  "received": "2026-12-14T04:20:05.227179+00:00",
+  "bytes": 12790,
+  "sha256": "6dcb7ae27c94b2b808c459789c88c91098c60cea86acdce36bbcdf3f39ea859d"
+ },
+ "tic_cone_6120062284928462464": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A216.679375%2C%22dec%22%3A-34.26413617%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6120062284928462464",
+  "status": 200,
+  "received": "2026-12-14T04:20:06.544544+00:00",
+  "bytes": 33578,
+  "sha256": "5e2e99dae67add09c92b85179a5ba535c1476668b2ffc4d384901f20a2bf7978"
+ },
+ "tic_cone_2701531375463168768": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A324.39788815%2C%22dec%22%3A7.62564146%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2701531375463168768",
+  "status": 200,
+  "received": "2026-12-14T04:20:07.022348+00:00",
+  "bytes": 22097,
+  "sha256": "93dae6b31ef38cb1bb1fd17c4e0a45e12dd9c5dca744713f28ea9ed34865f514"
+ },
+ "tic_cone_6898053141956186880": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A322.5877865%2C%22dec%22%3A-7.10042597%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6898053141956186880",
+  "status": 200,
+  "received": "2026-12-14T04:20:08.632124+00:00",
+  "bytes": 15175,
+  "sha256": "06cda12d8a14b63b1e6d494a7dc85f232ddcd83bf753042266fd1335df686104"
+ },
+ "tic_cone_2311200486995029376": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A358.1166053%2C%22dec%22%3A-36.15527109%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2311200486995029376",
+  "status": 200,
+  "received": "2026-12-14T04:20:08.537256+00:00",
+  "bytes": 8750,
+  "sha256": "2ce33712ee30130155402f698fb20ea1d19bbf8f6bf012ea77e5e5ec40806487"
+ },
+ "tic_cone_6585202398358205312": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A326.47996448%2C%22dec%22%3A-38.59143141%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6585202398358205312",
+  "status": 200,
+  "received": "2026-12-14T04:20:10.173000+00:00",
+  "bytes": 14984,
+  "sha256": "a54e97962b55efa429b8bc13cb851932cec7f1f3773e8055c32cedbfe5f48431"
+ },
+ "tic_cone_4824660428592359552": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A75.62422576%2C%22dec%22%3A-35.88364477%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4824660428592359552",
+  "status": 200,
+  "received": "2026-12-14T04:20:10.069447+00:00",
+  "bytes": 8670,
+  "sha256": "880b2a1b7e3bd861b4d91d60f2e7455beedce25e326ecf7035130512105d6de5"
+ },
+ "tic_cone_6612434964913147648": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A330.32897229%2C%22dec%22%3A-33.80889159%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6612434964913147648",
+  "status": 200,
+  "received": "2026-12-14T04:20:13.313946+00:00",
+  "bytes": 21392,
+  "sha256": "57cdc6ec64b41776a68a35a2eba73b7fee922ca8424a3880adcacc33ee48bc63"
+ },
+ "tic_cone_4873465722524782976": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A74.45863503%2C%22dec%22%3A-33.97234343%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4873465722524782976",
+  "status": 200,
+  "received": "2026-12-14T04:20:11.346911+00:00",
+  "bytes": 8645,
+  "sha256": "0f779d01a6c74247f60a91fa961190170ecc6ae03315effacf33ac5585266010"
+ },
+ "tic_cone_4816862898286205184": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A73.9437327%2C%22dec%22%3A-39.74223601%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4816862898286205184",
+  "status": 200,
+  "received": "2026-12-14T04:20:12.396544+00:00",
+  "bytes": 10891,
+  "sha256": "d187c77826cc949f3ea8abfca2dbde677589d39fc056ffa65a614fc31df20153"
+ },
+ "tic_cone_6591646429847971840": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A328.10351501%2C%22dec%22%3A-33.31857434%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6591646429847971840",
+  "status": 200,
+  "received": "2026-12-14T04:20:14.469619+00:00",
+  "bytes": 21504,
+  "sha256": "30a24e7dfe22fcd5f17eed2e69f3057cf1d36eeebf19f32af8c9f3e676ffb9d7"
+ },
+ "tic_cone_2650247576162794624": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A343.06292657%2C%22dec%22%3A-0.94378727%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2650247576162794624",
+  "status": 200,
+  "received": "2026-12-14T04:20:15.192893+00:00",
+  "bytes": 10725,
+  "sha256": "58dcba935f992370934fee66258f2b44618b1009934b7437afd588911868f1c9"
+ },
+ "tic_cone_2320812452005315712": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A1.30667085%2C%22dec%22%3A-29.92443964%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2320812452005315712",
+  "status": 200,
+  "received": "2026-12-14T04:20:16.105673+00:00",
+  "bytes": 6567,
+  "sha256": "0ec33e6dbf082ff0497d1dff6a5083a151aa97b33772b52eedfce15a51569f60"
+ },
+ "tic_cone_6550495386111653248": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A351.77045517%2C%22dec%22%3A-38.38379603%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6550495386111653248",
+  "status": 200,
+  "received": "2026-12-14T04:20:16.446039+00:00",
+  "bytes": 6574,
+  "sha256": "f0db9e635c6d2bb80213b979b826b0e9d8a889afc329b661ea0809274f23791a"
+ },
+ "tic_cone_4820722012301473024": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A79.69522049%2C%22dec%22%3A-37.37644974%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4820722012301473024",
+  "status": 200,
+  "received": "2026-12-14T04:20:16.876163+00:00",
+  "bytes": 15109,
+  "sha256": "cfa697734190b8d26512cb1d794f2f756e5a7a20242fbb3bb137d3f38b94d97e"
+ },
+ "tic_cone_6786372584827094016": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A323.62920767%2C%22dec%22%3A-29.67309273%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6786372584827094016",
+  "status": 200,
+  "received": "2026-12-14T04:20:17.321492+00:00",
+  "bytes": 17085,
+  "sha256": "f62095a2f278af395f418fae9d510636b5fbbdb78f77c8b1f66774e531c72ee6"
+ },
+ "tic_cone_4191019127413657088": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A300.15449077%2C%22dec%22%3A-10.31157791%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4191019127413657088",
+  "status": 200,
+  "received": "2026-12-14T04:20:18.205001+00:00",
+  "bytes": 47596,
+  "sha256": "435e2463dbc6c558effcf1483a6322dd098432e9d00aee6ede730ba418b61704"
+ },
+ "tic_cone_4826736375265405440": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A77.4209071%2C%22dec%22%3A-34.05217623%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4826736375265405440",
+  "status": 200,
+  "received": "2026-12-14T04:20:17.919436+00:00",
+  "bytes": 10766,
+  "sha256": "0a8c76755e9638515594446a123ab10fa92b0ddaca6053a30d07c2639a7119bf"
+ },
+ "tic_cone_4824915274771709440": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A74.83606864%2C%22dec%22%3A-35.30044149%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4824915274771709440",
+  "status": 200,
+  "received": "2026-12-14T04:20:18.436221+00:00",
+  "bytes": 12935,
+  "sha256": "a0c61211a666c8aa125c3e5f882a65274a8c3bdd2955bd5fe0e5188b2691c674"
+ },
+ "tic_cone_4825529145857222144": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A76.24811497%2C%22dec%22%3A-33.42284004%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4825529145857222144",
+  "status": 200,
+  "received": "2026-12-14T04:20:18.755031+00:00",
+  "bytes": 12850,
+  "sha256": "1deacd0325a8a5b2fe551f9e45133dd914b371d55db415cb7ef698f22eca51e5"
+ },
+ "tic_cone_6823658673391822848": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A331.13380253%2C%22dec%22%3A-20.00673008%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6823658673391822848",
+  "status": 200,
+  "received": "2026-12-14T04:20:19.127554+00:00",
+  "bytes": 17101,
+  "sha256": "081aae158551ec86f81b8929d4ceb1a226fa9733be017e85515d5b07c16a2335"
+ },
+ "tic_cone_6619424251093537408": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A331.37114937%2C%22dec%22%3A-26.94400439%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6619424251093537408",
+  "status": 200,
+  "received": "2026-12-14T04:20:19.417083+00:00",
+  "bytes": 12904,
+  "sha256": "04d5150727c64b4f6374948f6f4869338659137e209d920f028a5c1fdae28a09"
+ },
+ "tic_cone_4824954444873428096": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A75.10959735%2C%22dec%22%3A-34.89573367%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4824954444873428096",
+  "status": 200,
+  "received": "2026-12-14T04:20:19.627757+00:00",
+  "bytes": 10760,
+  "sha256": "76d9f0d14d452c441a79ca041c82f0abf77dd3d14fe180ebdd55fbe7e6015bc8"
+ },
+ "tic_cone_2669840083096053504": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A327.35502548%2C%22dec%22%3A-4.75841826%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2669840083096053504",
+  "status": 200,
+  "received": "2026-12-14T04:20:20.024472+00:00",
+  "bytes": 14930,
+  "sha256": "7342b4a29a3607f36b455eb2e85c3378ec899a79330c0a7474fc1ad6c1796942"
+ },
+ "tic_cone_4226645468812671488": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A312.38740918%2C%22dec%22%3A-1.9760585%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4226645468812671488",
+  "status": 200,
+  "received": "2026-12-14T04:20:20.236520+00:00",
+  "bytes": 25148,
+  "sha256": "439a0930ff57e53760498b9fcc4b928bed8962102d541560361b38d7abd7d08e"
+ },
+ "tic_cone_4824786597551650816": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A73.53410656%2C%22dec%22%3A-35.99648871%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4824786597551650816",
+  "status": 200,
+  "received": "2026-12-14T04:20:20.541800+00:00",
+  "bytes": 10928,
+  "sha256": "13ccaef5bf319fbd5f66952235c1444edf5aaf8652f04b56ee31aca25033d0d2"
+ },
+ "tic_cone_4822047026891908992": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A82.0260562%2C%22dec%22%3A-35.53249685%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4822047026891908992",
+  "status": 200,
+  "received": "2026-12-14T04:20:20.881048+00:00",
+  "bytes": 12865,
+  "sha256": "5c0d56e0f44edb800f2643dc7440255901ab01447aaeca90b87523326b08ad2d"
+ },
+ "tic_cone_6915545100643922176": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A315.64078722%2C%22dec%22%3A-3.2523177%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6915545100643922176",
+  "status": 200,
+  "received": "2026-12-14T04:20:21.083028+00:00",
+  "bytes": 11004,
+  "sha256": "25d280ff744aee7ed658bea88d752b0090510b8a6a16b5d6897ce9c76e91181d"
+ },
+ "tic_cone_6218590758839407360": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A221.07266583%2C%22dec%22%3A-29.73230866%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6218590758839407360",
+  "status": 200,
+  "received": "2026-12-14T04:20:21.517054+00:00",
+  "bytes": 23206,
+  "sha256": "1f64070b6ca4fbd703e38c0c411d9d2c98de26fea244ef604ab650253cd1fb93"
+ },
+ "tic_cone_2955397718281462528": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A80.7199684%2C%22dec%22%3A-26.54927485%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2955397718281462528",
+  "status": 200,
+  "received": "2026-12-14T04:20:21.799112+00:00",
+  "bytes": 23650,
+  "sha256": "243aa3e5c63395843dddf8c0bfa958eba5c7b0343fce3f6700888054e3b6d5b8"
+ },
+ "tic_cone_6220509303550097536": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A218.11884123%2C%22dec%22%3A-29.45682671%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6220509303550097536",
+  "status": 200,
+  "received": "2026-12-14T04:20:22.141486+00:00",
+  "bytes": 19089,
+  "sha256": "8409497cbc33aa02e6bfe309847c84680632db27ffe28b6601b2e2f9439615e8"
+ },
+ "tic_cone_2655510148050992896": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A344.10076658%2C%22dec%22%3A1.6188465%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2655510148050992896",
+  "status": 200,
+  "received": "2026-12-14T04:20:22.367952+00:00",
+  "bytes": 8771,
+  "sha256": "78084c955ed845c60446be669cf0bd27da0c3e9eb427214984a8323d91be7916"
+ },
+ "tic_cone_2656206276350414208": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A342.69415107%2C%22dec%22%3A2.55890236%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2656206276350414208",
+  "status": 200,
+  "received": "2026-12-14T04:20:22.653990+00:00",
+  "bytes": 8656,
+  "sha256": "5e3884e24c45b5b10bbfb911e28a29a926a1d8a3da99cdfd11b1ebe367fce824"
+ },
+ "tic_cone_4190950098699307008": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A300.64339178%2C%22dec%22%3A-10.56234145%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4190950098699307008",
+  "status": 200,
+  "received": "2026-12-14T04:20:23.201447+00:00",
+  "bytes": 47062,
+  "sha256": "5fc9cbda4980b541857fbd88a5168f046d20218388cf6fde412cf4044aa54cb2"
+ },
+ "tic_cone_6119766619375228672": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A214.73211563%2C%22dec%22%3A-35.04436441%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6119766619375228672",
+  "status": 200,
+  "received": "2026-12-14T04:20:23.597070+00:00",
+  "bytes": 38279,
+  "sha256": "9a3312529007b6a6c2a4637cb59f483d9f949101bd541297ed6c3260bc6c3e8c"
+ },
+ "tic_cone_4826862131907636736": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A77.08935585%2C%22dec%22%3A-33.12681279%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4826862131907636736",
+  "status": 200,
+  "received": "2026-12-14T04:20:23.858775+00:00",
+  "bytes": 15139,
+  "sha256": "72675ec5b9ee5dc5698ef7afdf41b124f26d1408b6f28bb0830f9b0c36c7d921"
+ },
+ "tic_cone_6173140281041133696": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A211.64045312%2C%22dec%22%3A-29.77855082%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6173140281041133696",
+  "status": 200,
+  "received": "2026-12-14T04:20:24.228446+00:00",
+  "bytes": 21112,
+  "sha256": "e7749f1816fd064a20a3a559548e8baf8c604e2bbc7aabd3125d59cda9202479"
+ },
+ "tic_cone_4878181149939229056": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A72.07877004%2C%22dec%22%3A-30.02816766%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4878181149939229056",
+  "status": 200,
+  "received": "2026-12-14T04:20:24.415795+00:00",
+  "bytes": 8657,
+  "sha256": "e8621746521184dea41ff5623b967a1956d2224d13a7087d21d20b85c5e9b536"
+ },
+ "tic_cone_4874515859208250752": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A71.43529981%2C%22dec%22%3A-32.29927857%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4874515859208250752",
+  "status": 200,
+  "received": "2026-12-14T04:20:24.799137+00:00",
+  "bytes": 12855,
+  "sha256": "53d7882c4eb12fc496dcda2f8eac561bf5c0bce7078242e9c54d3ed3ddeb3064"
+ },
+ "tic_cone_2889467839983800704": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A89.21698252%2C%22dec%22%3A-33.81582597%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2889467839983800704",
+  "status": 200,
+  "received": "2026-12-14T04:20:25.038812+00:00",
+  "bytes": 13030,
+  "sha256": "dcf02609eb0ebeaa540492697c313a5229ea0263d12a4fab4bc4e512b8f3c466"
+ },
+ "tic_cone_6123385455739389440": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A216.35991267%2C%22dec%22%3A-32.98596585%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6123385455739389440",
+  "status": 200,
+  "received": "2026-12-14T04:20:25.437720+00:00",
+  "bytes": 36028,
+  "sha256": "784f39ce9ec24af506eb776378e5352d76b679b36cd1fe645d1074aeecd058d3"
+ },
+ "tic_cone_6619369344231526912": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A331.4522634%2C%22dec%22%3A-27.18631107%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6619369344231526912",
+  "status": 200,
+  "received": "2026-12-14T04:20:25.658610+00:00",
+  "bytes": 15006,
+  "sha256": "9e9bb5b40bdd3128ade1c6c94f2661710bcc68aae032c8b166e5c2964e752302"
+ },
+ "tic_cone_4826141127157716992": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A78.6592171%2C%22dec%22%3A-33.28930939%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4826141127157716992",
+  "status": 200,
+  "received": "2026-12-14T04:20:26.121591+00:00",
+  "bytes": 15265,
+  "sha256": "a95101bfedfc1939ba3cafaf10cdf64d446c64f853fe8f69a23ede8dd7e2154d"
+ },
+ "tic_cone_6894985538874400000": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A323.63473205%2C%22dec%22%3A-7.55696683%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6894985538874400000",
+  "status": 200,
+  "received": "2026-12-14T04:20:26.303465+00:00",
+  "bytes": 12798,
+  "sha256": "aaead5256c22e2690643d90c44342ddfa4f1bd07c8937fbe331a531a157ffaee"
+ },
+ "tic_cone_3485572295230041728": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A173.94896026%2C%22dec%22%3A-25.75594409%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_3485572295230041728",
+  "status": 200,
+  "received": "2026-12-14T04:20:26.884626+00:00",
+  "bytes": 14934,
+  "sha256": "234e22b716f4a4ddd7c27f515b391ffcaee594e82161ef6e99931efa3131aa09"
+ },
+ "tic_cone_2688544459511947008": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A323.82256926%2C%22dec%22%3A1.58930295%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2688544459511947008",
+  "status": 200,
+  "received": "2026-12-14T04:20:26.933431+00:00",
+  "bytes": 13092,
+  "sha256": "eea29d5b897d96639d50caccf22f6f06ef324ae574cf156de81afd7e5b20cff6"
+ },
+ "tic_cone_2655414387460226944": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A343.14087119%2C%22dec%22%3A2.08916682%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2655414387460226944",
+  "status": 200,
+  "received": "2026-12-14T04:20:27.431799+00:00",
+  "bytes": 10854,
+  "sha256": "70343d46d352204204e384a74594c56cb16a744f85ba80a6a24d147bd1c8f6c6"
+ },
+ "tic_cone_6897519840161717248": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A321.48500779%2C%22dec%22%3A-8.12817744%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6897519840161717248",
+  "status": 200,
+  "received": "2026-12-14T04:20:27.658368+00:00",
+  "bytes": 10961,
+  "sha256": "4d6a603aec42295bbed8f109028bdd07197df544c0d8b5736fa5f45147100098"
+ },
+ "tic_cone_6226872624021388800": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A229.16072293%2C%22dec%22%3A-25.24801919%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6226872624021388800",
+  "status": 200,
+  "received": "2026-12-14T04:20:28.077917+00:00",
+  "bytes": 23519,
+  "sha256": "e044de342333c2e53ffefc9499af9e28df9eac83a674c6b95c021bf9284741bc"
+ },
+ "tic_cone_6220723673957989760": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.04025657%2C%22dec%22%3A-30.33210711%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6220723673957989760",
+  "status": 200,
+  "received": "2026-12-14T04:20:28.332827+00:00",
+  "bytes": 27436,
+  "sha256": "ac85ff6d72da0782b14fe599201e8434e4137322b418615aba248edd9f13c747"
+ },
+ "tic_cone_6217302543532409088": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A222.11736654%2C%22dec%22%3A-32.03307491%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6217302543532409088",
+  "status": 200,
+  "received": "2026-12-14T04:20:28.727451+00:00",
+  "bytes": 33809,
+  "sha256": "5abfbbee73da6d611a784b5b29cb3eb62da02a1ff93efa0dca7e7bf7a228d374"
+ },
+ "tic_cone_2891057836876993408": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A89.27808537%2C%22dec%22%3A-31.60645723%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2891057836876993408",
+  "status": 200,
+  "received": "2026-12-14T04:20:28.932026+00:00",
+  "bytes": 12822,
+  "sha256": "726f8dd5837043bc2473928a3ae5cfd0fa44187fa1506eda9180e633bedb0bdb"
+ },
+ "tic_cone_6912413073052629632": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A315.92047833%2C%22dec%22%3A-4.19917779%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6912413073052629632",
+  "status": 200,
+  "received": "2026-12-14T04:20:29.347574+00:00",
+  "bytes": 17388,
+  "sha256": "f7e502a3750a6b07a92fef7049a793d572df08b15e7978ee356e0f42238f34ba"
+ },
+ "tic_cone_4820484930106469504": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A77.08355919%2C%22dec%22%3A-37.90954063%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4820484930106469504",
+  "status": 200,
+  "received": "2026-12-14T04:20:29.417456+00:00",
+  "bytes": 6571,
+  "sha256": "023366b5f14085178f08bb34828b5fe1586a452076a814c495b706f33911fe81"
+ },
+ "tic_cone_6880819980820933248": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A301.99964801%2C%22dec%22%3A-11.71331323%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6880819980820933248",
+  "status": 200,
+  "received": "2026-12-14T04:20:30.053862+00:00",
+  "bytes": 39024,
+  "sha256": "12e4fc5097feddcaaac4cda46e6c9150231b7a7fbd7abac587bb4baf7461ba75"
+ },
+ "tic_cone_6847974098166162176": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A307.21017945%2C%22dec%22%3A-25.82014711%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6847974098166162176",
+  "status": 200,
+  "received": "2026-12-14T04:20:30.124352+00:00",
+  "bytes": 12732,
+  "sha256": "f8dde1f9c34f671f180f9af3d5f57b57ab45a76dc337a0bb20af66d7ec8829e0"
+ },
+ "tic_cone_2320910304244106752": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A1.4226477%2C%22dec%22%3A-29.70927197%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2320910304244106752",
+  "status": 200,
+  "received": "2026-12-14T04:20:30.545714+00:00",
+  "bytes": 10929,
+  "sha256": "17699f12a0929fa05c282e7471c141dfef3a459b9e362114995eccf4b72719bf"
+ },
+ "tic_cone_4873888828342866560": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A74.6927376%2C%22dec%22%3A-32.6001102%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4873888828342866560",
+  "status": 200,
+  "received": "2026-12-14T04:20:30.897899+00:00",
+  "bytes": 13120,
+  "sha256": "ad2ebeb832c48c39d99d87e65aad0dc24ba52852fbfd8552d22bf090360640ba"
+ },
+ "tic_cone_2905739306405063552": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A82.04627418%2C%22dec%22%3A-30.20039013%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2905739306405063552",
+  "status": 200,
+  "received": "2026-12-14T04:20:31.200733+00:00",
+  "bytes": 12897,
+  "sha256": "90730da0a3dc12878c13c85ea3e1e6ed74468c0f2e1b51058419bc80e57761fb"
+ },
+ "tic_cone_6222628371694509312": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A220.26182515%2C%22dec%22%3A-27.18061298%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6222628371694509312",
+  "status": 200,
+  "received": "2026-12-14T04:20:31.531767+00:00",
+  "bytes": 12988,
+  "sha256": "8f3c60dc87cdecd40631fd07065f59307fc262a4f3f24ad0dc93cb8cee9772f5"
+ },
+ "tic_cone_2653213470124290048": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A341.81218192%2C%22dec%22%3A-0.71738042%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2653213470124290048",
+  "status": 200,
+  "received": "2026-12-14T04:20:31.703240+00:00",
+  "bytes": 8833,
+  "sha256": "1168768751f034aeabcef4c82fe05fc17d58c563fb408d81c3c7d53a559f3e0b"
+ },
+ "tic_cone_4809774759139085696": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A84.10621629%2C%22dec%22%3A-36.70441694%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4809774759139085696",
+  "status": 200,
+  "received": "2026-12-14T04:20:32.043182+00:00",
+  "bytes": 10742,
+  "sha256": "74041d4c0df84a32706b7db8542aeffa04ef816b2a8e091ae1a031fdc68a056d"
+ },
+ "tic_cone_2653647197396521472": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A342.06217309%2C%22dec%22%3A0.47173462%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2653647197396521472",
+  "status": 200,
+  "received": "2026-12-14T04:20:32.257567+00:00",
+  "bytes": 8684,
+  "sha256": "ca3a719eb768cbab7b15fa9deba2571d64094c3ffe5d974dceb6d292137f7796"
+ },
+ "tic_cone_6917261025978191616": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A314.36872557%2C%22dec%22%3A-1.538848%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6917261025978191616",
+  "status": 200,
+  "received": "2026-12-14T04:20:32.687915+00:00",
+  "bytes": 23506,
+  "sha256": "cf9413695bf58e52ef82ce68a174e16c4d026b1d7e1a50cb1b20d4f136db725c"
+ },
+ "tic_cone_6914784101158764416": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A312.54320221%2C%22dec%22%3A-3.94320966%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6914784101158764416",
+  "status": 200,
+  "received": "2026-12-14T04:20:32.900045+00:00",
+  "bytes": 24029,
+  "sha256": "aed880680e3774ea441388ab569b5465b1933e0f53d91df226ca129707d20e52"
+ },
+ "tic_cone_4824274431291656320": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A76.2174311%2C%22dec%22%3A-35.94128926%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4824274431291656320",
+  "status": 200,
+  "received": "2026-12-14T04:20:33.214762+00:00",
+  "bytes": 10817,
+  "sha256": "3f4eff385358abe5b00c589ac17563622f4ac9cecff7bee0d4f115e05d7e0294"
+ },
+ "tic_cone_2885718230455098752": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A91.70601936%2C%22dec%22%3A-36.68484007%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2885718230455098752",
+  "status": 200,
+  "received": "2026-12-14T04:20:33.488440+00:00",
+  "bytes": 21624,
+  "sha256": "5b4160561054f18cf45884040aaf05bfbe7122e7e63fbba4594a02c991e360af"
+ },
+ "tic_cone_4826761664032762624": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A77.46190179%2C%22dec%22%3A-33.72710573%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4826761664032762624",
+  "status": 200,
+  "received": "2026-12-14T04:20:33.730007+00:00",
+  "bytes": 6572,
+  "sha256": "194ec1572162d5e8d47a267f20205e77cbe8caa0c9fcd1528ea6de00a9eba644"
+ },
+ "tic_cone_6588698291281338112": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A328.81005471%2C%22dec%22%3A-33.74133316%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6588698291281338112",
+  "status": 200,
+  "received": "2026-12-14T04:20:34.087162+00:00",
+  "bytes": 15013,
+  "sha256": "ff47d58d634f838c7efa61dc62bc04cf79a70e4ce1c82b4c4f5dc006fe1f5c26"
+ },
+ "tic_cone_4876372212793190016": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A74.32967467%2C%22dec%22%3A-30.52031279%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4876372212793190016",
+  "status": 200,
+  "received": "2026-12-14T04:20:34.346452+00:00",
+  "bytes": 12982,
+  "sha256": "63b67664be270d4699823cdaafabf88108492f19727a1a3509e34768539534fd"
+ },
+ "tic_cone_2314758506622700160": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A0.47618311%2C%22dec%22%3A-30.70046417%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2314758506622700160",
+  "status": 200,
+  "received": "2026-12-14T04:20:34.607035+00:00",
+  "bytes": 8659,
+  "sha256": "84e12eba9afbe927957f5218c8c0ef8c755c0b5efd7c85baa34ec784f46a1178"
+ },
+ "tic_cone_6587605892119131904": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A330.54381816%2C%22dec%22%3A-34.86841584%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6587605892119131904",
+  "status": 200,
+  "received": "2026-12-14T04:20:34.896743+00:00",
+  "bytes": 6574,
+  "sha256": "adeb20d7c94ec1a424b9cac3980938af2e820798d2289e3218f5f78cc74f779f"
+ },
+ "tic_cone_2650160577305237248": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A342.1137053%2C%22dec%22%3A-1.37174327%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2650160577305237248",
+  "status": 200,
+  "received": "2026-12-14T04:20:35.228734+00:00",
+  "bytes": 12964,
+  "sha256": "2d2269997bd71a9cd2ee357f06b24b982d5e31929a8bac5cfe678dcdca772869"
+ },
+ "tic_cone_2890352740685721088": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A89.3378739%2C%22dec%22%3A-33.10135837%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2890352740685721088",
+  "status": 200,
+  "received": "2026-12-14T04:20:35.575462+00:00",
+  "bytes": 12740,
+  "sha256": "200d8773ac3930df19e88fca417db9af968a035d2ed70f29c66b0174ffb2f310"
+ },
+ "tic_cone_6172851143842917504": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A211.96059988%2C%22dec%22%3A-30.40809994%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6172851143842917504",
+  "status": 200,
+  "received": "2026-12-14T04:20:35.932454+00:00",
+  "bytes": 25739,
+  "sha256": "578e781d3fc1b6ed402689f227f0f8a39e1302d959690db93f20c0ffdfc24f10"
+ },
+ "tic_cone_3014709739169837312": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A81.62632793%2C%22dec%22%3A-8.78177029%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_3014709739169837312",
+  "status": 200,
+  "received": "2026-12-14T04:20:36.489437+00:00",
+  "bytes": 23750,
+  "sha256": "77fe6205c4ce2e90de309b79aa82d60e907ce4fe56840c1864126eacad906f59"
+ },
+ "tic_cone_2889739316276681216": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A91.71560184%2C%22dec%22%3A-33.16886216%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2889739316276681216",
+  "status": 200,
+  "received": "2026-12-14T04:20:36.678459+00:00",
+  "bytes": 19440,
+  "sha256": "3380e5b1ef5ca9ff9eaa4ca5ee5fb73837e492949b87fee3b3dc9e65c2e756af"
+ },
+ "tic_cone_5677139105303153792": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A143.06765758%2C%22dec%22%3A-20.44518148%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_5677139105303153792",
+  "status": 200,
+  "received": "2026-12-14T04:20:37.104792+00:00",
+  "bytes": 14989,
+  "sha256": "308dfd3cf4b7230fe375efbac79c77935392dde32791c4215d7ae4fd25c91b85"
+ },
+ "tic_cone_6618705170488917248": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A332.78120771%2C%22dec%22%3A-27.78831803%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6618705170488917248",
+  "status": 200,
+  "received": "2026-12-14T04:20:37.214846+00:00",
+  "bytes": 12793,
+  "sha256": "6ac6a426c6df6c057825b175e6aa3f0b9a9b37b518f1c3204895a350fbb20cf1"
+ },
+ "tic_cone_2889529034677848448": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A90.54108996%2C%22dec%22%3A-33.5009858%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2889529034677848448",
+  "status": 200,
+  "received": "2026-12-14T04:20:37.649748+00:00",
+  "bytes": 6580,
+  "sha256": "34c5e2e6e22c48bebd2f8022ae40b50c2c6f5a009d3f777050eb0ceb0801bdb8"
+ },
+ "tic_cone_6588244403432753920": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A329.27803601%2C%22dec%22%3A-35.12436726%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6588244403432753920",
+  "status": 200,
+  "received": "2026-12-14T04:20:37.840928+00:00",
+  "bytes": 8792,
+  "sha256": "b9c59c8e615bdf5a314c46d038d87b89ece3b5225086663546cb73c9ddcf0ca2"
+ },
+ "tic_cone_6124766648501920000": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A214.03120369%2C%22dec%22%3A-31.03868802%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6124766648501920000",
+  "status": 200,
+  "received": "2026-12-14T04:20:38.292244+00:00",
+  "bytes": 23370,
+  "sha256": "ead8a7a1cca29ca06de8dc6f70ee1be1a64f5d3e694ad0fa899d95b64c489fa5"
+ },
+ "tic_cone_4873775647364587264": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A74.15749179%2C%22dec%22%3A-33.0657038%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4873775647364587264",
+  "status": 200,
+  "received": "2026-12-14T04:20:38.530964+00:00",
+  "bytes": 21391,
+  "sha256": "a23537b05a2cc20850f6905d4efd7ab38e8f04e2897a8ff651b1ffa643a76a93"
+ },
+ "tic_cone_5681167926360915328": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A137.66705095%2C%22dec%22%3A-18.02134023%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_5681167926360915328",
+  "status": 200,
+  "received": "2026-12-14T04:20:38.904937+00:00",
+  "bytes": 8675,
+  "sha256": "ec28895156c5550f30482e0c805c9d73918a465599d918d9904792df0d258d7d"
+ },
+ "tic_cone_6216792679371663232": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A219.28928282%2C%22dec%22%3A-31.64315151%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6216792679371663232",
+  "status": 200,
+  "received": "2026-12-14T04:20:39.197031+00:00",
+  "bytes": 38379,
+  "sha256": "461560e545fc701a38edac9788958068c6b38471d03bd1a7a93e196f97213080"
+ },
+ "tic_cone_2885074157159472128": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A92.32097411%2C%22dec%22%3A-36.2911966%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2885074157159472128",
+  "status": 200,
+  "received": "2026-12-14T04:20:39.509249+00:00",
+  "bytes": 15340,
+  "sha256": "89bfea60feabcd230db9a572d55b05b1d0d92ada55e0c4981ada51cda961badf"
+ },
+ "tic_cone_4827498233743871872": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A79.80058285%2C%22dec%22%3A-31.36358316%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4827498233743871872",
+  "status": 200,
+  "received": "2026-12-14T04:20:39.859654+00:00",
+  "bytes": 12834,
+  "sha256": "337d9f6bca3a35fca8a8dcce127182b8f10362bfea9cadd68a50bd60d2be35e1"
+ },
+ "tic_cone_4826845055117747072": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A77.33550001%2C%22dec%22%3A-33.32059246%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4826845055117747072",
+  "status": 200,
+  "received": "2026-12-14T04:20:39.992974+00:00",
+  "bytes": 6563,
+  "sha256": "3e89afa1d9dcd2dcc057a06b688bf3390097101058cf9abc58fd99745825834d"
+ },
+ "tic_cone_4824406303967427584": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A77.78376342%2C%22dec%22%3A-34.69938249%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4824406303967427584",
+  "status": 200,
+  "received": "2026-12-14T04:20:40.606794+00:00",
+  "bytes": 19450,
+  "sha256": "e6dcbe51a34cb686ca641a1dc8989c67108b6a2f7d9c31e3eaa117377be71506"
+ },
+ "tic_cone_6537206276262522880": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A354.63086834%2C%22dec%22%3A-40.23870156%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6537206276262522880",
+  "status": 200,
+  "received": "2026-12-14T04:20:40.603201+00:00",
+  "bytes": 8635,
+  "sha256": "b68afbd1c2ee9e044973a35f80c0265aff5dda40f54dd48ffd516eb639219b45"
+ },
+ "tic_cone_6216729904129341184": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A219.16421484%2C%22dec%22%3A-32.235608%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6216729904129341184",
+  "status": 200,
+  "received": "2026-12-14T04:20:41.253775+00:00",
+  "bytes": 27600,
+  "sha256": "5649281760016c4bee48ee5dafaa19f28b4ae21899ed7d1fbab7626322c030ca"
+ },
+ "tic_cone_6592661450879669504": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A324.39874073%2C%22dec%22%3A-32.00499501%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6592661450879669504",
+  "status": 200,
+  "received": "2026-12-14T04:20:41.318125+00:00",
+  "bytes": 8495,
+  "sha256": "7abc0d27bd14809ea999d0965733e256ab56a7e025fdcb14dd5cdc9c9d560b52"
+ },
+ "tic_cone_2320650720716356480": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A2.21213865%2C%22dec%22%3A-30.15365959%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2320650720716356480",
+  "status": 200,
+  "received": "2026-12-14T04:20:41.730343+00:00",
+  "bytes": 8727,
+  "sha256": "25ae2e3330e719cce038260aa45aa405f58c5a6237a0e62afc04f7bfa8eecfc1"
+ },
+ "tic_cone_4822315891844728192": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A79.99235323%2C%22dec%22%3A-36.34315153%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4822315891844728192",
+  "status": 200,
+  "received": "2026-12-14T04:20:42.174834+00:00",
+  "bytes": 16910,
+  "sha256": "056e09b2ad2c24f9403abb3f040567173acef9b29681d0fa765b07a897f8d4ac"
+ },
+ "tic_cone_2726181017408649472": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A326.39021608%2C%22dec%22%3A9.66519858%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2726181017408649472",
+  "status": 200,
+  "received": "2026-12-14T04:20:42.256778+00:00",
+  "bytes": 13194,
+  "sha256": "64e4c4573d8d552922278892507c86e9eec62c0ecab9f9290828966b650af304"
+ },
+ "tic_cone_6214340699723681152": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A228.77080584%2C%22dec%22%3A-26.70845969%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6214340699723681152",
+  "status": 200,
+  "received": "2026-12-14T04:20:45.293677+00:00",
+  "bytes": 23618,
+  "sha256": "a17ee706a1375d50c09fea645019c17c2ba789af7360bcf00178550ba9ee9e4a"
+ },
+ "tic_cone_4875142546476211840": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A72.99919599%2C%22dec%22%3A-30.21901886%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4875142546476211840",
+  "status": 200,
+  "received": "2026-12-14T04:20:45.148085+00:00",
+  "bytes": 6555,
+  "sha256": "98f4f9789354e9f7c6072b9360bc079aa6a420273a93c2b4c4006dff735183d9"
+ },
+ "tic_cone_6183226169921593984": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A199.36872892%2C%22dec%22%3A-28.43044169%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6183226169921593984",
+  "status": 200,
+  "received": "2026-12-14T04:20:45.818033+00:00",
+  "bytes": 21643,
+  "sha256": "5ac61464b7c59b14a37471dc07bc45559086cb218afb2aefd5890b8dd9ac331a"
+ },
+ "tic_cone_6222189735274503552": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A219.94556853%2C%22dec%22%3A-28.05047858%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6222189735274503552",
+  "status": 200,
+  "received": "2026-12-14T04:20:46.048267+00:00",
+  "bytes": 21258,
+  "sha256": "455909713f3f7f33fc29b603f65d492eeb6f15a4efa075854898d3eeec4d05d2"
+ },
+ "tic_cone_6219959066700109568": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A216.96569082%2C%22dec%22%3A-30.48196447%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6219959066700109568",
+  "status": 200,
+  "received": "2026-12-14T04:20:46.441295+00:00",
+  "bytes": 23323,
+  "sha256": "13c0b7882fffeb1b4aedfd634f45894e941ffcf75898ccd41483f3f339990f63"
+ },
+ "tic_cone_6272619763794900608": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.41106716%2C%22dec%22%3A-24.65077058%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6272619763794900608",
+  "status": 200,
+  "received": "2026-12-14T04:20:46.656342+00:00",
+  "bytes": 34121,
+  "sha256": "d0a9cbaeb7d98ad4b95ce2a219fdb3eaa770087b9ae971b6c15cfdd06b143115"
+ },
+ "tic_cone_6219411956585972736": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A222.12023686%2C%22dec%22%3A-27.97631299%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6219411956585972736",
+  "status": 200,
+  "received": "2026-12-14T04:20:47.048065+00:00",
+  "bytes": 17108,
+  "sha256": "c6f20150679622175729e2abc52e96d7eee9b26953591fca50ff01ae6430af7f"
+ },
+ "tic_cone_6593011198655749760": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A325.30513568%2C%22dec%22%3A-31.74113672%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6593011198655749760",
+  "status": 200,
+  "received": "2026-12-14T04:20:47.288185+00:00",
+  "bytes": 12948,
+  "sha256": "d2438cdf1ca7ea68900371d16fc6a346a7b7a907ed6b372a713f9afa34400f2a"
+ },
+ "tic_cone_4872976508569587328": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A73.00863587%2C%22dec%22%3A-34.9943687%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4872976508569587328",
+  "status": 200,
+  "received": "2026-12-14T04:20:47.574740+00:00",
+  "bytes": 12761,
+  "sha256": "384a3668c34fa39950007a128ef914d77297edbe8e522772eeefd234479de987"
+ },
+ "tic_cone_3016591312803265920": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A81.96809948%2C%22dec%22%3A-7.43620411%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_3016591312803265920",
+  "status": 200,
+  "received": "2026-12-14T04:20:47.945434+00:00",
+  "bytes": 16819,
+  "sha256": "1c5aed64eb2710b7073f3f481c6a9f8bb759cb5c02f311808bac0b496d68a7f3"
+ },
+ "tic_cone_6589878037193893120": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A324.74459176%2C%22dec%22%3A-34.5814796%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6589878037193893120",
+  "status": 200,
+  "received": "2026-12-14T04:20:48.110561+00:00",
+  "bytes": 10820,
+  "sha256": "d82a5630bb4ae2f3f6d2d726c6cc2df8e80c1cd715528b2e23404361df1ff9da"
+ },
+ "tic_cone_6214746110276627072": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A230.16497539%2C%22dec%22%3A-25.86070365%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6214746110276627072",
+  "status": 200,
+  "received": "2026-12-14T04:20:48.586847+00:00",
+  "bytes": 21257,
+  "sha256": "e280bee5598b77f6252acb242e502b0b3061babfc2f28c6352f6b930cd60e726"
+ },
+ "tic_cone_5677134986430157568": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A143.00631777%2C%22dec%22%3A-20.62474586%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_5677134986430157568",
+  "status": 200,
+  "received": "2026-12-14T04:20:48.669927+00:00",
+  "bytes": 12893,
+  "sha256": "f5bedb71e4a975db8a0991ac33c5ed31817ccea405016e1493784cd9b15ef222"
+ },
+ "tic_cone_6915730437072656384": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A314.92363901%2C%22dec%22%3A-3.16582251%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6915730437072656384",
+  "status": 200,
+  "received": "2026-12-14T04:20:49.263635+00:00",
+  "bytes": 23570,
+  "sha256": "e60691f3f5b8b67036c586019b7a82bfe0819487907ac2d15ec59fb17eeb6b8b"
+ },
+ "tic_cone_3014599341330706688": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A81.67392566%2C%22dec%22%3A-9.48889765%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_3014599341330706688",
+  "status": 200,
+  "received": "2026-12-14T04:20:49.436947+00:00",
+  "bytes": 17097,
+  "sha256": "339a416dd1802541599371d0afe631e6f3538473fd7982d3d3ffa06376613260"
+ },
+ "tic_cone_6270996094358278656": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A213.15049333%2C%22dec%22%3A-26.2222812%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6270996094358278656",
+  "status": 200,
+  "received": "2026-12-14T04:20:49.865919+00:00",
+  "bytes": 12826,
+  "sha256": "ba8694deaa26b02c74b39ea278389eb98018fa5eeb4cb1471b59ad9ce05d83df"
+ },
+ "tic_cone_6214341043321072256": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A228.84651984%2C%22dec%22%3A-26.7399919%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6214341043321072256",
+  "status": 200,
+  "received": "2026-12-14T04:20:50.041816+00:00",
+  "bytes": 21230,
+  "sha256": "9702e5b13c3a920fe48a86818b82e0f68acd1079c308edbe4ba239785e28ac95"
+ },
+ "tic_cone_6619509287150635136": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A330.17600797%2C%22dec%22%3A-27.20992399%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6619509287150635136",
+  "status": 200,
+  "received": "2026-12-14T04:20:50.481575+00:00",
+  "bytes": 12814,
+  "sha256": "dab8b27b524c76aa921325ba796de35eb3f7871c89583d79fb68459c29ee595d"
+ },
+ "tic_cone_6123913015161837824": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A213.12794671%2C%22dec%22%3A-33.35964546%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6123913015161837824",
+  "status": 200,
+  "received": "2026-12-14T04:20:50.809326+00:00",
+  "bytes": 31664,
+  "sha256": "caa99ca60a25405ef20751a91def5438d6cb0dd91df5a5326b26639e27b9c85a"
+ },
+ "tic_cone_6591640004576892160": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A327.78128732%2C%22dec%22%3A-33.47103027%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6591640004576892160",
+  "status": 200,
+  "received": "2026-12-14T04:20:51.102662+00:00",
+  "bytes": 10827,
+  "sha256": "2c91efca209a07ccaaf38abdf09eed3266e5aa14b16929c3758ef20ac4c8c3d8"
+ },
+ "tic_cone_6588833191910217088": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A323.75206538%2C%22dec%22%3A-37.71824192%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6588833191910217088",
+  "status": 200,
+  "received": "2026-12-14T04:20:51.369082+00:00",
+  "bytes": 8754,
+  "sha256": "ae27260e4a196e59f68702442e55b94220c8a36c4d94f70885e7136a70124aaf"
+ },
+ "tic_cone_6219430407765585152": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A221.87898631%2C%22dec%22%3A-27.81841594%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6219430407765585152",
+  "status": 200,
+  "received": "2026-12-14T04:20:51.736774+00:00",
+  "bytes": 25398,
+  "sha256": "a6dc4b624cc53952831cc03835e40630bd9ab6186f23fbc3fec87e5b88a37a42"
+ },
+ "tic_cone_6220613516636590464": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.29931171%2C%22dec%22%3A-30.97004702%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6220613516636590464",
+  "status": 200,
+  "received": "2026-12-14T04:20:54.236432+00:00",
+  "bytes": 25175,
+  "sha256": "543cce9ee33960e0c884228ab7786477fd4f1b40515ac0f01b521ab1c4cbb335"
+ },
+ "tic_cone_6223787944144646912": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A218.17650079%2C%22dec%22%3A-25.91191968%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6223787944144646912",
+  "status": 200,
+  "received": "2026-12-14T04:20:54.885588+00:00",
+  "bytes": 15006,
+  "sha256": "42175bc369f7649b9b9ae52d4439e05a2cca538544d6d1bfa14ac4fa32af4095"
+ },
+ "tic_cone_6591102274671987072": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A326.03294962%2C%22dec%22%3A-34.96161606%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6591102274671987072",
+  "status": 200,
+  "received": "2026-12-14T04:20:55.477662+00:00",
+  "bytes": 13160,
+  "sha256": "1d7c1ef0811426b3167a81381d1d71a7fa30919e9a068ba3b7572c207d4d0c60"
+ },
+ "tic_cone_4827204011304401920": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A77.78214238%2C%22dec%22%3A-32.10412858%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4827204011304401920",
+  "status": 200,
+  "received": "2026-12-14T04:20:56.430123+00:00",
+  "bytes": 8638,
+  "sha256": "2ad74e0ade181c478110746fdabb892e46fb3e515edf398141f406e51f6a03fc"
+ },
+ "tic_cone_2654974892046868864": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A342.68429189%2C%22dec%22%3A0.76955981%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2654974892046868864",
+  "status": 200,
+  "received": "2026-12-14T04:20:56.655897+00:00",
+  "bytes": 12869,
+  "sha256": "6912fa4b7f93942ef0c6f9345d3a65dc4ef2848d9ac3eb5fc32dba612237ad3e"
+ },
+ "tic_cone_2671442861811846528": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A325.17632886%2C%22dec%22%3A-4.56946846%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2671442861811846528",
+  "status": 200,
+  "received": "2026-12-14T04:20:58.780235+00:00",
+  "bytes": 13064,
+  "sha256": "fcf27cf6b8b9288cdfe1bd668c2705bb71c55c0e14f59c13b7b4c02cf247e982"
+ },
+ "tic_cone_2701525946624704256": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A325.20386081%2C%22dec%22%3A8.02654731%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2701525946624704256",
+  "status": 200,
+  "received": "2026-12-14T04:20:59.440630+00:00",
+  "bytes": 15100,
+  "sha256": "09db5dc43ac7e8050da01642ac75c5ae40625a5b1300394235b3843ea8a00d6e"
+ },
+ "tic_cone_6123674764736350720": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.67114989%2C%22dec%22%3A-32.14421844%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6123674764736350720",
+  "status": 200,
+  "received": "2026-12-14T04:21:00.851598+00:00",
+  "bytes": 33937,
+  "sha256": "4675656a27aef0f92f8a5663251b6b6c5fd719741921e43c3c25071fff761de9"
+ },
+ "tic_cone_6122722381508461952": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A213.39554303%2C%22dec%22%3A-35.02177652%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6122722381508461952",
+  "status": 200,
+  "received": "2026-12-14T04:21:01.151550+00:00",
+  "bytes": 27581,
+  "sha256": "df875235b6cf24c7befabc256040ed9e45080312a233b1218f830a6a7619d1ae"
+ },
+ "tic_cone_2656846673154186624": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A342.5074558%2C%22dec%22%3A3.20730609%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2656846673154186624",
+  "status": 200,
+  "received": "2026-12-14T04:21:02.030471+00:00",
+  "bytes": 8735,
+  "sha256": "04d4a30b82f89ddaeb7cf44c0f4f3243b8093b9f3c599c034e870c21930489ae"
+ },
+ "tic_cone_6591849766483774464": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A328.09143582%2C%22dec%22%3A-32.46628384%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6591849766483774464",
+  "status": 200,
+  "received": "2026-12-14T04:21:02.368478+00:00",
+  "bytes": 15124,
+  "sha256": "ac940e8c5899cd2340a3e1ec1974ae11242917b03636b1471b5a9115a3320ad7"
+ },
+ "tic_cone_6220983880256356864": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A214.10425577%2C%22dec%22%3A-29.69512866%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6220983880256356864",
+  "status": 200,
+  "received": "2026-12-14T04:21:03.642929+00:00",
+  "bytes": 23499,
+  "sha256": "c17b7dc9274fb0a34f43a7d346103166b43551fa3d6657eea04e43bc5b693d0b"
+ },
+ "tic_cone_2310661039102704384": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A356.38981855%2C%22dec%22%3A-37.27275054%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2310661039102704384",
+  "status": 200,
+  "received": "2026-12-14T04:21:03.916615+00:00",
+  "bytes": 12741,
+  "sha256": "cfe57007bbefc631412bafcba50fb0f1acd4a2745d3123c0ebe37ee2dd487f98"
+ },
+ "tic_cone_2884923043030124288": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A91.95907065%2C%22dec%22%3A-37.11070157%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2884923043030124288",
+  "status": 200,
+  "received": "2026-12-14T04:21:04.929816+00:00",
+  "bytes": 17151,
+  "sha256": "b62cedb90cb3c136f240ebd615e744918ac6c0242079b73959397f7a4f2fbb5a"
+ },
+ "tic_cone_6272770637406110080": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A214.21451319%2C%22dec%22%3A-24.42008251%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6272770637406110080",
+  "status": 200,
+  "received": "2026-12-14T04:21:04.940213+00:00",
+  "bytes": 14829,
+  "sha256": "195524d04059cb0ccf4f5b8d49731cc53caa573f315e867e737711eb471a683c"
+ },
+ "tic_cone_6880872276342826752": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A301.94584985%2C%22dec%22%3A-11.55746819%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6880872276342826752",
+  "status": 200,
+  "received": "2026-12-14T04:21:06.300561+00:00",
+  "bytes": 41284,
+  "sha256": "cc9f403105f0651ee022aa9bd24085b467317b8abc90b3b1c41b7bc94774b335"
+ },
+ "tic_cone_6785989301945906560": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A323.10153194%2C%22dec%22%3A-30.00030432%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6785989301945906560",
+  "status": 200,
+  "received": "2026-12-14T04:21:06.086809+00:00",
+  "bytes": 6555,
+  "sha256": "0d240d60675cda964b148ce7b2bdab96bab09874374ce67b1ef206281e900db6"
+ },
+ "tic_cone_6847991759071764992": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A307.02810759%2C%22dec%22%3A-25.64051747%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6847991759071764992",
+  "status": 200,
+  "received": "2026-12-14T04:21:07.081481+00:00",
+  "bytes": 17108,
+  "sha256": "053d036fa527f34489ca614e71643bf0fe31fe46a07ba2743fabcb6bbf0ca665"
+ },
+ "tic_cone_6272954255847881344": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A216.73293023%2C%22dec%22%3A-24.45539419%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6272954255847881344",
+  "status": 200,
+  "received": "2026-12-14T04:21:08.082384+00:00",
+  "bytes": 19218,
+  "sha256": "b72f6064347d4a0892b7cfb1f6e46da63b8c767ae0a275c159647c5f3cc19a01"
+ },
+ "tic_cone_6271683598363616128": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.82111064%2C%22dec%22%3A-25.39327387%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6271683598363616128",
+  "status": 200,
+  "received": "2026-12-14T04:21:08.457941+00:00",
+  "bytes": 14982,
+  "sha256": "cf55b899d2096135c002772c01952353c7396d0c46e31d019d78cc6db885a5d2"
+ },
+ "tic_cone_6572432876470110720": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A327.70054669%2C%22dec%22%3A-40.50447649%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6572432876470110720",
+  "status": 200,
+  "received": "2026-12-14T04:21:09.296716+00:00",
+  "bytes": 10655,
+  "sha256": "f2366ecced46caf98df33e675009ffe89e09c86ae08c34f6e2459c5b9ec54883"
+ },
+ "tic_cone_2657008198284305664": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A342.98972828%2C%22dec%22%3A3.96283645%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2657008198284305664",
+  "status": 200,
+  "received": "2026-12-14T04:21:09.521133+00:00",
+  "bytes": 10826,
+  "sha256": "549c8de2af73eddde03f3711d5031d4d3b56d4c415c994297168b05dc9a1f880"
+ },
+ "tic_cone_4875210132082068480": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A76.27930762%2C%22dec%22%3A-31.94875244%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4875210132082068480",
+  "status": 200,
+  "received": "2026-12-14T04:21:10.116118+00:00",
+  "bytes": 6591,
+  "sha256": "1c71dce60612aef32eaa787d7405bd8e79493f363900b976dc4b0638fe4fdfb9"
+ },
+ "tic_cone_6593152623338735488": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A325.94271773%2C%22dec%22%3A-31.03322152%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6593152623338735488",
+  "status": 200,
+  "received": "2026-12-14T04:21:10.840763+00:00",
+  "bytes": 10820,
+  "sha256": "d09fe12835d091ead1d1f5ae1807c4b8852c72c613bc1d50e330dc145d3a03e0"
+ },
+ "tic_cone_6618500661326195328": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A332.25840432%2C%22dec%22%3A-28.12917129%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6618500661326195328",
+  "status": 200,
+  "received": "2026-12-14T04:21:11.396044+00:00",
+  "bytes": 13179,
+  "sha256": "dba149a45aa9e11fb7156afec3ef4a00311b004671d3592adbcbf3d180ad4ba1"
+ },
+ "tic_cone_6591689890621967744": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A327.70796735%2C%22dec%22%3A-33.35330053%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6591689890621967744",
+  "status": 200,
+  "received": "2026-12-14T04:21:11.597984+00:00",
+  "bytes": 10742,
+  "sha256": "76857db12a7859a76fb93a437ebe153aaeaf0cb3a66b1e1f732bb9b81b20258c"
+ },
+ "tic_cone_2655806324700560512": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A343.28812219%2C%22dec%22%3A2.3476717%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2655806324700560512",
+  "status": 200,
+  "received": "2026-12-14T04:21:12.531304+00:00",
+  "bytes": 13188,
+  "sha256": "f09e9b80886057cfe6ba508bdcb59da1e911c1b4397b5bb24ca0e727c02db864"
+ },
+ "tic_cone_4821223630121591936": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A81.58756077%2C%22dec%22%3A-37.52747358%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4821223630121591936",
+  "status": 200,
+  "received": "2026-12-14T04:21:14.549420+00:00",
+  "bytes": 6546,
+  "sha256": "0c6e8a036072fedae7cc0f36bdfb336e761ad6c22799bc557949989d69fb5d24"
+ },
+ "tic_cone_6619426209598564736": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A331.20634961%2C%22dec%22%3A-26.96356341%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6619426209598564736",
+  "status": 200,
+  "received": "2026-12-14T04:21:13.402812+00:00",
+  "bytes": 10533,
+  "sha256": "c9e2bd04ed8a3578f60726a7597ca2a20314bedb0987228ddeba5ead24bceb5e"
+ },
+ "tic_cone_4877925719643744512": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A69.95375903%2C%22dec%22%3A-30.40177761%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4877925719643744512",
+  "status": 200,
+  "received": "2026-12-14T04:21:14.308442+00:00",
+  "bytes": 14842,
+  "sha256": "88a1661cb01bb4d907f1132b401facbf8cda9c1a862f2ca92df20ae02bdd53ac"
+ },
+ "tic_cone_2667528153740221184": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A325.43311153%2C%22dec%22%3A-6.79442214%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2667528153740221184",
+  "status": 200,
+  "received": "2026-12-14T04:21:16.473585+00:00",
+  "bytes": 16919,
+  "sha256": "8b9a16360fa9e19ee671b74d28c7f479041991255ad9d72029e93cc1524929ad"
+ },
+ "tic_cone_6588575871828500864": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A327.93399628%2C%22dec%22%3A-34.22015995%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6588575871828500864",
+  "status": 200,
+  "received": "2026-12-14T04:21:15.814753+00:00",
+  "bytes": 15377,
+  "sha256": "e56f7e5485b2e096ee5f66b367f2f25917ceb29004403d6da711511919dcfac8"
+ },
+ "tic_cone_6217588657079419392": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A221.29079194%2C%22dec%22%3A-31.23639338%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6217588657079419392",
+  "status": 200,
+  "received": "2026-12-14T04:21:16.929407+00:00",
+  "bytes": 31759,
+  "sha256": "d8c60092d8b5b8915c68be1a59ca01e02d6d88e9548dd714733d0f3fc42f94d5"
+ },
+ "tic_cone_6823900359791807232": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A329.30748579%2C%22dec%22%3A-19.29906546%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6823900359791807232",
+  "status": 200,
+  "received": "2026-12-14T04:21:18.479640+00:00",
+  "bytes": 8537,
+  "sha256": "bad7456d481c7fcd565d6aee633150ab2081d6add611eb6b867f11daa33300ca"
+ },
+ "tic_cone_6271914805043000832": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A217.38203515%2C%22dec%22%3A-25.36226964%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6271914805043000832",
+  "status": 200,
+  "received": "2026-12-14T04:21:18.769394+00:00",
+  "bytes": 12917,
+  "sha256": "38fbf9766882b732544edbe4914ee52c5b085507b25fc92e0cd793c99a1e7865"
+ },
+ "tic_cone_4817187907051554176": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A74.40192376%2C%22dec%22%3A-39.73324765%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_4817187907051554176",
+  "status": 200,
+  "received": "2026-12-14T04:21:19.853104+00:00",
+  "bytes": 10814,
+  "sha256": "91cd7c3c1c97bbae2984e87e9bffd02dd349533f695607099d7ff365b76fffc6"
+ },
+ "tic_cone_6272439134650383744": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.71993415%2C%22dec%22%3A-25.24506953%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6272439134650383744",
+  "status": 200,
+  "received": "2026-12-14T04:21:20.534304+00:00",
+  "bytes": 14914,
+  "sha256": "3b37a32a3616d568dd76df0a237d08149212aed1d97b98c4d061048a6ae993e8"
+ },
+ "tic_cone_2671528104031357184": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A324.65921019%2C%22dec%22%3A-4.78362106%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2671528104031357184",
+  "status": 200,
+  "received": "2026-12-14T04:21:21.463501+00:00",
+  "bytes": 14948,
+  "sha256": "84f3da7885830b93269c7de75991a06e565005960f9a0387c17bfe0b282156f8"
+ },
+ "tic_cone_3016319973948916736": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A82.93760142%2C%22dec%22%3A-7.87663472%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_3016319973948916736",
+  "status": 200,
+  "received": "2026-12-14T04:21:22.756485+00:00",
+  "bytes": 15204,
+  "sha256": "b9ac49e16f812edd8794c6f9c0477519f9f990a6ed9e211d251bfd32a5ab87dd"
+ },
+ "tic_cone_6272661235999202816": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.88682737%2C%22dec%22%3A-24.25394856%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6272661235999202816",
+  "status": 200,
+  "received": "2026-12-14T04:21:23.061833+00:00",
+  "bytes": 29664,
+  "sha256": "155e4ccafe4a423bbda1c9e6092db76c00a7888f878318734ed7ca7bb52dba4c"
+ },
+ "tic_cone_2650037633866236800": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A343.35300485%2C%22dec%22%3A-1.1876024%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2650037633866236800",
+  "status": 200,
+  "received": "2026-12-14T04:21:26.163791+00:00",
+  "bytes": 10904,
+  "sha256": "c37bbf496e17f4c5adb9ea2735813d9d6b8c3de4f0a687ee5f0f30c697017859"
+ },
+ "tic_cone_2885532584788748928": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A93.56359651%2C%22dec%22%3A-35.2404086%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2885532584788748928",
+  "status": 200,
+  "received": "2026-12-14T04:21:24.980560+00:00",
+  "bytes": 19129,
+  "sha256": "3b58746eafcf2420792be4c0dd3af0ff249b5a1deefb414d024e12a58e439d8d"
+ },
+ "tic_cone_6847964580518433280": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A307.00710689%2C%22dec%22%3A-25.77348182%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6847964580518433280",
+  "status": 200,
+  "received": "2026-12-14T04:21:25.684041+00:00",
+  "bytes": 8741,
+  "sha256": "93cb09dc3eb54f3f7688d85815c5be381e80805050ff964194e85bb51b622eb2"
+ },
+ "tic_cone_6586205290400051584": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A326.96795821%2C%22dec%22%3A-36.88558972%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6586205290400051584",
+  "status": 200,
+  "received": "2026-12-14T04:21:27.469439+00:00",
+  "bytes": 12982,
+  "sha256": "5b0cf533377d6bd8afd694527deb4f2ffde013f0293170ecc2a2c07f3cc26787"
+ },
+ "tic_cone_2671201072332748544": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A324.90880619%2C%22dec%22%3A-5.81402048%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2671201072332748544",
+  "status": 200,
+  "received": "2026-12-14T04:21:27.559509+00:00",
+  "bytes": 12845,
+  "sha256": "e6812346b6286badcdae966aa3dd8b7c1eda438036e224825c73cc9c9779c14e"
+ },
+ "tic_cone_6271667346207316352": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A215.70246519%2C%22dec%22%3A-25.72761174%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6271667346207316352",
+  "status": 200,
+  "received": "2026-12-14T04:21:28.655705+00:00",
+  "bytes": 21659,
+  "sha256": "02fb5f1b3c8525a402fcdaf99bdbb9ddbd0be0b763a0d25f3b044eae8de7829a"
+ },
+ "tic_cone_6174471239866281728": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A205.70863467%2C%22dec%22%3A-32.34529243%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6174471239866281728",
+  "status": 200,
+  "received": "2026-12-14T04:21:29.631217+00:00",
+  "bytes": 23393,
+  "sha256": "a22c75e4b2ff2f24bbf9b050a7f0d84261ce015b01ccbd22a97baf7226328639"
+ },
+ "tic_cone_6272808192600189952": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A214.32390236%2C%22dec%22%3A-24.09023616%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6272808192600189952",
+  "status": 200,
+  "received": "2026-12-14T04:21:30.692624+00:00",
+  "bytes": 15003,
+  "sha256": "49aa78b3911afff0eadb5b4e1d95adefa447c5eb41aceeefcb140988047a7065"
+ },
+ "tic_cone_6086891805825089408": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A201.35274169%2C%22dec%22%3A-45.93077357%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6086891805825089408",
+  "status": 200,
+  "received": "2026-12-14T04:21:35.187479+00:00",
+  "bytes": 56711,
+  "sha256": "870ba4970e1700870591a12125de9de2d229d361fe1b9c08d543be236c5f87db"
+ },
+ "tic_cone_6151766084234768000": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A184.82145375%2C%22dec%22%3A-36.69265589%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6151766084234768000",
+  "status": 200,
+  "received": "2026-12-14T04:21:32.565222+00:00",
+  "bytes": 19230,
+  "sha256": "0b4448712cbc87f10d14aba8d394df8053b078eb2511bff45a4ab757eec1de22"
+ },
+ "tic_cone_6186280578863473152": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A197.97502484%2C%22dec%22%3A-28.26989469%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6186280578863473152",
+  "status": 200,
+  "received": "2026-12-14T04:21:34.095450+00:00",
+  "bytes": 19094,
+  "sha256": "78c2aa0026455940384824eef088f170057230ef50ec4c3e5e72814e049f456c"
+ },
+ "tic_cone_3016751944580518784": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A83.32753594%2C%22dec%22%3A-6.59517557%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_3016751944580518784",
+  "status": 200,
+  "received": "2026-12-14T04:21:37.384326+00:00",
+  "bytes": 21364,
+  "sha256": "0be1ed4e752366a9216eed5d23dddb5e331279d77ac990e6011ec3cf610a7f12"
+ },
+ "tic_cone_6168278756019018112": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A204.277862%2C%22dec%22%3A-33.77686434%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6168278756019018112",
+  "status": 200,
+  "received": "2026-12-14T04:21:36.757437+00:00",
+  "bytes": 31590,
+  "sha256": "009cea8149864c21d7da4cb14bfa77e9601742235f8a751addbc226e536e45bf"
+ },
+ "tic_cone_2697982014489687552": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A323.23699235%2C%22dec%22%3A3.47828383%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_2697982014489687552",
+  "status": 200,
+  "received": "2026-12-14T04:21:38.014903+00:00",
+  "bytes": 15306,
+  "sha256": "f9a339c6a415e79553d726db647d491db90c40e49ee654173ec909bf57c4c6af"
+ },
+ "tic_cone_1741241078227573504": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A325.2035368%2C%22dec%22%3A8.78685504%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_1741241078227573504",
+  "status": 200,
+  "received": "2026-12-14T04:21:38.600028+00:00",
+  "bytes": 17098,
+  "sha256": "ae53530992f609733dd2893f5fe314ae1dd5b664595356e47c354b70394ff8ee"
+ },
+ "tic_cone_6182794164931135872": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A198.58954114%2C%22dec%22%3A-29.33474723%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6182794164931135872",
+  "status": 200,
+  "received": "2026-12-14T04:21:40.588701+00:00",
+  "bytes": 17148,
+  "sha256": "8486f4b74e4fd4ec167b3d26ef77e207b203bef454df8e43581e5661d8d7a9bd"
+ },
+ "tic_cone_6164977266198368000": {
+  "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Tic.Cone%22%2C%22params%22%3A%7B%22ra%22%3A205.33804942%2C%22dec%22%3A-34.72598014%2C%22radius%22%3A0.012%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A150%2C%22page%22%3A1%7D",
+  "source": "tic_cone_6164977266198368000",
+  "status": 200,
+  "received": "2026-12-14T04:21:41.216183+00:00",
+  "bytes": 35549,
+  "sha256": "d0e867f13973133c308a7d8b44378adae8acf0e993f87ecf4607dd410475cfa1"
+ }
+}
