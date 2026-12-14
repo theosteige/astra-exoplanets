@@ -1,0 +1,12 @@
+# Long-period search in the Kepler archive
+
+Of 189 new predictions with independent Kepler tests, **none passed** the [registered criteria](test.md). The search also tested 189 predictions for brightenings. None passed. Long orbital periods mean that a successful discovery fit often predicts just one additional measurable transit. A failed recovery is not always an astrophysical exclusion.
+
+The [allocation](allocation.json) assigned entire quarters in advance. Discovery used 162,567 star–quarters on 13,089 stars. A further 251 assigned discovery files were unavailable. The 27 archives in [discovery](discovery) record 235,370 search rows and 27,872 local reviews in 7,711 directions. Each of the 22 releases has a forecast, a list of input hashes, and a separate blind directory with a retrieval ledger, event measurements and scores. Two high-order recurrences of known false-positive periods were set aside before the last test. See [the final screening decision](twentysecond/notes.md).
+
+We archived 778 of the 781 requested test files, covering 196 targets including seven known hosts. Quarter 4 files for KIC 10782967, 10967057 and 11751499 were missing. Independent verification found no overlap in quarter assignments or in retrieved file hashes. There was usable coverage at 185 dimming predictions and 139 brightening predictions. Of these, 85 and 54 respectively had two or more events. The differences reflect their separate periods and epochs. Compare the signals at matched sensitivity before interpreting the sign counts.
+
+Four discovery forecasts of known planets passed the multi-event rule. Kepler-1701 b, Kepler-1539 b, Kepler-1606 b and Kepler-1545 b are described in the [control run](first/blind/result.md). Published ephemerides are diagnostic controls only. All seven produced positive test statistics above three standard errors. The [review of individual events](../reports/temper_followup/README.md) records the two highest new scores and their failures.
+
+Run `python -B src/visit_audit.py` from the parent project directory to verify the saved [audit](receipt_audit.json) independently of the original caches. The audit reads the input hashes and observation records, verifies their times, identifies the three missing test quarters, and recomputes the counts from the score files. It does not redownload photometry. The packed discovery source files can be checked again for a selected KIC with `python -B src/temper_receipts.py reproduce 3544595 5613297` using the original project environment.
+
