@@ -1,0 +1,22 @@
+=== TRICERATOPS (M<=0.45) vs PLAUSIBLE vs ADVERSARIAL UPPER ENVELOPE ===
+Reference baseline: 1-2 R_e on 0.28-0.36 Msun at P=26.671524 d
+  lambda_ref = 0.30 [0.15, 0.45] planets / star / R_e / ln P
+
+Bin (R_e)    TRIC_dR   Plaus_dR  PessB_pl_dR  PessB+BD_dR  DirA_UL_dR  TRIC/Plaus
+---------------------------------------------------------------------------------
+[0.5, 1]     1.00000    0.80000      8.00000      8.00000   unconstr.        1.2x
+[1, 2]       1.00000    0.33333      3.00000      3.00000      2.5333        3.0x
+[2, 3]       1.00000    0.05000      0.80000      0.80000      1.1333       20.0x
+[3, 4]       0.41101    0.01167      0.40000      0.40000      0.8000       35.2x
+[4, 6]       0.04059    0.00167      0.16667      0.16667      0.3233       24.4x
+[6, 8]       0.00725    0.00100      0.10000      0.10000   unconstr.        7.3x
+[8, 12]      0.00608    0.00029      0.03333      0.06667      0.1667       20.9x
+[12, 16]     0.00513    0.00003      0.00833      0.01667      0.0500      205.1x
+[16, 20]     0.00452    0.00000      0.00000      0.00000   unconstr.         inf
+
+=== AGGREGATE BIN-INTEGRATED RATIOS (vs 1-2 R_e reference) ===
+sub_saturn_4_8       [4, 8]     TRIC=0.09568  Plaus=0.00533  PessB_pl(vs0.15)=0.53333  PessB+BD(vs0.15)=0.53333  TRIC/Plaus=17.9x
+giant_8_12           [8, 12]    TRIC=0.02433  Plaus=0.00117  PessB_pl(vs0.15)=0.13333  PessB+BD(vs0.15)=0.26667  TRIC/Plaus=20.9x
+super_jovian_12_20   [12, 20]   TRIC=0.03858  Plaus=0.00010  PessB_pl(vs0.15)=0.03333  PessB+BD(vs0.15)=0.06667  TRIC/Plaus=385.8x
+all_giant_6_20       [6, 20]    TRIC=0.07741  Plaus=0.00327  PessB_pl(vs0.15)=0.36667  PessB+BD(vs0.15)=0.53333  TRIC/Plaus=23.7x
+all_large_4_20       [4, 20]    TRIC=0.15859  Plaus=0.00660  PessB_pl(vs0.15)=0.70000  PessB+BD(vs0.15)=0.86667  TRIC/Plaus=24.0x
