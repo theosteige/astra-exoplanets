@@ -1,0 +1,227 @@
+{
+  "utc_generated": "2026-12-14T01:58:12.485649+00:00",
+  "target": {
+    "epic": 211904757,
+    "tic": 175264879,
+    "gaia_source_id": "660995883467817472",
+    "ra_deg": 130.14671082072243,
+    "dec_deg": 18.796492301973693
+  },
+  "frozen_clock_prediction_sha256": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+  "policy_compliance": {
+    "static_only_no_epoch_rv_lc": true,
+    "no_gaia_multiplicity_evidence_on_target": true,
+    "writes_strictly_inside_sed211": true,
+    "total_sed211_mib": 29.29
+  },
+  "readonly_input_sha256": {
+    "astra-exoplanets/habitable-zone/reports/epic211904757/external/prediction.json": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "astra-exoplanets/habitable-zone/reports/epic211904757/physical/stellar_inputs.json": "c7f0100fc7017c3243f9cd40a927a1e2364102226ad9b4903afb1d28d2648bfa",
+    "src/epic211_stellar.py": "d6b754ba61c4548ad9cd32bd4dea7b5dfa6d85b41b274edc579c6a60cda24f5c",
+    "refs/gaia_fields/211904757/sources.csv": "4c80a63f9b286c01650b1da767f1e34e8a01af3019366a530ded3451222c83c3",
+    "refs/gaia_fields/211904757/dust.xml": "f99a717ea9a294cec3161a63be8e7064c00379b7f22c4b341c8aa9e7b4cc7ece",
+    "refs/fields/211904757/gaia.csv": "cebcf25337f1a6e4c7b7f4145cb9ea9b11a4d8e4cc3cdbcdfc994f6d2e432d1f",
+    "refs/fields/211904757/twomass.csv": "e654399d592f51b777531f6e4f473bd9709a153da2d11de431c5f39a8bc1738b",
+    "refs/fields/211904757/wise.csv": "a9dfb330794b675336f35ea85238d397bcf8807a3f35afe71a1b9b78ae4ff69c",
+    "external_pixels/211904757/extra/lamost/cone.vot": "0be9296555303064fbfc1364566203d6837c1eda19f51c063f7e2c4e6031cc64",
+    "external_pixels/211904757/extra/lamost/714406052.fits": "e77bde1bec188076fc800cbb5123cc61ed21eb7fa52a82427c1d8757dcef6bae",
+    "external_pixels/211904757/extra/lamost/627806052.fits": "b06fc83a865d3b64739f817615d1249048121275bb2f642e41b6ba5fe06c2f27",
+    "external_pixels/211904757/extra/lamost/980002189.fits": "6c0713d0a83a282f83f05349cae273b00aae692a8b2b7c8d483dafca290c8c24",
+    "external_pixels/211904757/extra/lamost/995602189.fits": "a32d7258969d3c831f11b3794dcf04b87a4756678f980736d752f34329039bda",
+    "external_pixels/211904757/extra/asassn/gaia.json": "6a80fbcf4281296ad7089fcdf2fa24eff2c9d4b81566ed23f6dd243e1a54d1ca",
+    "external_pixels/211904757/extra/esa/ap_xp.csv": "c70c3622eaf23b2ed78460fd6177b0ef59718832e7059a5a3729b1312887438b"
+  },
+  "archival_queries": [
+    {
+      "label": "target_static_vizier.json",
+      "cached": true,
+      "sha256_file": "2434651408a80f31e56899ba0ca7a5ff117e7c4e82bfbb8f3e308ed161c5a868"
+    },
+    {
+      "label": "mann15_stars.csv",
+      "cached": true,
+      "sha256_file": "1c3fd1270523a62da6f54308eb688837e81dd0c62da76b5051017b67c0b45ffb"
+    },
+    {
+      "label": "mann19_table1.csv",
+      "cached": true,
+      "sha256_file": "d5ea54c96ba7521bd9ba802fb489c438e835f6d51c589ac470b47e6b76461158"
+    },
+    {
+      "label": "mann19_table2.csv",
+      "cached": true,
+      "sha256_file": "f17a4d95a95a15b209978e11ea1d6162e5037d94da3e05555982e198b22cad79"
+    },
+    {
+      "label": "mann19_table5.csv",
+      "cached": true,
+      "sha256_file": "a6a8e05a517544268e803948e71dbf2c55506eea3ac416da2504b4ff923dcc70"
+    },
+    {
+      "label": "irsa_2mass_xmatch",
+      "endpoint": "https://irsa.ipac.caltech.edu/TAP/sync",
+      "table": "fp_psc",
+      "radius_arcsec": 3.0,
+      "utc": "2026-12-14T01:26:35.926732+00:00",
+      "elapsed_s": 89.66,
+      "input_rows": 14735,
+      "matched_rows": 14727
+    },
+    {
+      "label": "irsa_allwise_xmatch",
+      "endpoint": "https://irsa.ipac.caltech.edu/TAP/sync",
+      "table": "allwise_p3as_psd",
+      "radius_arcsec": 3.0,
+      "utc": "2026-12-14T01:27:56.960542+00:00",
+      "elapsed_s": 81.03,
+      "input_rows": 14735,
+      "matched_rows": 14675
+    }
+  ],
+  "generated_outputs": {
+    "sed211/01_acquire_data.py": {
+      "bytes": 15422,
+      "sha256": "b1c0d3b460f9e3ff77bf0b975cc00a3232ad00bd43c3cc7d99b860622c1911a6"
+    },
+    "sed211/02_calibrate_teff_feh_ext.py": {
+      "bytes": 11283,
+      "sha256": "59981f056c4d7ebad3fb9cb209b25fedb85e6e09c6b1263692cb561bb2ffd0c1"
+    },
+    "sed211/03_spectral_twins.py": {
+      "bytes": 17053,
+      "sha256": "9d062613c0fbb20e3a5edaa97adf6a716d4f07a5a21167e787da4c98fc60753d"
+    },
+    "sed211/04_binary_forward_model.py": {
+      "bytes": 25100,
+      "sha256": "342b9b5f7e4e6c486caf479181a1a0707b09f36ed980273ee25cd9d8ec5d72c6"
+    },
+    "sed211/05_likelihood_and_sensitivity.py": {
+      "bytes": 28055,
+      "sha256": "d0cd4cbf3c40afd751ff387c217da9d2142f6fcb03dffdf11c88f9cb9bde09ce"
+    },
+    "sed211/06_validate_and_calibrate.py": {
+      "bytes": 14225,
+      "sha256": "707f9cbda1d1498ae6ca83f96fab779f82170665a15eb7e5818a4195069a4af6"
+    },
+    "sed211/07_make_figures_and_provenance.py": {
+      "bytes": 13850,
+      "sha256": "0fbb9ef6e6e8a678397b9c0ea9ada4cad01f215ea4be97167c93c6e511388e63"
+    },
+    "sed211/data/acquire_provenance.json": {
+      "bytes": 1310,
+      "sha256": "c25c24fba4d7353a15a4e72cf15e9768afc8434a094deb26b57bd38a52354571"
+    },
+    "sed211/data/birky20_apogee.csv": {
+      "bytes": 8333,
+      "sha256": "4a4de7f54c5d0d5528eeff4685bbe9966176c4752666f53c0303a33489f26efc"
+    },
+    "sed211/data/birky20_apogee_t3.csv": {
+      "bytes": 1737,
+      "sha256": "2a97f16d6050f97b9f750cd56a7ccc44e384ced589a2007c9cbfbced9cc622b6"
+    },
+    "sed211/data/birky20_table6.csv": {
+      "bytes": 1521963,
+      "sha256": "90285ebf8056f437e291d196f3a651f4bde860e98a9842f3727b840e4a66f0d4"
+    },
+    "sed211/data/gaia_dr3_nearby_raw.csv.gz": {
+      "bytes": 8275982,
+      "sha256": "89eeb30858b05d614bafa5711b2f4f37a4bd5790cf873b2478fe5032882bdc2d"
+    },
+    "sed211/data/gaia_lamost_2mass_wise.csv.gz": {
+      "bytes": 5369466,
+      "sha256": "0959d0aecc8f500952d80693a130c40a50b37f0e441448d590e9938110de1933"
+    },
+    "sed211/data/lamost_mstellar_raw.csv.gz": {
+      "bytes": 12162121,
+      "sha256": "4877708c3688ee7d38d3fedd2b37ac3fa9597aab4559ab88809cca1e1aff8513"
+    },
+    "sed211/data/lamost_spectra_cube.npz": {
+      "bytes": 1592829,
+      "sha256": "6607e3a9849ace80033b722a6bbfad576c66e453aaaad327ccc85772a2265307"
+    },
+    "sed211/data/lamost_spectra_meta.csv": {
+      "bytes": 78481,
+      "sha256": "fcfd5db60396feee984085326cd72988b5078f45e7054ad4c1382c93032c312d"
+    },
+    "sed211/data/mann15_stars.csv": {
+      "bytes": 31090,
+      "sha256": "1c3fd1270523a62da6f54308eb688837e81dd0c62da76b5051017b67c0b45ffb"
+    },
+    "sed211/data/mann19_table1.csv": {
+      "bytes": 7357,
+      "sha256": "d5ea54c96ba7521bd9ba802fb489c438e835f6d51c589ac470b47e6b76461158"
+    },
+    "sed211/data/mann19_table2.csv": {
+      "bytes": 52388,
+      "sha256": "f17a4d95a95a15b209978e11ea1d6162e5037d94da3e05555982e198b22cad79"
+    },
+    "sed211/data/mann19_table5.csv": {
+      "bytes": 4491,
+      "sha256": "a6a8e05a517544268e803948e71dbf2c55506eea3ac416da2504b4ff923dcc70"
+    },
+    "sed211/data/target_static_vizier.json": {
+      "bytes": 5676,
+      "sha256": "2434651408a80f31e56899ba0ca7a5ff117e7c4e82bfbb8f3e308ed161c5a868"
+    },
+    "sed211/data/terrien15_table4.csv": {
+      "bytes": 79053,
+      "sha256": "da8cf3fc3052812d5e6c4ae2591ea3fed5a70a48053e1614c87c77747ea9eef2"
+    },
+    "sed211/figures/fig1_cmd_and_twins.png": {
+      "bytes": 660648,
+      "sha256": "5ad0379359e4719e8d95b7e303815195ce7ca51cd94e8b7e7fb7169a398dcff8"
+    },
+    "sed211/figures/fig2_lr_vs_q_sensitivity.png": {
+      "bytes": 298789,
+      "sha256": "963e02bf29a3f1e7deba5a21f89141fb9751b6813a1dfba7fe2e54947f77cc95"
+    },
+    "sed211/figures/fig3_validation_calibration.png": {
+      "bytes": 222048,
+      "sha256": "654a6413dbb26c50a1f85213c22f979aabe7c26b4dc6bf430df762a80af94076"
+    },
+    "sed211/provenance.json": {
+      "bytes": 9342,
+      "sha256": "5fdc7454bc1c2c4564656f769f18f860805e561187bd1189cf2264f1d82e0ae0"
+    },
+    "sed211/report.md": {
+      "bytes": 21265,
+      "sha256": "fbcd06891f8a9b4c0a23c5613bf23f6f9327f1868eb1363a3a654ac9fdb09f1e"
+    },
+    "sed211/results/empirical_model.npz": {
+      "bytes": 94688,
+      "sha256": "37853919f03210e789364e3216e63895f28a1ea97e42eb8eb22f905904c69f6d"
+    },
+    "sed211/results/lr_vs_q.csv": {
+      "bytes": 5280,
+      "sha256": "d88dad709725b848164dca484ac842976eb2a08047e15722d14007ba6cd3559a"
+    },
+    "sed211/results/lr_vs_q_all_variants.csv": {
+      "bytes": 57446,
+      "sha256": "0fdda9c98905038fbc34cf64f0b65fcc78456dd4cbd964140c62d5e210641549"
+    },
+    "sed211/results/step2_calibration.json": {
+      "bytes": 3264,
+      "sha256": "381bd2f8cde829a02c41a2d6a66583062370f94221c42c9482132cd5200c44a0"
+    },
+    "sed211/results/step3_spectral_twins.json": {
+      "bytes": 1720,
+      "sha256": "6d8ae1c5c5ed5543409ff82c9322ba789066d1c10749ac9c9cefe7df8d8ccd5a"
+    },
+    "sed211/results/step4_model_diagnostics.json": {
+      "bytes": 6129,
+      "sha256": "86962c77753c6a316550d71a82731fd6332f477ed327305027356dfa20d067cd"
+    },
+    "sed211/results/step5_summary.json": {
+      "bytes": 1607,
+      "sha256": "e3d1ae88939f69066dce79bdfe127f5d1c9ec7cb44423e99329904da7b95191e"
+    },
+    "sed211/results/step6_validation.json": {
+      "bytes": 13275,
+      "sha256": "430a957333e5673bc31b7801bda8c025914fe3256f5e72d4bee0f5cfbd402744"
+    },
+    "sed211/results/validation_calibration.csv": {
+      "bytes": 5114,
+      "sha256": "4ee2c4cf5c497a1e0035cb890cec4e005a1f57b424cae07c973ec0cf232b6c06"
+    }
+  }
+}
