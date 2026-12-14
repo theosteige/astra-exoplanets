@@ -1,0 +1,1783 @@
+{
+  "catalog": "I/357",
+  "tables": [
+    {
+      "table": "I/357/tboasb1c",
+      "description": "Non-single-star orbital models for sources compatible with combined astrometric + single lined spectroscopic orbital model (nss_two_body_orbit) (17-10-2022 version)",
+      "n_fields": 20,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[AstroSpectroSB1] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "ATI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element A (a_thiele_innes)"
+        },
+        {
+          "name": "BTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element B (b_thiele_innes)"
+        },
+        {
+          "name": "FTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element F (f_thiele_innes)"
+        },
+        {
+          "name": "GTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element G (g_thiele_innes)"
+        },
+        {
+          "name": "CTI",
+          "ucd": "phys.angSize;phys.angSize.smajAxis",
+          "unit": "AU",
+          "datatype": "double",
+          "description": "C element of Thiele-Innes (c_thiele_innes)"
+        },
+        {
+          "name": "HTI",
+          "ucd": "phys.angSize;phys.angSize.smajAxis",
+          "unit": "AU",
+          "datatype": "double",
+          "description": "H element of Thiele-Innes (h_thiele_innes)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Vcm",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The velocity of the center of mass (center_of_mass_velocity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.qual",
+          "unit": "",
+          "datatype": "long",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tboeb",
+      "description": "Non-single-star orbital models for sources compatible with Eclipsing binary model (nss_two_body_orbit)",
+      "n_fields": 17,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[EclipsingBinary] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (added by CDS) (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (added by CDS) (dec)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "Eccentricity (eccentricity)"
+        },
+        {
+          "name": "ffactp",
+          "ucd": "src.morph.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "Fill factor of primary (fill_factor_primary)"
+        },
+        {
+          "name": "ffacts",
+          "ucd": "src.morph.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "Fill factor of secondary (fill_factor_secondary)"
+        },
+        {
+          "name": "inc",
+          "ucd": "src.orbital.inclination",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Orbital inclination (inclination)"
+        },
+        {
+          "name": "omega",
+          "ucd": "src.orbital.periastron",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Argument of periastron (arg_periastron)"
+        },
+        {
+          "name": "Tratio",
+          "ucd": "phys.temperature",
+          "unit": "",
+          "datatype": "double",
+          "description": "Ratio of the effective temperatures (temperature_ratio)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0] Quality flag for the achieved NSS solution (flags)"
+        },
+        {
+          "name": "Teclp",
+          "ucd": "time.crossing",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Time of mid-eclipse of the primary by the secondary (ecl_time_primary)"
+        },
+        {
+          "name": "Tecls",
+          "ucd": "time.crossing",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Time of mid-eclipse of the secondary by the primary (ecl_time_secondary)"
+        },
+        {
+          "name": "Durp",
+          "ucd": "time.duration",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Duration of primary eclipse assuming spherical components (ecl_dur_primary)"
+        },
+        {
+          "name": "Durs",
+          "ucd": "time.duration",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Duration of secondary eclipse assuming spherical components (ecl_dur_secondary)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tboes",
+      "description": "Non-single-star orbital models for sources compatible with Combined eclipsing binary + spectroscopic orbital model (nss_two_body_orbit)",
+      "n_fields": 20,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[EclipsingSpectro] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (added by CDS) (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (added by CDS) (dec)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Vcm",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The velocity of the center of mass (center_of_mass_velocity)"
+        },
+        {
+          "name": "K1",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "Semi-amplitude of the center of mass (semi_amplitude_primary)"
+        },
+        {
+          "name": "MassRatio",
+          "ucd": "phys.mass;arith.ratio",
+          "unit": "",
+          "datatype": "double",
+          "description": "Mass ratio (mass_ratio)"
+        },
+        {
+          "name": "ffactp",
+          "ucd": "src.morph.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "Fill factor of primary (fill_factor_primary)"
+        },
+        {
+          "name": "ffacts",
+          "ucd": "src.morph.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "Fill factor of secondary (fill_factor_secondary)"
+        },
+        {
+          "name": "inc",
+          "ucd": "src.orbital.inclination",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Orbital inclination (inclination)"
+        },
+        {
+          "name": "omega",
+          "ucd": "src.orbital.periastron",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Argument of periastron (arg_periastron)"
+        },
+        {
+          "name": "Tratio",
+          "ucd": "phys.temperature",
+          "unit": "",
+          "datatype": "double",
+          "description": "Ratio of the effective temperatures (temperature_ratio)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "long",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "Teclp",
+          "ucd": "time.crossing",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Time of mid-eclipse of the primary by the secondary (ecl_time_primary)"
+        },
+        {
+          "name": "Tecls",
+          "ucd": "time.crossing",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Time of mid-eclipse of the secondary by the primary (ecl_time_secondary)"
+        },
+        {
+          "name": "Durp",
+          "ucd": "time.duration",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Duration of primary eclipse assuming spherical components (ecl_dur_primary)"
+        },
+        {
+          "name": "Durs",
+          "ucd": "time.duration",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Duration of secondary eclipse assuming spherical components (ecl_dur_secondary)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbooc",
+      "description": "Non-single-star orbital models for sources compatible with Orbital model for an astrometric binary with Campbell orbital elements (nss_two_body_orbit) (17-10-2022 version)",
+      "n_fields": 17,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[Orbital] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "ATI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element A (a_thiele_innes)"
+        },
+        {
+          "name": "BTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element B (b_thiele_innes)"
+        },
+        {
+          "name": "FTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element F (f_thiele_innes)"
+        },
+        {
+          "name": "GTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element G (g_thiele_innes)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbooac",
+      "description": "Non-single-star orbital models for sources compatible with Alternative orbital model mainly for low S/N systems with Campbell orbital elements (nss_two_body_orbit) (17-10-2022 version)",
+      "n_fields": 17,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[OrbitalAlternative Validated] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "ATI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element A (a_thiele_innes)"
+        },
+        {
+          "name": "BTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element B (b_thiele_innes)"
+        },
+        {
+          "name": "FTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element F (f_thiele_innes)"
+        },
+        {
+          "name": "GTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element G (g_thiele_innes)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbooavc",
+      "description": "Non-single-star orbital models for sources compatible with Alternative orbital model mainly for low S/N systems, with a subset containing suffix 'Validated' with Campbell orbital elements (nss_two_body_orbit) (17-10-2022 version)",
+      "n_fields": 17,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[OrbitalAlternative Validated] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "ATI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element A (a_thiele_innes)"
+        },
+        {
+          "name": "BTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element B (b_thiele_innes)"
+        },
+        {
+          "name": "FTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element F (f_thiele_innes)"
+        },
+        {
+          "name": "GTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element G (g_thiele_innes)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbootsc",
+      "description": "Non-single-star orbital models for sources compatible with Orbital model for a priori known systems with Campbell orbital elements (nss_two_body_orbit) (17-10-2022 version)",
+      "n_fields": 17,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[OrbitalTargetedSearch Validated] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "ATI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element A (a_thiele_innes)"
+        },
+        {
+          "name": "BTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element B (b_thiele_innes)"
+        },
+        {
+          "name": "FTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element F (f_thiele_innes)"
+        },
+        {
+          "name": "GTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element G (g_thiele_innes)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbootsvc",
+      "description": "Non-single-star orbital models for sources compatible with Orbital model for a priori known systems, with a subset containing suffix 'Validated' with Campbell orbital elements (nss_two_body_orbit) (17-10-2022 version)",
+      "n_fields": 17,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[OrbitalTargetedSearch Validated] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "ATI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element A (a_thiele_innes)"
+        },
+        {
+          "name": "BTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element B (b_thiele_innes)"
+        },
+        {
+          "name": "FTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element F (f_thiele_innes)"
+        },
+        {
+          "name": "GTI",
+          "ucd": "phys.angSize",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Thiele-Innes element G (g_thiele_innes)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbosb1",
+      "description": "Non-single-star orbital models for sources compatible with Single Lined Spectroscopic binary model (nss_two_body_orbit)",
+      "n_fields": 11,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[SB1] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (added by CDS) (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (added by CDS) (dec)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Vcm",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The velocity of the center of mass (center_of_mass_velocity)"
+        },
+        {
+          "name": "K1",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "Semi-amplitude of the center of mass (semi_amplitude_primary)"
+        },
+        {
+          "name": "omega",
+          "ucd": "src.orbital.periastron",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Argument of periastron (arg_periastron)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "int",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbosb1c",
+      "description": "Non-single-star orbital models for sources compatible with Single Lined Spectroscopic binary model with circular orbit (nss_two_body_orbit)",
+      "n_fields": 9,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[SB1C] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (added by CDS) (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (added by CDS) (dec)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "Vcm",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The velocity of the center of mass (center_of_mass_velocity)"
+        },
+        {
+          "name": "K1",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "Semi-amplitude of the center of mass (semi_amplitude_primary)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "int",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbosb2",
+      "description": "Non-single-star orbital models for sources compatible with Double Lined Spectroscopic binary model (nss_two_body_orbit)",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[SB2] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (added by CDS) (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (added by CDS) (dec)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "ecc",
+          "ucd": "src.orbital.eccentricity",
+          "unit": "",
+          "datatype": "double",
+          "description": "eccentricity (eccentricity)"
+        },
+        {
+          "name": "Vcm",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The velocity of the center of mass (center_of_mass_velocity)"
+        },
+        {
+          "name": "K1",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "Semi-amplitude of the center of mass (semi_amplitude_primary)"
+        },
+        {
+          "name": "K2",
+          "ucd": "spect.dopplerVeloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The semiamplitude of the radial velocity curve for second component (semi_amplitude_secondary)"
+        },
+        {
+          "name": "omega",
+          "ucd": "src.orbital.periastron",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Argument of periastron (arg_periastron)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "int",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/tbosb2c",
+      "description": "Non-single-star orbital models for sources compatible with Double Lined Spectroscopic binary model with circular orbit (nss_two_body_orbit)",
+      "n_fields": 10,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[SB2C] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (added by CDS) (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (added by CDS) (dec)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital Period (period)"
+        },
+        {
+          "name": "Tperi",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Periastron epoch relative to 2016.0 (t_periastron)"
+        },
+        {
+          "name": "Vcm",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The velocity of the center of mass (center_of_mass_velocity)"
+        },
+        {
+          "name": "K1",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "Semi-amplitude of the center of mass (semi_amplitude_primary)"
+        },
+        {
+          "name": "K2",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "The semiamplitude of the radial velocity curve for second component (semi_amplitude_secondary)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "int",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/acc7",
+      "description": "Non-single-star astrometric models for sources having a non-linear proper motion which is compatible with an acceleration solution, Acceleration model with 7 parameters (nss_acceleration_astro 7)",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[Acceleration7] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax.trig;stat.mean",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra;stat.mean",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec;stat.mean",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "dpmRA",
+          "ucd": "phys.acceleration",
+          "unit": "mas.yr**-2",
+          "datatype": "double",
+          "description": "Acceleration in RA (accel_ra)"
+        },
+        {
+          "name": "dpmDE",
+          "ucd": "phys.acceleration",
+          "unit": "mas.yr**-2",
+          "datatype": "double",
+          "description": "Acceleration in DEC (accel_dec)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.qual",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/acc9",
+      "description": "Non-single-star astrometric models for sources having a non-linear proper motion which is compatible with an acceleration solution, Acceleration model with 9 parameters (nss_acceleration_astro 9)",
+      "n_fields": 14,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[Acceleration9] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax.trig;stat.mean",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra;stat.mean",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec;stat.mean",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "dpmRA",
+          "ucd": "phys.acceleration",
+          "unit": "mas.yr**-2",
+          "datatype": "double",
+          "description": "Acceleration in RA (accel_ra)"
+        },
+        {
+          "name": "dpmDE",
+          "ucd": "phys.acceleration",
+          "unit": "mas.yr**-2",
+          "datatype": "double",
+          "description": "Acceleration in DEC (accel_dec)"
+        },
+        {
+          "name": "ddpmRA",
+          "ucd": "phys.acceleration",
+          "unit": "mas.yr**-3",
+          "datatype": "double",
+          "description": "Time derivative of the acceleration in RA (deriv_accel_ra)"
+        },
+        {
+          "name": "ddpmDE",
+          "ucd": "phys.acceleration",
+          "unit": "mas.yr**-3",
+          "datatype": "double",
+          "description": "Time derivative of the acceleration in DE (deriv_accel_dec)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.qual",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "I/357/linspec1",
+      "description": "Non-single-star orbital models for spectroscopic binaries compatible with single lined first degree trend (nss_non_linear_spectro, 1)",
+      "n_fields": 7,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[FirstDegreeTrendSB1] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "Velmean",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "Mean velocity (mean_velocity)"
+        },
+        {
+          "name": "dVel/dt",
+          "ucd": "phys.acceleration",
+          "unit": "km.s**-1.d**-1",
+          "datatype": "double",
+          "description": "First order derivative of the velocity (first_deriv_velocity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.qual",
+          "unit": "",
+          "datatype": "int",
+          "description": "Quality flag for the achieved NSS solution (flags) (0, 8192 or 4210688) (G2)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/linspec2",
+      "description": "Non-single-star orbital models for spectroscopic binaries compatible with single lined second degree trend (nss_non_linear_spectro, 2)",
+      "n_fields": 8,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[SecondDegreeTrendSB1] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "Velmean",
+          "ucd": "phys.veloc",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "Mean velocity (mean_velocity)"
+        },
+        {
+          "name": "dVel/dt",
+          "ucd": "phys.acceleration",
+          "unit": "km.s**-1.d**-1",
+          "datatype": "double",
+          "description": "First order derivative of the velocity (first_deriv_velocity)"
+        },
+        {
+          "name": "dVel/dt2",
+          "ucd": "phys.acceleration",
+          "unit": "km.s**-1.d**-2",
+          "datatype": "double",
+          "description": "Second order derivative of the velocity (second_deriv_velocity)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.qual",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags) (0 or 8192) (G2)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        }
+      ]
+    },
+    {
+      "table": "I/357/vimfl",
+      "description": "Non-single-star models for sources compatible with an Variability Induced Mover (vim) solution (nss_vin_fl)",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source Identifier (source_id)"
+        },
+        {
+          "name": "NSSmodel",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "char",
+          "description": "[FIMV] NSS model adopted (nss_solution_type)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax.trig;stat.mean",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra;stat.mean",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec;stat.mean",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "RAVIM",
+          "ucd": "pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "VIM coordinate in RA (vim_d_ra) (1)"
+        },
+        {
+          "name": "DEVIM",
+          "ucd": "pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "VIM coordinate in DEC (vim_d_dec) (1)"
+        },
+        {
+          "name": "Flags",
+          "ucd": "meta.code.qual",
+          "unit": "",
+          "datatype": "short",
+          "description": "Quality flag for the achieved NSS solution (flags) (G2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    }
+  ]
+}

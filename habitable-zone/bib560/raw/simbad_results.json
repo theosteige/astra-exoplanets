@@ -1,0 +1,748 @@
+{
+  "schema_ok": true,
+  "basic_KIC_8845205": {
+    "data": {
+      "metadata": [
+        {
+          "name": "oid",
+          "description": "Object internal identifier",
+          "datatype": "LONG",
+          "ucd": "meta.record"
+        },
+        {
+          "name": "main_id",
+          "description": "Main identifier for an object",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "meta.id;meta.main",
+          "utype": "mango:MangoObject.identifier"
+        },
+        {
+          "name": "otype",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class",
+          "utype": "mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]"
+        },
+        {
+          "name": "otype_txt",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class"
+        },
+        {
+          "name": "ra",
+          "description": "Right ascension",
+          "datatype": "DOUBLE",
+          "unit": "deg",
+          "ucd": "pos.eq.ra;meta.main",
+          "utype": "mango:EpochPosition.longitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "dec",
+          "description": "Declination",
+          "datatype": "DOUBLE",
+          "unit": "deg",
+          "ucd": "pos.eq.dec;meta.main",
+          "utype": "mango:EpochPosition.latitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "plx_value",
+          "description": "Parallax",
+          "datatype": "DOUBLE",
+          "unit": "mas",
+          "ucd": "pos.parallax.trig",
+          "utype": "mango:EpochPosition.parallax[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "plx_err",
+          "description": "Parallax error",
+          "datatype": "FLOAT",
+          "unit": "mas",
+          "ucd": "stat.error;pos.parallax.trig"
+        },
+        {
+          "name": "pmra",
+          "description": "Proper motion in RA",
+          "datatype": "DOUBLE",
+          "unit": "mas.yr-1",
+          "ucd": "pos.pm;pos.eq.ra",
+          "utype": "mango:EpochPosition.pmLongitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "pmdec",
+          "description": "Proper motion in DEC",
+          "datatype": "DOUBLE",
+          "unit": "mas.yr-1",
+          "ucd": "pos.pm;pos.eq.dec",
+          "utype": "mango:EpochPosition.pmLatitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "sp_type",
+          "description": "MK spectral type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.spType"
+        },
+        {
+          "name": "sp_bibcode",
+          "description": "spectral type reference",
+          "datatype": "CHAR",
+          "arraysize": "19",
+          "ucd": "meta.bib.bibcode;src.spType"
+        },
+        {
+          "name": "nbref",
+          "description": "number of references",
+          "datatype": "INT",
+          "ucd": "meta.bib;arith.sum"
+        },
+        {
+          "name": "matched_id",
+          "description": "Identifier",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "meta.id"
+        }
+      ],
+      "data": [
+        [
+          7822122,
+          "Kepler-560",
+          "PM*",
+          "PM*",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          "M3V",
+          "2012ApJ...750L..37M",
+          70,
+          "2MASS J20004946+4501053"
+        ],
+        [
+          7822122,
+          "Kepler-560",
+          "PM*",
+          "PM*",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          "M3V",
+          "2012ApJ...750L..37M",
+          70,
+          "Gaia DR3 2082162147537254400"
+        ],
+        [
+          7822122,
+          "Kepler-560",
+          "PM*",
+          "PM*",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          "M3V",
+          "2012ApJ...750L..37M",
+          70,
+          "Kepler-560"
+        ],
+        [
+          7822122,
+          "Kepler-560",
+          "PM*",
+          "PM*",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          "M3V",
+          "2012ApJ...750L..37M",
+          70,
+          "KIC 8845205"
+        ],
+        [
+          7822122,
+          "Kepler-560",
+          "PM*",
+          "PM*",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          "M3V",
+          "2012ApJ...750L..37M",
+          70,
+          "KOI-463"
+        ],
+        [
+          7822122,
+          "Kepler-560",
+          "PM*",
+          "PM*",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          "M3V",
+          "2012ApJ...750L..37M",
+          70,
+          "TIC 239275865"
+        ]
+      ]
+    },
+    "error": null
+  },
+  "basic_KIC_8845251": {
+    "data": {
+      "metadata": [
+        {
+          "name": "oid",
+          "description": "Object internal identifier",
+          "datatype": "LONG",
+          "ucd": "meta.record"
+        },
+        {
+          "name": "main_id",
+          "description": "Main identifier for an object",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "meta.id;meta.main",
+          "utype": "mango:MangoObject.identifier"
+        },
+        {
+          "name": "otype",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class",
+          "utype": "mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]"
+        },
+        {
+          "name": "otype_txt",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class"
+        },
+        {
+          "name": "ra",
+          "description": "Right ascension",
+          "datatype": "DOUBLE",
+          "unit": "deg",
+          "ucd": "pos.eq.ra;meta.main",
+          "utype": "mango:EpochPosition.longitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "dec",
+          "description": "Declination",
+          "datatype": "DOUBLE",
+          "unit": "deg",
+          "ucd": "pos.eq.dec;meta.main",
+          "utype": "mango:EpochPosition.latitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "plx_value",
+          "description": "Parallax",
+          "datatype": "DOUBLE",
+          "unit": "mas",
+          "ucd": "pos.parallax.trig",
+          "utype": "mango:EpochPosition.parallax[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "plx_err",
+          "description": "Parallax error",
+          "datatype": "FLOAT",
+          "unit": "mas",
+          "ucd": "stat.error;pos.parallax.trig"
+        },
+        {
+          "name": "pmra",
+          "description": "Proper motion in RA",
+          "datatype": "DOUBLE",
+          "unit": "mas.yr-1",
+          "ucd": "pos.pm;pos.eq.ra",
+          "utype": "mango:EpochPosition.pmLongitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "pmdec",
+          "description": "Proper motion in DEC",
+          "datatype": "DOUBLE",
+          "unit": "mas.yr-1",
+          "ucd": "pos.pm;pos.eq.dec",
+          "utype": "mango:EpochPosition.pmLatitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "sp_type",
+          "description": "MK spectral type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.spType"
+        },
+        {
+          "name": "sp_bibcode",
+          "description": "spectral type reference",
+          "datatype": "CHAR",
+          "arraysize": "19",
+          "ucd": "meta.bib.bibcode;src.spType"
+        },
+        {
+          "name": "nbref",
+          "description": "number of references",
+          "datatype": "INT",
+          "ucd": "meta.bib;arith.sum"
+        },
+        {
+          "name": "matched_id",
+          "description": "Identifier",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "meta.id"
+        }
+      ],
+      "data": [
+        [
+          11480221,
+          "Kepler-560B",
+          "PM*",
+          "PM*",
+          300.22174186560994,
+          45.016009745299996,
+          8.854,
+          0.2281,
+          82.926,
+          19.069,
+          null,
+          null,
+          4,
+          "KIC 8845251"
+        ]
+      ]
+    },
+    "error": null
+  },
+  "cone_60arcsec": {
+    "data": {
+      "metadata": [
+        {
+          "name": "oid",
+          "description": "Object internal identifier",
+          "datatype": "LONG",
+          "ucd": "meta.record"
+        },
+        {
+          "name": "main_id",
+          "description": "Main identifier for an object",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "meta.id;meta.main",
+          "utype": "mango:MangoObject.identifier"
+        },
+        {
+          "name": "otype",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class",
+          "utype": "mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]"
+        },
+        {
+          "name": "otype_txt",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class"
+        },
+        {
+          "name": "ra",
+          "description": "Right ascension",
+          "datatype": "DOUBLE",
+          "unit": "deg",
+          "ucd": "pos.eq.ra;meta.main",
+          "utype": "mango:EpochPosition.longitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "dec",
+          "description": "Declination",
+          "datatype": "DOUBLE",
+          "unit": "deg",
+          "ucd": "pos.eq.dec;meta.main",
+          "utype": "mango:EpochPosition.latitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "plx_value",
+          "description": "Parallax",
+          "datatype": "DOUBLE",
+          "unit": "mas",
+          "ucd": "pos.parallax.trig",
+          "utype": "mango:EpochPosition.parallax[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "plx_err",
+          "description": "Parallax error",
+          "datatype": "FLOAT",
+          "unit": "mas",
+          "ucd": "stat.error;pos.parallax.trig"
+        },
+        {
+          "name": "pmra",
+          "description": "Proper motion in RA",
+          "datatype": "DOUBLE",
+          "unit": "mas.yr-1",
+          "ucd": "pos.pm;pos.eq.ra",
+          "utype": "mango:EpochPosition.pmLongitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "pmdec",
+          "description": "Proper motion in DEC",
+          "datatype": "DOUBLE",
+          "unit": "mas.yr-1",
+          "ucd": "pos.pm;pos.eq.dec",
+          "utype": "mango:EpochPosition.pmLatitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+        },
+        {
+          "name": "sp_type",
+          "description": "MK spectral type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.spType"
+        },
+        {
+          "name": "sp_bibcode",
+          "description": "spectral type reference",
+          "datatype": "CHAR",
+          "arraysize": "19",
+          "ucd": "meta.bib.bibcode;src.spType"
+        },
+        {
+          "name": "nbref",
+          "description": "number of references",
+          "datatype": "INT",
+          "ucd": "meta.bib;arith.sum"
+        },
+        {
+          "name": "sep_arcsec",
+          "datatype": "DOUBLE"
+        }
+      ],
+      "data": [
+        [
+          7822122,
+          "Kepler-560",
+          "PM*",
+          "PM*",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          "M3V",
+          "2012ApJ...750L..37M",
+          70,
+          0
+        ],
+        [
+          8998132,
+          "Kepler-560b",
+          "Pl",
+          "Pl",
+          300.20612809693,
+          45.01815907006,
+          9.1387,
+          0.0173,
+          84.708,
+          18.854,
+          null,
+          null,
+          36,
+          0
+        ],
+        [
+          30992832,
+          "Gaia DR3 2082162044458037504",
+          "Pe*",
+          "Pe*",
+          300.2090357895633,
+          45.01231803959417,
+          0.0648,
+          0.0154,
+          -3.299,
+          0.153,
+          null,
+          null,
+          1,
+          22.29174141261036
+        ],
+        [
+          153229,
+          "TYC 3558-2489-1",
+          "*",
+          "*",
+          300.20655626492,
+          45.02445803999,
+          1.2787,
+          0.0093,
+          -4.283,
+          -27.742,
+          null,
+          null,
+          8,
+          22.702451148305187
+        ],
+        [
+          11480221,
+          "Kepler-560B",
+          "PM*",
+          "PM*",
+          300.22174186560994,
+          45.016009745299996,
+          8.854,
+          0.2281,
+          82.926,
+          19.069,
+          null,
+          null,
+          4,
+          40.480681738037276
+        ],
+        [
+          7956354,
+          "KOI-7098",
+          "EB*",
+          "EB*",
+          300.20991676565,
+          45.00305247277,
+          0.6212,
+          0.0111,
+          -1.157,
+          -4.33,
+          "F2II",
+          "2016A&A...594A..39F",
+          17,
+          55.23198206426269
+        ]
+      ]
+    },
+    "error": null
+  },
+  "idents_KIC_8845205": {
+    "data": {
+      "metadata": [
+        {
+          "name": "oidref",
+          "description": "Object internal identifier",
+          "datatype": "LONG",
+          "ucd": "meta.record"
+        },
+        {
+          "name": "id",
+          "description": "Identifier",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "meta.id"
+        }
+      ],
+      "data": [
+        [
+          7822122,
+          "2MASS J20004946+4501053"
+        ],
+        [
+          7822122,
+          "AP J20004946+4501053"
+        ],
+        [
+          7822122,
+          "Gaia DR2 2082162147537254400"
+        ],
+        [
+          7822122,
+          "Gaia DR3 2082162147537254400"
+        ],
+        [
+          7822122,
+          "Kepler-560"
+        ],
+        [
+          7822122,
+          "KIC 8845205"
+        ],
+        [
+          7822122,
+          "KOI-463"
+        ],
+        [
+          7822122,
+          "TIC 239275865"
+        ],
+        [
+          7822122,
+          "UCAC4 676-078400"
+        ]
+      ]
+    },
+    "error": null
+  },
+  "otypes_KIC_8845205": {
+    "data": {
+      "metadata": [
+        {
+          "name": "oidref",
+          "description": "Object internal identifier",
+          "datatype": "LONG",
+          "ucd": "meta.record"
+        },
+        {
+          "name": "otype",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class"
+        }
+      ],
+      "data": [
+        [
+          7822122,
+          "*"
+        ],
+        [
+          7822122,
+          "*"
+        ],
+        [
+          7822122,
+          "Er*"
+        ],
+        [
+          7822122,
+          "ev"
+        ],
+        [
+          7822122,
+          "NIR"
+        ],
+        [
+          7822122,
+          "PM*"
+        ],
+        [
+          7822122,
+          "Ro*"
+        ],
+        [
+          7822122,
+          "Ro*"
+        ]
+      ]
+    },
+    "error": null
+  },
+  "refs_KIC_8845205": {
+    "data": null,
+    "error": "HTTP Error 400: 400"
+  },
+  "idents_KIC_8845251": {
+    "data": {
+      "metadata": [
+        {
+          "name": "oidref",
+          "description": "Object internal identifier",
+          "datatype": "LONG",
+          "ucd": "meta.record"
+        },
+        {
+          "name": "id",
+          "description": "Identifier",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "meta.id"
+        }
+      ],
+      "data": [
+        [
+          11480221,
+          "2MASS J20005320+4500575"
+        ],
+        [
+          11480221,
+          "Gaia DR2 2082162147537267456"
+        ],
+        [
+          11480221,
+          "Gaia DR3 2082162147537267456"
+        ],
+        [
+          11480221,
+          "Kepler-560B"
+        ],
+        [
+          11480221,
+          "KIC 8845251"
+        ],
+        [
+          11480221,
+          "TIC 239275856"
+        ],
+        [
+          11480221,
+          "UCAC4 676-078416"
+        ]
+      ]
+    },
+    "error": null
+  },
+  "otypes_KIC_8845251": {
+    "data": {
+      "metadata": [
+        {
+          "name": "oidref",
+          "description": "Object internal identifier",
+          "datatype": "LONG",
+          "ucd": "meta.record"
+        },
+        {
+          "name": "otype",
+          "description": "Object type",
+          "datatype": "CHAR",
+          "arraysize": "*",
+          "ucd": "src.class"
+        }
+      ],
+      "data": [
+        [
+          11480221,
+          "*"
+        ],
+        [
+          11480221,
+          "NIR"
+        ],
+        [
+          11480221,
+          "PM*"
+        ]
+      ]
+    },
+    "error": null
+  },
+  "refs_KIC_8845251": {
+    "data": null,
+    "error": "HTTP Error 400: 400"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "catalog": "J/AJ/157/218",
+  "tables": [
+    {
+      "table": "J/AJ/157/218/table2",
+      "desc": "Parameters of the host stars",
+      "cols": [
+        "KIC",
+        "f_KIC",
+        "more",
+        "Teff",
+        "log(g)",
+        "[Fe/H]",
+        "M*",
+        "R*",
+        "logAge",
+        "Source",
+        "D-Teff",
+        "D-log(g)",
+        "D-[Fe/H]",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "[1717722/12454613] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "f_KIC",
+          "desc": "Flag on KIC (G1)"
+        },
+        {
+          "name": "more",
+          "desc": "indicates data in Table 3 for this system"
+        },
+        {
+          "name": "Teff",
+          "desc": "[3942/9431] Effective temperature from isochrone fit"
+        },
+        {
+          "name": "log(g)",
+          "desc": "[2.71/4.69] Log surface gravity from isochrone fit"
+        },
+        {
+          "name": "[Fe/H]",
+          "desc": "[-0.47/0.2] Metallicity from isochrone fit"
+        },
+        {
+          "name": "M*",
+          "desc": "[0.59/2.65] Stellar mass from isochrone fit"
+        },
+        {
+          "name": "R*",
+          "desc": "[0.574/12] Stellar radius from isochrone fit"
+        },
+        {
+          "name": "logAge",
+          "desc": "[8.6/10.1] Log stellar age from isochrone fit"
+        },
+        {
+          "name": "Source",
+          "desc": "Spectroscopic parameter source (1)"
+        },
+        {
+          "name": "D-Teff",
+          "desc": "[4227/8080]? Effective temperature from Source"
+        },
+        {
+          "name": "D-log(g)",
+          "desc": "[2.96/4.6]? Log surface gravity from Source"
+        },
+        {
+          "name": "D-[Fe/H]",
+          "desc": "[-0.67/0.26]? Metallicity from Source"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/157/218/table3",
+      "desc": "Parameters of the systems in the clean sample",
+      "cols": [
+        "KIC",
+        "f_KIC",
+        "KOI",
+        "f_KOI",
+        "Kepler",
+        "n_Kepler",
+        "Kpmag",
+        "M*",
+        "R*",
+        "Rp",
+        "t0",
+        "P",
+        "b",
+        "e"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "[3111510/12454613] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "f_KIC",
+          "desc": "Flag on KIC (G1)"
+        },
+        {
+          "name": "KOI",
+          "desc": "[99/8151]? Kepler Object of Interest identifier"
+        },
+        {
+          "name": "f_KOI",
+          "desc": "[*] Flag on KOI (1)"
+        },
+        {
+          "name": "Kepler",
+          "desc": "[150/1475]? Kepler system number"
+        },
+        {
+          "name": "n_Kepler",
+          "desc": "FP if false positive, nothing if candidate"
+        },
+        {
+          "name": "Kpmag",
+          "desc": "[10.6/15.9] Apparent Kepler band magnitude"
+        },
+        {
+          "name": "M*",
+          "desc": "[0.59/2.3] Median stellar mass"
+        },
+        {
+          "name": "R*",
+          "desc": "[0.582/3] Median stellar radius"
+        },
+        {
+          "name": "Rp",
+          "desc": "[2.4/14] Median planetary radius"
+        },
+        {
+          "name": "t0",
+          "desc": "[140.049/1557.302] Median BKJD of mid transit"
+        },
+        {
+          "name": "P",
+          "desc": "[307.554/8000] Median orbital period"
+        },
+        {
+          "name": "b",
+          "desc": "[0.14/0.94] Median impact parameter"
+        },
+        {
+          "name": "e",
+          "desc": "[0.06/0.92] Median eccentricity"
+        }
+      ]
+    }
+  ]
+}

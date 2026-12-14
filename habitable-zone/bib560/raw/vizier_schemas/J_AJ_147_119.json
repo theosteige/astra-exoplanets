@@ -1,0 +1,236 @@
+{
+  "catalog": "J/AJ/147/119",
+  "tables": [
+    {
+      "table": "J/AJ/147/119/table1",
+      "description": "Kepler Objects of Interest (KOI), Kepler Eclipsing Binaries (KEB), and Ground-based Eclipsing Binaries (GEB) properties",
+      "n_fields": 15,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "Type",
+          "ucd": "src.class",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source type (KOI, KEB, or GEB) (1)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "? Number of the Kepler Object of Interest"
+        },
+        {
+          "name": "FP",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "VizieR added column, not part of original data"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "? Kepler Input Catalog identifier (V/133)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Period"
+        },
+        {
+          "name": "BJD",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Barycentric Julian Date of minimum (BJD-2400000)"
+        },
+        {
+          "name": "Depth",
+          "ucd": "phys.absorption.opticalDepth",
+          "unit": "(10-6)",
+          "datatype": "int",
+          "description": "? Eclipse depth"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Kepler magnitude"
+        },
+        {
+          "name": "RAh",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Hour of Right Ascension (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        },
+        {
+          "name": "KCat",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the results from previous Kepler catalogs"
+        },
+        {
+          "name": "B11",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the data from Borucki et al. 2011 (cat. J/ApJ/736/19)"
+        },
+        {
+          "name": "S11",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the data from Slawson et al. 2011 (cat. J/AJ/142/160)"
+        },
+        {
+          "name": "SimbadName",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "float",
+          "description": "Simbad column added by the CDS"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/147/119/table2",
+      "description": "The 685 False Positive (FP) KOIs, parents, and properties",
+      "n_fields": 16,
+      "fields": [
+        {
+          "name": "Cont",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "Contamination mechanism (1)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "False Positive Kepler Object of Interest number"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "False Positive Kepler Input Catalog number"
+        },
+        {
+          "name": "PName",
+          "ucd": "meta.id.assoc",
+          "unit": "",
+          "datatype": "char",
+          "description": "Name of the most likely parent (we refer to the contaminating source as the \"parent\")"
+        },
+        {
+          "name": "n_PName",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "Primary or secondary eclipse (G1)"
+        },
+        {
+          "name": "PKIC",
+          "ucd": "meta.id.assoc",
+          "unit": "",
+          "datatype": "int",
+          "description": "KIC number of the most likely parent"
+        },
+        {
+          "name": "P",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display the properties on Table1 for the most likely parent"
+        },
+        {
+          "name": "P1:P2",
+          "ucd": "time.period",
+          "unit": "",
+          "datatype": "char",
+          "description": "Period ratio (fraction)"
+        },
+        {
+          "name": "Dist",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[2/43000] Distance between the objects"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "Kepler magnitude of the most likely parent"
+        },
+        {
+          "name": "dmag",
+          "ucd": "meta.id.parent;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "Magnitude difference between the KOI and the most likely parent"
+        },
+        {
+          "name": "D2/D1",
+          "ucd": "phot.flux.density;arith.ratio",
+          "unit": "",
+          "datatype": "float",
+          "description": "Depth ratio (D2/D1) of the KOI and the most likely parent"
+        },
+        {
+          "name": "F",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/3] Unique situation flag (2)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from SIMBAD database (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from SIMBAD database (declination part)"
+        }
+      ]
+    }
+  ]
+}

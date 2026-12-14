@@ -1,0 +1,180 @@
+{
+  "catalog": "J/ApJ/835/75",
+  "tables": [
+    {
+      "table": "J/ApJ/835/75/table2",
+      "description": "Selected common proper motion (CPM) stars in the Kepler field",
+      "n_fields": 24,
+      "fields": [
+        {
+          "name": "Num",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/102] Running CPM Pair number"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler Input Catalog number"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "float",
+          "description": "[-123.8/124.1] Proper motion in RA"
+        },
+        {
+          "name": "e_pmRA",
+          "ucd": "stat.error;pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "float",
+          "description": "[0/6] Error in pmRA"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "float",
+          "description": "[-178.8/227.1] Proper motion in DE"
+        },
+        {
+          "name": "e_pmDE",
+          "ucd": "stat.error;pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "float",
+          "description": "[0/6.4] Error in pmDE"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[6/577] Separation of components A and B"
+        },
+        {
+          "name": "Irp",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "short",
+          "description": "[10/99] Relative common proper motion probability"
+        },
+        {
+          "name": "gmag",
+          "ucd": "phot.mag;em.opt.B",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[7.9/19] The g band magnitude on the KIC system"
+        },
+        {
+          "name": "g-Ks",
+          "ucd": "phot.color;em.opt;em.IR",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.6/6.2] The g-K color index"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0/55.2] Rotation period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0/15] Uncertainty in Per"
+        },
+        {
+          "name": "Var",
+          "ucd": "src.var.amplitude",
+          "unit": "(10-6)",
+          "datatype": "float",
+          "description": "[0/40360] Amplitude of correlated variability (V)"
+        },
+        {
+          "name": "e_Var",
+          "ucd": "stat.error",
+          "unit": "(10-6)",
+          "datatype": "float",
+          "description": "[0.3/4744] Uncertainty in Var"
+        },
+        {
+          "name": "NQ",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/18] Number of Kepler quarters"
+        },
+        {
+          "name": "Type",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Autocorrelation function type (1)"
+        },
+        {
+          "name": "USNO-B",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the USNO-B1.0 data (I/284) within 1\""
+        },
+        {
+          "name": "UCAC4",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the UCAC4 data (I/322) within 2\""
+        },
+        {
+          "name": "URAT1",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the URAT1 data (I/329) within 2\""
+        },
+        {
+          "name": "TYC2",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the Tycho-2 data (I/259) within 1\""
+        },
+        {
+          "name": "PPMXL",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the PPMXL data (I/317) within 1\""
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC stars from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC stars from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,733 @@
+{
+  "catalog": "J/AJ/152/8",
+  "tables": [
+    {
+      "table": "J/AJ/152/8/table1",
+      "description": "Kepler objects of interest",
+      "n_fields": 20,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "Type",
+          "ucd": "meta.code.class",
+          "unit": "",
+          "datatype": "char",
+          "description": "Candidate type (C=Candidate or confirmed planet host, FP=False Positive)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "Kepler Object of Interest number"
+        },
+        {
+          "name": "Prop",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of properties for this candidate binary system (table7)"
+        },
+        {
+          "name": "I/PSF",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)"
+        },
+        {
+          "name": "Iml",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging detection limits (table4)"
+        },
+        {
+          "name": "NRMl",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 NRM detection limits (table2)"
+        },
+        {
+          "name": "NRMc",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a Keck/NIRC2 NRM candidate companion (table3)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Hour of Right Ascension (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Degree of Declination (J2000)"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[7.84/17.48] Kepler magnitude (m_Kp_)"
+        },
+        {
+          "name": "Ksmag",
+          "ucd": "phot.mag;em.IR.K",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[6.49/13.56] 2MASS Ks band magnitude (m_Ks_)"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3068/9071] Effective temperature (T_eff_)"
+        },
+        {
+          "name": "Mass1",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.125/1.849] Primary mass (M_prim_)"
+        },
+        {
+          "name": "UDist",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "float",
+          "description": "[33.9/2761.6] Uncorrected distance (1)"
+        },
+        {
+          "name": "CDist",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "float",
+          "description": "[33.9/2764.3] Corrected distance (1)"
+        },
+        {
+          "name": "Kepler",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "short",
+          "description": "? Kepler number when available (for the hosts of confirmed planets)"
+        },
+        {
+          "name": "OName",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Other name"
+        },
+        {
+          "name": "V/133",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display the data from the Kepler Input Catalog (cat. V/133) within 1.5''"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/152/8/table2",
+      "description": "Keck/NIRC2 Non-Redundant aperture Masking (NRM) detection limits",
+      "n_fields": 13,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "Kepler Object of Interest number"
+        },
+        {
+          "name": "Prop",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of properties for this candidate binary system (table7)"
+        },
+        {
+          "name": "I/PSF",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)"
+        },
+        {
+          "name": "Iml",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging detection limits (table4)"
+        },
+        {
+          "name": "P",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Indicates stellar parameters (table1)"
+        },
+        {
+          "name": "NRMc",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a Keck/NIRC2 NRM candidate companion (table3)"
+        },
+        {
+          "name": "MJD",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Modified Julian Date of the observation"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "UT date of the observation"
+        },
+        {
+          "name": "Nf",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "[3/18] Number of frames obtained (N_frames_)"
+        },
+        {
+          "name": "L15",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0/4.12] Magnitude limit at 15mas projected separation"
+        },
+        {
+          "name": "L20",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/4.85] Magnitude limit at 20mas projected separation"
+        },
+        {
+          "name": "L30",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.33/5.78] Magnitude limit at 30mas projected separation"
+        },
+        {
+          "name": "L40-160",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.55/6] Magnitude limit between 40-160mas projected separation"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/152/8/table3",
+      "description": "Keck/NIRC2 Non-Redundant aperture Masking (NRM) candidate companions",
+      "n_fields": 14,
+      "fields": [
+        {
+          "name": "Type",
+          "ucd": "meta.code.class",
+          "unit": "",
+          "datatype": "char",
+          "description": "Candidate type (C=Candidate, FP=False Positive, or DD=Duplicate Detection)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "Kepler Object of Interest number"
+        },
+        {
+          "name": "m_KOI",
+          "ucd": "meta.code.multip",
+          "unit": "",
+          "datatype": "char",
+          "description": "KOI multiplicity (1)"
+        },
+        {
+          "name": "Prop",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of properties for this candidate binary system (table7)"
+        },
+        {
+          "name": "I/PSF",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)"
+        },
+        {
+          "name": "Iml",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging detection limits (table4)"
+        },
+        {
+          "name": "NRMl",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 NRM detection limits (table2)"
+        },
+        {
+          "name": "MJD",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Modified Julian Date of the observation"
+        },
+        {
+          "name": "dKmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.001/5.39] Magnitude difference in K' band ({Delta}K')"
+        },
+        {
+          "name": "e_dKmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.006/0.456] Error in dKmag"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "mas",
+          "datatype": "float",
+          "description": "[16.089/208.52] Separation {rho}"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "mas",
+          "datatype": "float",
+          "description": "[0.08/7.1] Error in Sep"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "[3.229/348.651] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "[0.087/4.71] Error in PA"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/152/8/table4",
+      "description": "Keck/NIRC2 imaging detection limits",
+      "n_fields": 21,
+      "fields": [
+        {
+          "name": "Type",
+          "ucd": "meta.code.class",
+          "unit": "",
+          "datatype": "char",
+          "description": "Candidate type (C=Candidate, FP=False Positive)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "Kepler Object of Interest number"
+        },
+        {
+          "name": "Prop",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of properties for this candidate binary system (table7)"
+        },
+        {
+          "name": "I/PSF",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)"
+        },
+        {
+          "name": "NRMl",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 NRM detection limits (table2)"
+        },
+        {
+          "name": "NRMc",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a Keck/NIRC2 NRM candidate companion (table3)"
+        },
+        {
+          "name": "MJD",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Modified Julian Date of the observation"
+        },
+        {
+          "name": "Filt",
+          "ucd": "instr.setup;instr.filter",
+          "unit": "",
+          "datatype": "char",
+          "description": "Filter used (K_c_ or K_p_)"
+        },
+        {
+          "name": "Inst",
+          "ucd": "instr.setup",
+          "unit": "",
+          "datatype": "char",
+          "description": "Instrument (coronagraph) used (C06)"
+        },
+        {
+          "name": "Nf",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/17] Number of frames obtained (N_fram_)"
+        },
+        {
+          "name": "Tint",
+          "ucd": "time.epoch",
+          "unit": "s",
+          "datatype": "float",
+          "description": "[10/340] Integration time (t_int_)"
+        },
+        {
+          "name": "L150",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[2.9/6.9]? Magnitude limit at 150mas projected separation"
+        },
+        {
+          "name": "L200",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[3.6/7.6]? Magnitude limit at 200mas projected separation"
+        },
+        {
+          "name": "L250",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[3.8/7.7]? Magnitude limit at 250mas projected separation"
+        },
+        {
+          "name": "L300",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[4/8]? Magnitude limit at 300mas projected separation"
+        },
+        {
+          "name": "L400",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[4.6/8.8] Magnitude limit at 400mas projected separation"
+        },
+        {
+          "name": "L500",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[4.6/9] Magnitude limit at 500mas projected separation"
+        },
+        {
+          "name": "L700",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[3.7/10] Magnitude limit at 700mas projected separation"
+        },
+        {
+          "name": "L1000",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[4.6/10.7] Magnitude limit at 1000mas projected separation"
+        },
+        {
+          "name": "L1500",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[5/12.1] Magnitude limit at 1500mas projected separation"
+        },
+        {
+          "name": "L2000",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[4.9/12.7] Magnitude limit at 2000mas projected separation"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/152/8/companions",
+      "description": "Keck/NIRC2 imaging (table5), and Keck/NIRC2 PSF-fitting (table6) candidate companions",
+      "n_fields": 19,
+      "fields": [
+        {
+          "name": "Gr",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Keck/NIRC2 group: imaging (Img), or Keck/NIRC2 PSF-fitting (PSF)"
+        },
+        {
+          "name": "Type",
+          "ucd": "meta.code.class",
+          "unit": "",
+          "datatype": "char",
+          "description": "Candidate type (C=Candidate, FP=False Positive, or DD=Duplicate Detection) (1)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "Kepler Object of Interest number"
+        },
+        {
+          "name": "m_KOI",
+          "ucd": "meta.code.multip",
+          "unit": "",
+          "datatype": "char",
+          "description": "KOI multiplicity"
+        },
+        {
+          "name": "Prop",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of properties for this candidate binary system (table7)"
+        },
+        {
+          "name": "Iml",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging detection limits (table4)"
+        },
+        {
+          "name": "NRMl",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 NRM detection limits (table2)"
+        },
+        {
+          "name": "NRMc",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a Keck/NIRC2 NRM candidate companion (table3)"
+        },
+        {
+          "name": "MJD",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Modified Julian Date of the observation"
+        },
+        {
+          "name": "Flt",
+          "ucd": "instr.setup;instr.filter",
+          "unit": "",
+          "datatype": "char",
+          "description": "[Kp] Filter used (Kp)"
+        },
+        {
+          "name": "Inst",
+          "ucd": "instr.setup",
+          "unit": "",
+          "datatype": "char",
+          "description": "Instrument (coronagraph) used (C06)"
+        },
+        {
+          "name": "Nf",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/17] Number of frames obtained (N_frames_)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "mas",
+          "datatype": "float",
+          "description": "[53.57/7949.4] Projected separation {rho}"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "mas",
+          "datatype": "float",
+          "description": "[0.08/7.6] Uncertainty in Sep"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "[0.372/359.425] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "[0.005/1.616] Uncertainty in PA"
+        },
+        {
+          "name": "dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.058/13.512] Magnitude difference between companions ({Delta}m)"
+        },
+        {
+          "name": "e_dmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.001/0.173] Uncertainty in dmag"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "Reference(s) (2)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/152/8/table7",
+      "description": "System properties for candidate binary systems",
+      "n_fields": 11,
+      "fields": [
+        {
+          "name": "Gr",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Group type (M=Masking, B=PSF fitting binary, T=PSF fitting triple, or I=Imaging)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "Kepler Object of Interest number"
+        },
+        {
+          "name": "I/PSF",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging or PSF-fitting (table 5 or 6)"
+        },
+        {
+          "name": "Iml",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 imaging detection limits (table4)"
+        },
+        {
+          "name": "NRMl",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of Keck/NIRC2 NRM detection limits (table2)"
+        },
+        {
+          "name": "NRMc",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a Keck/NIRC2 NRM candidate companion (table3)"
+        },
+        {
+          "name": "l_Mass2",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "char",
+          "description": "[<] Upper limit flag on Mass2"
+        },
+        {
+          "name": "Mass2",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.099/1.597] Secondary mass (M_sec_)"
+        },
+        {
+          "name": "l_M2/M1",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "char",
+          "description": "[<] Upper limit flag on M2/M1"
+        },
+        {
+          "name": "M2/M1",
+          "ucd": "phys.mass;arith.ratio",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.068/1.021] Ratio of secondary to primary masses (q)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "AU",
+          "datatype": "float",
+          "description": "[4.7/12439.1] Separation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "catalog": "J/ApJ/952/131",
+  "tables": [
+    {
+      "table": "J/ApJ/952/131/table1",
+      "description": "*Input parameters for modeling (Teff, Lstar, [Fe/H]) and resulting stellar fundamental parameters (logg, Mstar, Rstar, Age, Equivalent Evolutionary Phase) from kiauhoku",
+      "n_fields": 31,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757099/12984183] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[2500/11735] Stellar effective temperature"
+        },
+        {
+          "name": "e_Teff",
+          "ucd": "stat.error;phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[75/2017] Uncertainty on Teff"
+        },
+        {
+          "name": "Lstar",
+          "ucd": "phys.luminosity",
+          "unit": "solLum",
+          "datatype": "float",
+          "description": "[-2.8/2.2]? Luminosity"
+        },
+        {
+          "name": "e_Lstar",
+          "ucd": "stat.error;phys.luminosity",
+          "unit": "solLum",
+          "datatype": "float",
+          "description": "[0.005/1.4]? Uncertainty on Lstar"
+        },
+        {
+          "name": "Fe/H",
+          "ucd": "phys.abund.Z",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[-2.2/0.6] Metallicity"
+        },
+        {
+          "name": "e_Fe/H",
+          "ucd": "stat.error;phys.abund.Fe",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[0.1/0.8] Uncertainty on Fe/H"
+        },
+        {
+          "name": "logg",
+          "ucd": "phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[1.6/5.4] Log, surface gravity"
+        },
+        {
+          "name": "E_logg",
+          "ucd": "stat.error;stat.max;phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[0.001/1.5] Upper uncertainty on logg"
+        },
+        {
+          "name": "e_logg",
+          "ucd": "stat.error;stat.min;phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[0.001/1.5] Lower uncertainty on logg"
+        },
+        {
+          "name": "Mstar",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.3/2] Mass"
+        },
+        {
+          "name": "E_Mstar",
+          "ucd": "stat.error;stat.max;phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0/1.6] Upper uncertainty on Mstar"
+        },
+        {
+          "name": "e_Mstar",
+          "ucd": "stat.error;stat.min;phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0/1.2] Lower uncertainty on Mstar"
+        },
+        {
+          "name": "Rstar",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.3/7.5] Radius"
+        },
+        {
+          "name": "E_Rstar",
+          "ucd": "stat.error;stat.max;phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/4] Upper uncertainty on Rstar"
+        },
+        {
+          "name": "e_Rstar",
+          "ucd": "stat.error;stat.min;phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/5.5] Lower uncertainty on Rstar"
+        },
+        {
+          "name": "Age",
+          "ucd": "time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "[0.02/34.6] Age"
+        },
+        {
+          "name": "E_Age",
+          "ucd": "stat.error;stat.max;time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "[0.0/17.71] Upper uncertainty on Age"
+        },
+        {
+          "name": "e_Age",
+          "ucd": "stat.error;stat.min;time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "[0.0/12.65] Lower uncertainty on Age"
+        },
+        {
+          "name": "EEP",
+          "ucd": "time.age",
+          "unit": "",
+          "datatype": "float",
+          "description": "[202.4/580.8] Equivalent Evolutionary Phase"
+        },
+        {
+          "name": "RUWE",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.7/73.5]? Gaia DR3 RUWE"
+        },
+        {
+          "name": "flSp",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Flag, origin of the atmospheric parameters (1)"
+        },
+        {
+          "name": "flKOI",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "short",
+          "description": "[-999/1]? Flag, KOI (2)"
+        },
+        {
+          "name": "flBin",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/3]? Flag, potential binaries (3)"
+        },
+        {
+          "name": "flag",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] flag (4)"
+        },
+        {
+          "name": "B20",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display data from Berger+ 2020, J/AJ/159/280 if any"
+        },
+        {
+          "name": "KCat",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display data from the KIC (V/133)"
+        },
+        {
+          "name": "SCat",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display data from Santos+ 2019, J/ApJS/244/21 and 2021, J/ApJS/255/17"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from KIC (Cat. V/133) catalog (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from KIC (Cat. V/133) catalog (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJ/952/131/table3",
+      "description": "Masses and ages computed with STAREVOL as described in Section 4.2.",
+      "n_fields": 11,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757450/12984138] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "Mstar",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.2/1.51]? Stellar mass"
+        },
+        {
+          "name": "e_Mstar",
+          "ucd": "stat.error;phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0/0.3]? Uncertainty in Mstar"
+        },
+        {
+          "name": "Age",
+          "ucd": "time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "[0.03/9.6]? Age"
+        },
+        {
+          "name": "E_Age",
+          "ucd": "stat.error;stat.max;time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "[0/6.4]? Upper uncertainty on Age"
+        },
+        {
+          "name": "e_Age",
+          "ucd": "stat.error;stat.min;time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "[0/3.8]? Lower uncertainty on Age"
+        },
+        {
+          "name": "KCat",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display data from the KIC (V/133)"
+        },
+        {
+          "name": "SCat",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display data from Santos+ 2019, J/ApJS/244/21 and 2021, J/ApJS/255/17"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from KIC (Cat. V/133) catalog (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from KIC (Cat. V/133) catalog (declination part)"
+        }
+      ]
+    }
+  ]
+}

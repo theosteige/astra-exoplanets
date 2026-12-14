@@ -1,0 +1,187 @@
+{
+  "catalog": "J/other/RAA/19.41",
+  "tables": [
+    {
+      "table": "J/other/RAA/19.41/table1",
+      "description": "Linear ephemerides",
+      "n_fields": 16,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "Name",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Common name"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "float",
+          "description": "Kepler Object of Interest"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler Input Catalog"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Error of period"
+        },
+        {
+          "name": "T0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Initial time of transit (BJD)"
+        },
+        {
+          "name": "e_T0",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Error of T0 (BJD)"
+        },
+        {
+          "name": "chi2",
+          "ucd": "stat.fit.chi2;stat.fit",
+          "unit": "",
+          "datatype": "double",
+          "description": "Chi^2^ error of fitting"
+        },
+        {
+          "name": "chi2/n",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "double",
+          "description": "Chi^2^/n error"
+        },
+        {
+          "name": "N",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of data points in TTV diagram"
+        },
+        {
+          "name": "Note",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/3] Changes of residual TTV (1)"
+        },
+        {
+          "name": "TTV",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "indicates Periods and amplitudes of found TTV in table 2"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/other/RAA/19.41/table2",
+      "description": "Periods and amplitudes of found TTV",
+      "n_fields": 8,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "Name",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Common name"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "float",
+          "description": "Kepler Object of Interest"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler Input Catalog"
+        },
+        {
+          "name": "PerTTV",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "Period of TTV"
+        },
+        {
+          "name": "e_PerTTV",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "Error of TTV period"
+        },
+        {
+          "name": "AmpTTV",
+          "ucd": "time.interval",
+          "unit": "min",
+          "datatype": "float",
+          "description": "Ampitude of TTV"
+        },
+        {
+          "name": "e_AmpTTV",
+          "ucd": "stat.error",
+          "unit": "min",
+          "datatype": "float",
+          "description": "Error of TTV amplitude"
+        }
+      ]
+    }
+  ]
+}

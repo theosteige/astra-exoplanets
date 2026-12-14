@@ -1,0 +1,341 @@
+{
+  "catalog": "J/ApJ/822/86",
+  "tables": [
+    {
+      "table": "J/ApJ/822/86/table3",
+      "description": "*Newly validated planets in the optimistic habitable zone",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "KOI number"
+        },
+        {
+          "name": "Kepler",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler name"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[18.4/259.4] Period"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[1/2] Planetary radius"
+        },
+        {
+          "name": "Fp",
+          "ucd": "phot.flux;arith.ratio",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0.2/1.5] Insolation flux received by planet (in Earth flux)"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3387/5906] Stellar effective temperature"
+        },
+        {
+          "name": "logg",
+          "ucd": "phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[4.4/5] Log stellar surface gravity"
+        },
+        {
+          "name": "R*",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.3/0.9] Stellar radius"
+        },
+        {
+          "name": "M*",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.3/0.9] Stellar mass"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJ/822/86/table5",
+      "description": "Stellar properties",
+      "n_fields": 17,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "KIC star number"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler Object of Interest identifier"
+        },
+        {
+          "name": "Np",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "Number of planet candidates (table 6)"
+        },
+        {
+          "name": "M*",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.1/2.6] Stellar mass"
+        },
+        {
+          "name": "R*",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.1/204.2] Stellar radius"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3050/12405] Stellar effective temperature"
+        },
+        {
+          "name": "logg",
+          "ucd": "phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[0.1/5.3] Log stellar surface gravity"
+        },
+        {
+          "name": "[Fe/H]",
+          "ucd": "phys.abund.Z",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[-2.5/0.5] Stellar metallicity"
+        },
+        {
+          "name": "logAge",
+          "ucd": "time.age",
+          "unit": "log(Gyr)",
+          "datatype": "float",
+          "description": "[9/10.2] Log stellar age"
+        },
+        {
+          "name": "Dist",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "short",
+          "description": "[17/2999] Stellar distance"
+        },
+        {
+          "name": "Av",
+          "ucd": "phys.absorption;em.opt.V",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0/2] Extinction in the V band"
+        },
+        {
+          "name": "piTeff",
+          "ucd": "stat.param",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3068/7945]? Hypothesis prior Teff"
+        },
+        {
+          "name": "pilogg",
+          "ucd": "stat.param",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[0.3/5.1]? Hypothesis prior logg"
+        },
+        {
+          "name": "pi[Fe/H]",
+          "ucd": "stat.param",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[-0.7/0.5]? Hypothesis prior [Fe/H]"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from exoplanet archive (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from exoplanet archive (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJ/822/86/table6",
+      "description": "False positive probability results",
+      "n_fields": 16,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "Kepler Object of Interest identifier"
+        },
+        {
+          "name": "HZ",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Newly validated planet in the optimistic habitable zone"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0.3/678] Period"
+        },
+        {
+          "name": "dsec",
+          "ucd": "phys.absorption.opticalDepth;stat.max",
+          "unit": "(10-6)",
+          "datatype": "int",
+          "description": "[1/871169]? Maximum secondary eclipse depth allowed"
+        },
+        {
+          "name": "PrEB",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? EB false positive probability (3)"
+        },
+        {
+          "name": "PrEB2",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? EB2 false positive probability (3)"
+        },
+        {
+          "name": "PrHEB",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? HEB false positive probability (3)"
+        },
+        {
+          "name": "PrHEB2",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? HEB2 false positive probability (3)"
+        },
+        {
+          "name": "PrBEB",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? BEB false positive probability (3)"
+        },
+        {
+          "name": "PrBEB2",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? BEB2 false positive probability (3)"
+        },
+        {
+          "name": "Prboxy",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? Artificial boxy model probability (4)"
+        },
+        {
+          "name": "Prlong",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Artificial long model probability (4)"
+        },
+        {
+          "name": "fp",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.001/0.3]? Assumed specific planet occurrence rate"
+        },
+        {
+          "name": "FPP",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "? False positive probability (8)"
+        },
+        {
+          "name": "e_FPP",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0/0.5]? Uncertainty in FPP (9)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+[
+  {
+    "timestamp_utc": "2026-12-14T10:49:11.907988+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT table_name, column_name, datatype, description FROM TAP_SCHEMA.columns WHERE table_name IN ('basic', 'ident', 'otypes', 'ref', 'has_ref') ORDER BY table_name, column_name"
+    },
+    "note": "SIMBAD TAP schema check before data queries",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 5742,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:13.601095+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT DISTINCT b.oid, b.main_id, b.otype, b.otype_txt, b.ra, b.dec, b.plx_value, b.plx_err, b.pmra, b.pmdec, b.sp_type, b.sp_bibcode, b.nbref, i.id AS matched_id FROM ident AS i JOIN basic AS b ON i.oidref = b.oid WHERE i.id IN ('KIC 8845205', 'KOI-463', 'Kepler-560', '2MASS J20004946+4501053', 'Gaia DR3 2082162147537254400', 'TIC 239275865')"
+    },
+    "note": "SIMBAD static basic lookup for KIC_8845205",
+    "allowlisted_columns": [
+      "b.oid",
+      "b.main_id",
+      "b.otype",
+      "b.otype_txt",
+      "b.ra",
+      "b.dec",
+      "b.plx_value",
+      "b.plx_err",
+      "b.pmra",
+      "b.pmdec",
+      "b.sp_type",
+      "b.sp_bibcode",
+      "b.nbref"
+    ],
+    "status": 200,
+    "bytes": 2897,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:15.928194+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT DISTINCT b.oid, b.main_id, b.otype, b.otype_txt, b.ra, b.dec, b.plx_value, b.plx_err, b.pmra, b.pmdec, b.sp_type, b.sp_bibcode, b.nbref, i.id AS matched_id FROM ident AS i JOIN basic AS b ON i.oidref = b.oid WHERE i.id IN ('KIC 8845251')"
+    },
+    "note": "SIMBAD static basic lookup for KIC_8845251",
+    "allowlisted_columns": [
+      "b.oid",
+      "b.main_id",
+      "b.otype",
+      "b.otype_txt",
+      "b.ra",
+      "b.dec",
+      "b.plx_value",
+      "b.plx_err",
+      "b.pmra",
+      "b.pmdec",
+      "b.sp_type",
+      "b.sp_bibcode",
+      "b.nbref"
+    ],
+    "status": 200,
+    "bytes": 2165,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:17.583748+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT b.oid, b.main_id, b.otype, b.otype_txt, b.ra, b.dec, b.plx_value, b.plx_err, b.pmra, b.pmdec, b.sp_type, b.sp_bibcode, b.nbref, DISTANCE(POINT('ICRS', b.ra, b.dec), POINT('ICRS', 300.20612809693, 45.01815907006))*3600.0 AS sep_arcsec FROM basic AS b WHERE CONTAINS(POINT('ICRS', b.ra, b.dec), CIRCLE('ICRS', 300.20612809693, 45.01815907006, 0.01667)) = 1 ORDER BY sep_arcsec ASC"
+    },
+    "note": "SIMBAD 60 arcsec static cone search around KIC 8845205",
+    "allowlisted_columns": [
+      "b.oid",
+      "b.main_id",
+      "b.otype",
+      "b.otype_txt",
+      "b.ra",
+      "b.dec",
+      "b.plx_value",
+      "b.plx_err",
+      "b.pmra",
+      "b.pmdec",
+      "b.sp_type",
+      "b.sp_bibcode",
+      "b.nbref",
+      "sep_arcsec"
+    ],
+    "status": 200,
+    "bytes": 2762,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:19.239849+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT oidref, id FROM ident WHERE oidref IN (7822122) ORDER BY id"
+    },
+    "note": "SIMBAD identifiers for KIC_8845205",
+    "allowlisted_columns": [
+      "oidref",
+      "id"
+    ],
+    "status": 200,
+    "bytes": 486,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:20.936444+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT oidref, otype FROM otypes WHERE oidref IN (7822122) ORDER BY otype"
+    },
+    "note": "SIMBAD otypes for KIC_8845205",
+    "allowlisted_columns": [
+      "oidref",
+      "otype"
+    ],
+    "status": 200,
+    "bytes": 342,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:22.719438+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT h.oidref, r.bibcode, r.doi, r.year, r.journal, r.title, r.first_author FROM has_ref AS h JOIN ref AS r ON h.oidbibref = r.oidbib WHERE h.oidref IN (7822122) ORDER BY r.year DESC, r.bibcode"
+    },
+    "note": "SIMBAD bibliography references for KIC_8845205",
+    "allowlisted_columns": [
+      "oidref",
+      "bibcode",
+      "doi",
+      "year",
+      "journal",
+      "title",
+      "first_author"
+    ],
+    "status": null,
+    "bytes": 0,
+    "error": "HTTP Error 400: 400"
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:24.381053+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT oidref, id FROM ident WHERE oidref IN (11480221) ORDER BY id"
+    },
+    "note": "SIMBAD identifiers for KIC_8845251",
+    "allowlisted_columns": [
+      "oidref",
+      "id"
+    ],
+    "status": 200,
+    "bytes": 441,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:26.063232+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT oidref, otype FROM otypes WHERE oidref IN (11480221) ORDER BY otype"
+    },
+    "note": "SIMBAD otypes for KIC_8845251",
+    "allowlisted_columns": [
+      "oidref",
+      "otype"
+    ],
+    "status": 200,
+    "bytes": 268,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:27.810767+00:00",
+    "service": "simbad_cfa",
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+    "params": {
+      "request": "doQuery",
+      "lang": "adql",
+      "format": "json",
+      "query": "SELECT h.oidref, r.bibcode, r.doi, r.year, r.journal, r.title, r.first_author FROM has_ref AS h JOIN ref AS r ON h.oidbibref = r.oidbib WHERE h.oidref IN (11480221) ORDER BY r.year DESC, r.bibcode"
+    },
+    "note": "SIMBAD bibliography references for KIC_8845251",
+    "allowlisted_columns": [
+      "oidref",
+      "bibcode",
+      "doi",
+      "year",
+      "journal",
+      "title",
+      "first_author"
+    ],
+    "status": null,
+    "bytes": 0,
+    "error": "HTTP Error 400: 400"
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:28.298740+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"KIC 8845205\"",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"KIC 8845205\"",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 37584,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:32.080578+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"KOI-463\"",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"KOI-463\"",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 20877,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:34.693842+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"KOI 463\"",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"KOI 463\"",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 20877,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:37.522898+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"K00463\"",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"K00463\"",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 195,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:40.116507+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"Kepler-560\"",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"Kepler-560\"",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 13852,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:44.821150+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"TIC 239275865\"",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"TIC 239275865\"",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 4324,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:48.360712+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"KIC 8845251\"",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"KIC 8845251\"",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 37584,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:53.470846+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"Kepler-560\" TTV OR transit OR planet OR binary OR rotation",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"Kepler-560\" TTV OR transit OR planet OR binary OR rotation",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 17633,
+    "error": null
+  },
+  {
+    "timestamp_utc": "2026-12-14T10:49:58.474240+00:00",
+    "service": "crossref",
+    "url": "https://api.crossref.org/works",
+    "params": {
+      "query": "\"KOI-463\" TTV OR binary OR rotation OR companion",
+      "rows": 15,
+      "select": "DOI,title,author,published-print,published-online,created,container-title,abstract,type"
+    },
+    "note": "Crossref search: \"KOI-463\" TTV OR binary OR rotation OR companion",
+    "allowlisted_columns": null,
+    "status": 200,
+    "bytes": 12865,
+    "error": null
+  }
+]

@@ -1,0 +1,432 @@
+{
+  "catalog": "J/ApJS/218/26",
+  "tables": [
+    {
+      "table": "J/ApJS/218/26/table5",
+      "description": "M star Kepler Objects of Interest",
+      "n_fields": 24,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[247/5692] Kepler Object of Interest number"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "[2161536/12352520] KIC number"
+        },
+        {
+          "name": "Npl",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/5] Number of planet(s)"
+        },
+        {
+          "name": "M*",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.1/0.8] Stellar mass"
+        },
+        {
+          "name": "e_M*",
+          "ucd": "stat.error",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.02/0.2] Negative error on M*"
+        },
+        {
+          "name": "E_M*",
+          "ucd": "stat.error;stat.max",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.02/0.2] Positive error on M*"
+        },
+        {
+          "name": "R*",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.1/0.7] Stellar radius"
+        },
+        {
+          "name": "e_R*",
+          "ucd": "stat.error",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.02/0.2] Negative error on R*"
+        },
+        {
+          "name": "E_R*",
+          "ucd": "stat.error;stat.max",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.02/0.2] Positive error on R*"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3187/4342] Effective temperature"
+        },
+        {
+          "name": "e_Teff",
+          "ucd": "stat.error;phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[20/530] Negative error on Teff"
+        },
+        {
+          "name": "E_Teff",
+          "ucd": "stat.error;stat.max",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[23/717]? Positive error on Teff"
+        },
+        {
+          "name": "[Fe/H]",
+          "ucd": "phys.abund.Z",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[0/0.8] Metallicity"
+        },
+        {
+          "name": "e_[Fe/H]",
+          "ucd": "stat.error;phys.abund.Fe",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[0.1/0.3] Negative error on [Fe/H]"
+        },
+        {
+          "name": "E_[Fe/H]",
+          "ucd": "stat.error;stat.max",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[0.1/0.3] Positive error on [Fe/H]"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/2] Reference (unexplained)"
+        },
+        {
+          "name": "Prot",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[9.4/53.6]? Rotational period"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[12.9/17.5] Kepler magnitude"
+        },
+        {
+          "name": "Jmag",
+          "ucd": "phot.mag;em.IR.J",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[10.2/14.9] J-band magnitude"
+        },
+        {
+          "name": "Ksmag",
+          "ucd": "phot.mag;em.IR.K",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[9.5/13.9] Ks-band magnitude"
+        },
+        {
+          "name": "KCat",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Sources within 1\" from Huber et al. 2014, J/ApJS/211/2 and Rowe et al. 2015, J/ApJS/217/16"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/218/26/table1",
+      "description": "Transit parameters for long cadence fits",
+      "n_fields": 13,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[247.01/5692.01] KOI number"
+        },
+        {
+          "name": "f_KOI",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[ab] Note on transit parameters (2)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.4/546.3] Transit period (P)"
+        },
+        {
+          "name": "dPer",
+          "ucd": "stat.error",
+          "unit": "s",
+          "datatype": "float",
+          "description": "[0/5545] Period deviation ({delta}P)"
+        },
+        {
+          "name": "t0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Mid-transit time (t_0_); BJD-2454833"
+        },
+        {
+          "name": "dt0",
+          "ucd": "stat.error",
+          "unit": "s",
+          "datatype": "float",
+          "description": "[1.4/4356] t0 deviation ({delta}t_0_)"
+        },
+        {
+          "name": "Rp/R*",
+          "ucd": "phys.size.radius",
+          "unit": "%",
+          "datatype": "float",
+          "description": "[0/33.7] Planetary to stellar radius ratio"
+        },
+        {
+          "name": "dRp/R*",
+          "ucd": "stat.error",
+          "unit": "%",
+          "datatype": "float",
+          "description": "[0/18] Rp/R* deviation"
+        },
+        {
+          "name": "Ttot",
+          "ucd": "time.duration",
+          "unit": "h",
+          "datatype": "float",
+          "description": "[0.4/46] Full duration ({tau}_tot_) (1)"
+        },
+        {
+          "name": "dTtot",
+          "ucd": "stat.error",
+          "unit": "min",
+          "datatype": "double",
+          "description": "[0.2/1876] Ttot deviation ({delta}{tau}_tot_)"
+        },
+        {
+          "name": "b",
+          "ucd": "src.impactParam",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.2/0.9] Impact parameter (b)"
+        },
+        {
+          "name": "db",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.01/0.4] b deviation ({delta}b)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/218/26/table2",
+      "description": "Transit parameters for short cadence fits",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[247.01/5692.01] KOI number"
+        },
+        {
+          "name": "f_KOI",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[ab] Note on transit parameters (2)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.4/546.3] Transit period (P)"
+        },
+        {
+          "name": "dPer",
+          "ucd": "stat.error",
+          "unit": "s",
+          "datatype": "float",
+          "description": "[0/5545] Period deviation ({delta}P)"
+        },
+        {
+          "name": "t0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Mid-transit time (t_0_); BJD-2454833"
+        },
+        {
+          "name": "dt0",
+          "ucd": "stat.error",
+          "unit": "s",
+          "datatype": "float",
+          "description": "[1.4/4356] t0 deviation ({delta}t_0_)"
+        },
+        {
+          "name": "Rp/R*",
+          "ucd": "phys.size.radius",
+          "unit": "%",
+          "datatype": "float",
+          "description": "[0/33.7] Planetary to stellar radius ratio"
+        },
+        {
+          "name": "dRp/R*",
+          "ucd": "stat.error",
+          "unit": "%",
+          "datatype": "float",
+          "description": "[0/18] Rp/R* deviation"
+        },
+        {
+          "name": "Ttot",
+          "ucd": "time.duration",
+          "unit": "h",
+          "datatype": "float",
+          "description": "[0.4/46] Full duration ({tau}_tot_) (1)"
+        },
+        {
+          "name": "dTtot",
+          "ucd": "stat.error",
+          "unit": "min",
+          "datatype": "double",
+          "description": "[0.2/1876] Ttot deviation ({delta}{tau}_tot_)"
+        },
+        {
+          "name": "b",
+          "ucd": "src.impactParam",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.2/0.9] Impact parameter (b)"
+        },
+        {
+          "name": "db",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.01/0.4] b deviation ({delta}b)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/218/26/table4",
+      "description": "False positive probability results",
+      "n_fields": 8,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[247.01/5692.01] KOI number"
+        },
+        {
+          "name": "f_KOI",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[ab] Flag(s) on KOI (1)"
+        },
+        {
+          "name": "FPP",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0/1] False positive probability (FPP)"
+        },
+        {
+          "name": "f_FPP",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[*] *: False positive probabilities larger than 10% (2)"
+        },
+        {
+          "name": "P",
+          "ucd": "stat.likelihood",
+          "unit": "",
+          "datatype": "int",
+          "description": "[0/848734] Likelihood of the transiting planet scenario (3)"
+        },
+        {
+          "name": "fps",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.003/0.3] Specific occurrence assumed in the calculation (f_pl,specific_)"
+        },
+        {
+          "name": "fpv",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[0.0002/1320]? Specific planet occurrence needed to achieve a threshold FPP of 0.005 (f_p,v_)"
+        },
+        {
+          "name": "f_fpv",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[i] i: Inf"
+        }
+      ]
+    }
+  ]
+}

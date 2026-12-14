@@ -1,0 +1,138 @@
+{
+  "catalog": "J/AJ/160/108",
+  "tables": [
+    {
+      "table": "J/AJ/160/108/table1",
+      "description": "Planet parameters",
+      "n_fields": 18,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler input catalog identifier"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id.assoc",
+          "unit": "",
+          "datatype": "float",
+          "description": "Kepler object of interest planet ID"
+        },
+        {
+          "name": "KOIs",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display data from Kepler planetary candidates (J/ApJS/217/31) within 5\""
+        },
+        {
+          "name": "PD",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Planet Disposition (1878 candidates and 2020 confirmed)"
+        },
+        {
+          "name": "Radius",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "double",
+          "description": "[0.28/77247] Planet Radius"
+        },
+        {
+          "name": "E_Radius",
+          "ucd": "stat.error;stat.max",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "double",
+          "description": "[0.01/33204] Upper uncertainty on Radius"
+        },
+        {
+          "name": "e_Radius",
+          "ucd": "stat.error;phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "double",
+          "description": "[0.01/22537] Lower uncertainty on Radius"
+        },
+        {
+          "name": "a",
+          "ucd": "phys.angSize.smajAxis;src.orbital",
+          "unit": "au",
+          "datatype": "float",
+          "description": "[0.006/2.76]? Semi-major axis"
+        },
+        {
+          "name": "E_a",
+          "ucd": "stat.error;stat.max",
+          "unit": "au",
+          "datatype": "float",
+          "description": "[0.0001/0.14]? Upper uncertainty on a"
+        },
+        {
+          "name": "e_a",
+          "ucd": "stat.error",
+          "unit": "au",
+          "datatype": "float",
+          "description": "[0.0001/0.14]? Lower uncertainty on a"
+        },
+        {
+          "name": "Flux",
+          "ucd": "phot.flux",
+          "unit": "Earth",
+          "datatype": "double",
+          "description": "[0.03/165894]? Incident Flux"
+        },
+        {
+          "name": "E_Flux",
+          "ucd": "stat.error;stat.max",
+          "unit": "Earth",
+          "datatype": "double",
+          "description": "[0/17898]? Upper uncertainty on Flux"
+        },
+        {
+          "name": "e_Flux",
+          "ucd": "stat.error;phot.flux",
+          "unit": "Earth",
+          "datatype": "double",
+          "description": "[0/13972]? Lower uncertainty on Flux"
+        },
+        {
+          "name": "ZAMSFlux",
+          "ucd": "phot.flux",
+          "unit": "Earth",
+          "datatype": "double",
+          "description": "[0.02/104977] Zero Age Main Sequence flux"
+        },
+        {
+          "name": "Flag",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "char",
+          "description": "Interesting Object Flag (1)"
+        },
+        {
+          "name": "SimbadName",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "float",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of the star from SIMBAD (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of the star from SIMBAD (declination part)"
+        }
+      ]
+    }
+  ]
+}

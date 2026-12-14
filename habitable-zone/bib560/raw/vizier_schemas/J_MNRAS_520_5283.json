@@ -1,0 +1,208 @@
+{
+  "catalog": "J/MNRAS/520/5283",
+  "tables": [
+    {
+      "table": "J/MNRAS/520/5283/table1",
+      "description": "Cool host stars with established rotation periods",
+      "n_fields": 28,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "Name",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Host star name"
+        },
+        {
+          "name": "f_Name",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Binary flag as yes 32 times"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "Effective temperature"
+        },
+        {
+          "name": "[Fe/H]",
+          "ucd": "phys.abund.Fe;arith.ratio",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "? Iron to hydrogen abundance ratio"
+        },
+        {
+          "name": "Prot",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "Rotation period"
+        },
+        {
+          "name": "e_Prot",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "Rotatio period uncertainty"
+        },
+        {
+          "name": "f_Prot",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Method for obtaining rotation period (1)"
+        },
+        {
+          "name": "Age",
+          "ucd": "time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "? Estimated age"
+        },
+        {
+          "name": "e_Age",
+          "ucd": "stat.error;time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "? Age uncertainty"
+        },
+        {
+          "name": "Agecorr",
+          "ucd": "arith.factor;time.age",
+          "unit": "Gyr",
+          "datatype": "float",
+          "description": "? Metallicity-dependent age correction"
+        },
+        {
+          "name": "Fail",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Flag for age assignment failure as yes 16 times"
+        },
+        {
+          "name": "Upper",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Flag for age upper limits as 9 times"
+        },
+        {
+          "name": "PMS",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "char",
+          "description": "Flag for pre-main sequence star as no 250 times"
+        },
+        {
+          "name": "n_Prot",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "Flag for lack of a reported period error as yes 20 times (2)"
+        },
+        {
+          "name": "Inst",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "Instrument key for rotation period (3)"
+        },
+        {
+          "name": "r_Prot",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "Literrature reference for rotation period"
+        },
+        {
+          "name": "EPIC",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the Stellar properties of K2 targets of EPIC catalog from Huber et al. 2016ApJS..224....2H, Cat. J/ApJS/224/2"
+        },
+        {
+          "name": "Kepler",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the Surface rotation & activity for Kepler stars I and II from Santos et al. 2019ApJS..244...21S, Cat. J/ApJS/244/21, 2021ApJS..255...17S, Cat. J/ApJS/255/17"
+        },
+        {
+          "name": "K2",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the Stellar rotation periods from K2 Campaigns 0-18 of Reinhold & Hekker 2020A&A...635A..43R, Cat. J/A+A/635/A43"
+        },
+        {
+          "name": "TESS",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display the rotation periods in TESS objects of interest of Canto et al. 2020ApJS..250...20C, Cat. J/ApJS/250/20 and TIC v8.2 catalog"
+        },
+        {
+          "name": "GB",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display ground-based surveys catalog of Newton et al. 2018AJ....156..217N, Cat. J/AJ/156/217, Oelkers et al. 2018AJ....155...39O, Cat. J/AJ/155/39"
+        },
+        {
+          "name": "TIC",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "TIC identifiers"
+        },
+        {
+          "name": "NEA",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display the NEA TOI exoplanet archive data page"
+        },
+        {
+          "name": "ExoFOP",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Link to ExoFOP-TESS online data from Exoplanet Follow-up Observing Program website"
+        },
+        {
+          "name": "SimbadName",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "catalog": "J/ApJ/807/170",
+  "tables": [
+    {
+      "table": "J/ApJ/807/170/table2",
+      "description": "Statistical parameters of the transit timing variations (TTVs) and the stellar rotation of the KOIs",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id.parent",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler identification number of the star"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1.01/5970.01] Planet candidate KOI number (NNNN.NN)"
+        },
+        {
+          "name": "Porb",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.5/298.5] Orbital period"
+        },
+        {
+          "name": "Depth",
+          "ucd": "phys.absorption.opticalDepth",
+          "unit": "",
+          "datatype": "int",
+          "description": "[27/97317] Transit depth in parts per million"
+        },
+        {
+          "name": "Prot",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0.8/50]? Rotational period"
+        },
+        {
+          "name": "Arot",
+          "ucd": "src.var.amplitude;phys.mol.rotation",
+          "unit": "(10-6)",
+          "datatype": "short",
+          "description": "[0/32015]? Rotational semi amplitude, parts per million (1)"
+        },
+        {
+          "name": "flag",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/2]? Rotational Flag (2)"
+        },
+        {
+          "name": "gS",
+          "ucd": "time.epoch",
+          "unit": "min/d",
+          "datatype": "double",
+          "description": "? Global slope"
+        },
+        {
+          "name": "e_gS",
+          "ucd": "stat.error",
+          "unit": "min/d",
+          "datatype": "double",
+          "description": "[0.5/1500000]? Global slope uncertainty"
+        },
+        {
+          "name": "MCat",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Sources within 1\" from Mazeh+, 2015, J/ApJ/801/3 and 2013, J/ApJS/208/16"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC from NASA exoplanet archive (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC from NASA exoplanet archive (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJ/807/170/table1",
+      "description": "Light curve local slope for KOI transits",
+      "n_fields": 7,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1.01/5970.01] Planet KOI number (NNNN.NN)"
+        },
+        {
+          "name": "n",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "[0/2503] Transit number"
+        },
+        {
+          "name": "tt",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Expected mid transit time of the linear ephemeris (BJD-2454900) (1)"
+        },
+        {
+          "name": "s",
+          "ucd": "src.var.amplitude",
+          "unit": "(10-6)/d",
+          "datatype": "double",
+          "description": "[-266900/297600] Derived local slope, parts per million per day"
+        },
+        {
+          "name": "e_s",
+          "ucd": "stat.error",
+          "unit": "(10-6)/d",
+          "datatype": "float",
+          "description": "[3/30000] Uncertainty in derived local slope, s"
+        },
+        {
+          "name": "deg",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/6] Polynomial degree, fitted"
+        },
+        {
+          "name": "flag",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] 0 = ok, 1 = identified as an outlier"
+        }
+      ]
+    }
+  ]
+}

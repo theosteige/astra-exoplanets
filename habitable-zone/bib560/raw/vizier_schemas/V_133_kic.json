@@ -1,0 +1,117 @@
+{
+  "catalog": "V/133/kic",
+  "tables": [
+    {
+      "table": "V/133/kic",
+      "description": "the Kepler Input Catalog",
+      "n_fields": 15,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[1,13161029] KIC identifier (running number)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000)"
+        },
+        {
+          "name": "umag",
+          "ucd": "phot.mag;em.opt.U",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Estimated magnitude in SDSS-u band (2)"
+        },
+        {
+          "name": "gmag",
+          "ucd": "phot.mag;em.opt.B",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Estimated magnitude in SDSS-g band (2)"
+        },
+        {
+          "name": "rmag",
+          "ucd": "phot.mag;em.opt.R",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Estimated magnitude in SDSS-r band (2)"
+        },
+        {
+          "name": "imag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Estimated magnitude in SDSS-i band (2)"
+        },
+        {
+          "name": "Jmag",
+          "ucd": "phot.mag;em.IR.J",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Magnitude in 2MASS J band"
+        },
+        {
+          "name": "Kmag",
+          "ucd": "phot.mag;em.IR.K",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Magnitude in 2MASS K band"
+        },
+        {
+          "name": "kepmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Estimated magnitude in Kepler band"
+        },
+        {
+          "name": "sg",
+          "ucd": "src.class.starGalaxy",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0,1] flags galaxy(1)/star(0) class"
+        },
+        {
+          "name": "v",
+          "ucd": "meta.code;src.var",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0,1] flag variable (1)"
+        },
+        {
+          "name": "cq",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "Origin of Kepler magnitude (2)"
+        },
+        {
+          "name": "aq",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0,6] Number of astrophysical parameters"
+        },
+        {
+          "name": "fv",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0,2] outside (0) or inside (1,2) Kepler field of view (2 = Kepler Target)"
+        }
+      ]
+    }
+  ]
+}

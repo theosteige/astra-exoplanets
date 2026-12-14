@@ -1,0 +1,54 @@
+{
+  "catalog": "I/358/vclassre",
+  "tables": [
+    {
+      "table": "I/358/vclassre",
+      "description": "Variability classification results of all classifiers (vari_classifier_result)",
+      "n_fields": 6,
+      "fields": [
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Unique source identifier (source_id)"
+        },
+        {
+          "name": "SolID",
+          "ucd": "meta.version",
+          "unit": "",
+          "datatype": "long",
+          "description": "Solution Identifier (solution_id)"
+        },
+        {
+          "name": "Classifier",
+          "ucd": "meta.title",
+          "unit": "",
+          "datatype": "char",
+          "description": "[nTransits:5+] Classifier name used to produce this result (classifier_name)"
+        },
+        {
+          "name": "Class",
+          "ucd": "meta.code.class",
+          "unit": "",
+          "datatype": "char",
+          "description": "Name of best class (in vcclassd.dat table) (best_class_name)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0(dec)"
+        }
+      ]
+    }
+  ]
+}

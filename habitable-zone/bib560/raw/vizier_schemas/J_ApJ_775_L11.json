@@ -1,0 +1,103 @@
+{
+  "catalog": "J/ApJ/775/L11",
+  "tables": [
+    {
+      "table": "J/ApJ/775/L11/table1",
+      "description": "Stellar rotation periods for the KOIs",
+      "n_fields": 13,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/3147] Kepler Object of Interest number"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler Input Catalog identifier (V/133)"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3240/9355] Effective temperature"
+        },
+        {
+          "name": "log(g)",
+          "ucd": "phys.gravity",
+          "unit": "log(g.cm**-3)",
+          "datatype": "float",
+          "description": "[2/5.3] Log of the effective gravity"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.3/89] Planetary radius (in Earth radius)"
+        },
+        {
+          "name": "Porb",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.3/201292] Orbital period"
+        },
+        {
+          "name": "Prot",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0.8/66.3]? Rotational period (1)"
+        },
+        {
+          "name": "e_Prot",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0/8.1]? Uncertainty in PRot (1)"
+        },
+        {
+          "name": "Rvar",
+          "ucd": "phot.mag",
+          "unit": "mmag",
+          "datatype": "float",
+          "description": "[0.1/167]? Amplitude of the modulation (1)"
+        },
+        {
+          "name": "Flag",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "char",
+          "description": "Data flag (2)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from Kepler Input Catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from Kepler Input Catalog (V/133) (declination part)"
+        }
+      ]
+    }
+  ]
+}

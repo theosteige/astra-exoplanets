@@ -1,0 +1,113 @@
+{
+  "target": {
+    "kic": "KIC 8845205",
+    "koi": "KOI-463",
+    "kepler": "Kepler-560",
+    "known_planet": "Kepler-560 b (KOI-463.01, P=18.477627 d)",
+    "tic": "TIC 239275865",
+    "gaia_dr3": "2082162147537254400",
+    "2mass": "2MASS J20004946+4501053",
+    "wide_companion": {
+      "kic": "KIC 8845251",
+      "gaia_dr3": "2082162147537267456",
+      "tic": "TIC 239275856",
+      "sep_arcsec": 40.4519,
+      "pa_deg": 101.022,
+      "proj_sep_au": 4426,
+      "gaia_dr3_ruwe": 17.663,
+      "astrometric_excess_noise_mas": 2.906,
+      "astrometric_excess_noise_sig": 3793.0,
+      "likely_unresolved_close_binary": true,
+      "naming_note": "SIMBAD calls KIC 8845251 Kepler-560B; Mann+2017 & Michel+2024 call KIC 8845251 KOI-463A/Kepler-560A and KIC 8845205 KOI-463B/Kepler-560B"
+    }
+  },
+  "trial_hypothesis": {
+    "P_trial_d": 30.35781834,
+    "P_ttv_d": 426.67,
+    "ratio_Pt_Pb": 1.64295,
+    "mmr_5_3_delta": -0.01423,
+    "mmr_5_3_superperiod_d": 426.6745
+  },
+  "verdict": {
+    "planet_and_single_dip_priority": "OPEN_NO_PRIOR_CLAIM_FOUND",
+    "ttv_priority_caveat": "HIGH_OVERLAP_CHECK_OFIR2018_TABLE1_WHEN_UNSEALED",
+    "overall_astrophysical_risk": "HIGH_STELLAR_ACTIVITY_AND_SPOT_TTV_ALIAS_RISK",
+    "risk_ratings": {
+      "prior_planet_or_single_dip_claim": "LOW",
+      "prior_ttv_catalog_overlap": "MEDIUM_HIGH",
+      "stellar_rotation_spot_ttv_stroboscopic_alias": "HIGH",
+      "close_binary_or_subarcsec_blend_on_8845205": "LOW",
+      "wide_companion_8845251_kepler_contamination": "LOW",
+      "wide_companion_8845251_tess_contamination": "HIGH",
+      "nearby_bright_star_8845207_kepler_wings": "MODERATE",
+      "tess_crowding_Rcont_4.09": "VERY_HIGH",
+      "nearby_eb_8845221_55arcsec": "LOW"
+    }
+  },
+  "key_astrophysical_findings": {
+    "stellar_params_post_gaia": {
+      "plx_mas": 9.1387,
+      "dist_pc": 109.4,
+      "teff_K": "3569-3714 (Gaia 3637, Berger+2020 3691)",
+      "radius_rsun": "0.39-0.406",
+      "mass_msun": "0.394-0.41",
+      "ruwe": 1.102,
+      "epsi_mas": 0.030,
+      "sepsi": 0.3,
+      "nss": 0
+    },
+    "rotation_and_activity": {
+      "Prot_d_range": "49.10-51.00",
+      "Prot_values_d": {
+        "Janes2017": "49.10 +/- 0.81",
+        "Mazeh2015": "49.43 +/- 0.93",
+        "McQuillan2013": "49.930 +/- 0.301",
+        "Swift2015": "50.8",
+        "Santos2019": "50.81 +/- 3.65",
+        "VSX": "51.002 (BY)"
+      },
+      "Rvar_ppm": 10845,
+      "Sph_ppm": 3739.7,
+      "flare_star": true,
+      "dr25_robovetter_score_for_known_b": 0.001,
+      "stroboscopic_beat_3Pb_vs_Prot_49.06d": 426.7
+    },
+    "high_res_imaging": {
+      "n_obs_furlan2017": 10,
+      "n_companions_detected": 0,
+      "keck_nirc2_nrm_30mas_dK": 3.43,
+      "keck_nirc2_ao_500mas_dK": 7.3,
+      "dssi_200mas_880nm": 5.21
+    },
+    "adjacent_sources": {
+      "clear_radius_arcsec": 11.3,
+      "bright_giant_22.6arcsec": "KIC 8845207 (TYC 3558-2489-1, Kp=10.65, 42x brighter)",
+      "equal_mag_22.3arcsec": "KIC 8845217 (Kp=14.66, Gaia DR3 2082162044458037504)",
+      "kepler_eb_55.2arcsec": "KIC 8845221 (KOI-7098, Kp=13.62, P=5.403462 d, incommensurate)",
+      "tic82_Rcont": 4.0912
+    }
+  },
+  "provenance_totals": {
+    "total_requests": 203,
+    "network_mb": 1.792,
+    "forbidden_endpoints_called": 0,
+    "sealed_tables_opened": 0,
+    "failures": [
+      "3 initial SIMBAD TAP HTTP 400 queries (ADQL reserved word year / schema mismatch; resolved in corrected query)",
+      "5 Zooniverse talk-api.zooniverse.org DNS errors (mitigated via scoped web search)",
+      "1 search_web call returned empty GenerateContent summary"
+    ]
+  },
+  "files": [
+    "./bib560/report.md",
+    "./bib560/verdict.json",
+    "./bib560/provenance.json",
+    "./bib560/raw/simbad_results.json",
+    "./bib560/raw/simbad_refs_rows.json",
+    "./bib560/raw/crossref_results.json",
+    "./bib560/raw/crossref_dois.json",
+    "./bib560/raw/vizier_approved_data.json",
+    "./bib560/raw/vizier_gap_data.json",
+    "./bib560/raw/vizier_schemas/"
+  ]
+}

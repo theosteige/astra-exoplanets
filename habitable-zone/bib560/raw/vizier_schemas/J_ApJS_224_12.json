@@ -1,0 +1,608 @@
+{
+  "catalog": "J/ApJS/224/12",
+  "tables": [
+    {
+      "table": "J/ApJS/224/12/tce",
+      "desc": "Robovetter parameters for 20367 Q1-Q17 DR24 threshold crossing events (TCEs) (tables 3 and 5)",
+      "cols": [
+        "KIC",
+        "FP",
+        "P",
+        "Period",
+        "Epoch",
+        "Dur",
+        "MES",
+        "LPP-DV",
+        "LPP-ALT",
+        "Marshall",
+        "F-red-dv",
+        "F-red-alt",
+        "Rp",
+        "A-dv",
+        "D-pri-dv",
+        "D-sec-dv",
+        "Ph-sec-dv",
+        "A-alt",
+        "D-pri-alt",
+        "D-sec-alt",
+        "Ph-sec-alt",
+        "D",
+        "KOI",
+        "Disp",
+        "NFlag",
+        "SFlag",
+        "CFlag",
+        "EFlag",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "TCE Kepler Identifier"
+        },
+        {
+          "name": "FP",
+          "desc": "VizieR added column, not part of original data"
+        },
+        {
+          "name": "P",
+          "desc": "[1/8] TCE Planet Number"
+        },
+        {
+          "name": "Period",
+          "desc": "[0.4/727] Period of TCE in days (1)"
+        },
+        {
+          "name": "Epoch",
+          "desc": "[131.5/655.1] Epoch of TCE in Barycentric Kepler Julian Date (1)"
+        },
+        {
+          "name": "Dur",
+          "desc": "[0.5/77] Duration of TCE in hours (1)"
+        },
+        {
+          "name": "MES",
+          "desc": "Multiple Event Statistic (MES) of TCE"
+        },
+        {
+          "name": "LPP-DV",
+          "desc": "[0/0.07] LPP metric value for TCE computed using the DV detrending"
+        },
+        {
+          "name": "LPP-ALT",
+          "desc": "[0/0.4] LPP metric value for TCE computed using the ALT detrending"
+        },
+        {
+          "name": "Marshall",
+          "desc": "? Marshall metric value for TCE"
+        },
+        {
+          "name": "F-red-dv",
+          "desc": "[0/292] Ratio of red noise to white noise (2)"
+        },
+        {
+          "name": "F-red-alt",
+          "desc": "[0/4320] Ratio of red noise to white noise (3)"
+        },
+        {
+          "name": "Rp",
+          "desc": "[-286/3460] Radius of inferred planet as computed by the Kepler pipeline"
+        },
+        {
+          "name": "A-dv",
+          "desc": "Albedo of inferred planet (4)"
+        },
+        {
+          "name": "D-pri-dv",
+          "desc": "Depth of primary event (5)"
+        },
+        {
+          "name": "D-sec-dv",
+          "desc": "[0/1] Depth of secondary event (5)"
+        },
+        {
+          "name": "Ph-sec-dv",
+          "desc": "Phase of secondary event (5)"
+        },
+        {
+          "name": "A-alt",
+          "desc": "Albedo of inferred planet (6)"
+        },
+        {
+          "name": "D-pri-alt",
+          "desc": "Depth of primary event (7)"
+        },
+        {
+          "name": "D-sec-alt",
+          "desc": "[0/44.6] Depth of secondary event (7)"
+        },
+        {
+          "name": "Ph-sec-alt",
+          "desc": "Phase of secondary event (7)"
+        },
+        {
+          "name": "D",
+          "desc": "[0/1] Disposition flag (8)"
+        },
+        {
+          "name": "KOI",
+          "desc": "Kepler Object of Interest"
+        },
+        {
+          "name": "Disp",
+          "desc": "Robovetter Disposition (PC=planet candidate; FP=false positive)"
+        },
+        {
+          "name": "NFlag",
+          "desc": "[0/1] Not Transit-Like Robovetter flag"
+        },
+        {
+          "name": "SFlag",
+          "desc": "[0/1] Significant Secondary Robovetter flag"
+        },
+        {
+          "name": "CFlag",
+          "desc": "[0/1] Centroid Offset Robovetter flag"
+        },
+        {
+          "name": "EFlag",
+          "desc": "[0/1] Ephemeris Match Robovetter flag"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Position from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Position from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/224/12/table6",
+      "desc": "Injected TCEs, Robovetter dispositions, and significant parameters",
+      "cols": [
+        "KIC",
+        "Disp",
+        "NFlag",
+        "CFlag",
+        "EFlag",
+        "injPer",
+        "injEpoch",
+        "injDepth",
+        "injDur",
+        "inj-b",
+        "inj-Rp/Rs",
+        "inj-a/Rs",
+        "Fi",
+        "Dist",
+        "MESexp",
+        "Rp1",
+        "Rs",
+        "Teff",
+        "a",
+        "Rp/Rs",
+        "a/Rs",
+        "Teq",
+        "Period",
+        "Epoch",
+        "Dur",
+        "MES",
+        "LPP-DV",
+        "LPP-ALT",
+        "Marshall",
+        "F-red-dv",
+        "F-red-alt",
+        "Rp2",
+        "A-dv",
+        "D-pri-dv",
+        "D-sec-dv",
+        "Ph-sec-dv",
+        "A-alt",
+        "D-pri-alt",
+        "D-sec-alt",
+        "Ph-sec-alt",
+        "Cent-Disp",
+        "R",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "TCE Kepler Input Catalog ID"
+        },
+        {
+          "name": "Disp",
+          "desc": "Robovetter Disposition (1)"
+        },
+        {
+          "name": "NFlag",
+          "desc": "[0/1] Not Transit-Like Robovetter flag"
+        },
+        {
+          "name": "CFlag",
+          "desc": "[0/1] Centroid Offset Robovetter flag"
+        },
+        {
+          "name": "EFlag",
+          "desc": "[0] Ephemeris Match Robovetter flag"
+        },
+        {
+          "name": "injPer",
+          "desc": "[0.5/500] Period of injected planet, days"
+        },
+        {
+          "name": "injEpoch",
+          "desc": "Epoch of injected planet, Barycentric Kepler Julian Date"
+        },
+        {
+          "name": "injDepth",
+          "desc": "Depth of injected planet, parts per million"
+        },
+        {
+          "name": "injDur",
+          "desc": "[0.5/34.3] Duration of injected planet, hours"
+        },
+        {
+          "name": "inj-b",
+          "desc": "Impact parameter of injected planet"
+        },
+        {
+          "name": "inj-Rp/Rs",
+          "desc": "[0.002/0.2] Radius ratio of injected planet"
+        },
+        {
+          "name": "inj-a/Rs",
+          "desc": "[1/912.4] Semi-major axis of injected planet, expressed in units of stellar radius"
+        },
+        {
+          "name": "Fi",
+          "desc": "[0/1] Whether or not injected planet was injected with 1: an offset relative to target or 0: not"
+        },
+        {
+          "name": "Dist",
+          "desc": "[0/9] Distance from target at which planet was injected, if inj_Offset_flag==1 (inj-Off-dist)"
+        },
+        {
+          "name": "MESexp",
+          "desc": "Expected Multiple Event Statistic (MES) value of injected planet"
+        },
+        {
+          "name": "Rp1",
+          "desc": "[0.1/17] Radius of inferred planet, in Earth radii (2)"
+        },
+        {
+          "name": "Rs",
+          "desc": "[0.1/6.3] Radius of host star, in solar radii (3)"
+        },
+        {
+          "name": "Teff",
+          "desc": "[2661/12583] Effective temperature of host star (3)"
+        },
+        {
+          "name": "a",
+          "desc": "Semi-major axis of inferred planet's orbit (2)"
+        },
+        {
+          "name": "Rp/Rs",
+          "desc": "Radius ratio of inferred planet to star (2)"
+        },
+        {
+          "name": "a/Rs",
+          "desc": "[1/1441] Semi-major axis of inferred planet, expressed in units of stellar radius (2)"
+        },
+        {
+          "name": "Teq",
+          "desc": "Equilibrium temperature of inferred planet (2)"
+        },
+        {
+          "name": "Period",
+          "desc": "[0.5/500] Period of TCE (4)"
+        },
+        {
+          "name": "Epoch",
+          "desc": "[131.5/613.1] Epoch of TCE, Barycentric Kepler Julian Date (4)"
+        },
+        {
+          "name": "Dur",
+          "desc": "[0.6/39.1] Duration of TCE in hours (4)"
+        },
+        {
+          "name": "MES",
+          "desc": "[7/622] Multiple Event Statistic (MES) of TCE"
+        },
+        {
+          "name": "LPP-DV",
+          "desc": "[0/0.01] LPP metric value for TCE (5)"
+        },
+        {
+          "name": "LPP-ALT",
+          "desc": "[0/9] LPP metric value for TCE (6)"
+        },
+        {
+          "name": "Marshall",
+          "desc": "? Marshall metric value for TCE"
+        },
+        {
+          "name": "F-red-dv",
+          "desc": "[0/13] Ratio of red noise to white noise (7)"
+        },
+        {
+          "name": "F-red-alt",
+          "desc": "[0/95.2] Ratio of red noise to white noise (8)"
+        },
+        {
+          "name": "Rp2",
+          "desc": "[0/18] Radius of inferred planet (2)"
+        },
+        {
+          "name": "A-dv",
+          "desc": "[0/360600] Albedo of inferred planet (9)"
+        },
+        {
+          "name": "D-pri-dv",
+          "desc": "[0/0.03] Depth of primary event (10)"
+        },
+        {
+          "name": "D-sec-dv",
+          "desc": "Depth of secondary event (10)"
+        },
+        {
+          "name": "Ph-sec-dv",
+          "desc": "Phase of secondary event (10)"
+        },
+        {
+          "name": "A-alt",
+          "desc": "Albedo of inferred planet (11)"
+        },
+        {
+          "name": "D-pri-alt",
+          "desc": "[0/0.06] Depth of primary event (12)"
+        },
+        {
+          "name": "D-sec-alt",
+          "desc": "Depth of secondary event (12)"
+        },
+        {
+          "name": "Ph-sec-alt",
+          "desc": "Phase of secondary event (12)"
+        },
+        {
+          "name": "Cent-Disp",
+          "desc": "[0/32772] Disposition flag (13)"
+        },
+        {
+          "name": "R",
+          "desc": "Link to Robovetter parameters if any"
+        },
+        {
+          "name": "_RA",
+          "desc": "Position from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Position from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/224/12/table7",
+      "desc": "Small planet candidates potentially in the habitable zone in the Q1-Q17 DR24 catalog (Rp<2.0R_{Earth}_ and Sp<2.0S_{Earth}_)",
+      "cols": [
+        "recno",
+        "KIC",
+        "KOI",
+        "f_KOI",
+        "SNR",
+        "Rp1",
+        "S1",
+        "Teff1",
+        "R1",
+        "Name",
+        "Rp2",
+        "S2",
+        "Teff2",
+        "R2",
+        "r_Name",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "recno",
+          "desc": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "KIC",
+          "desc": "Kepler identification number of the star"
+        },
+        {
+          "name": "KOI",
+          "desc": "Kepler Object of Interest"
+        },
+        {
+          "name": "f_KOI",
+          "desc": "Object Flag (1)"
+        },
+        {
+          "name": "SNR",
+          "desc": "[8/72.1] KOI Signal to Noise"
+        },
+        {
+          "name": "Rp1",
+          "desc": "[0.5/2] Catalog Planet Radius relative to Earth"
+        },
+        {
+          "name": "S1",
+          "desc": "[0.07/2] Catalog Planet Insolation Flux relative to Earth"
+        },
+        {
+          "name": "Teff1",
+          "desc": "[2703/6553] Catalog Stellar Effective Temperature"
+        },
+        {
+          "name": "R1",
+          "desc": "[0.1/1.2] Catalog Stellar Radius"
+        },
+        {
+          "name": "Name",
+          "desc": "Confirmed Kepler Planet Name"
+        },
+        {
+          "name": "Rp2",
+          "desc": "[1.1/2.8]? Confirmed Planet Radius relative to Earth"
+        },
+        {
+          "name": "S2",
+          "desc": "[0.2/3]? Confirmed Planet Insolation Flux relative to Earth"
+        },
+        {
+          "name": "Teff2",
+          "desc": "[3740/5757]? Confirmed Stellar Effective Temperature"
+        },
+        {
+          "name": "R2",
+          "desc": "[0.4/1.2]? Confirmed Stellar Radius"
+        },
+        {
+          "name": "r_Name",
+          "desc": "Reference for Confirmed Values (2)"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Position from exoplanet archive (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Position from exoplanet archive (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/224/12/table1",
+      "desc": "Contact eclipsing binaries excluded from the Q1-Q17 DR24 Kepler pipeline transit search",
+      "cols": [
+        "KIC",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "Kepler Input Catalog ID"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Position from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Position from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/224/12/table2",
+      "desc": "The 1910 Q1-Q17 DR24 threshold crossing events (TCEs) identified as false positive (FPs) due to ephemeris matches",
+      "cols": [
+        "KIC",
+        "P",
+        "Parent",
+        "Prat",
+        "Dist",
+        "dRow",
+        "dCol",
+        "Kpmag",
+        "dmag",
+        "Drat",
+        "Cont",
+        "Flag"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "TCE Kepler Identifier, Child"
+        },
+        {
+          "name": "P",
+          "desc": "[1/8] TCE Planet Number, Child"
+        },
+        {
+          "name": "Parent",
+          "desc": "Matched Parent identifier (1)"
+        },
+        {
+          "name": "Prat",
+          "desc": "Period ratio between child and parent"
+        },
+        {
+          "name": "Dist",
+          "desc": "[0.1/41462]? Distance between child and parent"
+        },
+        {
+          "name": "dRow",
+          "desc": "? Pixel (Row) offset between child and parent"
+        },
+        {
+          "name": "dCol",
+          "desc": "? Pixel (Column) offset between child and parent"
+        },
+        {
+          "name": "Kpmag",
+          "desc": "[0/19.4]? Parent Kepler magnitude"
+        },
+        {
+          "name": "dmag",
+          "desc": "[-8/16.4]? Magnitude difference between the child and parent"
+        },
+        {
+          "name": "Drat",
+          "desc": "[0.01/623300]? Depth ratio of the child and parent"
+        },
+        {
+          "name": "Cont",
+          "desc": "Contamination Mechanism"
+        },
+        {
+          "name": "Flag",
+          "desc": "[0/2] Unique Matching Flag (2)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/224/12/flags",
+      "desc": "Robovetter Mnemoic flag explanations",
+      "cols": [
+        "Flag",
+        "Note"
+      ],
+      "fields": [
+        {
+          "name": "Flag",
+          "desc": "Flag name"
+        },
+        {
+          "name": "Note",
+          "desc": "Flag explanation"
+        }
+      ]
+    }
+  ]
+}

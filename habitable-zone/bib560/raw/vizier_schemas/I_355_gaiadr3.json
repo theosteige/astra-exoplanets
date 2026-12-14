@@ -1,0 +1,411 @@
+{
+  "catalog": "I/355/gaiadr3",
+  "tables": [
+    {
+      "table": "I/355/gaiadr3",
+      "description": "Gaia DR3 source catalog (1811709771 sources)",
+      "n_fields": 57,
+      "fields": [
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec)"
+        },
+        {
+          "name": "Source",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Unique source identifier (unique within a particular Data Release) (source_id)"
+        },
+        {
+          "name": "e_RA_ICRS",
+          "ucd": "stat.error;pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of right ascension (ra_error)"
+        },
+        {
+          "name": "e_DE_ICRS",
+          "ucd": "stat.error;pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of declination (dec_error)"
+        },
+        {
+          "name": "Plx",
+          "ucd": "pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "? Parallax (parallax)"
+        },
+        {
+          "name": "e_Plx",
+          "ucd": "stat.error;pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "float",
+          "description": "? Standard error of parallax (parallax_error)"
+        },
+        {
+          "name": "PM",
+          "ucd": "pos.pm;pos.eq",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "? Total proper motion (pm)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "? Proper motion in right ascension direction, pmRA*cosDE (pmra)"
+        },
+        {
+          "name": "e_pmRA",
+          "ucd": "stat.error;pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "float",
+          "description": "? Standard error of proper motion in right ascension direction (pmra_error)"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "? Proper motion in declination direction (pmdec)"
+        },
+        {
+          "name": "e_pmDE",
+          "ucd": "stat.error;pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "float",
+          "description": "? Standard error of proper motion in declination direction (pmdec_error)"
+        },
+        {
+          "name": "RUWE",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "double",
+          "description": "? Renormalised unit weight error (ruwe)"
+        },
+        {
+          "name": "FG",
+          "ucd": "phot.flux;em.opt",
+          "unit": "",
+          "datatype": "double",
+          "description": "? G-band mean flux (phot_g_mean_flux)"
+        },
+        {
+          "name": "e_FG",
+          "ucd": "stat.error;phot.flux;em.opt",
+          "unit": "",
+          "datatype": "float",
+          "description": "? Error on G-band mean flux (phot_g_mean_flux_error)"
+        },
+        {
+          "name": "Gmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? G-band mean magnitude (phot_g_mean_mag)"
+        },
+        {
+          "name": "FBP",
+          "ucd": "phot.flux;em.opt.B",
+          "unit": "",
+          "datatype": "float",
+          "description": "? Integrated BP mean flux (phot_bp_mean_flux)"
+        },
+        {
+          "name": "e_FBP",
+          "ucd": "stat.error;phot.flux;em.opt.B",
+          "unit": "",
+          "datatype": "float",
+          "description": "? Error on the integrated BP mean flux (phot_bp_mean_flux_error)"
+        },
+        {
+          "name": "BPmag",
+          "ucd": "phot.mag;em.opt.B",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated BP mean magnitude (phot_bp_mean_mag)"
+        },
+        {
+          "name": "FRP",
+          "ucd": "phot.flux;em.opt.R",
+          "unit": "",
+          "datatype": "float",
+          "description": "? Integrated RP mean flux (phot_rp_mean_flux)"
+        },
+        {
+          "name": "e_FRP",
+          "ucd": "stat.error;phot.flux;em.opt.R",
+          "unit": "",
+          "datatype": "float",
+          "description": "? Error on the integrated RP mean flux (phot_rp_mean_flux_error)"
+        },
+        {
+          "name": "RPmag",
+          "ucd": "phot.mag;em.opt.R",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated RP mean magnitude (phot_rp_mean_mag)"
+        },
+        {
+          "name": "BP-RP",
+          "ucd": "phot.color;em.opt.B;em.opt.R",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? BP-RP colour (bp_rp)"
+        },
+        {
+          "name": "RV",
+          "ucd": "spect.dopplerVeloc.opt;em.opt.I",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "? Radial velocity (radial_velocity)"
+        },
+        {
+          "name": "e_RV",
+          "ucd": "stat.error;spect.dopplerVeloc.opt;em.opt.I",
+          "unit": "km/s",
+          "datatype": "float",
+          "description": "? Radial velocity error (radial_velocity_error)"
+        },
+        {
+          "name": "Vbroad",
+          "ucd": "spect.dopplerVeloc.opt;em.opt.I",
+          "unit": "km/s",
+          "datatype": "double",
+          "description": "? Spectral line broadening parameter (vbroad)"
+        },
+        {
+          "name": "GRVSmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated Grvs magnitude (grvs_mag)"
+        },
+        {
+          "name": "QSO",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of additional information in the QSO candidates table (in_qso_candidates)"
+        },
+        {
+          "name": "Gal",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of additional information in the galaxy candidates table (in_galaxy_candidates)"
+        },
+        {
+          "name": "NSS",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/7] Flag indicating the availability of additional information in the various Non-Single Star tables (non_single_star)"
+        },
+        {
+          "name": "XPcont",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of mean BP/RP spectrum in continuous representation for this source (has_xp_continuous)"
+        },
+        {
+          "name": "XPsamp",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of mean BP/RP spectrum in sampled form for this source (has_xp_sampled)"
+        },
+        {
+          "name": "RVS",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of mean RVS spectrum for this source (has_rvs)"
+        },
+        {
+          "name": "EpochPh",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of epoch photometry for this source (has_epoch_photometry)"
+        },
+        {
+          "name": "EpochRV",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of epoch radial velocity for this source (has_epoch_rv)"
+        },
+        {
+          "name": "MCMCGSP",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of GSP-Phot MCMC samples for this source (has_mcmc_gspphot)"
+        },
+        {
+          "name": "MCMCMSC",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating the availability of MSC MCMC samples for this source (has_mcmc_msc)"
+        },
+        {
+          "name": "And",
+          "ucd": "meta.code.status",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Flag indicating that the source is present in the Gaia Andromeda Photometric Survey (GAPS) (in_andromeda_survey)"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "double",
+          "description": "? Effective temperature from GSP-Phot Aeneas best library using BP/RP spectra (teff_gspphot)"
+        },
+        {
+          "name": "logg",
+          "ucd": "phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "double",
+          "description": "? Surface gravity from GSP-Phot Aeneas best library using BP/RP spectra (logg_gspphot)"
+        },
+        {
+          "name": "[Fe/H]",
+          "ucd": "phys.abund.Z",
+          "unit": "",
+          "datatype": "double",
+          "description": "? Iron abundance from GSP-Phot Aeneas best library using BP/RP spectra (mh_gspphot)"
+        },
+        {
+          "name": "Dist",
+          "ucd": "pos.distance;pos.eq",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "? Distance from GSP-Phot Aeneas best library using BP/RP spectra (distance_gspphot)"
+        },
+        {
+          "name": "A0",
+          "ucd": "phys.absorption;em.opt",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Monochromatic extinction A_0 at 547.7nm from GSP-Phot Aeneas best library using BP/RP spectra (azero_gspphot)"
+        },
+        {
+          "name": "HIP",
+          "ucd": "meta.number;phys.atmol.number",
+          "unit": "",
+          "datatype": "int",
+          "description": "? HIP cross-id number, van Leeuwen, Cat. I/311 (hip_original_ext_source_id)"
+        },
+        {
+          "name": "PS1",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "long",
+          "description": "? PS1 cross-id name, Chambers et al., Cat. II/349 (ps1_original_ext_source_id)"
+        },
+        {
+          "name": "SDSS13",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "long",
+          "description": "? SDSS name, Albareti et al., 2017ApJS..233...25A (sdss13_ext_source_id)"
+        },
+        {
+          "name": "SKYM2",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "int",
+          "description": "? SkyMapperDR2 cross-id name, Onken et al., 2019PASA...36...33O (skym2_original_ext_source_id)"
+        },
+        {
+          "name": "TYC2",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "char",
+          "description": "Tycho-2 cross-id name, Hog et al., Cat. I/259 (tyc2_original_ext_source_id)"
+        },
+        {
+          "name": "URAT1",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "char",
+          "description": "URAT1 name, Zacharias et al., Cat. I/329 (urat1_original_ext_source_id)"
+        },
+        {
+          "name": "AllWISE",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "char",
+          "description": "ALLWISE cross-id name, Cutri et al., Cat. II/328 (allwise_original_ext_source_id)"
+        },
+        {
+          "name": "APASS9",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "int",
+          "description": "? APASS9 identification, Henden et al., Cat. II/336 (apass9_original_ext_source_id)"
+        },
+        {
+          "name": "GSC23",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "char",
+          "description": "GSC2.3 cross-id name, Lasker et al., Cat. I/305 (gsc23_original_ext_source_id)"
+        },
+        {
+          "name": "RAVE5",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "char",
+          "description": "RAVE DR5 cross-id name, Kunder et al., Cat. III/279 (rave5_original_ext_source_id)"
+        },
+        {
+          "name": "2MASS",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "char",
+          "description": "2MASS cross-id name, Cutri et al., Cat. II/246 (twomass_original_ext_source_id)"
+        },
+        {
+          "name": "RAVE6",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "char",
+          "description": "RAVE DR6 cross-id name, Steinmetz et al., Cat. III/283 (rave6_original_ext_source_id)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Barycentric right ascension (ICRS) at Ep=2000.0 (added by CDS) (ra2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Barycentric declination (ICRS) at Ep=2000.0 (added by CDS) (dec2000)"
+        }
+      ]
+    }
+  ]
+}

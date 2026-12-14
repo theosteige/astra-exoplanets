@@ -1,0 +1,103 @@
+{
+  "catalog": "J/A+A/555/A58",
+  "tables": [
+    {
+      "table": "J/A+A/555/A58/fits",
+      "desc": "Results of the global fit for each system, or both the previously known and new signals, and physical properties of the newly detected planet candidates (tables 1 and 2)",
+      "cols": [
+        "KOI",
+        "New",
+        "Per",
+        "e_Per",
+        "Epoch",
+        "e_Epoch",
+        "Depth",
+        "r/R*",
+        "e_r/R*",
+        "d/R*",
+        "e_d/R*",
+        "incl",
+        "e_incl",
+        "Rp",
+        "a",
+        "Teq",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KOI",
+          "desc": "KOI name, KOI NNNN or KOI NNNN.NN"
+        },
+        {
+          "name": "New",
+          "desc": "[+] + for new"
+        },
+        {
+          "name": "Per",
+          "desc": "? Period (G1)"
+        },
+        {
+          "name": "e_Per",
+          "desc": "? rms uncertainty on Per"
+        },
+        {
+          "name": "Epoch",
+          "desc": "? Epoch of transit (BJD-2454900)"
+        },
+        {
+          "name": "e_Epoch",
+          "desc": "? rms uncertainty on Epoch"
+        },
+        {
+          "name": "Depth",
+          "desc": "? Transit depth; in parts per million"
+        },
+        {
+          "name": "r/R*",
+          "desc": "? Planet radius"
+        },
+        {
+          "name": "e_r/R*",
+          "desc": "? rms uncertainty on r/R*"
+        },
+        {
+          "name": "d/R*",
+          "desc": "? Instantaneous scaled distance during transit (G2)"
+        },
+        {
+          "name": "e_d/R*",
+          "desc": "? rms uncertainty on d/R*"
+        },
+        {
+          "name": "incl",
+          "desc": "? Inclination angle"
+        },
+        {
+          "name": "e_incl",
+          "desc": "? rms uncertainty on incl"
+        },
+        {
+          "name": "Rp",
+          "desc": "[0.6/7.8] Planet radius, in R_{Earth}_ unit"
+        },
+        {
+          "name": "a",
+          "desc": "Planet semi-major axis (G2)"
+        },
+        {
+          "name": "Teq",
+          "desc": "Equilibrium temperature"
+        },
+        {
+          "name": "_RA",
+          "desc": "Positions from KOI official list (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Positions from KOI official list (declination part)"
+        }
+      ]
+    }
+  ]
+}

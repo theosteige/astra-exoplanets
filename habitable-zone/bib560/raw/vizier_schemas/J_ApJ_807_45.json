@@ -1,0 +1,194 @@
+{
+  "catalog": "J/ApJ/807/45",
+  "tables": [
+    {
+      "table": "J/ApJ/807/45/kic",
+      "description": "Star sample; table added by CDS",
+      "n_fields": 6,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[1162635/12934814] Kepler Input Catalog Identification"
+        },
+        {
+          "name": "Ip",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display the 2000 injected transit signals for this star"
+        },
+        {
+          "name": "Nc",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of planet candidates accepted"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJ/807/45/table3",
+      "description": "Injected planets (into 2543 KIC stars)",
+      "n_fields": 5,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[1162635/12934814] Kepler Input Catalog Identification"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0.5/200] Orbital period"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0.5/4] Planet Radius (1)"
+        },
+        {
+          "name": "Fp",
+          "ucd": "phot.flux;arith.ratio",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0.007/807] Insolation Flux received by planet (1)"
+        },
+        {
+          "name": "St",
+          "ucd": "stat.likelihood",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0/1] Recovery status of injected planet (2)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJ/807/45/table9",
+      "description": "Candidates accepted by our pipeline",
+      "n_fields": 13,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id.parent",
+          "unit": "",
+          "datatype": "int",
+          "description": "[2161536/12506770] Kepler Input Catalog Identification"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[156.01/5692.01] Kepler Object of Interest"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.4/236] Orbital period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0/0.003] Negative error on Per"
+        },
+        {
+          "name": "E_Per",
+          "ucd": "stat.error;stat.max",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0/0.004] Positive error on Per"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0.4/11] Planet Radius (1)"
+        },
+        {
+          "name": "e_Rp",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.05/2.1] Negative error on Rp"
+        },
+        {
+          "name": "E_Rp",
+          "ucd": "stat.error;stat.max",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.06/2.1] Positive error on Rp"
+        },
+        {
+          "name": "Fp",
+          "ucd": "phot.flux;arith.ratio",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0.1/551] Insolation Flux received by planet (1)"
+        },
+        {
+          "name": "e_Fp",
+          "ucd": "stat.error",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.04/146] Negative error on Fp"
+        },
+        {
+          "name": "E_Fp",
+          "ucd": "stat.error;stat.max",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.05/181] Positive error on Fp"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/6]? Source of planet fit parameters (2)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "catalog": "J/A+A/566/A103",
+  "tables": [
+    {
+      "table": "J/A+A/566/A103/table1",
+      "description": "*Observational information, completeness, and detectability magnitudes",
+      "n_fields": 20,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "n_KOI",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[AD] Active or Demoted KOI (G1)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/4512] KOI number"
+        },
+        {
+          "name": "Nph",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Sensitivity limits (in table4)"
+        },
+        {
+          "name": "Nc",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of photometric observations of companions (in table3)"
+        },
+        {
+          "name": "Np",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Probabilities of blended sources for different planet candidates (table7)"
+        },
+        {
+          "name": "Nl",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Comparisons of the blended source confidences with previous publications (tables 10 and 11)"
+        },
+        {
+          "name": "Iref",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "[HAL, ] Identifier of papers where high-resolution images are provided (G2)"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "KIC number (Cat. V/133)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Right ascension (J2000) (1)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Declination (J2000) (1)"
+        },
+        {
+          "name": "kepmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[7.8/18.8] Kepler magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "Observation date"
+        },
+        {
+          "name": "Flt",
+          "ucd": "meta.code;instr.filter",
+          "unit": "",
+          "datatype": "char",
+          "description": "[iz] Filter name"
+        },
+        {
+          "name": "t.ind",
+          "ucd": "time.duration;obs.exposure",
+          "unit": "s",
+          "datatype": "float",
+          "description": "[0.02/0.2] Individual exposure time"
+        },
+        {
+          "name": "Nfr",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "int",
+          "description": "[7580/45000] Number of frames"
+        },
+        {
+          "name": "t.eff",
+          "ucd": "time.expo",
+          "unit": "s",
+          "datatype": "float",
+          "description": "[34/332] Effective time"
+        },
+        {
+          "name": "iComp",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[16.5/19]? Estimated completeness magnitude scaled to those found for the 200s image of the globular cluster M15"
+        },
+        {
+          "name": "iDet",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[19.8/23]? Estimated detectability magnitude scaled to those found for the 200s image of the globular cluster M15"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        }
+      ]
+    },
+    {
+      "table": "J/A+A/566/A103/table3",
+      "description": "Photometry of the 23 active and 18 demoted KOIs with detected companions that are closer than 6arcsec in the new sample observed during 2012 and 2013",
+      "n_fields": 21,
+      "fields": [
+        {
+          "name": "n_KOI",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[AD] Active or Demoted KOI (G1)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/4512] KOI number"
+        },
+        {
+          "name": "m_KOI",
+          "ucd": "meta.code.multip",
+          "unit": "",
+          "datatype": "char",
+          "description": "[ABCDE] Component"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "Angular separation from component A (0 for A)"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "? rms uncertainty on Sep"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "Position angle with component A (0 for A)"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "? rms uncertainty on PA"
+        },
+        {
+          "name": "imag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? SDSS i magnitude"
+        },
+        {
+          "name": "e_imag",
+          "ucd": "stat.error;phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? rms uncertainty on imag"
+        },
+        {
+          "name": "zmag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? SDSS z magnitude"
+        },
+        {
+          "name": "e_zmag",
+          "ucd": "stat.error;phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? rms uncertainty on zmag"
+        },
+        {
+          "name": "Di",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Difference in i magnitude {Delta}i with component A (0 for A)"
+        },
+        {
+          "name": "e_Di",
+          "ucd": "stat.error",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? rms uncertainty on Di"
+        },
+        {
+          "name": "Dz",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Difference in z magnitude {Delta}z with component A (0 for A)"
+        },
+        {
+          "name": "e_Dz",
+          "ucd": "stat.error",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? rms uncertainty on Dz"
+        },
+        {
+          "name": "i-z",
+          "ucd": "phot.color;em.opt.I;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? SDSS i-z colour index"
+        },
+        {
+          "name": "e_i-z",
+          "ucd": "stat.error",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? rms uncertainty on i-z"
+        },
+        {
+          "name": "SpT",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "MK spectral type"
+        },
+        {
+          "name": "SpR",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "Error on SpType (Interval of spectral type)"
+        },
+        {
+          "name": "Season",
+          "ucd": "time.epoch",
+          "unit": "yr",
+          "datatype": "short",
+          "description": "[2012/2013] Season"
+        },
+        {
+          "name": "Iref",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "[HAL, ] Identifier of papers that have detected the KOI and/or the companion (G2)"
+        }
+      ]
+    },
+    {
+      "table": "J/A+A/566/A103/table4",
+      "description": "Sensitivity limit results (at 5{sigma} level) for all observed tagets in the 2011, 2012 and 2013 observing seasons.",
+      "n_fields": 14,
+      "fields": [
+        {
+          "name": "n_KOI",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[AD] Active or Demoted KOI (G1)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/4512] KOI number"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler Input Catalog number (V/133)"
+        },
+        {
+          "name": "Iref",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "[HAL, ] Identifier of papers that have detected the KOI and/or the companion (G2)"
+        },
+        {
+          "name": "Flt",
+          "ucd": "meta.code;instr.filter",
+          "unit": "",
+          "datatype": "char",
+          "description": "[iz] SDSS-Filter name"
+        },
+        {
+          "name": "f_mag",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[*] KIC magnitude not converted to SDSS (2)"
+        },
+        {
+          "name": "mag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Magnitude in the SDSS filter system"
+        },
+        {
+          "name": "Dm0.2",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Sensitivity limit magnitude at 5{sigma} {Delta}m(0.2arcsec)"
+        },
+        {
+          "name": "Dm0.5",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Sensitivity limit magnitude at 5{sigma} {Delta}m(0.5arcsec)"
+        },
+        {
+          "name": "Dm1.0",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Sensitivity limit magnitude at 5{sigma} {Delta}m(1.0arcsec)"
+        },
+        {
+          "name": "Dm2.0",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Sensitivity limit magnitude at 5{sigma} {Delta}m(2.0arcsec)"
+        },
+        {
+          "name": "Dm3.0",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "? Sensitivity limit magnitude at 5{sigma} {Delta}m(3.0arcsec)"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position, from KIC (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position, from KIC (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/A+A/566/A103/table7",
+      "description": "Results of the blended source probability prior and after the AstraLux images for 222 planet candidates around isolated KOIs from all 3 observing runs (Type=0) and KOIs with detected companions at 3-6\" from the 2012 and 2013 observing runs (Type=1)",
+      "n_fields": 10,
+      "fields": [
+        {
+          "name": "n_KOI",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[AD] Active or Demoted KOI (G1)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1/4512] KOI of Planet candidate"
+        },
+        {
+          "name": "Type",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] Isolated (0) or not (1) type (1)"
+        },
+        {
+          "name": "kepmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "Kepler magnitude"
+        },
+        {
+          "name": "Dmmax",
+          "ucd": "phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "Maximum contrast (with respect to the measured flux)"
+        },
+        {
+          "name": "PBS0",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "Prior probability of having a blended source"
+        },
+        {
+          "name": "PBS14",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "This paper high-resolution images improvements in the BSC parameter"
+        },
+        {
+          "name": "Imp",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "? Corresponding improvement to PBS0 obtained with our high-resolution observations"
+        },
+        {
+          "name": "PEB",
+          "ucd": "stat",
+          "unit": "%",
+          "datatype": "float",
+          "description": "? Probability of that source being an appropriate eclipsing binary"
+        },
+        {
+          "name": "PBB",
+          "ucd": "stat",
+          "unit": "%",
+          "datatype": "float",
+          "description": "? Probability of having a blended eclipsing binary"
+        }
+      ]
+    },
+    {
+      "table": "J/A+A/566/A103/table10",
+      "description": "*Comparison between the improvements in the BSC parameter obtained by using the H11, A12 and our high-resolution images for all planet candidates involved (28 in H11 and 27 in A12)",
+      "n_fields": 5,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1/4512] KOI of Planet candidate"
+        },
+        {
+          "name": "PBS0",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "Prior probability of having a blended source"
+        },
+        {
+          "name": "PBS11",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "? Howell et al. (2011AJ....142...19H) images improvements in the BSC parameter"
+        },
+        {
+          "name": "PBS12",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "? Adams et al. (2012AJ....144...42A) images improvements in the BSC parameter"
+        },
+        {
+          "name": "PBS14",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "This paper high-resolution images improvements in the BSC parameter"
+        }
+      ]
+    },
+    {
+      "table": "J/A+A/566/A103/table11",
+      "description": "Comparison between the blended source probabilities (PBS) obtained by using the L13 (Law et al. 2014ApJ...791...35L) and our high-resolution images for coincident planet candidates",
+      "n_fields": 4,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1/4512] KOI of Planet candidate"
+        },
+        {
+          "name": "PBS0",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "Prior probability of having a blended source"
+        },
+        {
+          "name": "PBS13",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "? Law et al. (2014ApJ...791...35L) images improvements in the BSC parameter"
+        },
+        {
+          "name": "PBS14",
+          "ucd": "stat.fit.goodness",
+          "unit": "%",
+          "datatype": "float",
+          "description": "This paper high-resolution images improvements in the BSC parameter"
+        }
+      ]
+    }
+  ]
+}

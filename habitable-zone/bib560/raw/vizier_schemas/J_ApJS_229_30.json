@@ -1,0 +1,189 @@
+{
+  "catalog": "J/ApJS/229/30",
+  "tables": [
+    {
+      "table": "J/ApJS/229/30/catalog",
+      "desc": "Stellar properties of Kepler quarters Q1-17 (DR25) observations (tables 3 and 4) ; updated from erratum published in 2018, ApJS, 234, 43",
+      "cols": [
+        "KIC",
+        "G16",
+        "Teff",
+        "log(g)",
+        "[Fe/H]",
+        "Rad",
+        "Mass",
+        "rho",
+        "Dist",
+        "Av",
+        "Mod",
+        "Ref",
+        "H14",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "Kepler Input Catalog identifier"
+        },
+        {
+          "name": "G16",
+          "desc": "VizieR added column, not part of original data"
+        },
+        {
+          "name": "Teff",
+          "desc": "[2500/27730] Effective temperature; output"
+        },
+        {
+          "name": "log(g)",
+          "desc": "[-0.2/5.6] Log surface gravity; output"
+        },
+        {
+          "name": "[Fe/H]",
+          "desc": "[-2/0.6] Metallicity; output"
+        },
+        {
+          "name": "Rad",
+          "desc": "[0.1/301] Radius"
+        },
+        {
+          "name": "Mass",
+          "desc": "[0.08/3.8] Mass"
+        },
+        {
+          "name": "rho",
+          "desc": "[/117] Density"
+        },
+        {
+          "name": "Dist",
+          "desc": "[0/218828] Distance"
+        },
+        {
+          "name": "Av",
+          "desc": "[0/1.1] V band extinction"
+        },
+        {
+          "name": "Mod",
+          "desc": "Provenance of output values (1)"
+        },
+        {
+          "name": "Ref",
+          "desc": "? Provenance of output values (see refs.dat file)"
+        },
+        {
+          "name": "H14",
+          "desc": "Display the atmospheric parameters from Huber+, 2014, J/ApJS/211/2 for this star"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Positions of KIC stars from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Positions of KIC stars from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/229/30/table6",
+      "desc": "Possible M dwarfs according to Gaidos+ 2016MNRAS.457.2877G",
+      "cols": [
+        "KIC",
+        "Teff*",
+        "logg*",
+        "Rad*",
+        "Teff",
+        "r_Teff",
+        "n_Teff",
+        "logg",
+        "r_logg",
+        "n_logg",
+        "Rad"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "Kepler Input Catalog identifier"
+        },
+        {
+          "name": "Teff*",
+          "desc": "[3183/4026] Effective temperature (1)"
+        },
+        {
+          "name": "logg*",
+          "desc": "[4.5/5.1] Log surface gravity (1)"
+        },
+        {
+          "name": "Rad*",
+          "desc": "[0.2/0.8] Radius (1)"
+        },
+        {
+          "name": "Teff",
+          "desc": "[3271/5052] DR25 effective temperature"
+        },
+        {
+          "name": "r_Teff",
+          "desc": "? Reference for Teff (see refs.dat file)"
+        },
+        {
+          "name": "n_Teff",
+          "desc": "Method for Teff estimation (G1)"
+        },
+        {
+          "name": "logg",
+          "desc": "[0.05/3.1] DR25 log surface gravity"
+        },
+        {
+          "name": "r_logg",
+          "desc": "? Reference for logg (see refs.dat file)"
+        },
+        {
+          "name": "n_logg",
+          "desc": "Method for logg estimation (G1)"
+        },
+        {
+          "name": "Rad",
+          "desc": "[5.3/301] DR25 radius"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/229/30/refs",
+      "desc": "References (from table 5)",
+      "cols": [
+        "recno",
+        "Ref",
+        "BibCode",
+        "Auth",
+        "Comm"
+      ],
+      "fields": [
+        {
+          "name": "recno",
+          "desc": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "Ref",
+          "desc": "Reference code (from table 5)"
+        },
+        {
+          "name": "BibCode",
+          "desc": "Bibcode of the reference"
+        },
+        {
+          "name": "Auth",
+          "desc": "Author's name(s)"
+        },
+        {
+          "name": "Comm",
+          "desc": "Comment"
+        }
+      ]
+    }
+  ]
+}

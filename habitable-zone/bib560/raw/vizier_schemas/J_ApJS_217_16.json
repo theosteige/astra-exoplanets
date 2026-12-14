@@ -1,0 +1,284 @@
+{
+  "catalog": "J/ApJS/217/16",
+  "tables": [
+    {
+      "table": "J/ApJS/217/16/table1",
+      "desc": "Stellar parameters",
+      "cols": [
+        "KIC",
+        "KOI",
+        "Np",
+        "Nt",
+        "Teff",
+        "e_Teff",
+        "log(g)",
+        "e_log(g)",
+        "[Fe/H]",
+        "e_[Fe/H]",
+        "R*",
+        "E_R*",
+        "e_R*",
+        "pP",
+        "R14",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "Kepler name of the star"
+        },
+        {
+          "name": "KOI",
+          "desc": "[1.01/4914.01] Kepler Object of Interest identifier"
+        },
+        {
+          "name": "Np",
+          "desc": "Number of planets (table 4) for this star"
+        },
+        {
+          "name": "Nt",
+          "desc": "Number of transits (table 2)"
+        },
+        {
+          "name": "Teff",
+          "desc": "[2661/10816] Effective temperature"
+        },
+        {
+          "name": "e_Teff",
+          "desc": "[44/756]? Uncertainty in Teff"
+        },
+        {
+          "name": "log(g)",
+          "desc": "[0.3/5.3] Log surface gravity"
+        },
+        {
+          "name": "e_log(g)",
+          "desc": "[0/0.8]? Uncertainty in log(g)"
+        },
+        {
+          "name": "[Fe/H]",
+          "desc": "[-2.5/0.6] Metallicity"
+        },
+        {
+          "name": "e_[Fe/H]",
+          "desc": "[0/0.5]? Uncertainty in [Fe/H]"
+        },
+        {
+          "name": "R*",
+          "desc": "[0.1/123.8] Stellar radius"
+        },
+        {
+          "name": "E_R*",
+          "desc": "[0.01/26]? Upper uncertainty value in R*"
+        },
+        {
+          "name": "e_R*",
+          "desc": "[0.01/29]? Lower uncertainty value in R*"
+        },
+        {
+          "name": "pP",
+          "desc": "Display data from previous papers within 1\" (Borucki et al. 2011, J/ApJ/728/117 and J/ApJ/736/19; Batalha et al. 2013, J/ApJS/204/24 and Burke et al. 2014, J/ApJS/210/19)"
+        },
+        {
+          "name": "R14",
+          "desc": "Display data within 1\" from Rowe et al. 2014, J/ApJ/784/45"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Positions from NASA exoplanet archive (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Positions from NASA exoplanet archive (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/217/16/table2",
+      "desc": "TTV measurements (Transit Time Variations)",
+      "cols": [
+        "KOI",
+        "n",
+        "tn",
+        "TTVn",
+        "e_TTVn"
+      ],
+      "fields": [
+        {
+          "name": "KOI",
+          "desc": "[1.01/4914.01] Kepler Object of Interest ID"
+        },
+        {
+          "name": "n",
+          "desc": "[1/6035] Transit number"
+        },
+        {
+          "name": "tn",
+          "desc": "[53.5/1524] Measured transit time"
+        },
+        {
+          "name": "TTVn",
+          "desc": "[-1659/8326] Observed minus calculated transit time"
+        },
+        {
+          "name": "e_TTVn",
+          "desc": "[0/75397] Uncertainty in TTVn"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/217/16/table4",
+      "desc": "Transit model parameters",
+      "cols": [
+        "KOI",
+        "KIC",
+        "P",
+        "f_P",
+        "e_P",
+        "Rp",
+        "E_Rp",
+        "e_Rp",
+        "S",
+        "E_S",
+        "e_S",
+        "b",
+        "E_b",
+        "e_b",
+        "Rp/R*",
+        "E_Rp/R*",
+        "e_Rp/R*",
+        "rho*",
+        "E_rho*",
+        "e_rho*",
+        "Depth",
+        "e_Depth",
+        "Tdur",
+        "e_Tdur",
+        "T0",
+        "e_T0",
+        "S/N",
+        "f_KOI"
+      ],
+      "fields": [
+        {
+          "name": "KOI",
+          "desc": "[1.01/4914.01] Kepler Object of Interest ID"
+        },
+        {
+          "name": "KIC",
+          "desc": "Kepler Input Catalog identifier"
+        },
+        {
+          "name": "P",
+          "desc": "[0.24/129996] Period"
+        },
+        {
+          "name": "f_P",
+          "desc": "[-] Flag on P (1)"
+        },
+        {
+          "name": "e_P",
+          "desc": "[0/1] Uncertainty in P"
+        },
+        {
+          "name": "Rp",
+          "desc": "[-0.5/48559] Planet radius"
+        },
+        {
+          "name": "E_Rp",
+          "desc": "[0/23417] Upper uncertainty in Rp"
+        },
+        {
+          "name": "e_Rp",
+          "desc": "Lower uncertainty in Rp"
+        },
+        {
+          "name": "S",
+          "desc": "Ratio of incident flux relative to Earth"
+        },
+        {
+          "name": "E_S",
+          "desc": "Upper uncertainty in S"
+        },
+        {
+          "name": "e_S",
+          "desc": "Lower uncertainty in S"
+        },
+        {
+          "name": "b",
+          "desc": "[0/100] Impact parameter"
+        },
+        {
+          "name": "E_b",
+          "desc": "Upper uncertainty in b"
+        },
+        {
+          "name": "e_b",
+          "desc": "[0/70] Lower uncertainty in b"
+        },
+        {
+          "name": "Rp/R*",
+          "desc": "Planet to star radii ratio"
+        },
+        {
+          "name": "E_Rp/R*",
+          "desc": "Upper uncertainty in Rp/R*"
+        },
+        {
+          "name": "e_Rp/R*",
+          "desc": "Lower uncertainty in Rp/R*"
+        },
+        {
+          "name": "rho*",
+          "desc": "[0.0002/990] Mean stellar density"
+        },
+        {
+          "name": "E_rho*",
+          "desc": "[0/655] Upper uncertainty in rho*"
+        },
+        {
+          "name": "e_rho*",
+          "desc": "Lower uncertainty in rho*"
+        },
+        {
+          "name": "Depth",
+          "desc": "[0/955905] Transit depth in parts per million"
+        },
+        {
+          "name": "e_Depth",
+          "desc": "[0/91598] Uncertainty in Depth"
+        },
+        {
+          "name": "Tdur",
+          "desc": "[0.007/64.3] Transit duration time"
+        },
+        {
+          "name": "e_Tdur",
+          "desc": "[0/12.5] Uncertainty in Tdur"
+        },
+        {
+          "name": "T0",
+          "desc": "Barycentric Julian Date of midtransit; -2454900"
+        },
+        {
+          "name": "e_T0",
+          "desc": "Uncertainty in Tb"
+        },
+        {
+          "name": "S/N",
+          "desc": "[0/8477] Signal-to-Noise"
+        },
+        {
+          "name": "f_KOI",
+          "desc": "[0/1] Planet flag (0=planet-candidate or 1=false-positive)"
+        }
+      ]
+    }
+  ]
+}

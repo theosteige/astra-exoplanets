@@ -1,0 +1,159 @@
+{
+  "catalog": "J/ApJ/801/3",
+  "tables": [
+    {
+      "table": "J/ApJ/801/3/table1",
+      "description": "Stellar rotational periods for the KOIs",
+      "n_fields": 21,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/6249] Kepler Object of Interest identifier"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler Input Catalog identifier (V/133)"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3089/10949]? KIC effective temperature (1)"
+        },
+        {
+          "name": "log(g)",
+          "ucd": "phys.gravity",
+          "unit": "log(g.cm**-3)",
+          "datatype": "float",
+          "description": "[0.03/6.1]? KIC log surface gravity (1)"
+        },
+        {
+          "name": "Prot",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0.08/154]? Rotational period"
+        },
+        {
+          "name": "e_Prot",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0/73]? The 1{sigma} uncertainty in Prot"
+        },
+        {
+          "name": "Rvar",
+          "ucd": "src.var.amplitude",
+          "unit": "(10-6)",
+          "datatype": "int",
+          "description": "[-9999/96819]? Amplitude of modulation (-9999 if no reliable amplitude)"
+        },
+        {
+          "name": "LPH",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[0.01/1.8]? The Local Peak Height value of the autocorrelation function (ACF)"
+        },
+        {
+          "name": "w",
+          "ucd": "stat.weight",
+          "unit": "",
+          "datatype": "double",
+          "description": "[0/1]? Assigned weight (the w value); see text"
+        },
+        {
+          "name": "D",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if Dressing & Charbonneau 2013 (J/ApJ/767/95) parameters used (1)"
+        },
+        {
+          "name": "N",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if KIC values missing, so NASA Exoplanet Archive (NEA) parameters used (1)"
+        },
+        {
+          "name": "C",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if Centroid motion shows transit and rotational modulation on different stars"
+        },
+        {
+          "name": "G",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if star is likely a giant"
+        },
+        {
+          "name": "T",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if T_eff_ outside 3500-6500K"
+        },
+        {
+          "name": "F",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if false positive (EB) identified in this work"
+        },
+        {
+          "name": "R",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if rejected by visual examination stage"
+        },
+        {
+          "name": "M1",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if inconsistent detection in different quarters"
+        },
+        {
+          "name": "M2",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1] \"1\" if inconsistent detection with not high enough peaks"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    }
+  ]
+}

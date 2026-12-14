@@ -1,0 +1,369 @@
+{
+  "catalog": "J/AJ/156/83",
+  "tables": [
+    {
+      "table": "J/AJ/156/83/table2",
+      "description": "Photometric parallax estimates of KOIs and nearby stars",
+      "n_fields": 28,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/7572] KOI number (KOI-NNNN in Simbad)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.38/4.11] Separation"
+        },
+        {
+          "name": "SpType1",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "Estimated spectral type of the primary (2)"
+        },
+        {
+          "name": "Dist1",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "short",
+          "description": "[31/1752] Distance of the primary"
+        },
+        {
+          "name": "e_Dist1",
+          "ucd": "stat.error;stat.min",
+          "unit": "pc",
+          "datatype": "short",
+          "description": "[6/354] Lower limit uncertainty in Dist1"
+        },
+        {
+          "name": "E_Dist1",
+          "ucd": "stat.error;stat.max",
+          "unit": "pc",
+          "datatype": "short",
+          "description": "[5/295] Upper limit uncertainty in Dist1"
+        },
+        {
+          "name": "SpType2",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "Estimated spectral type of the secondary (2)"
+        },
+        {
+          "name": "Dist2",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "int",
+          "description": "[54/83457] Distance of the secondary"
+        },
+        {
+          "name": "e_Dist2",
+          "ucd": "stat.error;stat.min",
+          "unit": "pc",
+          "datatype": "short",
+          "description": "[8/13101] Lower limit uncertainty in Dist2"
+        },
+        {
+          "name": "E_Dist2",
+          "ucd": "stat.error;stat.max",
+          "unit": "pc",
+          "datatype": "short",
+          "description": "[2/18239] Upper limit uncertainty in Dist2"
+        },
+        {
+          "name": "sigma",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.01/10.8] Probability of unassociated nearby stars {sigma}_unassoc_"
+        },
+        {
+          "name": "Dgmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.96/6.85]? Differential g' band magnitude (3)"
+        },
+        {
+          "name": "e_Dgmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/0.71]? Uncertainty in Dgmag (3)"
+        },
+        {
+          "name": "Drmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.6/6.92]? Differential r' band magnitude (G1)"
+        },
+        {
+          "name": "e_Drmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/0.72]? Uncertainty in Drmag (G1)"
+        },
+        {
+          "name": "Dimag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.52/6.62]? Differential i' band magnitude (G1)"
+        },
+        {
+          "name": "e_Dimag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/0.61]? Uncertainty in Dimag (G1)"
+        },
+        {
+          "name": "Dzmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.04/6.58]? Differential z' band magnitude (G1)"
+        },
+        {
+          "name": "e_Dzmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/0.49]? Uncertainty in Dzmag (G1)"
+        },
+        {
+          "name": "DJmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.52/6.65]? Differential J band magnitude (4)"
+        },
+        {
+          "name": "e_DJmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/0.49]? Uncertainty in DJmag (4)"
+        },
+        {
+          "name": "DHmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.41/4.83]? Differential H band magnitude (4)"
+        },
+        {
+          "name": "e_DHmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/0.71]? Uncertainty in DHmag (4)"
+        },
+        {
+          "name": "DKmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.35/6.51]? Differential K band magnitude (4)"
+        },
+        {
+          "name": "e_DKmag",
+          "ucd": "stat.error;phot.mag",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/0.47]? Uncertainty in DKmag (4)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/156/83/table3",
+      "description": "Implications on derived radius of Kepler planetary candidates",
+      "n_fields": 22,
+      "fields": [
+        {
+          "name": "Planet",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1.01/7572.01] Planetary candidate identifier (KOI-NNNN.NN in Simbad)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.38/4.11] Separation"
+        },
+        {
+          "name": "Dimag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.52/6.62] Differential i' band magnitude (G1)"
+        },
+        {
+          "name": "Rp/R*",
+          "ucd": "phys.size;arith.ratio",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.0034/0.3117] Diluted ratio of planet radius to stellar radius (1)"
+        },
+        {
+          "name": "R*(targ)",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.6/2.48] Radius of the target star"
+        },
+        {
+          "name": "e_R*(targ)",
+          "ucd": "stat.error;stat.min",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/0.39] Lower limit uncertainty in R*(targ)"
+        },
+        {
+          "name": "E_R*(targ)",
+          "ucd": "stat.error;stat.max",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/0.29] Upper limit uncertainty in R*(targ)"
+        },
+        {
+          "name": "R*(sec)",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.56/2.48] Radius of the secondary"
+        },
+        {
+          "name": "e_R*(sec)",
+          "ucd": "stat.error;stat.min",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/0.29] Lower limit uncertainty in R*(sec)"
+        },
+        {
+          "name": "E_R*(sec)",
+          "ucd": "stat.error;stat.max",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/0.4] Upper limit uncertainty in R*(sec)"
+        },
+        {
+          "name": "RpO",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.35/95.2] Original planetary radius estimate (1)"
+        },
+        {
+          "name": "e_RpO",
+          "ucd": "stat.error;stat.min",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.01/61.4] Lower limit uncertainty in RpO"
+        },
+        {
+          "name": "E_RpO",
+          "ucd": "stat.error;stat.max",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.02/19.2] Upper limit uncertainty in RpO"
+        },
+        {
+          "name": "Rp1",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.35/97.5] Estimated eclipsing object radius (2)"
+        },
+        {
+          "name": "e_Rp1",
+          "ucd": "stat.error;stat.min",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.01/62.9] Lower limit uncertainty in Rp1"
+        },
+        {
+          "name": "E_Rp1",
+          "ucd": "stat.error;stat.max",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.02/19.7] Upper limit uncertainty in Rp1"
+        },
+        {
+          "name": "Rp2",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.7/802] Estimated eclipsing object radius (3)"
+        },
+        {
+          "name": "e_Rp2",
+          "ucd": "stat.error;stat.min",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0/136] Lower limit uncertainty in Rp2"
+        },
+        {
+          "name": "E_Rp2",
+          "ucd": "stat.error;stat.max",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0/158] Upper limit uncertainty in Rp2"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    }
+  ]
+}

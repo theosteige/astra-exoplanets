@@ -1,0 +1,96 @@
+{
+  "catalog": "J/A+A/560/A4",
+  "tables": [
+    {
+      "table": "J/A+A/560/A4/table",
+      "description": "Rotation periods of Kepler stars",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "Kepler Input catalogue (KIC, V/133) number, unique Kepler ID of each star"
+        },
+        {
+          "name": "P1",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "Primary rotation period measured for all stars"
+        },
+        {
+          "name": "e_P1",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "Error of P1 estimated by fitting a parabola to the corresponding periodogram peak"
+        },
+        {
+          "name": "P2",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "? Second rotation period detected"
+        },
+        {
+          "name": "e_P2",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "float",
+          "description": "? Error of P2"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3232/17018] Effective temperature (from KIC)"
+        },
+        {
+          "name": "logg",
+          "ucd": "phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[3.5/6.11] Surface gravity (from KIC)"
+        },
+        {
+          "name": "Rvar",
+          "ucd": "src.var.index",
+          "unit": "%",
+          "datatype": "float",
+          "description": "[0/100]? Range of the variability amplitude (5th to 95th percentile of the total flux range; active stars have Rvar>0.3%)"
+        },
+        {
+          "name": "B-V",
+          "ucd": "phot.color;em.opt.B;em.opt.V",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "B-V color (1)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from Kepler Input Catalog (Cat. V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from Kepler Input Catalog (Cat. V/133) (declination part)"
+        }
+      ]
+    }
+  ]
+}

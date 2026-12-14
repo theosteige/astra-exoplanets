@@ -1,0 +1,369 @@
+{
+  "catalog": "J/AJ/155/161",
+  "tables": [
+    {
+      "table": "J/AJ/155/161/table1",
+      "description": "Detections of objects nearby 532 previously unpublished Kepler planet candidates",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler Object of Interest identifier (KOI-NNNN in Simbad)"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[7.899/18.59] Kepler apparent magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Filt",
+          "ucd": "meta.id;instr.filter",
+          "unit": "",
+          "datatype": "char",
+          "description": "Filter (LP600 or i)"
+        },
+        {
+          "name": "sigma",
+          "ucd": "stat.likelihood;obs",
+          "unit": "",
+          "datatype": "float",
+          "description": "[3/60.1] Detection significance of detected companions {sigma}"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.53/3.95] Separation"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.06] Uncertainty in Sep"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "short",
+          "description": "[0/357] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "unsignedByte",
+          "description": "[2/6]? Uncertainty in PA"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.67/6.92] Magnitude difference"
+        },
+        {
+          "name": "e_Dmag",
+          "ucd": "stat.error;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0/1.58] Uncertainty in Dmag"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.ref",
+          "unit": "",
+          "datatype": "char",
+          "description": "Reference of previous high-resolution observation (1)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/155/161/table3",
+      "description": "Detections of objects outside 2.5\" and within 4.0\" of Kepler planet candidates from Law et al. (2014, J/ApJ/791/35) targets",
+      "n_fields": 15,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler Object of Interest identifier (KOI-NNNN in Simbad)"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[7.899/18.59] Kepler apparent magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Filt",
+          "ucd": "meta.id;instr.filter",
+          "unit": "",
+          "datatype": "char",
+          "description": "Filter (LP600 or i)"
+        },
+        {
+          "name": "sigma",
+          "ucd": "stat.likelihood;obs",
+          "unit": "",
+          "datatype": "float",
+          "description": "[3/60.1] Detection significance of detected companions {sigma}"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.53/3.95] Separation"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.06] Uncertainty in Sep"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "short",
+          "description": "[0/357] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "unsignedByte",
+          "description": "[2/6]? Uncertainty in PA"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.67/6.92] Magnitude difference"
+        },
+        {
+          "name": "e_Dmag",
+          "ucd": "stat.error;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0/1.58] Uncertainty in Dmag"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.ref",
+          "unit": "",
+          "datatype": "char",
+          "description": "Reference of previous high-resolution observation (1)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/155/161/table8",
+      "description": "Implications on derived radius of Kepler planetary candidates",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Planet candidate KOI number (KOI-NNNN.NN in Simbad)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.21/4.54] Separation"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.36/7.22] Magnitude difference between target and secondary {Delta}m"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "Reference code for nearby star detection (1)"
+        },
+        {
+          "name": "R*(p)",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.12/13.55] Primary stellar radius (2)"
+        },
+        {
+          "name": "R*(s)",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.22/2.58] Estimated secondary stellar radius (3)"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.35/576.1] Original planetary radius estimate (4)"
+        },
+        {
+          "name": "Rp(p)",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.35/589.4] Estimated eclipsing object radius (5)"
+        },
+        {
+          "name": "Rp(s)",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.7/1392] Estimated eclipsing object radius (6)"
+        },
+        {
+          "name": "SimbadName",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "float",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from the NASA Exoplanet Archive (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from the NASA Exoplanet Archive (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/155/161/table9",
+      "description": "Full Robo-AO observation list",
+      "n_fields": 9,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler Object of Interest identifier (K0NNNN)"
+        },
+        {
+          "name": "Np",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/8] Number of planetary candidate(s) in Table 8"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[7.9/18.79] Kepler apparent magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Qual",
+          "ucd": "meta.code.qual;obs.param;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "Observation quality (high, medium or low) (1)"
+        },
+        {
+          "name": "Comp",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[yes ] Companion detected?"
+        },
+        {
+          "name": "SimbadName",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "float",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from the NASA Exoplanet Archive (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from the NASA Exoplanet Archive (declination part)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "catalog": "J/AJ/153/66",
+  "tables": [
+    {
+      "table": "J/AJ/153/66/table4",
+      "description": "Secure Detections of Objects within 2.5\" of Kepler Planet Candidates",
+      "n_fields": 22,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[51/7448] Kepler Object of Interest number"
+        },
+        {
+          "name": "imag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[9/16.3] i' band magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Filter",
+          "ucd": "instr.setup;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "[LP600 i'] Filter used in the observation"
+        },
+        {
+          "name": "Signi",
+          "ucd": "stat.fit.goodness;instr.saturation",
+          "unit": "",
+          "datatype": "float",
+          "description": "[2.3/224] Detection significance (in {sigma} units)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.21/3.99] Angular separation"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.03/0.06] Uncertainty in Sep"
+        },
+        {
+          "name": "n_Sep",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[d] Note on Sep (only in tables 4 and 6) (1)"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "short",
+          "description": "[4/357] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "unsignedByte",
+          "description": "[2/2] Uncertainty in PA"
+        },
+        {
+          "name": "n_PA",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[d] Note on PA (only in tables 4 and 6) (1)"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.36/7.22] Differential magnitude in Filter"
+        },
+        {
+          "name": "e_Dmag",
+          "ucd": "stat.error;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.02/0.28] Uncertainty in Dmag"
+        },
+        {
+          "name": "SpType",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "MK spectral type (2)"
+        },
+        {
+          "name": "DetHigh",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous high resolution detection reference(s) (3)"
+        },
+        {
+          "name": "DetLow",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous low resolution detection reference (4)"
+        },
+        {
+          "name": "FPP1",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.01/0.02]? Probability that planetary transit signal is a false positive based on Kepler data, first value"
+        },
+        {
+          "name": "FPP2",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.02]? Probability that planetary transit signal is a false positive based on Kepler data, second value (not in table 5)"
+        },
+        {
+          "name": "NKOI",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/5] Number of planet candidate(s) detected orbiting KOI"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/66/table5",
+      "description": "Secure Detections of Objects Outside 2.5\" and within 4.0\" of Kepler Planet Candidates",
+      "n_fields": 19,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[51/7448] Kepler Object of Interest number"
+        },
+        {
+          "name": "imag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[9/16.3] i' band magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Filter",
+          "ucd": "instr.setup;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "[LP600 i'] Filter used in the observation"
+        },
+        {
+          "name": "Signi",
+          "ucd": "stat.fit.goodness;instr.saturation",
+          "unit": "",
+          "datatype": "float",
+          "description": "[2.3/224] Detection significance (in {sigma} units)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.21/3.99] Angular separation"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.03/0.06] Uncertainty in Sep"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "short",
+          "description": "[4/357] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "unsignedByte",
+          "description": "[2/2] Uncertainty in PA"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.36/7.22] Differential magnitude in Filter"
+        },
+        {
+          "name": "e_Dmag",
+          "ucd": "stat.error;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.02/0.28] Uncertainty in Dmag"
+        },
+        {
+          "name": "SpType",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "MK spectral type (2)"
+        },
+        {
+          "name": "DetHigh",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous high resolution detection reference(s) (3)"
+        },
+        {
+          "name": "DetLow",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous low resolution detection reference (4)"
+        },
+        {
+          "name": "FPP1",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.01/0.02]? Probability that planetary transit signal is a false positive based on Kepler data, first value"
+        },
+        {
+          "name": "NKOI",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/5] Number of planet candidate(s) detected orbiting KOI"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/66/table6",
+      "description": "Likely Detections of Objects within 2.5\" of Kepler Planet Candidates",
+      "n_fields": 23,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[51/7448] Kepler Object of Interest number"
+        },
+        {
+          "name": "imag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[9/16.3] i' band magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Filter",
+          "ucd": "instr.setup;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "[LP600 i'] Filter used in the observation"
+        },
+        {
+          "name": "Signi",
+          "ucd": "stat.fit.goodness;instr.saturation",
+          "unit": "",
+          "datatype": "float",
+          "description": "[2.3/224] Detection significance (in {sigma} units)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.21/3.99] Angular separation"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.03/0.06] Uncertainty in Sep"
+        },
+        {
+          "name": "n_Sep",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[d] Note on Sep (only in tables 4 and 6) (1)"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "short",
+          "description": "[4/357] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "unsignedByte",
+          "description": "[2/2] Uncertainty in PA"
+        },
+        {
+          "name": "n_PA",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[d] Note on PA (only in tables 4 and 6) (1)"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.36/7.22] Differential magnitude in Filter"
+        },
+        {
+          "name": "e_Dmag",
+          "ucd": "stat.error;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.02/0.28] Uncertainty in Dmag"
+        },
+        {
+          "name": "SpType",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "MK spectral type (2)"
+        },
+        {
+          "name": "DetHigh",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous high resolution detection reference(s) (3)"
+        },
+        {
+          "name": "DetLow",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous low resolution detection reference (4)"
+        },
+        {
+          "name": "FPP1",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.01/0.02]? Probability that planetary transit signal is a false positive based on Kepler data, first value"
+        },
+        {
+          "name": "FPP2",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.02]? Probability that planetary transit signal is a false positive based on Kepler data, second value (not in table 5)"
+        },
+        {
+          "name": "FPP3",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.03]? Probability that planetary transit signal is a false positive based on Kepler data, third value (only in table 6)"
+        },
+        {
+          "name": "NKOI",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/5] Number of planet candidate(s) detected orbiting KOI"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/66/table7",
+      "description": "Likely Detections of Objects Outside 2.5\" and within 4.0\" of Kepler Planet Candidates",
+      "n_fields": 20,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[51/7448] Kepler Object of Interest number"
+        },
+        {
+          "name": "imag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[9/16.3] i' band magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Filter",
+          "ucd": "instr.setup;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "[LP600 i'] Filter used in the observation"
+        },
+        {
+          "name": "Signi",
+          "ucd": "stat.fit.goodness;instr.saturation",
+          "unit": "",
+          "datatype": "float",
+          "description": "[2.3/224] Detection significance (in {sigma} units)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.21/3.99] Angular separation"
+        },
+        {
+          "name": "e_Sep",
+          "ucd": "stat.error",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.03/0.06] Uncertainty in Sep"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "short",
+          "description": "[4/357] Position angle"
+        },
+        {
+          "name": "e_PA",
+          "ucd": "stat.error",
+          "unit": "deg",
+          "datatype": "unsignedByte",
+          "description": "[2/2] Uncertainty in PA"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.36/7.22] Differential magnitude in Filter"
+        },
+        {
+          "name": "e_Dmag",
+          "ucd": "stat.error;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.02/0.28] Uncertainty in Dmag"
+        },
+        {
+          "name": "SpType",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "MK spectral type (2)"
+        },
+        {
+          "name": "DetHigh",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous high resolution detection reference(s) (3)"
+        },
+        {
+          "name": "DetLow",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "Previous low resolution detection reference (4)"
+        },
+        {
+          "name": "FPP1",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.01/0.02]? Probability that planetary transit signal is a false positive based on Kepler data, first value"
+        },
+        {
+          "name": "FPP2",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.02]? Probability that planetary transit signal is a false positive based on Kepler data, second value (not in table 5)"
+        },
+        {
+          "name": "NKOI",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[1/5] Number of planet candidate(s) detected orbiting KOI"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/66/table8",
+      "description": "Habitable Zone Candidates with Robo-AO Detected Companions",
+      "n_fields": 11,
+      "fields": [
+        {
+          "name": "Planet",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[227.01/6745.01] Planet candidate KOI number"
+        },
+        {
+          "name": "n_Planet",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "[c] Note on Planet (1)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[17.7/436.2] Period"
+        },
+        {
+          "name": "Rpi",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.98/3.81] Initial planetary radius estimate"
+        },
+        {
+          "name": "Rpc",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[1.03/4.46] Corrected planetary radius estimate"
+        },
+        {
+          "name": "Teq",
+          "ucd": "phys.temperature",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[257/364] Equilibrium temperature"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.33/4.27] Angular separation"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.04/5.26] Differential magnitude"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/66/table9",
+      "description": "Full Robo-AO Observation List",
+      "n_fields": 10,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler Object of Interest identifier (K0NNNN)"
+        },
+        {
+          "name": "imag",
+          "ucd": "phot.mag;em.opt.I",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[8.72/18.23] Exoplanet archive i' band magnitude"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch",
+          "unit": "",
+          "datatype": "char",
+          "description": "Date of the observation"
+        },
+        {
+          "name": "Filter",
+          "ucd": "instr.setup;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "[LP600 i'] Filter used in the observation"
+        },
+        {
+          "name": "Q",
+          "ucd": "meta.code.qual;obs.param;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "Observation quality description (high, low or medium)"
+        },
+        {
+          "name": "SpType",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "Latest detectable companion spectral type"
+        },
+        {
+          "name": "Det",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "[yes ] Companion detected?"
+        },
+        {
+          "name": "SimbadName",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "float",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    }
+  ]
+}

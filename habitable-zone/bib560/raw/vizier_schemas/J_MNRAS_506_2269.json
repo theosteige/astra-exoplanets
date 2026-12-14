@@ -1,0 +1,523 @@
+{
+  "catalog": "J/MNRAS/506/2269",
+  "tables": [
+    {
+      "table": "J/MNRAS/506/2269/catalog",
+      "description": "*Full binary catalogue",
+      "n_fields": 40,
+      "fields": [
+        {
+          "name": "Source1",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Unique source identifier from Gaia EDR3 (I/350) (source_id1)"
+        },
+        {
+          "name": "Source2",
+          "ucd": "meta.id.assoc",
+          "unit": "",
+          "datatype": "long",
+          "description": "Unique source identifier from Gaia EDR3 (I/350) (source_id2)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra1)"
+        },
+        {
+          "name": "RA2deg",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra2)"
+        },
+        {
+          "name": "e_RA_ICRS",
+          "ucd": "stat.error;pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of right ascension (ra_error1)"
+        },
+        {
+          "name": "e_RA2deg",
+          "ucd": "stat.error;pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of right ascension (ra_error2)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec1)"
+        },
+        {
+          "name": "DE2deg",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec2)"
+        },
+        {
+          "name": "e_DE_ICRS",
+          "ucd": "stat.error;pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of declination (dec_error1)"
+        },
+        {
+          "name": "e_DE2deg",
+          "ucd": "stat.error;pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of declination (dec_error2)"
+        },
+        {
+          "name": "Plx1",
+          "ucd": "pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax1)"
+        },
+        {
+          "name": "Plx2",
+          "ucd": "pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax2)"
+        },
+        {
+          "name": "PM1",
+          "ucd": "pos.pm",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Total proper motion (pm1)"
+        },
+        {
+          "name": "PM2",
+          "ucd": "pos.pm",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Total proper motion (pm2)"
+        },
+        {
+          "name": "pmRA1",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra1)"
+        },
+        {
+          "name": "pmRA2",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra2)"
+        },
+        {
+          "name": "pmDE1",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec1)"
+        },
+        {
+          "name": "pmDE2",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec2)"
+        },
+        {
+          "name": "Dup1",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source with multiple source identifiers (duplicated_source1)"
+        },
+        {
+          "name": "Dup2",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source with multiple source identifiers (duplicated_source2)"
+        },
+        {
+          "name": "Gmag1",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "G-band mean magnitude (phot_g_mean_mag1)"
+        },
+        {
+          "name": "Gmag2",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "G-band mean magnitude (phot_g_mean_mag2)"
+        },
+        {
+          "name": "BPmag1",
+          "ucd": "phot.mag;em.opt.B",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated BP mean magnitude (phot_bp_mean_mag1)"
+        },
+        {
+          "name": "BPmag2",
+          "ucd": "phot.mag;em.opt.B",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated BP mean magnitude (phot_bp_mean_mag2)"
+        },
+        {
+          "name": "RPmag1",
+          "ucd": "phot.mag;em.opt.R",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated RP mean magnitude (phot_rp_mean_mag1)"
+        },
+        {
+          "name": "RPmag2",
+          "ucd": "phot.mag;em.opt.R",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated RP mean magnitude (phot_rp_mean_mag2)"
+        },
+        {
+          "name": "theta",
+          "ucd": "pos.angDistance",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Angular separation (pairdistance)"
+        },
+        {
+          "name": "sepAU",
+          "ucd": "pos.distance;src.orbital",
+          "unit": "AU",
+          "datatype": "double",
+          "description": "Projected separation (sep_AU)"
+        },
+        {
+          "name": "BinType",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Binary type (binary_type) (1)"
+        },
+        {
+          "name": "R",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "R chance align (R_chance_align) (2)"
+        },
+        {
+          "name": "dr2Source1",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source identifier from Gaia DR2 (I/345) (dr2_source_id1)"
+        },
+        {
+          "name": "dr2Source2",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "long",
+          "description": "Source identifier from Gaia DR2 (I/345) (dr2_source_id2)"
+        },
+        {
+          "name": "dr2plx1",
+          "ucd": "pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "? Parallax from Gaia DR2 (dr2_parallax1)"
+        },
+        {
+          "name": "dr2plx2",
+          "ucd": "pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "? Parallax from Gaia DR2 (dr2_parallax2)"
+        },
+        {
+          "name": "dr2pmRA1",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "? Proper motion in right ascension from Gaia DR2 (dr2_pmra1)"
+        },
+        {
+          "name": "dr2pmRA2",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "? Proper motion in right ascension from Gaia DR2 (dr2_pmra2)"
+        },
+        {
+          "name": "dr2pmDE1",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "? Proper motion in declination from Gaia DR2 (dr2_pmdec1)"
+        },
+        {
+          "name": "dr2pmDE2",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "? Proper motion in declination from Gaia DR2 (dr2_pmdec2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    },
+    {
+      "table": "J/MNRAS/506/2269/shift",
+      "description": "*Shifted chance alignment catalogue",
+      "n_fields": 32,
+      "fields": [
+        {
+          "name": "Source1",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "Unique source identifier from Gaia EDR3 (I/350) (source_id1)"
+        },
+        {
+          "name": "Source2",
+          "ucd": "meta.id.assoc",
+          "unit": "",
+          "datatype": "long",
+          "description": "Unique source identifier from Gaia EDR3 (I/350) (source_id2)"
+        },
+        {
+          "name": "RA_ICRS",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra1)"
+        },
+        {
+          "name": "RA2deg",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Ep=2016.0 (ra2)"
+        },
+        {
+          "name": "e_RA_ICRS",
+          "ucd": "stat.error;pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of right ascension (ra_error1)"
+        },
+        {
+          "name": "e_RA2deg",
+          "ucd": "stat.error;pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of right ascension (ra_error2)"
+        },
+        {
+          "name": "DE_ICRS",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec1)"
+        },
+        {
+          "name": "DE2deg",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Ep=2016.0 (dec2)"
+        },
+        {
+          "name": "e_DE_ICRS",
+          "ucd": "stat.error;pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of declination (dec_error1)"
+        },
+        {
+          "name": "e_DE2deg",
+          "ucd": "stat.error;pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Standard error of declination (dec_error2)"
+        },
+        {
+          "name": "Plx1",
+          "ucd": "pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax1)"
+        },
+        {
+          "name": "Plx2",
+          "ucd": "pos.parallax.trig",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "Parallax (parallax2)"
+        },
+        {
+          "name": "PM1",
+          "ucd": "pos.pm",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Total proper motion (pm1)"
+        },
+        {
+          "name": "PM2",
+          "ucd": "pos.pm",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Total proper motion (pm2)"
+        },
+        {
+          "name": "pmRA1",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra1)"
+        },
+        {
+          "name": "pmRA2",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in right ascension direction (pmra2)"
+        },
+        {
+          "name": "pmDE1",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec1)"
+        },
+        {
+          "name": "pmDE2",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "Proper motion in declination direction (pmdec2)"
+        },
+        {
+          "name": "Dup1",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source with multiple source identifiers (duplicated_source1)"
+        },
+        {
+          "name": "Dup2",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source with multiple source identifiers (duplicated_source2)"
+        },
+        {
+          "name": "Gmag1",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "G-band mean magnitude (phot_g_mean_mag1)"
+        },
+        {
+          "name": "Gmag2",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "G-band mean magnitude (phot_g_mean_mag2)"
+        },
+        {
+          "name": "BPmag1",
+          "ucd": "phot.mag;em.opt.B",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated BP mean magnitude (phot_bp_mean_mag1)"
+        },
+        {
+          "name": "BPmag2",
+          "ucd": "phot.mag;em.opt.B",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated BP mean magnitude (phot_bp_mean_mag2)"
+        },
+        {
+          "name": "RPmag1",
+          "ucd": "phot.mag;em.opt.R",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated RP mean magnitude (phot_rp_mean_mag1)"
+        },
+        {
+          "name": "RPmag2",
+          "ucd": "phot.mag;em.opt.R",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "? Integrated RP mean magnitude (phot_rp_mean_mag2)"
+        },
+        {
+          "name": "theta",
+          "ucd": "pos.angDistance",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Angular separation (pairdistance)"
+        },
+        {
+          "name": "sepAU",
+          "ucd": "pos.distance;src.orbital",
+          "unit": "AU",
+          "datatype": "double",
+          "description": "Projected separation (sep_AU)"
+        },
+        {
+          "name": "BinType",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Binary type (binary_type) (1)"
+        },
+        {
+          "name": "R",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "R chance align (R_chance_align) (2)"
+        },
+        {
+          "name": "_RA.icrs",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right ascension (ICRS) at Epoch=J2000, proper motions taken into account"
+        },
+        {
+          "name": "_DE.icrs",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (ICRS) at Epoch=J2000, proper motions taken into account"
+        }
+      ]
+    }
+  ]
+}

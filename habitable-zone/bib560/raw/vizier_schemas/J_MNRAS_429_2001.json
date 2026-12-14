@@ -1,0 +1,322 @@
+{
+  "catalog": "J/MNRAS/429/2001",
+  "tables": [
+    {
+      "table": "J/MNRAS/429/2001/table2",
+      "desc": "Detection report of KOIs",
+      "cols": [
+        "KOI",
+        "KIC",
+        "PerK",
+        "Per",
+        "EpK",
+        "Ep",
+        "l_Dip",
+        "Dip",
+        "Q",
+        "SNR",
+        "DSP",
+        "Com",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KOI",
+          "desc": "KOI (Kepler Object of Interest) planet number"
+        },
+        {
+          "name": "KIC",
+          "desc": "KIC star number (Cat. V/133)"
+        },
+        {
+          "name": "PerK",
+          "desc": "Kepler period"
+        },
+        {
+          "name": "Per",
+          "desc": "? Period from BLS analysis (1)"
+        },
+        {
+          "name": "EpK",
+          "desc": "Kepler epoch (BJD-2454000)"
+        },
+        {
+          "name": "Ep",
+          "desc": "? Epoch (BJD-2454000)"
+        },
+        {
+          "name": "l_Dip",
+          "desc": "Limit flag on Dip"
+        },
+        {
+          "name": "Dip",
+          "desc": "? Dip magnitude from BLS analysis (1)"
+        },
+        {
+          "name": "Q",
+          "desc": "? Dimensionless parameter representing the transit duration. Defined as Tdur/P (1)"
+        },
+        {
+          "name": "SNR",
+          "desc": "? Signal-to-noise ratio measured in the BLS spectrum"
+        },
+        {
+          "name": "DSP",
+          "desc": "? Dip significance"
+        },
+        {
+          "name": "Com",
+          "desc": "Comments (2)"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Position from KIC (Cat. V/133) catalog (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Position from KIC (Cat. V/133) catalog (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/MNRAS/429/2001/table3",
+      "desc": "*False positive (FP) list",
+      "cols": [
+        "KIC",
+        "n_KIC",
+        "PerK",
+        "RAJ2000",
+        "DEJ2000",
+        "Epoch",
+        "Per",
+        "Xdisp",
+        "Ydisp",
+        "SNR",
+        "Simbad"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "KIC star number"
+        },
+        {
+          "name": "n_KIC",
+          "desc": "[c] there are visible companion(s) in the 2MASS image stamp within 20x20arcsec^2^"
+        },
+        {
+          "name": "PerK",
+          "desc": "Kepler period"
+        },
+        {
+          "name": "RAJ2000",
+          "desc": "Right ascension (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "desc": "Declination (J2000)"
+        },
+        {
+          "name": "Epoch",
+          "desc": "Epoch (BJD-2454000)"
+        },
+        {
+          "name": "Per",
+          "desc": "Period"
+        },
+        {
+          "name": "Xdisp",
+          "desc": "? Displacement along X (1)"
+        },
+        {
+          "name": "Ydisp",
+          "desc": "? Displacement along Y (1)"
+        },
+        {
+          "name": "SNR",
+          "desc": "Signal-to-noise ratio measured in the BLS"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        }
+      ]
+    },
+    {
+      "table": "J/MNRAS/429/2001/table4",
+      "desc": "Stellar parameter table",
+      "cols": [
+        "KIC",
+        "n_KIC",
+        "Kpmag",
+        "Teff",
+        "logg",
+        "[Fe/H]",
+        "R*",
+        "ua",
+        "ub",
+        "KICdata",
+        "Simbad",
+        "_RA",
+        "_DE"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "KIC star number"
+        },
+        {
+          "name": "n_KIC",
+          "desc": "[d] Note on limb darkening coefficient (1)"
+        },
+        {
+          "name": "Kpmag",
+          "desc": "Kepler magnitude"
+        },
+        {
+          "name": "Teff",
+          "desc": "? Effective temperature"
+        },
+        {
+          "name": "logg",
+          "desc": "? Surface gravity"
+        },
+        {
+          "name": "[Fe/H]",
+          "desc": "? Metallicity"
+        },
+        {
+          "name": "R*",
+          "desc": "? Stellar radius"
+        },
+        {
+          "name": "ua",
+          "desc": "Quadratic limb darkening parameter a"
+        },
+        {
+          "name": "ub",
+          "desc": "Quadratic limb darkening parameter b"
+        },
+        {
+          "name": "KICdata",
+          "desc": "KIC data (V/133)"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "desc": "Position from KIC (Cat. V/133) catalog (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "desc": "Position from KIC (Cat. V/133) catalog (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/MNRAS/429/2001/table5",
+      "desc": "Planet candidates table",
+      "cols": [
+        "KIC",
+        "n_KIC",
+        "Epoch",
+        "e_Epoch",
+        "Per",
+        "e_Per",
+        "Rp",
+        "e_Rp",
+        "Rp/R*",
+        "b",
+        "e_b",
+        "zeta/R*",
+        "e_zeta/R*",
+        "SNR",
+        "DSP",
+        "chi2",
+        "Com",
+        "Simbad"
+      ],
+      "fields": [
+        {
+          "name": "KIC",
+          "desc": "KIC star number"
+        },
+        {
+          "name": "n_KIC",
+          "desc": "[b] indicates more than one set of values for this star"
+        },
+        {
+          "name": "Epoch",
+          "desc": "Epoch (BJD-2454000)"
+        },
+        {
+          "name": "e_Epoch",
+          "desc": "rms uncertainty on Epoch"
+        },
+        {
+          "name": "Per",
+          "desc": "Period"
+        },
+        {
+          "name": "e_Per",
+          "desc": "? rms uncertainty on Per"
+        },
+        {
+          "name": "Rp",
+          "desc": "? Planet radius in Earth radius unit"
+        },
+        {
+          "name": "e_Rp",
+          "desc": "rms uncertainty on radius"
+        },
+        {
+          "name": "Rp/R*",
+          "desc": "Fractional planet radius"
+        },
+        {
+          "name": "b",
+          "desc": "[0/1]? Impact parameter"
+        },
+        {
+          "name": "e_b",
+          "desc": "[0/1]? rms uncertainty on b"
+        },
+        {
+          "name": "zeta/R*",
+          "desc": "Inverse of half transit duration (=2/Tdur)"
+        },
+        {
+          "name": "e_zeta/R*",
+          "desc": "rms uncertainty on zeta/R*"
+        },
+        {
+          "name": "SNR",
+          "desc": "? Signal-to-noise ratio measured in the BLS"
+        },
+        {
+          "name": "DSP",
+          "desc": "? Dip significance"
+        },
+        {
+          "name": "chi2",
+          "desc": "{chi}^2^ value"
+        },
+        {
+          "name": "Com",
+          "desc": "Comments (1)"
+        },
+        {
+          "name": "Simbad",
+          "desc": "Simbad column added by the CDS"
+        }
+      ]
+    }
+  ]
+}

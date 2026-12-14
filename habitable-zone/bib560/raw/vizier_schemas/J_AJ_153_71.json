@@ -1,0 +1,593 @@
+{
+  "catalog": "J/AJ/153/71",
+  "tables": [
+    {
+      "table": "J/AJ/153/71/table1",
+      "description": "High-resolution imaging observations of KOI host stars",
+      "n_fields": 7,
+      "fields": [
+        {
+          "name": "Fac",
+          "ucd": "meta.id;instr.tel",
+          "unit": "",
+          "datatype": "char",
+          "description": "Facility telescope"
+        },
+        {
+          "name": "Size",
+          "ucd": "phys.size;instr.tel",
+          "unit": "m",
+          "datatype": "float",
+          "description": "Mirror size"
+        },
+        {
+          "name": "Inst",
+          "ucd": "instr.setup",
+          "unit": "",
+          "datatype": "char",
+          "description": "Instrument used (G2)"
+        },
+        {
+          "name": "Band",
+          "ucd": "instr.bandpass",
+          "unit": "",
+          "datatype": "char",
+          "description": "Bands/filters of the observations"
+        },
+        {
+          "name": "PSF",
+          "ucd": "instr.det.psf",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "? Typical width of the Point Spread Function (PSF)"
+        },
+        {
+          "name": "Nkoi",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of KOI host stars observed at each facility"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.ref",
+          "unit": "",
+          "datatype": "char",
+          "description": "References where the data are published (1)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/71/table2",
+      "description": "Summary of KOI host stars observed with high-resolution imaging techniques",
+      "n_fields": 25,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/7591] Kepler Object of Interest number of the star"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757450/12885212] Kepler Input Catalog identifier of the star"
+        },
+        {
+          "name": "Nc",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of companions around the primary star (table8)"
+        },
+        {
+          "name": "Nobs",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of observations (table3)"
+        },
+        {
+          "name": "corr",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates planet correction factors (tables 9 and 10)"
+        },
+        {
+          "name": "Ncp",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/6] Number of confirmed planets"
+        },
+        {
+          "name": "Npc",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/4] Number of planet candidates"
+        },
+        {
+          "name": "Nfp",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/5] Number of false positives"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "double",
+          "description": "[0/200346] Radius of the smallest planet in the system (R_p,min_) (1)"
+        },
+        {
+          "name": "Kmin",
+          "ucd": "meta.id.assoc",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1.01/7591.01] KOI number of the smallest planet in system"
+        },
+        {
+          "name": "Teq",
+          "ucd": "phys.temperature",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[0/14225] Equilibrium temperature of the coolest planet in the system (1)"
+        },
+        {
+          "name": "Kcool",
+          "ucd": "meta.id.assoc",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1.01/7591.01] KOI number of the coolest planet in system"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[6.9/18.8] Kepler magnitude of the KOI host star"
+        },
+        {
+          "name": "Vmag",
+          "ucd": "phot.mag;em.opt.V",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[7.5/19.6]? V band magnitude of KOI host"
+        },
+        {
+          "name": "Ksmag",
+          "ucd": "phot.mag;em.IR.K",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[4.7/16.1]? Ks band magnitude of KOI host"
+        },
+        {
+          "name": "OCat",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Other Kepler catalogs"
+        },
+        {
+          "name": "A12",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of data in Adams et al. 2012 (Cat. J/AJ/144/42)"
+        },
+        {
+          "name": "H11",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of data in Howell et al. 2011 (Cat. J/AJ/142/19)"
+        },
+        {
+          "name": "B16",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of data in Baranec et al. 2016 (Cat. J/AJ/152/18)"
+        },
+        {
+          "name": "LB12",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of data in Lillo-Box 2012 (Cat. J/A+A/546/A10)"
+        },
+        {
+          "name": "LB14",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of data in Lillo-Box et al. 2014 (Cat. J/A+A/566/A103)"
+        },
+        {
+          "name": "K16",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of data in Kraus et al. 2016 (Cat. J/AJ/152/8)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position of the host star from SIMBAD database (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position of the host star from SIMBAD database (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/71/table3",
+      "description": "Summary of high-resolution imaging observations of KOI host stars",
+      "n_fields": 10,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/7591] Kepler Object of Interest number of the star"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757450/12885212] Kepler Input Catalog identifier the star"
+        },
+        {
+          "name": "Nc",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of companions around the primary star (table8)"
+        },
+        {
+          "name": "corr",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates planet correction factors (tables 9 and 10)"
+        },
+        {
+          "name": "Inst",
+          "ucd": "instr.setup",
+          "unit": "",
+          "datatype": "char",
+          "description": "Instrument used (ARIES, AstraLux, DSSI, IRCAL, LMIRCam, NIRC2, NIRI, PHARO, Robo-AO, or WFC3) (G2)"
+        },
+        {
+          "name": "Flt",
+          "ucd": "obs.param;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "Filter/band of the observation (447nm, 562nm, 692nm, 880nm, Br-gamma, F555W, F775W, H, J, K', Kcont, Ks, L', LP600, i', r', or z')"
+        },
+        {
+          "name": "PSF",
+          "ucd": "instr.det.psf",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0/1]? Typical width of the stellar Point Spread Function (PSF)"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0/9.01]? Typical sensitivity in magnitudes (usually 5{sigma}) at a certain separation from the primary star ({Delta}m) (1)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.03/1]? Separation from primary star for magnitude sensitivity Dmag (d_{Delta}m_)"
+        },
+        {
+          "name": "Date",
+          "ucd": "time.epoch;obs",
+          "unit": "",
+          "datatype": "char",
+          "description": "Observation date"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/71/table8",
+      "description": "Relative photometry ({Delta}m), separations and position angles for companions to KOI host stars",
+      "n_fields": 22,
+      "fields": [
+        {
+          "name": "recno",
+          "ucd": "meta.record",
+          "unit": "",
+          "datatype": "int",
+          "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/7606] Kepler Object of Interest (KOI) number of the host star"
+        },
+        {
+          "name": "m_KOI",
+          "ucd": "meta.code.multip",
+          "unit": "",
+          "datatype": "char",
+          "description": "[BCDEFGH] The identifier we assigned to each companion star (\"B\" for the first companion, \"C\" for the second companion, etc.) (1)"
+        },
+        {
+          "name": "Nobs",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of observations (table3)"
+        },
+        {
+          "name": "Img",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Indicates imaging summary (table2)"
+        },
+        {
+          "name": "corr",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "planet radius correction factors (tables 9 and 10)"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[0.016/4] Separation of the companion relative to the primary (d)"
+        },
+        {
+          "name": "PA",
+          "ucd": "pos.posAng",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "Position angle (from North through East) of the companion relative to the primary"
+        },
+        {
+          "name": "DUmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-1.9/4.4]? Magnitude difference in U-band (4)"
+        },
+        {
+          "name": "DBmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-1.6/6.6]? Magnitude difference in B-band (4)"
+        },
+        {
+          "name": "DVmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-1.32/6.3]? Magnitude difference in V-band (4)"
+        },
+        {
+          "name": "DF555W",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.16/11.61]? Magnitude difference in F555W band (4)"
+        },
+        {
+          "name": "DF775W",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.16/10]? Magnitude difference in F775W band (4)"
+        },
+        {
+          "name": "Dimag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/9.3]? Magnitude difference i'-band (4)"
+        },
+        {
+          "name": "Dzmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.084/5.71]? Magnitude difference in z'-band (4)"
+        },
+        {
+          "name": "DLP600",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-0.36/7.22]? Magnitude difference in LP600 band (4)"
+        },
+        {
+          "name": "D562nm",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0/4.24]? Magnitude difference in 562nm band (4)"
+        },
+        {
+          "name": "D692nm",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.12/6.7]? Magnitude difference in 692nm band (4)"
+        },
+        {
+          "name": "D880nm",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.01/5.8]? Magnitude difference in 880nm band (4)"
+        },
+        {
+          "name": "DJmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-2.51/9.29]? Magnitude difference in J-band (4)"
+        },
+        {
+          "name": "DHmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-2.1/7.39]? Magnitude difference in H-band (4)"
+        },
+        {
+          "name": "DKmag",
+          "ucd": "phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-1.61/10.54]? Magnitude difference in K-band (4)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/153/71/companions",
+      "description": "Planet radius correction factors assuming planets orbit the primary stars (table9), and assuming planets orbit the brightest companion stars (table10)",
+      "n_fields": 15,
+      "fields": [
+        {
+          "name": "Orbit",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Planets orbit the primary star (table9), or the brightest companion star (table10)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/7606] Kepler Object of Interest number"
+        },
+        {
+          "name": "m_KOI",
+          "ucd": "meta.code.multip",
+          "unit": "",
+          "datatype": "char",
+          "description": "[BCD] Companion identifier (B...; as defined in table8) of the star assumed to host the planets"
+        },
+        {
+          "name": "Nc",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of companions around the primary star (table8)"
+        },
+        {
+          "name": "Nobs",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of observations (table3)"
+        },
+        {
+          "name": "Img",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates imaging summary (table2)"
+        },
+        {
+          "name": "HST",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[1/8.43]? Planet radius correction factor from {Delta}m measurements in F555W,F775W bands (1)"
+        },
+        {
+          "name": "i'",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[1/7.37]? Planet Radius Correction Factor from {Delta}m measurements in i' band (1)"
+        },
+        {
+          "name": "692nm",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[1.001/5.33]? Planet Radius Correction Factor from {Delta}m measurements in 692nm band (1)"
+        },
+        {
+          "name": "LP600",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[1/5.73]? Planet Radius Correction Factor from {Delta}m measurements in LP600 band (1)"
+        },
+        {
+          "name": "J",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[-46.27/10.51]? Planet Radius Correction Factor from {Delta}m measurements in J band (1)"
+        },
+        {
+          "name": "K",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[1/49.26]? Planet Radius Correction Factor from {Delta}m measurements in K band (1)"
+        },
+        {
+          "name": "JK1",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[1/6.6]? Planet Radius Correction Factor, J-K (dwarf) (1)"
+        },
+        {
+          "name": "JK2",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "double",
+          "description": "[-1.06/6.85]? Planet Radius Correction Factor, J-K (giant) (1)"
+        },
+        {
+          "name": "Avg",
+          "ucd": "instr.param",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1/49.26]? Weighted average of the correction factors"
+        }
+      ]
+    }
+  ]
+}

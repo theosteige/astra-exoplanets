@@ -1,0 +1,124 @@
+{
+  "catalog": "J/MNRAS/505/1293",
+  "tables": [
+    {
+      "table": "J/MNRAS/505/1293/table1",
+      "description": "Transit details and variance analysis of the duration measurements for the 561 KOIs",
+      "n_fields": 16,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "KOI number ID (KOI) (1)"
+        },
+        {
+          "name": "Period",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Orbital transit period (Period) (1)"
+        },
+        {
+          "name": "Duration",
+          "ucd": "time.epoch",
+          "unit": "h",
+          "datatype": "float",
+          "description": "Duration time of the measurement (Duration) (1)"
+        },
+        {
+          "name": "b",
+          "ucd": "src.impactParam",
+          "unit": "",
+          "datatype": "float",
+          "description": "Impact parameter (b) (1)"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.angSize;src",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "Planetary radius (Rp) (1)"
+        },
+        {
+          "name": "sigma",
+          "ucd": "stat.stdev",
+          "unit": "min",
+          "datatype": "float",
+          "description": "Median absolute deviation of the transit durations (sigma)"
+        },
+        {
+          "name": "Delta",
+          "ucd": "stat.stdev",
+          "unit": "min",
+          "datatype": "float",
+          "description": "Median of the reported duration uncertainty of the transit durations (delta)"
+        },
+        {
+          "name": "dT/dt",
+          "ucd": "stat.fit.param",
+          "unit": "min/yr",
+          "datatype": "float",
+          "description": "Derived linear trend of the transit duration (Tdot)"
+        },
+        {
+          "name": "e_dT/dt",
+          "ucd": "stat.error",
+          "unit": "min/yr",
+          "datatype": "float",
+          "description": "Mean error on dTd/dt (Tdot_err)"
+        },
+        {
+          "name": "p-value",
+          "ucd": "arith.grad;stat.probability;meta.modelled",
+          "unit": "",
+          "datatype": "float",
+          "description": "Probability that the fitted slope was consistent with zero (p-value)"
+        },
+        {
+          "name": "Abbe",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "float",
+          "description": "Abbe statistic value of the duration measurements before subtracting the best-fitting linear trend (Abbe)"
+        },
+        {
+          "name": "Abbe-res",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "float",
+          "description": "Abbe statistic value of the duration measurements after subtracting the best-fitting linear trend (Abbe-residual)"
+        },
+        {
+          "name": "N",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of transits with a duration measurement (N)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    }
+  ]
+}

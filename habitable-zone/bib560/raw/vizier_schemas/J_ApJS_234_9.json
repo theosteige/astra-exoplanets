@@ -1,0 +1,152 @@
+{
+  "catalog": "J/ApJS/234/9",
+  "tables": [
+    {
+      "table": "J/ApJS/234/9/table1",
+      "description": "Results of the combined perturbative approximation (PA) and the full MCMC spectral approach fit",
+      "n_fields": 20,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id.parent",
+          "unit": "",
+          "datatype": "int",
+          "description": "KIC number of the host star (added from http://exoplanetarchive.ipac.caltech.edu/)"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[12.01/7594.01] Kepler Object of Interest identifier"
+        },
+        {
+          "name": "f_KOI",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/2]? Flag on KOI (1)"
+        },
+        {
+          "name": "fTTV",
+          "ucd": "em.freq;src.var",
+          "unit": "0.0001d**-1",
+          "datatype": "double",
+          "description": "[1.7/7487] Frequency of TTV signal"
+        },
+        {
+          "name": "PTTV",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "short",
+          "description": "[1/5666] Period of TTV signal"
+        },
+        {
+          "name": "dchi2",
+          "ucd": "stat.fit.chi2",
+          "unit": "",
+          "datatype": "int",
+          "description": "[10/376607] The {Delta}{chi}^2^ of TTV signal over linear model"
+        },
+        {
+          "name": "Area",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.02/2.5] Cumulative {Delta}{chi}^2^ area test"
+        },
+        {
+          "name": "Single",
+          "ucd": "stat.fit.chi2",
+          "unit": "",
+          "datatype": "double",
+          "description": "[-929/-0.7] Cumulative {Delta}{chi}^2^ single-point test"
+        },
+        {
+          "name": "RMS",
+          "ucd": "stat.stdev",
+          "unit": "",
+          "datatype": "double",
+          "description": "[1/24580] Cumulative {Delta}{chi}^2^ RMS test"
+        },
+        {
+          "name": "Corr",
+          "ucd": "stat.correlation",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.6/1] Cumulative {Delta}{chi}^2^ correlation test"
+        },
+        {
+          "name": "Amp",
+          "ucd": "stat.snr;src.var.amplitude",
+          "unit": "min",
+          "datatype": "double",
+          "description": "[0.1/1080] TTV signal amplitude"
+        },
+        {
+          "name": "T0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[10/1940] TTV signal reference time; KBJD"
+        },
+        {
+          "name": "Conf",
+          "ucd": "stat.fit.param",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.9/1] Bootstrap test confidence estimation from 1000 runs"
+        },
+        {
+          "name": "Ratio",
+          "ucd": "stat.fit.omc",
+          "unit": "",
+          "datatype": "float",
+          "description": "[1/15.5] Ratio of scatter (2)"
+        },
+        {
+          "name": "OFreq",
+          "ucd": "em.freq;src.var",
+          "unit": "0.0001d**-1",
+          "datatype": "char",
+          "description": "? Other PA-detected independent TTV frequencies (3)"
+        },
+        {
+          "name": "SFreq",
+          "ucd": "em.freq;src.var",
+          "unit": "0.0001d**-1",
+          "datatype": "float",
+          "description": "[1.7/985] Expected stroboscopic frequency"
+        },
+        {
+          "name": "H16",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display data from Holczer+, 2016, J/ApJS/225/9"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC stars from http://exoplanetarchive.ipac.caltech.edu/ (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC stars from http://exoplanetarchive.ipac.caltech.edu/ (declination part)"
+        }
+      ]
+    }
+  ]
+}

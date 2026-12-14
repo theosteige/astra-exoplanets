@@ -1,0 +1,215 @@
+{
+  "catalog": "J/ApJ/866/99",
+  "tables": [
+    {
+      "table": "J/ApJ/866/99/table1",
+      "description": "Revised parameters of Kepler stars",
+      "n_fields": 18,
+      "fields": [
+        {
+          "name": "Np",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of planets for this star (link to Table 2)"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757076/12984422] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "Gaia",
+          "ucd": "meta.id.cross",
+          "unit": "",
+          "datatype": "long",
+          "description": "Gaia DR2 identifier"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3004/20870] Effective temperature"
+        },
+        {
+          "name": "e_Teff",
+          "ucd": "stat.error;phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[62/684] Uncertainty in Teff"
+        },
+        {
+          "name": "Dist",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "[17.4/12009] Distance"
+        },
+        {
+          "name": "E_Dist",
+          "ucd": "stat.error;stat.max",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "[0.01/1859] Upper uncertainty limit in Dist"
+        },
+        {
+          "name": "e_Dist",
+          "ucd": "stat.error",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "[0.01/1474] Lower uncertainty limit in Dist"
+        },
+        {
+          "name": "R*",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.01/162] Stellar radius"
+        },
+        {
+          "name": "E_R*",
+          "ucd": "stat.error;stat.max",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.001/34] Upper uncertainty in R*"
+        },
+        {
+          "name": "e_R*",
+          "ucd": "stat.error",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.001/26] Lower uncertainty in R*"
+        },
+        {
+          "name": "Av",
+          "ucd": "phys.absorption;em.opt.V",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[0.002/3] V band extinction"
+        },
+        {
+          "name": "Evol",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/2]? Evolved flag (1)"
+        },
+        {
+          "name": "Bin",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/3]? Binary flag (2)"
+        },
+        {
+          "name": "M17",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display data from the KSPC DR25 catalog (Mathur+, 2017, J/ApJS/229/30)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC stars from the KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions of KIC stars from the KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJ/866/99/table2",
+      "description": "Revised parameters of Kepler exoplanets",
+      "n_fields": 10,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id.parent",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757450/12885212] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler Object of Interest identifier"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "double",
+          "description": "[0.2/17209] Planet radius"
+        },
+        {
+          "name": "E_Rp",
+          "ucd": "stat.error;stat.max",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "double",
+          "description": "[0.02/22138] Upper uncertainty limit in Rp"
+        },
+        {
+          "name": "e_Rp",
+          "ucd": "stat.error",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "double",
+          "description": "[0.02/6446] Lower uncertainty limit in Rp"
+        },
+        {
+          "name": "Fp",
+          "ucd": "phot.flux;arith.ratio",
+          "unit": "Earth",
+          "datatype": "double",
+          "description": "[0/2165009] Planet incident flux relative to the Earth"
+        },
+        {
+          "name": "E_Fp",
+          "ucd": "stat.error;stat.max",
+          "unit": "Earth",
+          "datatype": "double",
+          "description": "[0/767282] Upper uncertainty limit in Fp"
+        },
+        {
+          "name": "e_Fp",
+          "ucd": "stat.error",
+          "unit": "Earth",
+          "datatype": "double",
+          "description": "[0/506272] Lower uncertainty limit in Fp"
+        },
+        {
+          "name": "Bin",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/1]? AO-detected companion flag (1)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        }
+      ]
+    }
+  ]
+}

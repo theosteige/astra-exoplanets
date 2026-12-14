@@ -1,0 +1,208 @@
+{
+  "catalog": "J/ApJS/213/5",
+  "tables": [
+    {
+      "table": "J/ApJS/213/5/table1",
+      "description": "Cool KOI stellar properties",
+      "n_fields": 21,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/4875] KOI Number"
+        },
+        {
+          "name": "m_KOI",
+          "ucd": "meta.code.multip",
+          "unit": "",
+          "datatype": "char",
+          "description": "KOI multiplicity (A or B for visual binaries)"
+        },
+        {
+          "name": "sp",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Plot the near-IR spectrum"
+        },
+        {
+          "name": "spID",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "short",
+          "description": "Spectrum ID (from 1) in file"
+        },
+        {
+          "name": "file",
+          "ucd": "meta.id;meta.file",
+          "unit": "",
+          "datatype": "float",
+          "description": "Name of file having the spectrum in \"fits\" subdirectory"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "KIC identifier"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[3187/4342]? Stellar effective temperature (1)"
+        },
+        {
+          "name": "E_Teff",
+          "ucd": "stat.error;stat.max",
+          "unit": "K",
+          "datatype": "short",
+          "description": "? Positive uncertainty in Teff (1)"
+        },
+        {
+          "name": "Fe/H",
+          "ucd": "phys.abund.Fe",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[-0.5/0.5]? Iron abundance using Rojas-Ayala et al. (R12; Cat. J/ApJ/748/93) calibration (1)"
+        },
+        {
+          "name": "M/H",
+          "ucd": "phys.abund.Z",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "? Overall metallicity using Rojas-Ayala et al. (R12; Cat. J/ApJ/748/93) calibration (1)"
+        },
+        {
+          "name": "SpT",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "KHM spectral type using Rojas-Ayala et al. 2012 (R12; J/ApJ/748/93) calibration (1)"
+        },
+        {
+          "name": "M*",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.1/0.8]? Stellar mass (2)"
+        },
+        {
+          "name": "R*",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.1/0.7]? Stellar radius (2)"
+        },
+        {
+          "name": "Dist",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "short",
+          "description": "[20/622]? Estimated distance to star (3)"
+        },
+        {
+          "name": "Fe/H-T",
+          "ucd": "phys.abund.Fe",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "? Iron abundance using Terrien et al. (T12; 2012ApJ...747L..38T) calibration (4)"
+        },
+        {
+          "name": "Fe/H-M",
+          "ucd": "phys.abund.Fe",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "? Iron abundance using Mann et al. (M13; Cat. J/AJ/145/52) calibration (4)"
+        },
+        {
+          "name": "M/H-M",
+          "ucd": "phys.abund.Z",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "? Overall metallicity using Mann et al. (M13; Cat. J/AJ/145/52) calibration (4)"
+        },
+        {
+          "name": "Kcat",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Existence of data in other KIC catalogs: Batalha et al. 2013 (J/ApJS/204/24) and Muirhead et al. 2012, (J/ApJ/750/L37)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from Kepler Input Catalog (Cat. V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Positions from Kepler Input Catalog (Cat. V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/213/5/fits",
+      "description": "Summary of FITS files in subdirectory fits",
+      "n_fields": 6,
+      "fields": [
+        {
+          "name": "Nx",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "int",
+          "description": "Number of pixels along X-axis"
+        },
+        {
+          "name": "Ny",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of pixels along Y-axis (Targets)"
+        },
+        {
+          "name": "Size",
+          "ucd": "phys.size;meta.file",
+          "unit": "Kibyte",
+          "datatype": "short",
+          "description": "Size of the file"
+        },
+        {
+          "name": "FileName",
+          "ucd": "meta.id;meta.fits",
+          "unit": "",
+          "datatype": "char",
+          "description": "Name of the FITS file in subdirectory fits"
+        },
+        {
+          "name": "Title",
+          "ucd": "meta.title;meta.file",
+          "unit": "",
+          "datatype": "char",
+          "description": "Title of the file"
+        },
+        {
+          "name": "AssocData",
+          "ucd": "meta.bib.page",
+          "unit": "",
+          "datatype": "char",
+          "description": "Associated Data web page"
+        }
+      ]
+    }
+  ]
+}

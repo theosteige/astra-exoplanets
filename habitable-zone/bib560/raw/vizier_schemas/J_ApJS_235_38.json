@@ -1,0 +1,453 @@
+{
+  "catalog": "J/ApJS/235/38",
+  "tables": [
+    {
+      "table": "J/ApJS/235/38/kic",
+      "description": "List of KIC stars studied in this paper; table added by CDS",
+      "n_fields": 11,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757099/100001645] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "PapVII",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Data from Paper VII (Coughlin+, 2016, J/ApJS/224/12) for this KIC"
+        },
+        {
+          "name": "M17",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Display data from Mathur+, 2017, J/ApJS/229/30"
+        },
+        {
+          "name": "Ninv",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of invTCEs for this KIC (link to table 1)"
+        },
+        {
+          "name": "Nscr",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "Number of scrTCEs for this KIC (link to table 2)"
+        },
+        {
+          "name": "HZ",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "Has habitable zone planet candidate(s) (link to table 7)"
+        },
+        {
+          "name": "FP",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "short",
+          "description": "False positive TCEs (link to table 8)"
+        },
+        {
+          "name": "Nttv",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "int",
+          "description": "Number of transit-timing variation (TTV) measurements for this KIC (link to table 6)"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from KIC catalog (V/133) (right ascension part)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Position from KIC catalog (V/133) (declination part)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/235/38/table1",
+      "description": "*invTCEs used in the analysis of catalog reliability",
+      "n_fields": 5,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id.part;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757099/100001645] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "Pl",
+          "ucd": "meta.id.part;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1/10] Planet number (G1)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.5/720.4] Period"
+        },
+        {
+          "name": "MES",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "double",
+          "description": "[7.1/543319] Multiple Event Statistic (1)"
+        },
+        {
+          "name": "Disp",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Dispositioned KOI: \"PC\"= Planet candidate; or \"FP\"= False positive"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/235/38/table2",
+      "description": "*scrTCEs used in the analysis of catalog reliability",
+      "n_fields": 5,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id.part;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[757099/100001645] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "Pl",
+          "ucd": "meta.id.part;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1/10] Planet number (G1)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.5/720.4] Period"
+        },
+        {
+          "name": "MES",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "double",
+          "description": "[7.1/543319] Multiple Event Statistic (1)"
+        },
+        {
+          "name": "Disp",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Dispositioned KOI: \"PC\"= Planet candidate; or \"FP\"= False positive"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/235/38/table6",
+      "description": "Transit-timing variation (TTV) measurements of KOIs",
+      "n_fields": 6,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[6.01/8151.01] Kepler Object of interest (KOI) planet number"
+        },
+        {
+          "name": "Transit",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "short",
+          "description": "[1/4015] Transit number"
+        },
+        {
+          "name": "tn",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[53.57/1523.97] Transit time, Barycentric Julian Date; (BJD-2454900.0)"
+        },
+        {
+          "name": "TTVn",
+          "ucd": "stat.fit.residual",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[-1.8/4.2] Observed - calculated (O-C) transit time"
+        },
+        {
+          "name": "e_TTVn",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[8.4e-05/0.6] 1{sigma} uncertainty in TTVn"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id.parent",
+          "unit": "",
+          "datatype": "int",
+          "description": "[1161345/12643589] Kepler Input Catalog ID; column added by CDS"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/235/38/table7",
+      "description": "Habitable zone terrestrial-sized planet candidates",
+      "n_fields": 19,
+      "fields": [
+        {
+          "name": "KOI",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "float",
+          "description": "[172.02/8174.01] Kepler object of interest planet identifier"
+        },
+        {
+          "name": "f_KOI",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Flag on KOI (1)"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id.parent",
+          "unit": "",
+          "datatype": "int",
+          "description": "[2973386/12885212] Kepler input catalog ID"
+        },
+        {
+          "name": "Kepler",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler planet identifier"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[8.6/395.2] Period of the planet"
+        },
+        {
+          "name": "Rp",
+          "ucd": "phys.size.radius",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0.4/2.3] Planet radius"
+        },
+        {
+          "name": "E_Rp",
+          "ucd": "stat.error;stat.max",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0/0.5] Upper uncertainty in Rp"
+        },
+        {
+          "name": "e_Rp",
+          "ucd": "stat.error",
+          "unit": "(6.3781x10+6m)",
+          "datatype": "float",
+          "description": "[0/0.4] Lower uncertainty in Rp"
+        },
+        {
+          "name": "Sp",
+          "ucd": "phot.flux;arith.ratio",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0.2/3.1] Planet insolation flux; in units of the Earth's insolation flux"
+        },
+        {
+          "name": "E_Sp",
+          "ucd": "stat.error;stat.max",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0/2.3] Upper uncertainty in Sp"
+        },
+        {
+          "name": "e_Sp",
+          "ucd": "stat.error;src.spType",
+          "unit": "Earth",
+          "datatype": "float",
+          "description": "[0/1.7] Lower uncertainty in Sp"
+        },
+        {
+          "name": "Tstar",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[2703/6086] Stellar effective temperature"
+        },
+        {
+          "name": "E_Tstar",
+          "ucd": "stat.error;stat.max",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[0/219] Upper uncertainty in Tstar"
+        },
+        {
+          "name": "e_Tstar",
+          "ucd": "stat.error",
+          "unit": "K",
+          "datatype": "short",
+          "description": "[0/219] Lower uncertainty in Tstar"
+        },
+        {
+          "name": "Rstar",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.1/1.3] Stellar radius"
+        },
+        {
+          "name": "E_Rstar",
+          "ucd": "stat.error;stat.max",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/0.3] Upper uncertainty in Rstar"
+        },
+        {
+          "name": "e_Rstar",
+          "ucd": "stat.error",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0/0.2] Lower uncertainty in Rstar"
+        },
+        {
+          "name": "MES",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[7.2/78] Multiple Event Statistic (2)"
+        },
+        {
+          "name": "Score",
+          "ucd": "stat.fit.goodness",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0/1] Disposition score (1=best confidence that TCE is a planet candidate; see section 3.2)"
+        }
+      ]
+    },
+    {
+      "table": "J/ApJS/235/38/table8",
+      "description": "The 1859 Q1-Q17 DR25 threshold crossing events (TCEs) identified as false positives (FPs) due to ephemeris matches",
+      "n_fields": 12,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id.part;meta.main",
+          "unit": "",
+          "datatype": "int",
+          "description": "[1433962/12644774] Kepler Input Catalog identifier"
+        },
+        {
+          "name": "Pl",
+          "ucd": "meta.id.part;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1/7] Planet number (G1)"
+        },
+        {
+          "name": "Parent",
+          "ucd": "meta.id.parent",
+          "unit": "",
+          "datatype": "char",
+          "description": "Most likely parent (1)"
+        },
+        {
+          "name": "Prat",
+          "ucd": "time.period;arith.ratio",
+          "unit": "",
+          "datatype": "char",
+          "description": "Period ratio between child and parent"
+        },
+        {
+          "name": "Sep",
+          "ucd": "pos.angDistance",
+          "unit": "arcsec",
+          "datatype": "float",
+          "description": "[2/41462] Distance between the child and parent"
+        },
+        {
+          "name": "DRow",
+          "ucd": "pos;arith.diff",
+          "unit": "pix",
+          "datatype": "short",
+          "description": "[-833/942] Row offset between the child and parent"
+        },
+        {
+          "name": "DCol",
+          "ucd": "pos;arith.diff",
+          "unit": "pix",
+          "datatype": "short",
+          "description": "[-509/509] Column offset between child and parent"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[5.7/19.4]? Kepler magnitude of the parent"
+        },
+        {
+          "name": "Dmag",
+          "ucd": "meta.id.parent;phot.mag;arith.diff",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-7.3/10.3]? Magnitude difference between the child and parent"
+        },
+        {
+          "name": "Drat",
+          "ucd": "stat.fit.omc",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0.02/623300] Depth ratio of the child and parent"
+        },
+        {
+          "name": "Mech",
+          "ucd": "meta.note",
+          "unit": "",
+          "datatype": "char",
+          "description": "Mechanism of contamination"
+        },
+        {
+          "name": "Flag",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "[0/3] Flag (2)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "catalog": "IV/39/tic82",
+  "tables": [
+    {
+      "table": "IV/39/tic82",
+      "description": "Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.2 (TIC-8.2), outpout (on a total of 1,727,987,580 sources)",
+      "n_fields": 49,
+      "fields": [
+        {
+          "name": "TIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "long",
+          "description": "[1/10005000540] TESS Input Catalog identifier ( ID ) (1)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) (ra) (2)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) (dec) (2)"
+        },
+        {
+          "name": "TYC",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Tycho2 identifier"
+        },
+        {
+          "name": "UCAC4",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "UCAC4 identifier (UCAC)"
+        },
+        {
+          "name": "2MASS",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "2MASS identifier (HHMMSSss+DDMMSSs, J2000) (TWOMASS)"
+        },
+        {
+          "name": "objID",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "long",
+          "description": "? SDSS DR9 object identifier \"objID\""
+        },
+        {
+          "name": "GAIA",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "long",
+          "description": "? GAIA DR2 identifier"
+        },
+        {
+          "name": "S/G",
+          "ucd": "src.class.starGalaxy",
+          "unit": "",
+          "datatype": "char",
+          "description": "Object Type (stellarity: \"STAR\" or \"EXTENDED\") (objType)"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.bib",
+          "unit": "",
+          "datatype": "char",
+          "description": "The source of the object in the TIC (typeSrc)"
+        },
+        {
+          "name": "pmRA",
+          "ucd": "pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "[-4411/6766]? Proper motion in Right Ascension"
+        },
+        {
+          "name": "e_pmRA",
+          "ucd": "stat.error;pos.pm;pos.eq.ra",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "[0/200]? Uncertainty in pmRA"
+        },
+        {
+          "name": "pmDE",
+          "ucd": "pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "double",
+          "description": "[-5818/10363]? Proper motion in Declination (pmDEC)"
+        },
+        {
+          "name": "e_pmDE",
+          "ucd": "stat.error;pos.pm;pos.eq.dec",
+          "unit": "mas/yr",
+          "datatype": "float",
+          "description": "[0.01/99]? Uncertainty in pmDE (e_pmDEC)"
+        },
+        {
+          "name": "r_pm",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source of the proper motion (PMflag) (4)"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "double",
+          "description": "[2717/79742]? Effective temperature (11)"
+        },
+        {
+          "name": "s_Teff",
+          "ucd": "stat.error;phys.temperature.effective",
+          "unit": "K",
+          "datatype": "double",
+          "description": "[0/27791]? Uncertainty in Teff ( e_Teff ) (12)"
+        },
+        {
+          "name": "logg",
+          "ucd": "phys.gravity",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[3/6.6]? Log of the surface gravity (13)"
+        },
+        {
+          "name": "s_logg",
+          "ucd": "stat.error",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[0.0004/4.9]? Uncertainty in logg ( e_logg ) (12)"
+        },
+        {
+          "name": "[M/H]",
+          "ucd": "phys.abund.Z",
+          "unit": "log(Sun)",
+          "datatype": "double",
+          "description": "[-4.7/1.4]? Metallicity (MH) (14)"
+        },
+        {
+          "name": "e_[M/H]",
+          "ucd": "stat.error;phys.abund",
+          "unit": "log(Sun)",
+          "datatype": "float",
+          "description": "[0.001/0.5]? Uncertainty in [M/H] (e_MH) (15)"
+        },
+        {
+          "name": "Rad",
+          "ucd": "phys.size.radius",
+          "unit": "solRad",
+          "datatype": "double",
+          "description": "[0.05/2753]? Radius (rad) (16)"
+        },
+        {
+          "name": "s_Rad",
+          "ucd": "stat.error",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.001/13]? Uncertainty in Rad ( e_rad ) (12)"
+        },
+        {
+          "name": "Mass",
+          "ucd": "phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.08/3.3]? Mass (17)"
+        },
+        {
+          "name": "s_Mass",
+          "ucd": "stat.error;phys.mass",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.01/1.7]? Uncertainty in Mass ( e_mass ) (12)"
+        },
+        {
+          "name": "LClass",
+          "ucd": "src.class.luminosity",
+          "unit": "",
+          "datatype": "char",
+          "description": "Luminosity Class (lumclass) (18)"
+        },
+        {
+          "name": "Dist",
+          "ucd": "pos.distance;pos.heliocentric",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "[1/1567769]? Distance from Bailer-Jones+ (2018, I/347) (d)"
+        },
+        {
+          "name": "s_Dist",
+          "ucd": "stat.error",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "[0.0003/1565730]? Uncertainty in Dist (e_d) (12)"
+        },
+        {
+          "name": "Ncont",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "[6/15080]? Number of contaminants found within 10\" of the star, used in the calculation of the contamination ratio (numcont)"
+        },
+        {
+          "name": "Rcont",
+          "ucd": "stat.fit.omc",
+          "unit": "",
+          "datatype": "double",
+          "description": "[0/40556]? Contamination ratio (contratio) (20)"
+        },
+        {
+          "name": "e_Mass",
+          "ucd": "stat.error;phys.mass;stat.min",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0/2]? Negative error for Mass (eneg_Mass)"
+        },
+        {
+          "name": "E_Mass",
+          "ucd": "stat.error;phys.mass;stat.max",
+          "unit": "solMass",
+          "datatype": "float",
+          "description": "[0.03/2]? Positive error for Mass (epos_Mass)"
+        },
+        {
+          "name": "e_Rad",
+          "ucd": "stat.error;phys.size.radius;stat.min",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.008/3.1]? Negative error for Radius (eneg_Rad)"
+        },
+        {
+          "name": "E_Rad",
+          "ucd": "stat.error;phys.size.radius;stat.max",
+          "unit": "solRad",
+          "datatype": "float",
+          "description": "[0.01/24]? Positive error for Radius (epos_Rad)"
+        },
+        {
+          "name": "e_logg",
+          "ucd": "stat.error;phys.gravity;stat.min",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[0.02/1.7]? Negative error for Surface Gravity (eneg_logg)"
+        },
+        {
+          "name": "E_logg",
+          "ucd": "stat.error;phys.gravity;stat.max",
+          "unit": "log(cm.s**-2)",
+          "datatype": "float",
+          "description": "[0.01/0.7]? Positive error for Surface Gravity (epos_logg)"
+        },
+        {
+          "name": "e_Dist",
+          "ucd": "stat.error;pos.distance;stat.min",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "[0.0003/19098]? Negative Error for Distance (eneg_dist) (24)"
+        },
+        {
+          "name": "E_Dist",
+          "ucd": "stat.error;pos.distance;stat.max",
+          "unit": "pc",
+          "datatype": "double",
+          "description": "[0.0003/155560992]? Positive Error for Distance (epos_dist) (24)"
+        },
+        {
+          "name": "r_Dist",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source of distance (distflag) (4)"
+        },
+        {
+          "name": "e_Teff",
+          "ucd": "stat.error;phys.temperature.effective;stat.min",
+          "unit": "K",
+          "datatype": "float",
+          "description": "[7/6390]? Negative error for effective temperature (eneg_Teff)"
+        },
+        {
+          "name": "E_Teff",
+          "ucd": "stat.error;phys.temperature.effective;stat.max",
+          "unit": "K",
+          "datatype": "float",
+          "description": "[10/4809]? Positive error for effective temperature (epos_Teff)"
+        },
+        {
+          "name": "r_Teff",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "Source of effective Temperature (Tefflag) (4)"
+        },
+        {
+          "name": "e_RAJ2000",
+          "ucd": "stat.error;pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "[4.6e-5/281160]? Error in RAdeg (e_RA)"
+        },
+        {
+          "name": "e_DEJ2000",
+          "ucd": "stat.error;pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "[4e-5/241060]? Error in DEdeg (e_Dec)"
+        },
+        {
+          "name": "RAOdeg",
+          "ucd": "pos.eq.ra",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "? RA from original catalog (RA_orig)"
+        },
+        {
+          "name": "DEOdeg",
+          "ucd": "pos.eq.dec",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "? Dec from original catalog (Dec_orig)"
+        },
+        {
+          "name": "e_RAOdeg",
+          "ucd": "stat.error;pos.eq.ra",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "[4.6e-5/281160]? RA error as given in original catalog (e_RA_orig)"
+        },
+        {
+          "name": "e_DEOdeg",
+          "ucd": "stat.error;pos.eq.dec",
+          "unit": "mas",
+          "datatype": "double",
+          "description": "[4e-5/241060]? DEC error as given in original catalog (e_Dec_orig)"
+        },
+        {
+          "name": "Sloan",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Display the SDSS data for this object"
+        }
+      ]
+    }
+  ]
+}

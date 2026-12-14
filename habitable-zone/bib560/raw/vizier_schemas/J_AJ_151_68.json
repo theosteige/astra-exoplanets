@@ -1,0 +1,768 @@
+{
+  "catalog": "J/AJ/151/68",
+  "tables": [
+    {
+      "table": "J/AJ/151/68/catalog",
+      "description": "Kepler Eclipsing Binary Catalog - Third Revision (downloaded on https://keplerebs.villanova.edu/ - 2016 Aug 18)",
+      "n_fields": 22,
+      "fields": [
+        {
+          "name": "V1",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a binary studied in version 1 of the Catalog (paper I ; Prsa et al. 2011, Cat. J/AJ/141/83)"
+        },
+        {
+          "name": "V2",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a binary studied in version 2 of the Catalog (paper II; Slawson et al. 2011, Cat. J/AJ/142/160)"
+        },
+        {
+          "name": "V3b",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a binary in the third revision (Beta) of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "PapIV",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a binary studied in paper IV (Conroy et al. 2014, Cat. J/AJ/147/45)"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1026032/12785282] Kepler Input Catalog number"
+        },
+        {
+          "name": "HB",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a HearBeat star (table 1)"
+        },
+        {
+          "name": "DV",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a system that exhibit eclipse Depth Variation (table 8)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.07/1087.3]Period of the eclipsing binary signal"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0/0.0147]? Period error"
+        },
+        {
+          "name": "BJD0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[5487.3/56903.9]? Time of eclipse BJD_0_ (Barycentric Julian Date-2400000) (1)"
+        },
+        {
+          "name": "e_BJD0",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.003/2.5]? BJD_0_ error"
+        },
+        {
+          "name": "Morph",
+          "ucd": "src.morph",
+          "unit": "",
+          "datatype": "float",
+          "description": "[0/1]? Morphology value (between 0-1) (2)"
+        },
+        {
+          "name": "GLON",
+          "ucd": "pos.galactic.lon",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "? Kepler galactic longitude"
+        },
+        {
+          "name": "GLAT",
+          "ucd": "pos.galactic.lat",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "? Kepler galactic latitude"
+        },
+        {
+          "name": "Kpmag",
+          "ucd": "phot.mag;em.opt",
+          "unit": "mag",
+          "datatype": "float",
+          "description": "[-1/19.742]? Kepler magnitude of the target"
+        },
+        {
+          "name": "Teff",
+          "ucd": "phys.temperature.effective",
+          "unit": "K",
+          "datatype": "int",
+          "description": "? Kepler effective temperature"
+        },
+        {
+          "name": "SC",
+          "ucd": "meta.code",
+          "unit": "",
+          "datatype": "char",
+          "description": "Short-Cadence data? (True or False)"
+        },
+        {
+          "name": "LC",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "VizieR added column, not part of original data"
+        },
+        {
+          "name": "TS",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "VizieR added column, not part of original data"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        },
+        {
+          "name": "_RA",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+        },
+        {
+          "name": "_DE",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination (J2000) from SIMBAD (not part of the original data)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table1",
+      "description": "The heartbeat stars in the Kepler sample",
+      "n_fields": 8,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1573836/12255108] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "REF",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a REFlection effect binary (table 3)"
+        },
+        {
+          "name": "TP",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a system with Tidally induced Pulsation (table 2)"
+        },
+        {
+          "name": "DV",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a system that exhibit eclipse Depth Variation (table 8)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.9/671.8] Period"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table2",
+      "description": "The systems with tidally induced pulsations in the Kepler sample",
+      "n_fields": 5,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1573836/12255108] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.9/671.8] Period"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table3",
+      "description": "The reflection effect systems in the Kepler sample",
+      "n_fields": 11,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1722276/12216706] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "HB",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a HearBeat star (table 1)"
+        },
+        {
+          "name": "TP",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a system with Tidally induced Pulsation (table 2)"
+        },
+        {
+          "name": "DV",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a system that exhibit eclipse Depth Variation (table 8)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.1/670.7] Period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0/0.01] Period error"
+        },
+        {
+          "name": "BJD0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)"
+        },
+        {
+          "name": "e_BJD0",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.003/0.43]? BJD_0_ error (2)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table4",
+      "description": "The occultation pairs in the Kepler sample",
+      "n_fields": 9,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1722276/12216706] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "CBP",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a CircumBinary Planet (table 5)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.1/670.7] Period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0/0.01] Period error"
+        },
+        {
+          "name": "BJD0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)"
+        },
+        {
+          "name": "e_BJD0",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.003/0.43] BJD_0_ error"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table5",
+      "description": "The circumbinary planets in the Kepler sample",
+      "n_fields": 9,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[4862625/12644769] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "OCC",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates an OCCultation pair (table 4)"
+        },
+        {
+          "name": "Kepler",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "char",
+          "description": "Kepler identifier"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[7.4/41.1] Period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "Period error"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        },
+        {
+          "name": "Ref",
+          "ucd": "meta.ref;pos.frame",
+          "unit": "",
+          "datatype": "char",
+          "description": "Citation"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table6",
+      "description": "The systems exhibiting multiple ephemerides in the Kepler sample",
+      "n_fields": 9,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1722276/12216706] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "DV",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a system that exhibit eclipse Depth Variation (table 8)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.1/670.7] Period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0/0.01] Period error"
+        },
+        {
+          "name": "BJD0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)"
+        },
+        {
+          "name": "e_BJD0",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.003/0.43] BJD_0_ error"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table7",
+      "description": "Properties of the extraneous events found in the Kepler sample",
+      "n_fields": 6,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[6543674/7670485] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "Depth",
+          "ucd": "phot.mag;stat.min",
+          "unit": "%",
+          "datatype": "float",
+          "description": "[0.6/0.975] Event depth"
+        },
+        {
+          "name": "W",
+          "ucd": "time.interval",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0.2/2] Event width"
+        },
+        {
+          "name": "Time0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[55023/56303.7] Start time (Time-240000)"
+        },
+        {
+          "name": "Time1",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[55025/56303.9] End time (Time-240000)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table8",
+      "description": "The systems exhibiting eclipse depth variations in the Kepler sample",
+      "n_fields": 11,
+      "fields": [
+        {
+          "name": "V3",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a star in the third revision of the Kepler eclipsing binary catalog"
+        },
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[1722276/12216706] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "M",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "2 indicates a system exhibiting Multiple ephemeride (table 6)"
+        },
+        {
+          "name": "REF",
+          "ucd": "meta.number",
+          "unit": "",
+          "datatype": "short",
+          "description": "1 indicates a REFlection effect binary (table 3)"
+        },
+        {
+          "name": "HB",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Indicates a HeartBeat star (table 1)"
+        },
+        {
+          "name": "Per",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.1/670.7] Period"
+        },
+        {
+          "name": "e_Per",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0/0.01] Period error"
+        },
+        {
+          "name": "BJD0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[54861/55295] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)"
+        },
+        {
+          "name": "e_BJD0",
+          "ucd": "stat.error",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.003/0.43]? BJD_0_ error"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        }
+      ]
+    },
+    {
+      "table": "J/AJ/151/68/table9",
+      "description": "The systems with no repeating events (long) in the Kepler sample",
+      "n_fields": 9,
+      "fields": [
+        {
+          "name": "KIC",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "[2162635/11038446] Kepler Input Catalog number (1)"
+        },
+        {
+          "name": "Depth",
+          "ucd": "phot.mag;stat.min",
+          "unit": "%",
+          "datatype": "float",
+          "description": "[0.6/0.9988] Event depth"
+        },
+        {
+          "name": "W",
+          "ucd": "time.interval",
+          "unit": "d",
+          "datatype": "float",
+          "description": "[0.2/35] Event width"
+        },
+        {
+          "name": "BJD0",
+          "ucd": "time.epoch",
+          "unit": "d",
+          "datatype": "int",
+          "description": "[54969/56222] Time of eclipse BJD_0_ (Barycentric Julian Date-2400000)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Right Ascension in decimal degrees (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "double",
+          "description": "Declination in decimal degrees (J2000)"
+        },
+        {
+          "name": "LC",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "VizieR added column, not part of original data"
+        },
+        {
+          "name": "TS",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "VizieR added column, not part of original data"
+        },
+        {
+          "name": "Simbad",
+          "ucd": "meta.ref.url",
+          "unit": "",
+          "datatype": "char",
+          "description": "Simbad column added by the CDS"
+        }
+      ]
+    }
+  ]
+}

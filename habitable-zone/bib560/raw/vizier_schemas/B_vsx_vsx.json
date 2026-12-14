@@ -1,0 +1,145 @@
+{
+  "catalog": "B/vsx/vsx",
+  "tables": [
+    {
+      "table": "B/vsx/vsx",
+      "description": "Variable Star indeX, Version 2026-10-18 (\\originalcolumnnames)",
+      "n_fields": 19,
+      "fields": [
+        {
+          "name": "OID",
+          "ucd": "meta.id",
+          "unit": "",
+          "datatype": "int",
+          "description": "Internal identifier, can be used to link out to the VSX database (1)"
+        },
+        {
+          "name": "Name",
+          "ucd": "meta.id;meta.main",
+          "unit": "",
+          "datatype": "char",
+          "description": "Variable star identifier"
+        },
+        {
+          "name": "V",
+          "ucd": "src.var",
+          "unit": "",
+          "datatype": "unsignedByte",
+          "description": "Variability flag (2) (VarFlag)"
+        },
+        {
+          "name": "RAJ2000",
+          "ucd": "pos.eq.ra;meta.main",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "Right ascension (J2000)"
+        },
+        {
+          "name": "DEJ2000",
+          "ucd": "pos.eq.dec;meta.main",
+          "unit": "deg",
+          "datatype": "float",
+          "description": "Declination (J2000)"
+        },
+        {
+          "name": "Type",
+          "ucd": "src.class",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Variability type, ariability type, as in GCVS catalog Variability type (see details of VSX type list)"
+        },
+        {
+          "name": "l_max",
+          "ucd": "meta.code.error;src.var.amplitude",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Limit flag on max (LimitFlagOnMax)"
+        },
+        {
+          "name": "max",
+          "ucd": "src.var.amplitude",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "[-6.0/25.2]? Magnitude at maximum, or amplitude (MagMax)"
+        },
+        {
+          "name": "u_max",
+          "ucd": "meta.code.error;src.var.amplitude",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Uncertainty flag on max (MaxUncertaintyFlag)"
+        },
+        {
+          "name": "n_max",
+          "ucd": "meta.note;src.var.amplitude",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Passband on max magnitude (4) (MaxPassband)"
+        },
+        {
+          "name": "f_min",
+          "ucd": "meta.code;src.var.amplitude",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Flag to indicate an amplitude (MinIsAmplitude)"
+        },
+        {
+          "name": "l_min",
+          "ucd": "meta.code.error;src.var.amplitude",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Limit flag on min (LimitFlagOnMin)"
+        },
+        {
+          "name": "min",
+          "ucd": "src.var.amplitude",
+          "unit": "mag",
+          "datatype": "double",
+          "description": "[-0.02/28.0]? Magnitude at minimum, or amplitude (MagMin)"
+        },
+        {
+          "name": "u_min",
+          "ucd": "meta.code.error;src.var.amplitude",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Uncertainty flag on min (MinUncertaintyFlag)"
+        },
+        {
+          "name": "n_min",
+          "ucd": "meta.note;src.var.amplitude",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Passband on min magnitude (MinPassband)"
+        },
+        {
+          "name": "l_Period",
+          "ucd": "time.period",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Limit flag on period (3) (LimitFlagOnPeriod)"
+        },
+        {
+          "name": "Period",
+          "ucd": "time.period",
+          "unit": "d",
+          "datatype": "double",
+          "description": "[0.0/27400.0]? Period of the variable in days"
+        },
+        {
+          "name": "u_Period",
+          "ucd": "meta.code.error",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Uncertainty flag on Period (3) (PeriodUncertaintyFlag)"
+        },
+        {
+          "name": "Sp",
+          "ucd": "src.spType",
+          "unit": "",
+          "datatype": "char",
+          "description": "? Spectral type (SpectralType)"
+        }
+      ]
+    }
+  ]
+}
