@@ -1,0 +1,278 @@
+{
+  "tic": 231279278,
+  "utc": "2026-12-14T03:27:14.970470+00:00",
+  "jobs": [
+    {
+      "tic": 231279278,
+      "sector": 29,
+      "camera": 3,
+      "ccd": 1,
+      "col": 169.2129873320339,
+      "row": 1676.9856494360579,
+      "midpoint": 2102.3194439997897,
+      "edge": 125.21298733203389,
+      "ra": 42.520038091853635,
+      "dec": -50.29897054549267,
+      "role": "discovery",
+      "product": "spoc2",
+      "input_url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0029/0000/0002/3127/9278/tess2020238165205-s0029-0000000231279278-0193-s_lc.fits",
+      "sha256": "f64ff01375799bfd68e532880f57acc1c7ad3f6c36dfe484bf3a80be216e8432",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=42.52003809&dec=-50.29897055&x=15&y=15&units=px&sector=29"
+    },
+    {
+      "tic": 231279278,
+      "sector": 30,
+      "camera": 3,
+      "ccd": 2,
+      "col": 241.25519078134167,
+      "row": 1307.611327627745,
+      "midpoint": 2130.2013889998198,
+      "edge": 197.25519078134167,
+      "ra": 42.52004361505235,
+      "dec": -50.29896730259219,
+      "role": "discovery",
+      "product": "spoc2",
+      "input_url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0030/0000/0002/3127/9278/tess2020266004630-s0030-0000000231279278-0195-s_lc.fits",
+      "sha256": "8d23252731ae1bc95347a2ab803818d844e92ad735ced9adbbffb1409e07e84e",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=42.52004362&dec=-50.29896730&x=15&y=15&units=px&sector=30"
+    },
+    {
+      "tic": 231279278,
+      "sector": 69,
+      "camera": 3,
+      "ccd": 1,
+      "col": 148.55418091827158,
+      "row": 1492.6627472975285,
+      "midpoint": 3195.429070999846,
+      "edge": 104.55418091827158,
+      "ra": 42.52025462845767,
+      "dec": -50.29884340781486,
+      "role": "reserved",
+      "product": "qlp",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0069/0000/0002/3127/9278/hlsp_qlp_tess_ffi_s0069-0000000231279278_tess_v01_llc.fits",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=42.52025463&dec=-50.29884341&x=15&y=15&units=px&sector=69"
+    },
+    {
+      "tic": 231279278,
+      "sector": 97,
+      "camera": 3,
+      "ccd": 2,
+      "col": 636.8708671986267,
+      "row": 1339.1746253696463,
+      "midpoint": 3961.0,
+      "edge": 592.8708671986267,
+      "ra": 42.52040628216652,
+      "dec": -50.29875436559283,
+      "role": "discovery",
+      "product": "qlp",
+      "input_url": "https://stpubdata.s3.amazonaws.com/mast/hlsp/qlp/s0097/0000/0002/3127/9278/hlsp_qlp_tess_ffi_s0097-0000000231279278_tess_v01_llc.fits",
+      "sha256": "fac9008b76fa3403cdac2b181bd0950d1c08b012e5076463e3fa311c14f9f970",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=42.52040628&dec=-50.29875437&x=15&y=15&units=px&sector=97"
+    },
+    {
+      "tic": 231279278,
+      "sector": 105,
+      "camera": 3,
+      "ccd": 3,
+      "col": 92.50738354531757,
+      "row": 266.4982061415293,
+      "midpoint": 4218.5,
+      "edge": 48.507383545317566,
+      "ra": 42.52045729093468,
+      "dec": -50.29872441621609,
+      "role": "unused discovery",
+      "product": "cut",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=42.52045729&dec=-50.29872442&x=15&y=15&units=px&sector=105"
+    }
+  ],
+  "predictions": [
+    {
+      "tag": "dim",
+      "btjd": 2092.886881245947,
+      "period": 33.4924131032417,
+      "hours": 1.8169158400190135,
+      "depth_ppm": 1287.5135949737007,
+      "ingress": 0.21678519440814856,
+      "sign": 1,
+      "draws": "reports/tic231279278/231279278/dim/draws.csv",
+      "events": [
+        {
+          "sec": 29,
+          "role": "discovery",
+          "cycle": 0,
+          "btjd": 2092.886881245947,
+          "quantiles": [
+            2092.872406026847,
+            2092.8804397126896,
+            2092.886881245947,
+            2092.8927950286884,
+            2092.8966665560033
+          ]
+        },
+        {
+          "sec": 30,
+          "role": "discovery",
+          "cycle": 1,
+          "btjd": 2126.3792943491885,
+          "quantiles": [
+            2126.3651761812434,
+            2126.3728571640013,
+            2126.3792651480726,
+            2126.3851347641453,
+            2126.3890449162136
+          ]
+        },
+        {
+          "sec": 69,
+          "role": "reserved",
+          "cycle": 33,
+          "btjd": 3198.136513652923,
+          "quantiles": [
+            3198.122759601161,
+            3198.1287026105756,
+            3198.1357559512962,
+            3198.144592593251,
+            3198.1500530449457
+          ]
+        },
+        {
+          "sec": 97,
+          "role": "discovery",
+          "cycle": 56,
+          "btjd": 3968.4620150274823,
+          "quantiles": [
+            3968.443260145643,
+            3968.4511043327784,
+            3968.461146342218,
+            3968.4738270256285,
+            3968.482565055179
+          ]
+        },
+        {
+          "sec": 105,
+          "role": "unused discovery",
+          "cycle": 63,
+          "btjd": 4202.908906750174,
+          "quantiles": [
+            4202.887513996618,
+            4202.896790610244,
+            4202.908294780861,
+            4202.922032129893,
+            4202.9319366646905
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "bright",
+      "btjd": 2088.6805233541327,
+      "period": 48.22749635088433,
+      "hours": 5.206888108813764,
+      "depth_ppm": 668.3539881596313,
+      "ingress": 0.20579781986773016,
+      "sign": -1,
+      "draws": "reports/tic231279278/231279278/bright/draws.csv",
+      "events": [
+        {
+          "sec": 29,
+          "role": "discovery",
+          "cycle": 0,
+          "btjd": 2088.6805233541327,
+          "quantiles": [
+            2088.647897244366,
+            2088.6648346508973,
+            2088.6805233541327,
+            2088.695924479338,
+            2088.711370266173
+          ]
+        },
+        {
+          "sec": 30,
+          "role": "discovery",
+          "cycle": 1,
+          "btjd": 2136.908019705017,
+          "quantiles": [
+            2136.876143306267,
+            2136.892945011751,
+            2136.9082296605757,
+            2136.922692904851,
+            2136.938120009129
+          ]
+        },
+        {
+          "sec": 69,
+          "role": "reserved",
+          "cycle": 23,
+          "btjd": 3197.9129394244724,
+          "quantiles": [
+            3197.8753385757827,
+            3197.894347735918,
+            3197.912982259828,
+            3197.9342725439674,
+            3197.9542728023916
+          ]
+        },
+        {
+          "sec": 97,
+          "role": "discovery",
+          "cycle": 39,
+          "btjd": 3969.5528810386213,
+          "quantiles": [
+            3969.4924186731632,
+            3969.519454613014,
+            3969.552952016268,
+            3969.589690937569,
+            3969.622032984169
+          ]
+        },
+        {
+          "sec": 105,
+          "role": "unused discovery",
+          "cycle": 44,
+          "btjd": 4210.690362793043,
+          "quantiles": [
+            4210.6203069797875,
+            4210.65181460331,
+            4210.690717905869,
+            4210.731906260506,
+            4210.769309064398
+          ]
+        }
+      ]
+    }
+  ],
+  "files": {
+    "src/mix_blind.py": "b90747c4e59620d38bddf54fc25551691f083f749609810fe57ca45c4652d8c7",
+    "src/mix_fit.py": "9d45764765033b9c2827272fe76b23dc8c937e4f9bf6e38bad485873dcd60648",
+    "src/cut_compare.py": "aedb93b4f41a271b0f21410b3ef1b5a798941caed2936f5822351023a264fa7f",
+    "src/cut_train.py": "87b76ac77c4c92aaa06a878ee6d1ad12ebf6c95865cff4ddcf734e48fd7d3e82",
+    "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "src/mixed_search.py": "602940925432faff27d3c016832db776146d224a535d7c542b9b7df78098172c",
+    "src/footprint.py": "37e32ad7ac5ef0a3e8c2e5ca04170a9dcb6dd268f55a86874e4a82f37a364f1f",
+    "src/local_clock.py": "1e3722ffd0753b1286a8cc5c76b25113dd52fb0ca18dddd2f0de31efc169cc49",
+    "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "src/hybrid_ffi.py": "92f3a83834c56b96b74d329e6e8d035427fec48a9336a8c8d11cd183b61c68bc",
+    "src/hybrid_design.py": "d01afe3de79a1410798614cf74d02fb4efe9c02b89e79f6d901ace822856223e",
+    "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+    "src/whiten.py": "5b0d25b19085d63cf5ac9ec7de45b4c67317c68858358c80a15fd21e997180b0",
+    "src/select_stars.py": "3416fd6a3d9aaa0fbb7a86e0394e14b081987e97f8ac6596f737f6f793e2acd0",
+    "src/harmonics.py": "f06a1c63f049ecf66148ba3161ce8f7f36360ce925ef633929153a3d3a9f3caa",
+    "src/review.py": "6c28633c04e505d0bd391efec0050f4919c22a509e5cdde996bd97cb6fa41cad",
+    "src/ext_tess_pixels.py": "544768a7b209bef3a5ed38da09c2000e1939a27049269b7e8db36e6c6a731130",
+    "src/sequences.cpp": "b850418f010031c13cba65f9fbf2a7622e883b476caa60e88b9dd63d5de5a28a",
+    "notes/mixed-protocol.md": "0eae8d5223abdc79a51d690d4e9b037b504ef460bfa9f390ff3120b7bb207ef5",
+    "survey/hybrid/split.json": "3cdbbba35b8078ed885f2a49ad7a47324ba8752b5f59d8b89f4998b73f83aecb",
+    "reports/tic231279278/morphology.csv": "788972c04169c5ff01fd07b69db8cbd6f4625f2ff433d7dcc9d0a8f5512bd436",
+    "reports/tic231279278/231279278/dim/aperture.json": "5b334ebe1407e2f3f522de8df7e4e572b76a03e91596837bb71f1a744a44f869",
+    "reports/tic231279278/231279278/dim/draws.csv": "2e7ea13f23c991089962333885bdacfc2eb73792a2e8b3d014f8a1194f28bf0b",
+    "reports/tic231279278/231279278/dim/events.csv": "01e47bc5c59240c9e426bb0629b99bfae689602637b397feb74babb93fe7c04d",
+    "reports/tic231279278/231279278/dim/primary.json": "250ec49c6818029205e37114c3d950a26dbbefc76312658b766b3037c3495527",
+    "reports/tic231279278/231279278/dim/seed.json": "ed39afa97d90a07f4ac8a8d8bd6e136ee93c93e288a6cbeed9a095a4200bdcc6",
+    "reports/tic231279278/231279278/dim/short.json": "aff32b9a35867765ab7cefad4a018f9f60721b6755448f2572dcb33b18f4d2ca",
+    "reports/tic231279278/231279278/bright/draws.csv": "8ade92645a3b84878fde7d3564225ed5664485a7447a1d24a3e8a2a094a45103",
+    "reports/tic231279278/231279278/bright/events.csv": "36d8df118b2553d87d643e94def71bc3f31042c04c12a66b55a39f66c93a14df",
+    "reports/tic231279278/231279278/bright/primary.json": "64565622d914ed460cfd69b7e9b3ceb6e64b32cab6e6ae9cabbbc1a8b8d329b7",
+    "reports/tic231279278/231279278/bright/seed.json": "671c857903c14dddb44eb8bd81ddbe0d21c4a534c4e41509b8f0a9efb918db93"
+  }
+}
