@@ -1,0 +1,49 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T03:38:31 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T03:38:31	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=131.360825816256+%2B19.23681693&-c.rs=12&-out=RAJ2000%2CDEJ2000%2C2MASS%2CJmag%2Ce_Jmag%2CHmag%2Ce_Hmag%2CKmag%2Ce_Kmag%2CQflg%2CRflg%2CBflg%2CCflg&-out.max=80	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=131.360826+19.236817,rs=12.	
+#Constraint -out.max=80
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+#Column	RAJ2000	(F10.6)	(ra) Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	(dec) Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	2MASS	(a17)	(designation) Source designation (1)	[ucd=meta.id;meta.main]
+#Column	Jmag	(F6.3)	?(j_m) J selected default magnitude (2)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	?(j_msigcom) J total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	?(h_m) H selected default magnitude (2)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	?(h_msigcom) H total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	?(k_m) K selected default magnitude (2)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	?(k_msigcom) K total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Qflg	(A3)	(ph_qual) JHK Photometric quality flag (5)	[ucd=meta.code.qual;phot]
+#Column	Rflg	(A3)	(rd_flg) Source of JHK default mag (6)	[ucd=meta.ref]
+#Column	Bflg	(A3)	(bl_flg) JHK components fit to source (7)	[ucd=meta.code]
+#Column	Cflg	(A3)	(cc_flg) Artifact contamination, confusion (8)	[ucd=meta.code]
+RAJ2000	DEJ2000	2MASS	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	Qflg	Rflg	Bflg	Cflg
+deg	deg	 	mag	mag	mag	mag	mag	mag	 	 	 	
+----------	----------	-----------------	------	------	------	------	------	------	---	---	---	---
+131.360999	+19.236885	08452663+1914127 	13.917	 0.026	13.281	 0.030	13.037	 0.028	AAA	222	111	000
+

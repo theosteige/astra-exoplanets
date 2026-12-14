@@ -1,0 +1,45 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T03:39:51 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T03:39:51	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F154%2Fsdss16&-c=129.73702796+%2B18.85807746&-c.rs=3&-out=objID%2CRA_ICRS%2CDE_ICRS%2Crmag%2Ce_rmag&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=129.737028+18.858077,rs=3.	
+#Constraint -out.max=10
+
+#RESOURCE=yCat_5154
+#Name: V/154
+#Title: Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)
+#INFO	ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	creator=Ahumada R.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249....3A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/154	    Dataset landing page
+#INFO	publication_date=2026-03-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_0.000:	ICRS
+#Table	V_154_sdss16:
+#Name: V/154/sdss16
+#Title: * output of the SDSS photometric catalog
+#Column	objID	(I19)	SDSS unique object identifier (1)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)	Right Ascension of the object (ICRS) at Epoch="MJD" (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	Declination of the object (ICRS) at Epoch="MJD" (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	rmag	(F6.3)	[3.8/40.4]? Model magnitude in r filter AB scale (r) (7)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmag	(F7.3)	[5.2e-8/915]? Mean error on rmag (err_r)	[ucd=stat.error;phot.mag]
+objID	RA_ICRS	DE_ICRS	rmag	e_rmag
+ 	deg	deg	mag	mag
+-------------------	----------	----------	------	-------
+1237667141251629331	129.737154	+18.858120	16.523	  0.004
+1237667141251629332	129.737149	+18.858111	16.525	  0.004
+1237667212117672238	129.737139	+18.858134	16.526	  0.005
+1237667212117672239	129.737140	+18.858125	16.527	  0.005
+

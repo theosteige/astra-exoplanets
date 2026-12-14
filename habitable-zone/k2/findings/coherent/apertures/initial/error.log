@@ -1,0 +1,36 @@
+fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+198 116 5ac0aa19b90faccc7d722f26d7680859383d3c5873e65e25812f0e351c660173
+Traceback (most recent call last):
+  File "fold_aperture.py", line 255, in <module>
+    else:run()
+         ^^^^^
+  File "fold_aperture.py", line 241, in run
+    events,meta=test(int(e),c,sub.to_dict('records'),inv[e,c],known)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "fold_aperture.py", line 171, in test
+    t,f,p,k,white=read(e,c,receipt,masked)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "fold_aperture.py", line 92, in read
+    q95=np.quantile(abs(pos[ref]-med),.98,axis=0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "_function_base_impl.py", line 4509, in quantile
+    return _quantile_unchecked(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "_function_base_impl.py", line 4523, in _quantile_unchecked
+    return _ureduce(a,
+           ^^^^^^^^^^^
+  File "_function_base_impl.py", line 3893, in _ureduce
+    r = func(a, **kwargs)
+        ^^^^^^^^^^^^^^^^^
+  File "_function_base_impl.py", line 4682, in _quantile_ureduce_func
+    result = _quantile(arr,
+             ^^^^^^^^^^^^^^
+  File "_function_base_impl.py", line 4806, in _quantile
+    slices_having_nans = np.isnan(arr[-1, ...])
+                                  ~~~^^^^^^^^^
+IndexError: index -1 is out of bounds for axis 0 with size 0
