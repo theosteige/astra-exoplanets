@@ -1,0 +1,8 @@
+{
+  "extracted": "fe2bbe60eb6a239ee1caa069a9de7989f0faeeeed65d3b6b1442a852e6198496",
+  "nbytes": 187379,
+  "sha256": "d4d5282ec7fc1c90c9cb05bc10a9e8261a2c78aa3e9b6a479e890b00cfd3a71f",
+  "status": 200,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+target_name%2Ccount%28%2A%29+as+n%2Ccount%28distinct+floor%28t_min-0.5%29%29+as+nights%2Cmax%28t_min%29-min%28t_min%29+as+span%2Cavg%28s_ra%29+as+ra%2Cavg%28s_dec%29+as+dec%2Cmin%28s_ra%29+as+rlo%2Cmax%28s_ra%29+as+rhi%2Cmin%28s_dec%29+as+dlo%2Cmax%28s_dec%29+as+dhi+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27CORALIE%27+and+obs_collection%3D%27CORALIE%27+and+dataproduct_type%3D%27spectrum%27+and+calib_level%3D2+and+%28obs_release_date+is+null+or+obs_release_date+%3C%3D+%272026-12-13%27%29+GROUP+BY+target_name&MAXREC=5000",
+  "utc": "2026-12-14T04:18:23.456307+00:00"
+}
