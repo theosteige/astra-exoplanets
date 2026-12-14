@@ -1,0 +1,463 @@
+[
+  {
+    "name": "gaia_dr4_static_30arcsec",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT source_id, designation, ref_epoch, ra, dec, ra_error, dec_error, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, astrometric_n_obs_al, astrometric_n_good_obs_al, astrometric_gof_al, astrometric_chi2_al, astrometric_excess_noise, astrometric_excess_noise_sig, astrometric_params_solved, ruwe, visibility_periods_used, ipd_gof_harmonic_amplitude, ipd_gof_harmonic_phase, ipd_frac_multi_peak, ipd_frac_odd_win, duplicated_source, phot_g_n_obs, phot_g_mean_flux, phot_g_mean_flux_error, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp, DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 199.67311737220714, -10.367396820388777))*3600.0 AS sep_arcsec FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.008333333)) ORDER BY sep_arcsec ASC"
+    },
+    "output_rel": "raw_data/catalogs/gaia_dr4_static_30arcsec.csv",
+    "timestamp_utc": "2026-12-14T00:03:14.937159+00:00",
+    "final_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+designation%2C+ref_epoch%2C+ra%2C+dec%2C+ra_error%2C+dec_error%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+astrometric_n_obs_al%2C+astrometric_n_good_obs_al%2C+astrometric_gof_al%2C+astrometric_chi2_al%2C+astrometric_excess_noise%2C+astrometric_excess_noise_sig%2C+astrometric_params_solved%2C+ruwe%2C+visibility_periods_used%2C+ipd_gof_harmonic_amplitude%2C+ipd_gof_harmonic_phase%2C+ipd_frac_multi_peak%2C+ipd_frac_odd_win%2C+duplicated_source%2C+phot_g_n_obs%2C+phot_g_mean_flux%2C+phot_g_mean_flux_error%2C+phot_g_mean_mag%2C+phot_bp_mean_mag%2C+phot_rp_mean_mag%2C+bp_rp%2C+DISTANCE%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+POINT%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%29%29%2A3600.0+AS+sep_arcsec+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.008333333%29%29+ORDER+BY+sep_arcsec+ASC",
+    "status_code": 400,
+    "content_type": "application/xml;charset=UTF-8",
+    "bytes": 1476,
+    "sha256": "e6afbb4299a44093d8b0e14726738449453b9c4592c5d1d054ef6bd9286d1b45",
+    "ok": false
+  },
+  {
+    "name": "gaia_dr4_static_240arcsec",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT source_id, ra, dec, pmra, pmdec, parallax, ruwe, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, astrometric_excess_noise, DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 199.67311737220714, -10.367396820388777))*3600.0 AS sep_arcsec FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.066666667)) ORDER BY sep_arcsec ASC"
+    },
+    "output_rel": "raw_data/catalogs/gaia_dr4_static_240arcsec.csv",
+    "timestamp_utc": "2026-12-14T00:03:18.852661+00:00",
+    "final_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+pmra%2C+pmdec%2C+parallax%2C+ruwe%2C+phot_g_mean_mag%2C+phot_bp_mean_mag%2C+phot_rp_mean_mag%2C+bp_rp%2C+ipd_frac_multi_peak%2C+ipd_gof_harmonic_amplitude%2C+astrometric_excess_noise%2C+DISTANCE%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+POINT%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%29%29%2A3600.0+AS+sep_arcsec+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.066666667%29%29+ORDER+BY+sep_arcsec+ASC",
+    "status_code": 200,
+    "content_type": "text/csv",
+    "bytes": 14471,
+    "sha256": "9a02c88672c13b8820fbb9d4bdfc384fe358c2dca60115859f6917beb208a84d",
+    "ok": true
+  },
+  {
+    "name": "gaia_dr4_nearby_mdwarf_cmd",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 2000 source_id, parallax, parallax_error, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp, ruwe, ipd_frac_multi_peak FROM gaiadr4.gaia_source WHERE parallax > 12.0 AND parallax_over_error > 25.0 AND bp_rp BETWEEN 2.5 AND 3.6 AND ruwe < 1.15 AND ipd_frac_multi_peak = 0"
+    },
+    "output_rel": "raw_data/catalogs/gaia_dr4_nearby_mdwarf_cmd.csv",
+    "timestamp_utc": "2026-12-14T00:03:30.224552+00:00",
+    "final_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+2000+source_id%2C+parallax%2C+parallax_error%2C+phot_g_mean_mag%2C+phot_bp_mean_mag%2C+phot_rp_mean_mag%2C+bp_rp%2C+ruwe%2C+ipd_frac_multi_peak+FROM+gaiadr4.gaia_source+WHERE+parallax+%3E+12.0+AND+parallax_over_error+%3E+25.0+AND+bp_rp+BETWEEN+2.5+AND+3.6+AND+ruwe+%3C+1.15+AND+ipd_frac_multi_peak+%3D+0",
+    "status_code": 200,
+    "content_type": "text/csv",
+    "bytes": 203396,
+    "sha256": "6d088d1b2f109853be6240a68f4be4ae07696ea08beedec475b51c8d24772cee",
+    "ok": true
+  },
+  {
+    "name": "gaia_dr4_environment_sample_30arcmin",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 10 * FROM gaiadr4.gaia_source_environment WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.5))"
+    },
+    "output_rel": "raw_data/catalogs/gaia_dr4_environment_sample_30arcmin.csv",
+    "timestamp_utc": "2026-12-14T00:03:44.589154+00:00",
+    "final_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10+%2A+FROM+gaiadr4.gaia_source_environment+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.5%29%29",
+    "status_code": 200,
+    "content_type": "text/csv",
+    "bytes": 4507,
+    "sha256": "aeed61a4f4afaeec9626e9f08fd9f1cb8e11bf4689325c310b81a015f8bca835",
+    "ok": true
+  },
+  {
+    "name": "eso_raw_imaging_3arcmin",
+    "url": "https://archive.eso.org/tap_obs/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 200 dp_id, instrument, dp_cat, dp_type, dp_tech, filter_path, date_obs, exposure, ra, dec, prog_id, ob_name FROM dbo.raw WHERE dp_cat = 'SCIENCE' AND dp_tech NOT LIKE '%SPECTR%' AND dp_tech NOT LIKE '%IFU%' AND ra BETWEEN 199.623117 AND 199.723117 AND dec BETWEEN -10.417397 AND -10.317397"
+    },
+    "output_rel": "raw_data/catalogs/eso_raw_imaging_3arcmin.csv",
+    "timestamp_utc": "2026-12-14T00:03:48.982491+00:00",
+    "final_url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+dp_id%2C+instrument%2C+dp_cat%2C+dp_type%2C+dp_tech%2C+filter_path%2C+date_obs%2C+exposure%2C+ra%2C+dec%2C+prog_id%2C+ob_name+FROM+dbo.raw+WHERE+dp_cat+%3D+%27SCIENCE%27+AND+dp_tech+NOT+LIKE+%27%25SPECTR%25%27+AND+dp_tech+NOT+LIKE+%27%25IFU%25%27+AND+ra+BETWEEN+199.623117+AND+199.723117+AND+dec+BETWEEN+-10.417397+AND+-10.317397",
+    "status_code": 200,
+    "content_type": "text/csv",
+    "bytes": 93,
+    "sha256": "201349b0e882f617e2db736b900195a9aa109e371cf7bb2500609f1ee8e79b5d",
+    "ok": true
+  },
+  {
+    "name": "cadc_obscore_images_30arcsec",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 200 obs_collection, instrument_name, dataproduct_type, obs_id, t_min, t_max, t_exptime, s_ra, s_dec, em_min, em_max, access_url FROM ivoa.ObsCore WHERE dataproduct_type = 'image' AND INTERSECTS(s_region, CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.008333333)) = 1"
+    },
+    "output_rel": "raw_data/catalogs/cadc_obscore_images_30arcsec.csv",
+    "timestamp_utc": "2026-12-14T00:03:50.161026+00:00",
+    "final_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+obs_collection%2C+instrument_name%2C+dataproduct_type%2C+obs_id%2C+t_min%2C+t_max%2C+t_exptime%2C+s_ra%2C+s_dec%2C+em_min%2C+em_max%2C+access_url+FROM+ivoa.ObsCore+WHERE+dataproduct_type+%3D+%27image%27+AND+INTERSECTS%28s_region%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.008333333%29%29+%3D+1",
+    "status_code": 200,
+    "content_type": "text/csv; header=present",
+    "bytes": 53943,
+    "sha256": "866062521e7ce759af09f1579c0f4ff36b6cad6296dbfe5823a70e85026f1da5",
+    "ok": true
+  },
+  {
+    "name": "koa_nirc2_180arcsec",
+    "url": "https://koa.ipac.caltech.edu/TAP/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 50 koaid, instrument, imagetyp, ra, dec, utdatetime FROM koa_nirc2 WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.05))"
+    },
+    "output_rel": "raw_data/catalogs/koa_nirc2_180arcsec.csv",
+    "timestamp_utc": "2026-12-14T00:03:51.094388+00:00",
+    "final_url": "https://koa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+50+koaid%2C+instrument%2C+imagetyp%2C+ra%2C+dec%2C+utdatetime+FROM+koa_nirc2+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.05%29%29",
+    "status_code": 400,
+    "content_type": "text/plain; charset=UTF-8",
+    "bytes": 311,
+    "sha256": "2e8544448b27647c0c93f9550e2d1d44a87a72b822420f95e7fc9995a04692c2",
+    "ok": false
+  },
+  {
+    "name": "legacysurvey_dr10_tractor_json_30arcsec",
+    "url": "https://www.legacysurvey.org/viewer/ls-dr10/cat.json",
+    "params": {
+      "ralo": 199.66478403887382,
+      "rahi": 199.68145070554047,
+      "declo": -10.37573015372211,
+      "dechi": -10.359063487055444
+    },
+    "output_rel": "raw_data/catalogs/legacysurvey_dr10_tractor_30arcsec.json",
+    "timestamp_utc": "2026-12-14T00:03:52.643489+00:00",
+    "final_url": "https://www.legacysurvey.org/viewer/ls-dr10/cat.json?ralo=199.66478403887382&rahi=199.68145070554047&declo=-10.37573015372211&dechi=-10.359063487055444",
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 368235,
+    "sha256": "54bd966375914504da123abf25128543452844a04940cdba8981e8f03f28aff6",
+    "ok": true
+  },
+  {
+    "name": "sdss_dr17_sql_coverage",
+    "url": "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT TOP 10 objID, ra, dec, r FROM PhotoObjAll WHERE ra BETWEEN 199.65312 AND 199.69312 AND dec BETWEEN -10.38740 AND -10.34740",
+      "format": "csv"
+    },
+    "output_rel": "raw_data/catalogs/sdss_dr17_sql_coverage.csv",
+    "timestamp_utc": "2026-12-14T00:03:54.035791+00:00",
+    "final_url": "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+TOP+10+objID%2C+ra%2C+dec%2C+r+FROM+PhotoObjAll+WHERE+ra+BETWEEN+199.65312+AND+199.69312+AND+dec+BETWEEN+-10.38740+AND+-10.34740&format=csv",
+    "status_code": 200,
+    "content_type": "text/plain",
+    "bytes": 23,
+    "sha256": "ed622ffd396782cc137640ba5de12c18def0ea1ae06467105ccb8e8963cad35a",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_vst_atlas4_30arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "II/385/vst_atlas4",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "30",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_vst_atlas4_30arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:03:54.759880+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F385%2Fvst_atlas4&-c=199.6731174+-10.3673968&-c.rs=30&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 4673,
+    "sha256": "608b95970458573b5dc92fd06895d1d894afe5ec817bc18e9d6ce8b3d9cd0996",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_vhs_dr5_30arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "II/367/vhs_dr5",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "30",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_vhs_dr5_30arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:03:56.559860+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F367%2Fvhs_dr5&-c=199.6731174+-10.3673968&-c.rs=30&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 6168,
+    "sha256": "813cf2778afc267fefc87385e08372b76c719af70c6447eac67584d927732a34",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_ukidss_las9_30arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "II/319/las9",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "30",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_ukidss_las9_30arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:03:58.714076+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F319%2Flas9&-c=199.6731174+-10.3673968&-c.rs=30&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 3182,
+    "sha256": "3d2960673178b02c716ac3791e5fd52f44df8a89a03989e1fa4bbe9946de237a",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_wds_120arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "B/wds/wds",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "120",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_wds_120arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:04:00.787211+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fwds%2Fwds&-c=199.6731174+-10.3673968&-c.rs=120&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 2771,
+    "sha256": "bc8235f82adc73273973a6315e059b72482c2a57016d7ac5cdab5fb44a485899",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_int4_120arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "B/int4/int4",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "120",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_int4_120arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:04:01.347306+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fint4%2Fint4&-c=199.6731174+-10.3673968&-c.rs=120&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 739,
+    "sha256": "a2ccbeb633cc209dced1034210377e6d0835b9d202a7b8bb5db7854f086ee369",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_elbadry_wb_120arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "J/MNRAS/506/2269/catalog",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "120",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_elbadry_wb_120arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:04:02.075321+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F506%2F2269%2Fcatalog&-c=199.6731174+-10.3673968&-c.rs=120&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 5361,
+    "sha256": "da2aa831b18fa4b36a1b48f09d3e0802994dccee9df8a75c1f818f1a8822d2e0",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_robao_k2_120arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "J/AJ/156/83/table3",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "120",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_robao_k2_120arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:04:02.678407+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F83%2Ftable3&-c=199.6731174+-10.3673968&-c.rs=120&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 3848,
+    "sha256": "a5c2247a46151020bcd62295f6194777598182bcd369383f6386c7a82f5d6ae8",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_soar_120arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "J/AJ/159/19/table2",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "120",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_soar_120arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:04:03.318335+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F19%2Ftable2&-c=199.6731174+-10.3673968&-c.rs=120&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 724,
+    "sha256": "77994ae8a4a44d55886ebd8136b4c4338b0f093fef58078897976caa8164b7f9",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_2mass_30arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "II/246/out",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "30",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_2mass_30arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:04:03.880913+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=199.6731174+-10.3673968&-c.rs=30&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 3212,
+    "sha256": "f285efea74d88a5742c16788d3f17dbf4a5c92828c3e77af0fde76e2d6911064",
+    "ok": true
+  },
+  {
+    "name": "vizier_cfa_allwise_30arcsec",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "params": {
+      "-source": "II/328/allwise",
+      "-c": "199.6731174 -10.3673968",
+      "-c.rs": "30",
+      "-out.max": "100"
+    },
+    "output_rel": "raw_data/catalogs/vizier_cfa_allwise_30arcsec.tsv",
+    "timestamp_utc": "2026-12-14T00:04:06.325857+00:00",
+    "final_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F328%2Fallwise&-c=199.6731174+-10.3673968&-c.rs=30&-out.max=100",
+    "status_code": 200,
+    "content_type": "text/tab-separated-values",
+    "bytes": 4785,
+    "sha256": "0ab4aa6ca19c52479f4a36058fb34f2d3655ac33c32198e601f539ec323cb69e",
+    "ok": true
+  },
+  {
+    "name": "irsa_2mass_sia",
+    "url": "https://irsa.ipac.caltech.edu/ibe/sia/twomass/allsky/allsky",
+    "params": {
+      "POS": "199.673117,-10.367397",
+      "SIZE": "0.01"
+    },
+    "output_rel": "raw_data/catalogs/irsa_2mass_sia.xml",
+    "timestamp_utc": "2026-12-14T00:04:08.964449+00:00",
+    "final_url": "https://irsa.ipac.caltech.edu/ibe/sia/twomass/allsky/allsky?POS=199.673117%2C-10.367397&SIZE=0.01",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml",
+    "bytes": 13652,
+    "sha256": "1333a3488e91800d973bab4e705a2eaaccd781f56352467520d0ac40ebf4054f",
+    "ok": true
+  },
+  {
+    "name": "eso_dl_vst_z_056",
+    "url": "https://archive.eso.org/datalink/links",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-29T06:50:23.272"
+    },
+    "output_rel": "raw_data/catalogs/eso_dl_vst_z_056.xml",
+    "timestamp_utc": "2026-12-14T00:04:10.175684+00:00",
+    "final_url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-29T06%3A50%3A23.272",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml;content=datalink",
+    "bytes": 6225,
+    "sha256": "9c106ce6d23a2c2cd64d23a2657649278601877cfa47295e75d88306fc4a85ca",
+    "ok": true
+  },
+  {
+    "name": "eso_dl_vst_i_058",
+    "url": "https://archive.eso.org/datalink/links",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-26T08:20:36.261"
+    },
+    "output_rel": "raw_data/catalogs/eso_dl_vst_i_058.xml",
+    "timestamp_utc": "2026-12-14T00:04:11.653692+00:00",
+    "final_url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-26T08%3A20%3A36.261",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml;content=datalink",
+    "bytes": 6225,
+    "sha256": "9a1875aa2a52f95b69a7c0c59efd0c157388ecd8b4b10dba2b9ae0ecdd8cb46a",
+    "ok": true
+  },
+  {
+    "name": "eso_dl_vst_r_067",
+    "url": "https://archive.eso.org/datalink/links",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-29T06:50:29.196"
+    },
+    "output_rel": "raw_data/catalogs/eso_dl_vst_r_067.xml",
+    "timestamp_utc": "2026-12-14T00:04:12.530241+00:00",
+    "final_url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-29T06%3A50%3A29.196",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml;content=datalink",
+    "bytes": 6225,
+    "sha256": "5689f838c1b607f75f3770e89dde468f27636f378f5f2e461555b698e390b006",
+    "ok": true
+  },
+  {
+    "name": "eso_dl_vst_g_106",
+    "url": "https://archive.eso.org/datalink/links",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-29T06:50:23.048"
+    },
+    "output_rel": "raw_data/catalogs/eso_dl_vst_g_106.xml",
+    "timestamp_utc": "2026-12-14T00:04:13.339601+00:00",
+    "final_url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-29T06%3A50%3A23.048",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml;content=datalink",
+    "bytes": 6226,
+    "sha256": "ea32a6c5b5e7e42e7e10dc57eb275ec2b127d9dff3841feff7a505a0b986841b",
+    "ok": true
+  },
+  {
+    "name": "eso_dl_vhs_ks_081",
+    "url": "https://archive.eso.org/datalink/links",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2014-10-22T14:06:17.753"
+    },
+    "output_rel": "raw_data/catalogs/eso_dl_vhs_ks_081.xml",
+    "timestamp_utc": "2026-12-14T00:04:14.047814+00:00",
+    "final_url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-10-22T14%3A06%3A17.753",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml;content=datalink",
+    "bytes": 6256,
+    "sha256": "cbc15d0fb39f5cbf3faf11c6d41499e719c9f137eafe23cd9f8876b246bfb5ae",
+    "ok": true
+  },
+  {
+    "name": "eso_dl_vhs_h_081",
+    "url": "https://archive.eso.org/datalink/links",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2014-10-22T14:12:50.487"
+    },
+    "output_rel": "raw_data/catalogs/eso_dl_vhs_h_081.xml",
+    "timestamp_utc": "2026-12-14T00:04:14.692020+00:00",
+    "final_url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-10-22T14%3A12%3A50.487",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml;content=datalink",
+    "bytes": 6256,
+    "sha256": "ab6f45de1d53c703c1eaee18af4df6b34264786b12fd79e6b9e80df83e9055fb",
+    "ok": true
+  },
+  {
+    "name": "eso_dl_vhs_j_090",
+    "url": "https://archive.eso.org/datalink/links",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2014-10-22T14:05:54.367"
+    },
+    "output_rel": "raw_data/catalogs/eso_dl_vhs_j_090.xml",
+    "timestamp_utc": "2026-12-14T00:04:15.355709+00:00",
+    "final_url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-10-22T14%3A05%3A54.367",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml;content=datalink",
+    "bytes": 6255,
+    "sha256": "1fa79de89356f70a569c2f2ce8da4bab44e2171b5e5f11e393c15e931bd83b31",
+    "ok": true
+  }
+]

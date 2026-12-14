@@ -1,0 +1,88 @@
+{
+  "gaia_60.csv": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cruwe%2Cphot_g_mean_mag%2Cbp_rp%2Cnon_single_star%2Cduplicated_source%2Cipd_frac_multi_peak%2Castrometric_excess_noise%2Cphot_variable_flag%2C+distance%28point%28%27ICRS%27%2Cra%2Cdec%29%2Cpoint%28%27ICRS%27%2C130.421494%2C15.991034%29%29%2A3600+as+sep_arcsec+from+gaiadr3.gaia_source+where+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C130.421494%2C15.991034%2C0.0166666667%29%29+order+by+sep_arcsec",
+    "sha256": "e6000449f54b3f5f64964a0253c23162789bc0722eebea6af0e81606f80af999",
+    "utc": "2026-12-13T22:48:57.897532+00:00",
+    "data": [
+      {
+        "source_id": "657736411310949504",
+        "ruwe": "7.21473",
+        "non_single_star": "1"
+      }
+    ]
+  },
+  "nss_acceleration_astro.csv": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+%2A+from+gaiadr3.nss_acceleration_astro+where+source_id%3D657736411310949504",
+    "sha256": "5558476d7660c96e0ea565e8c85b82d8ff725e8cf6f81fc61d79f456c70564db",
+    "utc": "2026-12-13T22:50:08.967473+00:00",
+    "data": [
+      {
+        "source_id": "657736411310949504",
+        "nss_solution_type": "Acceleration9",
+        "significance": "30.084652"
+      }
+    ]
+  },
+  "nss_two_body_orbit.csv": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+%2A+from+gaiadr3.nss_two_body_orbit+where+source_id%3D657736411310949504",
+    "sha256": "94624a15e17c05bdf5000d96375440e83eca594ad8fd6a175ca97630095c9aa2",
+    "utc": "2026-12-13T22:49:37.736889+00:00",
+    "data": []
+  },
+  "binary_masses.csv": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+%2A+from+gaiadr3.binary_masses+where+source_id%3D657736411310949504",
+    "sha256": "98438e3c61e9c6fb2138a90d31136ee3b37f40fa9f499031c7f22ae434f4a9a2",
+    "utc": "2026-12-13T22:49:46.290695+00:00",
+    "data": []
+  },
+  "dr4_nss_two_body_orbit.csv": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+%2A+from+gaiadr4.nss_two_body_orbit+where+source_id%3D657736411310949504",
+    "sha256": "458b4fc9d4d43cedf0fc124a76d03a28be93f897321f3e2519f760c3a149c52c",
+    "utc": "2026-12-13T22:50:22.845725+00:00",
+    "data": [
+      {
+        "source_id": "657736411310949504",
+        "solution_type": "OrbitalAlternative",
+        "period": "1882.7855295796712",
+        "period_error": "15.3164625",
+        "inclination": "32.64449866359818",
+        "eccentricity": "0.49996167150072446",
+        "semi_major_axis": "7.137286228074458",
+        "parallax": "12.379186131961376",
+        "significance": "76.16605"
+      },
+      {
+        "source_id": "657736411310949504",
+        "solution_type": "Orbital",
+        "period": "1882.7687612980653",
+        "period_error": "17.404985",
+        "inclination": "32.645174198342666",
+        "eccentricity": "0.4999785463734584",
+        "semi_major_axis": "7.137191813853172",
+        "parallax": "12.379189676670315",
+        "significance": "67.52969"
+      }
+    ]
+  },
+  "dr4_nss_masses.csv": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+%2A+from+gaiadr4.nss_masses+where+source_id%3D657736411310949504",
+    "sha256": "0ef00bdf064906e2ed753368fd6feda823f4f5e118c1d6dc34dc0fe13ce4bd49",
+    "utc": "2026-12-13T22:51:04.396325+00:00",
+    "data": [
+      {
+        "source_id": "657736411310949504",
+        "m1": "0.5728673",
+        "m1_lower": "0.49940956",
+        "m1_upper": "0.59203666",
+        "m2": "",
+        "m2_lower": "0.15190591",
+        "m2_upper": "0.42833853",
+        "fluxratio": "",
+        "fluxratio_lower": "0.0",
+        "fluxratio_upper": "0.34",
+        "combination_method": "ORBITAL_M1",
+        "flag": "G"
+      }
+    ]
+  }
+}

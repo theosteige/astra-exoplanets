@@ -1,0 +1,87 @@
+{
+  "registration_version": "1.0",
+  "registered_utc": "2026-12-13T23:59:00+00:00",
+  "scope": "Independent static imaging and static catalog blended-source audit for EPIC 212609826 / TIC 178927572 / Gaia DR4 3623596635563322112",
+  "strict_blinding_exclusions": [
+    "No Gaia epoch photometry, epoch astrometry, or epoch images",
+    "No spectra or radial velocities (Gaia XP/RVS, ESO, Keck, Gemini, SDSS, LAMOST, etc.)",
+    "No Kepler/K2/TESS/ZTF/ASAS-SN or other light curves or time-series measurements",
+    "Static images and static source catalogs only",
+    "Work exclusively inside ./k2_imaging; no git operations; no external contact; no subagents"
+  ],
+  "reference_inputs": {
+    "forecast_json_path": "../astra-exoplanets/habitable-zone/reports/epic212609826/other/forecast.json",
+    "forecast_json_sha256": "516fd9873f799b86bfdff1c6a8402a0ba3f1ddd961663a5978a8d6ed888a03e3",
+    "protocol_md_path": "../astra-exoplanets/habitable-zone/reports/epic212609826/other/protocol.md",
+    "protocol_md_sha256": "700d693579dd83f6fe3dd6d8dc7f09db5ddfb8649f0d84e7affae1bcdecfd8af",
+    "provenance_dir": "../astra-exoplanets/habitable-zone/provenance/fields/epic212609826",
+    "k2_camera_dir": "../k2/findings/secondary/212609826/combined/camera",
+    "k2_biblio_dir": "../k2_biblio"
+  },
+  "target": {
+    "epic": 212609826,
+    "tic": 178927572,
+    "gaia_dr4_source_id": "3623596635563322112",
+    "twomass_id": "J13184159-1022026",
+    "ra_deg_icrs_2017_5": 199.67311737220714,
+    "dec_deg_icrs_2017_5": -10.367396820388777,
+    "ref_epoch_yr": 2017.5,
+    "pmra_mas_yr": -41.367162037397215,
+    "pmdec_mas_yr": 1.3713986796320619,
+    "parallax_mas": 14.723063866204845,
+    "parallax_err_mas": 0.035346147,
+    "phot_g_mean_mag": 16.05187,
+    "phot_bp_mean_mag": 17.804615,
+    "phot_rp_mean_mag": 14.744724,
+    "ks_mag": 12.095,
+    "kepmag": 14.978,
+    "tmag": 14.6688,
+    "nominal_transit_depth_ppm": 5800.0,
+    "max_blend_delta_kp_100pct_eclipse": 5.585,
+    "max_blend_delta_kp_50pct_eclipse": 4.832,
+    "k2_prf_offsets_arcsec": {
+      "combined_shrink0": {"east": 0.277, "north": 0.742, "r": 0.792, "emp_axis95": 1.133},
+      "c6_shrink0": {"east": 0.412, "north": 1.941, "r": 1.985, "emp_axis95": 2.854},
+      "c17_shrink0": {"east": 0.704, "north": -0.088, "r": 0.710, "emp_axis95": 1.384}
+    }
+  },
+  "planned_archive_queries": [
+    "Gaia DR4 static gaia_source cone search (30 arcsec and 180 arcsec for PSF stars) and gaia_source_environment verification (NO epoch/vari/nss/spectra tables)",
+    "ESO Archive TAP (ivoa.obscore) static imaging holdings within 30 arcsec (VST-ATLAS OmegaCAM, VISTA/VHS/VIKING, VLT AO/imaging, NTT, WFI)",
+    "NOIRLab / Legacy Survey DR10 (DECaLS) FITS cutouts (g, r, i, z coadds and best-seeing single-epoch exposures if available) and Tractor static catalog",
+    "Pan-STARRS1 (PS1) DR2 static catalog and FITS cutouts (g, r, i, z, y stacks and individual best-seeing warps if available)",
+    "SkyMapper DR4 SIAP/TAP static cutouts and catalog",
+    "SDSS SkyServer coverage check at target coordinates",
+    "STScI DSS / POSS-I / POSS-II archival FITS cutouts (dss1_red, dss1_blue, dss2_red, dss2_ir) for multi-epoch proper-motion background clearance test",
+    "2MASS Atlas FITS cutouts (J, H, Ks) via IRSA",
+    "High-resolution archive metadata check (MAST HST/JWST/HLA, CADC CFHT/Gemini/Subaru, KOA/Keck, ExoFOP-K2/TESS imaging, VizieR speckle/AO/WDS catalogs)"
+  ],
+  "planned_static_blend_sensitivity_tests": {
+    "focus_annulus_arcsec": [0.2, 3.0],
+    "outer_field_arcsec": [3.0, 30.0],
+    "injection_separations_arcsec": [0.2, 0.3, 0.4, 0.5, 0.65, 0.8, 1.0, 1.25, 1.5, 1.8, 2.2, 2.6, 3.0, 4.0, 5.0],
+    "injection_position_angles_deg": [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330],
+    "k2_prf_priority_pa_deg": [12.0, 20.5, 97.1],
+    "injection_contrast_grid_mag": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0],
+    "psf_method": "Empirical oversampled PSF built from isolated Gaia-verified field stars in the same cutout/tile; cross-checked against target PSF FWHM and ellipticity",
+    "recovery_rules": {
+      "centroid_refit": "Mandatory single-PSF (x, y, flux, sky) re-fit to every injected image prior to residual extraction to capture centroid pulling and flux absorption",
+      "resolved_wing_regime": "r >= 0.8 * FWHM: empirical matched-filter residual peak within 0.5 * FWHM of injected position exceeding calibrated 5-sigma empirical azimuthal noise (with Mawet+ 2014 small-sample Student-t penalty) AND exceeding max uninjected target residual in the same annulus",
+      "sub_fwhm_regime": "0.2 arcsec <= r < 0.8 * FWHM: two-PSF vs one-PSF delta-chi2 (scaled by single-PSF residual variance of control field stars) exceeding the empirical 99th-percentile / max-control-star null threshold; if PSF variation prevents reliable 50%/90% recovery, explicitly report unresolved / no credible limit",
+      "completeness_metrics": ["delta_mag_50pct", "delta_mag_90pct", "worst_pa_delta_mag_50pct", "k2_prf_quadrant_delta_mag_50pct"],
+      "bandpass_translation": "Translate empirical contrast curves to Kepler Kp-equivalent limits for three fiducial companion colors: blue background G2V, intermediate K2V, and bound red M5V-M7V"
+    },
+    "multi_epoch_pm_test": "Quantitative PSF-subtracted flux upper limit at the K2-epoch sky coordinate (2015.5-2018.3) in POSS-I (~1954.4, when target was ~2.6 arcsec East) and POSS-II (~1990s), explicitly accounting for target wing residuals and plate seeing",
+    "catalog_and_sed_checks": [
+      "Full static catalog neighbor inventory within 30 arcsec across Gaia DR4, PS1 DR2, Legacy Survey DR10, VST-ATLAS DR4, 2MASS, AllWISE",
+      "Gaia DR4 static astrometric/IPD diagnostic summary (RUWE, AEN, ipd_frac_multi_peak, ipd_gof_harmonic_amplitude, BP/RP excess factor) with literature-calibrated non-optimistic sensitivity caveats",
+      "Absolute CMD (M_G, M_Ks vs BP-RP, G-Ks) and multi-band SED consistency check for unresolved equal-mass photometric binary excess"
+    ]
+  },
+  "resource_limits": {
+    "max_raw_download_mb": 200,
+    "min_free_disk_gib": 14,
+    "max_simultaneous_connections": 2,
+    "raw_download_dir": "raw_data"
+  }
+}

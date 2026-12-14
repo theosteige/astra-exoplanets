@@ -1,0 +1,490 @@
+[
+  {
+    "name": "gaia_dr4_static_30arcsec_fixed",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT source_id, designation, ref_epoch, ra, dec, ra_error, dec_error, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, astrometric_n_obs_al, astrometric_n_good_obs_al, astrometric_gof_al, astrometric_chi2_al, astrometric_excess_noise, ruwe, visibility_periods_used, ipd_gof_harmonic_amplitude, ipd_gof_harmonic_phase, ipd_frac_multi_peak, ipd_frac_odd_win, phot_g_n_obs, phot_g_mean_flux, phot_g_mean_flux_error, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp, DISTANCE(POINT('ICRS', ra, dec), POINT('ICRS', 199.67311737220714, -10.367396820388777))*3600.0 AS sep_arcsec FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.008333333)) ORDER BY sep_arcsec ASC"
+    },
+    "output_rel": "raw_data/catalogs/gaia_dr4_static_30arcsec_fixed.csv",
+    "timestamp_utc": "2026-12-14T00:05:43.131692+00:00",
+    "final_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+designation%2C+ref_epoch%2C+ra%2C+dec%2C+ra_error%2C+dec_error%2C+parallax%2C+parallax_error%2C+pmra%2C+pmra_error%2C+pmdec%2C+pmdec_error%2C+astrometric_n_obs_al%2C+astrometric_n_good_obs_al%2C+astrometric_gof_al%2C+astrometric_chi2_al%2C+astrometric_excess_noise%2C+ruwe%2C+visibility_periods_used%2C+ipd_gof_harmonic_amplitude%2C+ipd_gof_harmonic_phase%2C+ipd_frac_multi_peak%2C+ipd_frac_odd_win%2C+phot_g_n_obs%2C+phot_g_mean_flux%2C+phot_g_mean_flux_error%2C+phot_g_mean_mag%2C+phot_bp_mean_mag%2C+phot_rp_mean_mag%2C+bp_rp%2C+DISTANCE%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+POINT%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%29%29%2A3600.0+AS+sep_arcsec+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.008333333%29%29+ORDER+BY+sep_arcsec+ASC",
+    "status_code": 200,
+    "content_type": "text/csv",
+    "bytes": 820,
+    "sha256": "35822fb0ffd4ed581a52ac81d8e29b44b7010d8f8016e45ece73bbcba7774da6",
+    "ok": true
+  },
+  {
+    "name": "cadc_obscore_non_tess_30arcsec",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 200 obs_collection, instrument_name, dataproduct_type, obs_id, t_min, t_max, t_exptime, s_ra, s_dec, em_min, em_max FROM ivoa.ObsCore WHERE dataproduct_type = 'image' AND obs_collection NOT IN ('TESS', 'K2', 'KEPLER') AND INTERSECTS(s_region, CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.008333333)) = 1"
+    },
+    "output_rel": "raw_data/catalogs/cadc_obscore_non_tess_30arcsec.csv",
+    "timestamp_utc": "2026-12-14T00:05:46.625031+00:00",
+    "final_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+obs_collection%2C+instrument_name%2C+dataproduct_type%2C+obs_id%2C+t_min%2C+t_max%2C+t_exptime%2C+s_ra%2C+s_dec%2C+em_min%2C+em_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type+%3D+%27image%27+AND+obs_collection+NOT+IN+%28%27TESS%27%2C+%27K2%27%2C+%27KEPLER%27%29+AND+INTERSECTS%28s_region%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.008333333%29%29+%3D+1",
+    "status_code": 200,
+    "content_type": "text/csv; header=present",
+    "bytes": 4003,
+    "sha256": "57665f2ce3e6ef54489eef819a81cc995aa89b684dc351497cac7995d9ecc426",
+    "ok": true
+  },
+  {
+    "name": "koa_nirc2_180arcsec_fixed",
+    "url": "https://koa.ipac.caltech.edu/TAP/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 20 * FROM koa_nirc2 WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 199.67311737220714, -10.367396820388777, 0.05))"
+    },
+    "output_rel": "raw_data/catalogs/koa_nirc2_180arcsec_fixed.csv",
+    "timestamp_utc": "2026-12-14T00:05:57.404613+00:00",
+    "final_url": "https://koa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+20+%2A+FROM+koa_nirc2+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27ICRS%27%2C+199.67311737220714%2C+-10.367396820388777%2C+0.05%29%29",
+    "status_code": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "bytes": 4882,
+    "sha256": "d2b47fe58984956bc129ab6c68820003ca4251e9987b1c0b361f076b4abacee3",
+    "ok": true
+  },
+  {
+    "name": "ls_dr10_tractor_30arcsec_retry",
+    "url": "https://datalab.noirlab.edu/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT ls_id, brickname, objid, type, ra, dec, mag_g, mag_r, mag_i, mag_z, flux_g, flux_r, flux_i, flux_z, nobs_g, nobs_r, nobs_i, nobs_z, psfsize_g, psfsize_r, psfsize_i, psfsize_z, psfdepth_g, psfdepth_r, psfdepth_i, psfdepth_z, dchisq_1, dchisq_2, dchisq_3, dchisq_4, dchisq_5, rchisq_g, rchisq_r, rchisq_i, rchisq_z, fracflux_g, fracflux_r, fracflux_i, fracflux_z, allmask_g, allmask_r, allmask_i, allmask_z, ref_id FROM ls_dr10.tractor WHERE q3c_radial_query(ra, dec, 199.67311737220714, -10.367396820388777, 0.008333333)"
+    },
+    "output_rel": "raw_data/catalogs/ls_dr10_tractor_30arcsec_retry.csv",
+    "timestamp_utc": "2026-12-14T00:06:01.478964+00:00",
+    "final_url": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+ls_id%2C+brickname%2C+objid%2C+type%2C+ra%2C+dec%2C+mag_g%2C+mag_r%2C+mag_i%2C+mag_z%2C+flux_g%2C+flux_r%2C+flux_i%2C+flux_z%2C+nobs_g%2C+nobs_r%2C+nobs_i%2C+nobs_z%2C+psfsize_g%2C+psfsize_r%2C+psfsize_i%2C+psfsize_z%2C+psfdepth_g%2C+psfdepth_r%2C+psfdepth_i%2C+psfdepth_z%2C+dchisq_1%2C+dchisq_2%2C+dchisq_3%2C+dchisq_4%2C+dchisq_5%2C+rchisq_g%2C+rchisq_r%2C+rchisq_i%2C+rchisq_z%2C+fracflux_g%2C+fracflux_r%2C+fracflux_i%2C+fracflux_z%2C+allmask_g%2C+allmask_r%2C+allmask_i%2C+allmask_z%2C+ref_id+FROM+ls_dr10.tractor+WHERE+q3c_radial_query%28ra%2C+dec%2C+199.67311737220714%2C+-10.367396820388777%2C+0.008333333%29",
+    "status_code": 200,
+    "content_type": "application/x-votable+xml",
+    "bytes": 617,
+    "sha256": "18b2979ad5b9a56acc37633bc46fcebbfdbd6f3f67a04e4af1196ae1e33c0fa0",
+    "ok": true
+  },
+  {
+    "name": "vst_atlas_z_056",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-29T06:50:23.272",
+      "CIRCLE": "199.6731174 -10.3673968 0.0320"
+    },
+    "output_rel": "raw_data/cutouts/eso/vst_atlas_z_056.fits",
+    "timestamp_utc": "2026-12-14T00:06:27.059012+00:00",
+    "final_url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-29T06%3A50%3A23.272&CIRCLE=199.6731174+-10.3673968+0.0320",
+    "status_code": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 895680,
+    "sha256": "e74b61a4c504724311f5ffafff9461a5fbaace99706f9be86117b79aff7c153d",
+    "ok": true
+  },
+  {
+    "name": "vst_atlas_i_058",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-26T08:20:36.261",
+      "CIRCLE": "199.6731174 -10.3673968 0.0320"
+    },
+    "output_rel": "raw_data/cutouts/eso/vst_atlas_i_058.fits",
+    "timestamp_utc": "2026-12-14T00:06:38.834958+00:00",
+    "final_url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-26T08%3A20%3A36.261&CIRCLE=199.6731174+-10.3673968+0.0320",
+    "status_code": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 904320,
+    "sha256": "2431b502ced8a169e6f0bc2a03150f3e61b7442b26ee88e851346319bd20eab7",
+    "ok": true
+  },
+  {
+    "name": "vst_atlas_r_067",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-29T06:50:29.196",
+      "CIRCLE": "199.6731174 -10.3673968 0.0320"
+    },
+    "output_rel": "raw_data/cutouts/eso/vst_atlas_r_067.fits",
+    "timestamp_utc": "2026-12-14T00:06:53.084436+00:00",
+    "final_url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-29T06%3A50%3A29.196&CIRCLE=199.6731174+-10.3673968+0.0320",
+    "status_code": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 840960,
+    "sha256": "b4dd4fab4784a57ca4f56278d00834f3f90e150531f12928ebb8354f7d9bd053",
+    "ok": true
+  },
+  {
+    "name": "vst_atlas_g_106",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2019-04-29T06:50:23.048",
+      "CIRCLE": "199.6731174 -10.3673968 0.0320"
+    },
+    "output_rel": "raw_data/cutouts/eso/vst_atlas_g_106.fits",
+    "timestamp_utc": "2026-12-14T00:07:02.104066+00:00",
+    "final_url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2019-04-29T06%3A50%3A23.048&CIRCLE=199.6731174+-10.3673968+0.0320",
+    "status_code": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 786240,
+    "sha256": "3acb74e070bf80c8eafbdcb31ab0d567f35a1c62fdbbccebb95a5c504539796c",
+    "ok": true
+  },
+  {
+    "name": "vhs_ks_081",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2014-10-22T14:06:17.753",
+      "CIRCLE": "199.6731174 -10.3673968 0.0380"
+    },
+    "output_rel": "raw_data/cutouts/eso/vhs_ks_081.fits",
+    "timestamp_utc": "2026-12-14T00:07:11.675025+00:00",
+    "final_url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-10-22T14%3A06%3A17.753&CIRCLE=199.6731174+-10.3673968+0.0380",
+    "status_code": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 766080,
+    "sha256": "6a647d06fe9383fd204200c5b500a1b60af1cdcf4425ca2d8effdfe808a54b9a",
+    "ok": true
+  },
+  {
+    "name": "vhs_h_081",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2014-10-22T14:12:50.487",
+      "CIRCLE": "199.6731174 -10.3673968 0.0380"
+    },
+    "output_rel": "raw_data/cutouts/eso/vhs_h_081.fits",
+    "timestamp_utc": "2026-12-14T00:07:16.887407+00:00",
+    "final_url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-10-22T14%3A12%3A50.487&CIRCLE=199.6731174+-10.3673968+0.0380",
+    "status_code": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 766080,
+    "sha256": "cd7178fd6b2f74d5ea3e9e9f155cf0bf1047cd23938d1f9e2f22a64127aef078",
+    "ok": true
+  },
+  {
+    "name": "vhs_j_090",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync",
+    "params": {
+      "ID": "ivo://eso.org/ID?ADP.2014-10-22T14:05:54.367",
+      "CIRCLE": "199.6731174 -10.3673968 0.0380"
+    },
+    "output_rel": "raw_data/cutouts/eso/vhs_j_090.fits",
+    "timestamp_utc": "2026-12-14T00:07:22.883883+00:00",
+    "final_url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-10-22T14%3A05%3A54.367&CIRCLE=199.6731174+-10.3673968+0.0380",
+    "status_code": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 650880,
+    "sha256": "71729975e81748ab010fe73fd7f19f0bdee30140616a80737100ac7b32123261",
+    "ok": true
+  },
+  {
+    "name": "ls_dr10_coadd_griz",
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout",
+    "params": {
+      "ra": "199.6731174",
+      "dec": "-10.3673968",
+      "size": "800",
+      "layer": "ls-dr10",
+      "pixscale": "0.262",
+      "bands": "griz"
+    },
+    "output_rel": "raw_data/cutouts/decals/ls_dr10_coadd_griz.fits",
+    "timestamp_utc": "2026-12-14T00:07:28.672340+00:00",
+    "final_url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=199.6731174&dec=-10.3673968&size=800&layer=ls-dr10&pixscale=0.262&bands=griz",
+    "status_code": 200,
+    "content_type": "image/fits",
+    "bytes": 10244160,
+    "sha256": "cab5f9f2205237ab3ce46652cb939d24df1bb89b67b52ba45caa60ded4597bfb",
+    "ok": true
+  },
+  {
+    "name": "ls_dr10_model_griz",
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout",
+    "params": {
+      "ra": "199.6731174",
+      "dec": "-10.3673968",
+      "size": "200",
+      "layer": "ls-dr10-model",
+      "pixscale": "0.262",
+      "bands": "griz"
+    },
+    "output_rel": "raw_data/cutouts/decals/ls_dr10_model_griz.fits",
+    "timestamp_utc": "2026-12-14T00:07:31.077590+00:00",
+    "final_url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=199.6731174&dec=-10.3673968&size=200&layer=ls-dr10-model&pixscale=0.262&bands=griz",
+    "status_code": 200,
+    "content_type": "image/fits",
+    "bytes": 645120,
+    "sha256": "af0ced4de142f752f3a11792f3386d0c858d125be67c857926d0a91a77b35ed4",
+    "ok": true
+  },
+  {
+    "name": "ls_dr10_resid_griz",
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout",
+    "params": {
+      "ra": "199.6731174",
+      "dec": "-10.3673968",
+      "size": "200",
+      "layer": "ls-dr10-resid",
+      "pixscale": "0.262",
+      "bands": "griz"
+    },
+    "output_rel": "raw_data/cutouts/decals/ls_dr10_resid_griz.fits",
+    "timestamp_utc": "2026-12-14T00:07:32.412684+00:00",
+    "final_url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=199.6731174&dec=-10.3673968&size=200&layer=ls-dr10-resid&pixscale=0.262&bands=griz",
+    "status_code": 200,
+    "content_type": "image/fits",
+    "bytes": 645120,
+    "sha256": "a9b8beee34672dbbe9ec960b70770a4ee59ff21ccf043b1ef549545a7642cba3",
+    "ok": true
+  },
+  {
+    "name": "ps1_stack_g",
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi",
+    "params": {
+      "red": "/rings.v3.skycell/1103/041/rings.v3.skycell.1103.041.stk.g.unconv.fits",
+      "x": "199.6731174",
+      "y": "-10.3673968",
+      "size": "840",
+      "wcs": "1",
+      "format": "fits"
+    },
+    "output_rel": "raw_data/cutouts/ps1/ps1_stack_g.fits",
+    "timestamp_utc": "2026-12-14T00:07:33.612653+00:00",
+    "final_url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?red=%2Frings.v3.skycell%2F1103%2F041%2Frings.v3.skycell.1103.041.stk.g.unconv.fits&x=199.6731174&y=-10.3673968&size=840&wcs=1&format=fits",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 2842560,
+    "sha256": "1f5bfa34af3ba9b0b4d068d32b5feeb8d572297a8fa75d24c0cad2182c1d2a4d",
+    "ok": true
+  },
+  {
+    "name": "ps1_stack_i",
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi",
+    "params": {
+      "red": "/rings.v3.skycell/1103/041/rings.v3.skycell.1103.041.stk.i.unconv.fits",
+      "x": "199.6731174",
+      "y": "-10.3673968",
+      "size": "840",
+      "wcs": "1",
+      "format": "fits"
+    },
+    "output_rel": "raw_data/cutouts/ps1/ps1_stack_i.fits",
+    "timestamp_utc": "2026-12-14T00:07:37.289676+00:00",
+    "final_url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?red=%2Frings.v3.skycell%2F1103%2F041%2Frings.v3.skycell.1103.041.stk.i.unconv.fits&x=199.6731174&y=-10.3673968&size=840&wcs=1&format=fits",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 2845440,
+    "sha256": "8e1d2a1d498dd9d3a4798190fee092a8e1ec97b0004102d44dbc533760ca91ff",
+    "ok": true
+  },
+  {
+    "name": "ps1_stack_r",
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi",
+    "params": {
+      "red": "/rings.v3.skycell/1103/041/rings.v3.skycell.1103.041.stk.r.unconv.fits",
+      "x": "199.6731174",
+      "y": "-10.3673968",
+      "size": "840",
+      "wcs": "1",
+      "format": "fits"
+    },
+    "output_rel": "raw_data/cutouts/ps1/ps1_stack_r.fits",
+    "timestamp_utc": "2026-12-14T00:07:41.482730+00:00",
+    "final_url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?red=%2Frings.v3.skycell%2F1103%2F041%2Frings.v3.skycell.1103.041.stk.r.unconv.fits&x=199.6731174&y=-10.3673968&size=840&wcs=1&format=fits",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 2842560,
+    "sha256": "27d72b9e6a7afaaf21698cc987b46b583ba499b1a811471eb40f1f6e3e802b4d",
+    "ok": true
+  },
+  {
+    "name": "ps1_stack_y",
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi",
+    "params": {
+      "red": "/rings.v3.skycell/1103/041/rings.v3.skycell.1103.041.stk.y.unconv.fits",
+      "x": "199.6731174",
+      "y": "-10.3673968",
+      "size": "840",
+      "wcs": "1",
+      "format": "fits"
+    },
+    "output_rel": "raw_data/cutouts/ps1/ps1_stack_y.fits",
+    "timestamp_utc": "2026-12-14T00:07:44.807977+00:00",
+    "final_url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?red=%2Frings.v3.skycell%2F1103%2F041%2Frings.v3.skycell.1103.041.stk.y.unconv.fits&x=199.6731174&y=-10.3673968&size=840&wcs=1&format=fits",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 2842560,
+    "sha256": "9251e40b6b490624fa12ab9c80517eef2fe6bb93c6cf3cd0c1781dced23eb7bf",
+    "ok": true
+  },
+  {
+    "name": "ps1_stack_z",
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi",
+    "params": {
+      "red": "/rings.v3.skycell/1103/041/rings.v3.skycell.1103.041.stk.z.unconv.fits",
+      "x": "199.6731174",
+      "y": "-10.3673968",
+      "size": "840",
+      "wcs": "1",
+      "format": "fits"
+    },
+    "output_rel": "raw_data/cutouts/ps1/ps1_stack_z.fits",
+    "timestamp_utc": "2026-12-14T00:07:48.023968+00:00",
+    "final_url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?red=%2Frings.v3.skycell%2F1103%2F041%2Frings.v3.skycell.1103.041.stk.z.unconv.fits&x=199.6731174&y=-10.3673968&size=840&wcs=1&format=fits",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 2839680,
+    "sha256": "97f8d0450cce0c76905e8facc3d452db6c7b56bb87b9cf7e248ad5b72ff4ab06",
+    "ok": true
+  },
+  {
+    "name": "skymapper_dr4_i_fwhm99.00",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20150508123844-27&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "params": null,
+    "output_rel": "raw_data/cutouts/skymapper/skymapper_dr4_i.fits",
+    "timestamp_utc": "2026-12-14T00:07:52.111089+00:00",
+    "final_url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20150508123844-27&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "status_code": 200,
+    "content_type": "image/fits",
+    "bytes": 57600,
+    "sha256": "c2a45b8b2292ffee3fa5d9bf6e54ea10f159f25dbd43491c7d8f6a672934a3e8",
+    "ok": true
+  },
+  {
+    "name": "skymapper_dr4_z_fwhm99.00",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20150508124045-27&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "params": null,
+    "output_rel": "raw_data/cutouts/skymapper/skymapper_dr4_z.fits",
+    "timestamp_utc": "2026-12-14T00:07:54.049585+00:00",
+    "final_url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20150508124045-27&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "status_code": 200,
+    "content_type": "image/fits",
+    "bytes": 57600,
+    "sha256": "d54884972b672b5f48d66f2850f889c02b80219f5dd1edd0311ea656c14ea1b1",
+    "ok": true
+  },
+  {
+    "name": "skymapper_dr4_r_fwhm99.00",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200227171249-27&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "params": null,
+    "output_rel": "raw_data/cutouts/skymapper/skymapper_dr4_r.fits",
+    "timestamp_utc": "2026-12-14T00:07:55.458810+00:00",
+    "final_url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20200227171249-27&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "status_code": 200,
+    "content_type": "image/fits",
+    "bytes": 57600,
+    "sha256": "ba6ac0bc8a41519a3a1e29b371f625285305992246ac9089ab28d817f05a22c3",
+    "ok": true
+  },
+  {
+    "name": "skymapper_dr4_g_fwhm99.00",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20160303162701-07&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "params": null,
+    "output_rel": "raw_data/cutouts/skymapper/skymapper_dr4_g.fits",
+    "timestamp_utc": "2026-12-14T00:07:56.785556+00:00",
+    "final_url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20160303162701-07&format=fits&pos=199.673117,-10.367397&size=0.02,0.02",
+    "status_code": 200,
+    "content_type": "image/fits",
+    "bytes": 57600,
+    "sha256": "c115e49923fd360c56498f756c6a6b8afabc5fe1f962a2a8d8ffd526e9054342",
+    "ok": true
+  },
+  {
+    "name": "dss_poss1_red",
+    "url": "https://archive.stsci.edu/cgi-bin/dss_search",
+    "params": {
+      "v": "poss1_red",
+      "r": "199.673117",
+      "d": "-10.367397",
+      "e": "J2000",
+      "h": "5.0",
+      "w": "5.0",
+      "f": "fits",
+      "c": "none",
+      "fov": "NONE"
+    },
+    "output_rel": "raw_data/cutouts/dss/dss_poss1_red.fits",
+    "timestamp_utc": "2026-12-14T00:07:58.241925+00:00",
+    "final_url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss1_red&r=199.673117&d=-10.367397&e=J2000&h=5.0&w=5.0&f=fits&c=none&fov=NONE",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 120960,
+    "sha256": "3558ad7732d72db77bb81c9c46a53ea29f735b24f4850fc583b004411dd27eff",
+    "ok": true
+  },
+  {
+    "name": "dss_poss1_blue",
+    "url": "https://archive.stsci.edu/cgi-bin/dss_search",
+    "params": {
+      "v": "poss1_blue",
+      "r": "199.673117",
+      "d": "-10.367397",
+      "e": "J2000",
+      "h": "5.0",
+      "w": "5.0",
+      "f": "fits",
+      "c": "none",
+      "fov": "NONE"
+    },
+    "output_rel": "raw_data/cutouts/dss/dss_poss1_blue.fits",
+    "timestamp_utc": "2026-12-14T00:07:59.614393+00:00",
+    "final_url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss1_blue&r=199.673117&d=-10.367397&e=J2000&h=5.0&w=5.0&f=fits&c=none&fov=NONE",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 236160,
+    "sha256": "7dec9ac62685f942ff0c1bb0d0084d93bc0816f5eacc1aadbde5ffa99c390484",
+    "ok": true
+  },
+  {
+    "name": "dss_poss2_red",
+    "url": "https://archive.stsci.edu/cgi-bin/dss_search",
+    "params": {
+      "v": "poss2ukstu_red",
+      "r": "199.673117",
+      "d": "-10.367397",
+      "e": "J2000",
+      "h": "5.0",
+      "w": "5.0",
+      "f": "fits",
+      "c": "none",
+      "fov": "NONE"
+    },
+    "output_rel": "raw_data/cutouts/dss/dss_poss2_red.fits",
+    "timestamp_utc": "2026-12-14T00:08:00.539846+00:00",
+    "final_url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_red&r=199.673117&d=-10.367397&e=J2000&h=5.0&w=5.0&f=fits&c=none&fov=NONE",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 236160,
+    "sha256": "c2bcc4ff5ec36972c0572fbd9a435169bc4015e6e850f54cc0cdb7056edb47f3",
+    "ok": true
+  },
+  {
+    "name": "dss_poss2_ir",
+    "url": "https://archive.stsci.edu/cgi-bin/dss_search",
+    "params": {
+      "v": "poss2ukstu_ir",
+      "r": "199.673117",
+      "d": "-10.367397",
+      "e": "J2000",
+      "h": "5.0",
+      "w": "5.0",
+      "f": "fits",
+      "c": "none",
+      "fov": "NONE"
+    },
+    "output_rel": "raw_data/cutouts/dss/dss_poss2_ir.fits",
+    "timestamp_utc": "2026-12-14T00:08:01.314427+00:00",
+    "final_url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_ir&r=199.673117&d=-10.367397&e=J2000&h=5.0&w=5.0&f=fits&c=none&fov=NONE",
+    "status_code": 200,
+    "content_type": "image/x-fits",
+    "bytes": 236160,
+    "sha256": "444ea19ce0e2ef49cf2041d981e34ae724f6647938a57eb456286c00ea479524",
+    "ok": true
+  }
+]

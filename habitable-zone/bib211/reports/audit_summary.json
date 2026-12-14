@@ -1,0 +1,124 @@
+{
+  "generated_utc": "2026-12-14T00:39:22.528414+00:00",
+  "target": {
+    "epic": "211904757",
+    "tic": "175264879",
+    "gaia": "660995883467817472",
+    "twomass": "08403514+1847490",
+    "wise": "084035.18+184748.0",
+    "ra": 130.14671082072243,
+    "dec": 18.796492301973693,
+    "P": 26.6714961,
+    "forecasts_bkjd": [
+      3268.67879,
+      3295.35026,
+      3322.02176
+    ],
+    "ph_single_bkjd": 2318.29
+  },
+  "ephemeris_vs_planethunters": {
+    "P_days": 26.6714961,
+    "harmonics": {
+      "P/3": 8.890499,
+      "P/2": 13.335748,
+      "P": 26.6714961,
+      "2P": 53.342992,
+      "3P": 80.014488
+    },
+    "forecasts_bkjd": [
+      3268.67879,
+      3295.35026,
+      3322.02176
+    ],
+    "ph_single_bkjd": 2318.29,
+    "k_float": 35.633126,
+    "k_nearest": 36,
+    "nearest_forecast_bkjd": 2308.50493,
+    "ph_minus_nearest_days": 9.78507,
+    "phase_offset_cycles": 0.36687,
+    "c5_forecasts_bkjd": [
+      {
+        "k": -33,
+        "bkjd": 2388.51942
+      },
+      {
+        "k": -34,
+        "bkjd": 2361.84792
+      },
+      {
+        "k": -35,
+        "bkjd": 2335.17643
+      },
+      {
+        "k": -36,
+        "bkjd": 2308.50493
+      }
+    ],
+    "c18_forecasts_bkjd": [
+      {
+        "k": 5,
+        "bkjd": 3402.03627
+      },
+      {
+        "k": 6,
+        "bkjd": 3428.70777
+      },
+      {
+        "k": 7,
+        "bkjd": 3455.37926
+      }
+    ]
+  },
+  "notable_prior_public_records_on_target": [
+    {
+      "source": "Planet Hunters Talk DPH0001ici (Dolorous_Edd, 2016-10-10; Shellface, 2016-12-19)",
+      "category": "Single-dip visual note + C16 GO proposal justification (GO16015, PI Boyajian; later C18 GO18027, PI Vanderburg)",
+      "details": "Single C5 EVEREST dip at BKJD 2318.29 (+9.785 d / +0.367 cycle off nearest forecast 2308.50493); no period, depth, duration, or multi-transit claim; 0 follow-up mentions in C16/C18 PH Talk threads.",
+      "matches_26_67d_ephemeris": false
+    },
+    {
+      "source": "Dattilo et al. (2019, AJ 157, 169; VizieR J/AJ/157/169/table3, AstroNet-K2 28,029 TCEs)",
+      "category": "Rejected C16 TCE labeled 'J' (Junk)",
+      "details": "EPIC 211904757 TCE #1 in C16: P = 20.85238417 d, T0 = BKJD 3281.110189, Dur = 1.5873 h, Rp/R* = 0.04329, IP = 0.48185, Label = 'J' (Junk). Unrelated period and epoch; not in table1 candidates.",
+      "matches_26_67d_ephemeris": false
+    },
+    {
+      "source": "Reinhold & Hekker (2020, A&A 635, A43; VizieR J/A+A/635/A43/table2)",
+      "category": "K2 C16 stellar rotation period",
+      "details": "Prot = 31.69 +/- 8.54 d (HPeak = 0.32, Rvar = 0.37%) in K2 C16 only (not C5 or C18). Note 1-sigma interval [23.15, 40.23] d spans P = 26.6715 d.",
+      "matches_26_67d_ephemeris": false
+    },
+    {
+      "source": "Gaia DR4 (Dec 2026) gaiadr4.vari_rotation_modulation & vari_classifier_result",
+      "category": "Stellar rotation modulation (SOLARLIKE)",
+      "details": "best_rotation_period = 8.05183 +/- 0.00004 d (FAP = 2.99e-5, mean amplitude = 0.01575 mag), classifier_best_class_name = SOLARLIKE (prob = 0.99635), prob_ep = 2.16e-4, prob_ecl = 5.13e-5; 0 rows in gaia_exoplanet_candidates, vari_planetary_transit, vari_eclipsing_binary, and all DR4/DR3 nss_* tables.",
+      "matches_26_67d_ephemeris": false
+    },
+    {
+      "source": "ALeRCE ZTF Broker (metadata only)",
+      "category": "Unclassified ZTF alert object",
+      "details": "ZTF18aafaztr at target position (ndet = 6 over MJD 58436-60678, stellar = True, classrf = None).",
+      "matches_26_67d_ephemeris": false
+    }
+  ],
+  "counts": {
+    "tess_spoc_tce_runs_completed": 16,
+    "tess_spoc_tces_scanned": 130372,
+    "tess_spoc_tce_hits": 0,
+    "exominer_plusplus_tces_scanned": 204731,
+    "exominer_plusplus_hits": 0,
+    "exofop_toi_rows": 8183,
+    "exofop_ctoi_rows": 5139,
+    "arxiv_fulltext_tarballs_scanned": 37,
+    "arxiv_fulltext_hits": 0,
+    "phantom_zenodo_records_audited": 70,
+    "phantom_zenodo_hits": 0,
+    "santoni_25024946_hits": 0,
+    "skydex_delta_hits": 0,
+    "zooniverse_projects_audited": 5,
+    "planethunters_threads_audited": 21,
+    "vizier_unfiltered_3arcsec_union_tables": 0,
+    "gaia_dr4_dr3_allowlist_tables_checked": 39
+  },
+  "vizier_unfiltered_3arcsec_tables": []
+}
