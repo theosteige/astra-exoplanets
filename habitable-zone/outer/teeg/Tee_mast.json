@@ -1,0 +1,59 @@
+{
+  "hits": [
+    {
+      "key": [
+        "HST",
+        "STIS/FUV-MAMA",
+        "spectrum"
+      ],
+      "n": 1
+    },
+    {
+      "key": [
+        "HST",
+        "STIS/CCD",
+        "image"
+      ],
+      "n": 1
+    },
+    {
+      "key": [
+        "GALEX",
+        "GALEX",
+        "image"
+      ],
+      "n": 2
+    }
+  ],
+  "paging": {
+    "page": 1,
+    "pageSize": 4000,
+    "pagesFiltered": 1,
+    "rows": 4,
+    "rowsFiltered": 4,
+    "rowsTotal": 4
+  },
+  "params": {
+    "format": "json",
+    "page": 1,
+    "pagesize": 4000,
+    "params": {
+      "columns": "obs_collection,dataproduct_type,instrument_name,t_exptime,proposal_id",
+      "filters": [
+        {
+          "paramName": "obs_collection",
+          "values": [
+            "HST",
+            "K2",
+            "GALEX",
+            "KEPLER",
+            "JWST"
+          ]
+        }
+      ],
+      "position": "43.26964247679057, 16.86437381897744, 0.05"
+    },
+    "service": "Mast.Caom.Filtered.Position"
+  },
+  "response_sha256": "0d141fc9bb2be9cbdd16f03c53a0eccdf10866d8325722210151d5a16b5062a7"
+}
