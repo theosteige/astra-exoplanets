@@ -1,0 +1,121 @@
+{
+  "format_checks": {
+    "petigura_C6": {
+      "ok": true,
+      "c6_matches": [
+        {
+          "K2OI": "212727070.01",
+          "Camp": "C6"
+        },
+        {
+          "K2OI": "212357477.01",
+          "Camp": "C6"
+        },
+        {
+          "K2OI": "212351868.01",
+          "Camp": "C6"
+        }
+      ],
+      "error": null
+    },
+    "petigura_06": {
+      "ok": true,
+      "c6_matches": [],
+      "error": null
+    },
+    "raetz_C6": {
+      "ok": true,
+      "c6_matches": [],
+      "error": null
+    },
+    "raetz_06": {
+      "ok": true,
+      "c6_matches": [],
+      "error": null
+    },
+    "raetz_star6": {
+      "ok": true,
+      "c6_matches": [],
+      "error": null
+    }
+  },
+  "retries": {
+    "EPIC_212790999_gaia3_veb_120": {
+      "source": "I/358/veb",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "Source",
+        "Rank",
+        "Freq",
+        "ModelType",
+        "DurE1",
+        "DepthE1",
+        "DurE2",
+        "DepthE2",
+        "RA_ICRS",
+        "DE_ICRS"
+      ],
+      "filter_params": {
+        "-c": "206.6343961 -5.8118985",
+        "-c.rs": "120",
+        "-sort": "_r"
+      },
+      "count": 0,
+      "rows": []
+    },
+    "EPIC_212596094_petigura18_c6": {
+      "source": "J/AJ/155/21/table1",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "Camp",
+        "K2OI",
+        "Kpmag",
+        "R*",
+        "Per",
+        "Rp/R*",
+        "T14",
+        "b",
+        "Rp",
+        "EB",
+        "_RA",
+        "_DE"
+      ],
+      "filter_params": {
+        "Camp": "=C6",
+        "-c": "205.4934391 -10.6773818",
+        "-c.rs": "120"
+      },
+      "count": 0,
+      "rows": []
+    },
+    "EPIC_212790999_petigura18_c6": {
+      "source": "J/AJ/155/21/table1",
+      "ok": true,
+      "attempts": 2,
+      "cols": [
+        "Camp",
+        "K2OI",
+        "Kpmag",
+        "R*",
+        "Per",
+        "Rp/R*",
+        "T14",
+        "b",
+        "Rp",
+        "EB",
+        "_RA",
+        "_DE"
+      ],
+      "filter_params": {
+        "Camp": "=C6",
+        "-c": "206.6343961 -5.8118985",
+        "-c.rs": "120"
+      },
+      "count": 0,
+      "rows": []
+    }
+  },
+  "cumulative_network_bytes": 1582466
+}

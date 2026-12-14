@@ -1,0 +1,6374 @@
+{
+ "controls_passed": 0,
+ "controls_supported": 3,
+ "mirror_excess": false,
+ "calibrated": false,
+ "retained": [],
+ "critical": 4.549539502901599,
+ "draws": 131071,
+ "seed": 85942317,
+ "results": [
+  {
+   "id": 0,
+   "key": "10426116_smooth_dip_0",
+   "KIC": 10426116,
+   "kind": "science",
+   "sign": 1,
+   "P": 90.33470756886162,
+   "E": 880.0451856194935,
+   "events": 3,
+   "quarters": 3,
+   "channel_count": 2,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": 0.74748232186368,
+    "sap": 0.44211207484341847,
+    "alt": 0.7954139546103287,
+    "fixed": 1.244600687814276,
+    "omit_event": -0.06640021908736468,
+    "omit_quarter": -0.06640021908736468,
+    "max_event": 1.0700413511949232,
+    "max_quarter": 1.070041351194923,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -1.6119620926305762,
+    "phase": {
+     "quarter": {
+      "count": 130495,
+      "draws": 131071,
+      "p": 0.99560546875,
+      "upper": 0.9960193434995667
+     },
+     "local": {
+      "count": 130446,
+      "draws": 131071,
+      "p": 0.9952316284179688,
+      "upper": 0.9956631390426424
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 119779,
+      "draws": 131071,
+      "p": 0.913848876953125,
+      "upper": 0.9156425350573617
+     },
+     "local": {
+      "count": 119654,
+      "draws": 131071,
+      "p": 0.9128952026367188,
+      "upper": 0.9146978876590317
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -0.74748232186368,
+    "sap": -0.44211207484341847,
+    "alt": -0.7954139546103287,
+    "fixed": -1.244600687814276,
+    "omit_event": -1.5092685853255288,
+    "omit_quarter": -1.5092685853255288,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -3.707360870853282,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    1.4699373260677127,
+    2.819923335593429,
+    3.9733774293480377
+   ],
+   "chance_nominal": 0.07908362723285604,
+   "events_detail": [
+    {
+     "id": 0,
+     "q": 2,
+     "n": -7,
+     "epoch": 247.65169270730857,
+     "index": 6906,
+     "local_start": 6305,
+     "local_end": 7388,
+     "channel": 52,
+     "size": 7628,
+     "z": 0.813761633439645,
+     "weight": 0.002330228171300356,
+     "alt_z": 0.8149364002399375,
+     "sap_z": 0.4240470986385239,
+     "fixed_z": 1.0208449221630793,
+     "precision": 0.0023126105092217404,
+     "depth": 434.1449304317751,
+     "catalogue": null
+    },
+    {
+     "id": 0,
+     "q": 9,
+     "n": 0,
+     "epoch": 880.0848867189789,
+     "index": 6720,
+     "local_start": 5691,
+     "local_end": 6762,
+     "channel": 80,
+     "size": 9072,
+     "z": 1.3003968655505955,
+     "weight": 0.0025568124527085155,
+     "alt_z": 1.294861207627339,
+     "sap_z": 0.8874223755523455,
+     "fixed_z": 1.3873520224943114,
+     "precision": 0.0028776772596309386,
+     "depth": 484.0491664219601,
+     "catalogue": null
+    },
+    {
+     "id": 0,
+     "q": 14,
+     "n": 5,
+     "epoch": 1331.6734572649896,
+     "index": 4604,
+     "local_start": 3670,
+     "local_end": 4844,
+     "channel": 52,
+     "size": 8342,
+     "z": -0.9171010795445158,
+     "weight": 0.0023049643391827904,
+     "alt_z": -0.8257049251957088,
+     "sap_z": -0.615743859540768,
+     "fixed_z": -0.3263718935861761,
+     "precision": 0.0025421788173525762,
+     "depth": -119.81006838844957,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 1,
+   "key": "11013072_smooth_dip_0",
+   "KIC": 11013072,
+   "kind": "science",
+   "sign": 1,
+   "P": 113.45939376067224,
+   "E": 873.8645438230509,
+   "events": 3,
+   "quarters": 3,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": -0.514706118513012,
+    "sap": -0.6054793317802691,
+    "alt": -0.6332437617360267,
+    "fixed": -1.1722338644031325,
+    "omit_event": -1.0680104996191366,
+    "omit_quarter": -1.0680104996191366,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -2.7738871906667866,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": 0.514706118513012,
+    "sap": 0.6054793317802691,
+    "alt": 0.6332437617360267,
+    "fixed": 1.1722338644031325,
+    "omit_event": 0.06908080144019606,
+    "omit_quarter": 0.06908080144019606,
+    "max_event": 0.8958928919041955,
+    "max_quarter": 0.8958928919041955,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -2.0721795327231147,
+    "phase": {
+     "quarter": {
+      "count": 130821,
+      "draws": 131071,
+      "p": 0.9980926513671875,
+      "upper": 0.9983617895324686
+     },
+     "local": {
+      "count": 130808,
+      "draws": 131071,
+      "p": 0.9979934692382812,
+      "upper": 0.9982697933663895
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 123625,
+      "draws": 131071,
+      "p": 0.9431915283203125,
+      "upper": 0.9446689579375557
+     },
+     "local": {
+      "count": 123045,
+      "draws": 131071,
+      "p": 0.9387664794921875,
+      "upper": 0.9402972251301234
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": true,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    1.3138685628696174,
+    2.8479375777447355,
+    3.9947389502438804
+   ],
+   "chance_nominal": 0.08019926273446717,
+   "events_detail": [
+    {
+     "id": 1,
+     "q": 2,
+     "n": -6,
+     "epoch": 193.14821809338596,
+     "index": 1790,
+     "local_start": 1015,
+     "local_end": 1826,
+     "channel": 76,
+     "size": 7346,
+     "z": -0.8020170412322888,
+     "weight": 0.001658658345085108,
+     "alt_z": -0.9031697425301105,
+     "sap_z": -0.6789438107437916,
+     "fixed_z": -1.3983923864394912,
+     "precision": 0.0023151436650993137,
+     "depth": -607.9582662729756,
+     "catalogue": null
+    },
+    {
+     "id": 1,
+     "q": 5,
+     "n": -3,
+     "epoch": 533.416855755978,
+     "index": 7954,
+     "local_start": 7385,
+     "local_end": 8341,
+     "channel": 16,
+     "size": 8341,
+     "z": -0.730632014713444,
+     "weight": 0.002158702182441003,
+     "alt_z": -0.7965008726584544,
+     "sap_z": -0.8875340960252744,
+     "fixed_z": -1.2796047986191845,
+     "precision": 0.0025634030224493385,
+     "depth": -490.4224389033548,
+     "catalogue": null
+    },
+    {
+     "id": 1,
+     "q": 16,
+     "n": 6,
+     "epoch": 1554.6806919975115,
+     "index": 6700,
+     "local_start": 5687,
+     "local_end": 6838,
+     "channel": 12,
+     "size": 6999,
+     "z": 0.5539055960638706,
+     "weight": 0.002070735508963847,
+     "alt_z": 0.5077981606659121,
+     "sap_z": 0.468954313536988,
+     "fixed_z": 0.5178065390965769,
+     "precision": 0.00270943585497684,
+     "depth": 190.69533144213915,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 2,
+   "key": "4140528_smooth_bright_0",
+   "KIC": 4140528,
+   "kind": "science",
+   "sign": -1,
+   "P": 68.45353214776767,
+   "E": 843.1081230114148,
+   "events": 5,
+   "quarters": 4,
+   "channel_count": 4,
+   "active": true,
+   "same": {
+    "label": "brightening",
+    "z": -0.02530719243067606,
+    "sap": 0.4472193746750404,
+    "alt": 0.0496365804621362,
+    "fixed": 0.4008151216041432,
+    "omit_event": -0.46653581649698106,
+    "omit_quarter": -0.46653581649698106,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -3.6438951666600214,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "dimming",
+    "z": 0.02530719243067606,
+    "sap": -0.4472193746750404,
+    "alt": -0.0496365804621362,
+    "fixed": -0.4008151216041432,
+    "omit_event": -0.7620965520131816,
+    "omit_quarter": -0.4366850599215766,
+    "max_event": 28.38257977385053,
+    "max_quarter": 14.800069313110278,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -1.9916393656512783,
+    "phase": {
+     "quarter": {
+      "count": 130925,
+      "draws": 131071,
+      "p": 0.9988861083984375,
+      "upper": 0.9990891924180785
+     },
+     "local": {
+      "count": 130910,
+      "draws": 131071,
+      "p": 0.9987716674804688,
+      "upper": 0.9989854848492763
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 124368,
+      "draws": 131071,
+      "p": 0.9488601684570312,
+      "upper": 0.9502655456272662
+     },
+     "local": {
+      "count": 124539,
+      "draws": 131071,
+      "p": 0.950164794921875,
+      "upper": 0.9515529314553193
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": true,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.041389613998352,
+    3.5533492310326618,
+    4.8264527096901695
+   ],
+   "chance_nominal": 0.2140494503309311,
+   "events_detail": [
+    {
+     "id": 2,
+     "q": 2,
+     "n": -9,
+     "epoch": 227.07119140438562,
+     "index": 4992,
+     "local_start": 4140,
+     "local_end": 5226,
+     "channel": 13,
+     "size": 7558,
+     "z": 0.012859844730326796,
+     "weight": 0.001939626890572343,
+     "alt_z": -0.0480047425759714,
+     "sap_z": -0.34523869434341375,
+     "fixed_z": -0.2814042675564909,
+     "precision": 0.002164149563819855,
+     "depth": -119.42832077703164,
+     "catalogue": null
+    },
+    {
+     "id": 2,
+     "q": 5,
+     "n": -5,
+     "epoch": 500.788038396222,
+     "index": 5083,
+     "local_start": 4183,
+     "local_end": 5337,
+     "channel": 9,
+     "size": 8519,
+     "z": 0.05039959916761168,
+     "weight": 0.0020911044763203836,
+     "alt_z": 0.029795299994279947,
+     "sap_z": -0.7053738991108502,
+     "fixed_z": 0.06383822394426192,
+     "precision": 0.0024020863017433173,
+     "depth": 24.975263373632533,
+     "catalogue": null
+    },
+    {
+     "id": 2,
+     "q": 8,
+     "n": -1,
+     "epoch": 774.6967623984608,
+     "index": 2946,
+     "local_start": 2662,
+     "local_end": 3710,
+     "channel": 69,
+     "size": 5285,
+     "z": -0.7490752065793083,
+     "weight": 0.002315754389928489,
+     "alt_z": -0.748992811410833,
+     "sap_z": -0.6246488202866903,
+     "fixed_z": -0.693968512606858,
+     "precision": 0.0025141722596737043,
+     "depth": -267.41892877454245,
+     "catalogue": null
+    },
+    {
+     "id": 2,
+     "q": 15,
+     "n": 8,
+     "epoch": 1390.6877942172541,
+     "index": 1571,
+     "local_start": 1083,
+     "local_end": 2180,
+     "channel": 73,
+     "size": 8163,
+     "z": -0.7944095606394734,
+     "weight": 0.001987699593095783,
+     "alt_z": -0.8488113524515728,
+     "sap_z": -0.7920050312504747,
+     "fixed_z": -1.0984789231652632,
+     "precision": 0.002241290067560464,
+     "depth": -491.4950442336968,
+     "catalogue": null
+    },
+    {
+     "id": 2,
+     "q": 15,
+     "n": 9,
+     "epoch": 1459.145054618444,
+     "index": 7085,
+     "local_start": 6923,
+     "local_end": 8036,
+     "channel": 73,
+     "size": 8163,
+     "z": 1.7260785407049128,
+     "weight": 0.001911641617378817,
+     "alt_z": 1.686744779401599,
+     "sap_z": 1.6274043775000175,
+     "fixed_z": 1.2353638173190493,
+     "precision": 0.002285022394715174,
+     "depth": 538.4421356557721,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 3,
+   "key": "5002836_smooth_dip_0",
+   "KIC": 5002836,
+   "kind": "science",
+   "sign": 1,
+   "P": 58.82653423769413,
+   "E": 887.708913426615,
+   "events": 4,
+   "quarters": 3,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": 0.23019216913519855,
+    "sap": -0.7835401365567404,
+    "alt": 0.2684284515739887,
+    "fixed": -0.23946649844118098,
+    "omit_event": -0.6290672154124147,
+    "omit_quarter": -0.6290672154124147,
+    "max_event": 3.340743780252454,
+    "max_quarter": 3.3407437802524544,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -4.638563723711395,
+    "phase": {
+     "quarter": {
+      "count": 130921,
+      "draws": 131071,
+      "p": 0.9988555908203125,
+      "upper": 0.9990615891497004
+     },
+     "local": {
+      "count": 130902,
+      "draws": 131071,
+      "p": 0.9987106323242188,
+      "upper": 0.9989299690558036
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 124267,
+      "draws": 131071,
+      "p": 0.948089599609375,
+      "upper": 0.9495050390738882
+     },
+     "local": {
+      "count": 124423,
+      "draws": 131071,
+      "p": 0.94927978515625,
+      "upper": 0.9506796454509348
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -0.23019216913519855,
+    "sap": 0.7835401365567404,
+    "alt": -0.2684284515739887,
+    "fixed": 0.23946649844118098,
+    "omit_event": -0.8297072066770832,
+    "omit_quarter": -0.8091721090204443,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -5.663330958868743,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.227539768741473,
+    3.4202454962133837,
+    4.485752999833382
+   ],
+   "chance_nominal": 0.16970657774840198,
+   "events_detail": [
+    {
+     "id": 3,
+     "q": 4,
+     "n": -9,
+     "epoch": 358.2598638572259,
+     "index": 553,
+     "local_start": 0,
+     "local_end": 1151,
+     "channel": 68,
+     "size": 7896,
+     "z": 0.24984391213643825,
+     "weight": 0.012772016887415402,
+     "alt_z": 0.2756501368772771,
+     "sap_z": -0.16971049292800786,
+     "fixed_z": -0.42858676768720216,
+     "precision": 0.01567888183356309,
+     "depth": -25.035838115371515,
+     "catalogue": null
+    },
+    {
+     "id": 3,
+     "q": 4,
+     "n": -8,
+     "epoch": 417.0645886980077,
+     "index": 5560,
+     "local_start": 5114,
+     "local_end": 6276,
+     "channel": 68,
+     "size": 7896,
+     "z": -1.15796444733526,
+     "weight": 0.013152847014035702,
+     "alt_z": -1.1447932847730622,
+     "sap_z": -1.350778353018284,
+     "fixed_z": -1.0284127372029706,
+     "precision": 0.016004797866429207,
+     "depth": -62.01083024458893,
+     "catalogue": null
+    },
+    {
+     "id": 3,
+     "q": 7,
+     "n": -4,
+     "epoch": 652.4031613885835,
+     "index": 1806,
+     "local_start": 851,
+     "local_end": 1979,
+     "channel": 60,
+     "size": 7913,
+     "z": -0.224162438928349,
+     "weight": 0.017588337749790038,
+     "alt_z": -0.18460177991710133,
+     "sap_z": -1.0646872601283768,
+     "fixed_z": -0.8698074983422349,
+     "precision": 0.020996953304129057,
+     "depth": -41.19601066276475,
+     "catalogue": null
+    },
+    {
+     "id": 3,
+     "q": 10,
+     "n": 1,
+     "epoch": 946.544938964269,
+     "index": 3054,
+     "local_start": 2833,
+     "local_end": 3830,
+     "channel": 20,
+     "size": 7888,
+     "z": 1.4900998820538753,
+     "weight": 0.015307683437296531,
+     "alt_z": 1.485886199934847,
+     "sap_z": 1.0072938345403408,
+     "fixed_z": 1.776626600248796,
+     "precision": 0.0171779814710305,
+     "depth": 103.47567741221373,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 4,
+   "key": "5180528_linear_bright_0",
+   "KIC": 5180528,
+   "kind": "science",
+   "sign": -1,
+   "P": 106.46872569507103,
+   "E": 814.8895152300918,
+   "events": 4,
+   "quarters": 4,
+   "channel_count": 4,
+   "active": true,
+   "same": {
+    "label": "brightening",
+    "z": 1.15522119331954,
+    "sap": 1.1323844739372633,
+    "alt": 1.1630472620276477,
+    "fixed": 0.9581713274431838,
+    "omit_event": 0.6149887829902735,
+    "omit_quarter": 0.6149887829902735,
+    "max_event": 0.5446385004532688,
+    "max_quarter": 0.5446385004532687,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -1.6164360015082044,
+    "phase": {
+     "quarter": {
+      "count": 127112,
+      "draws": 131071,
+      "p": 0.9697952270507812,
+      "upper": 0.970884423622237
+     },
+     "local": {
+      "count": 126637,
+      "draws": 131071,
+      "p": 0.9661712646484375,
+      "upper": 0.9673224721535805
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 106691,
+      "draws": 131071,
+      "p": 0.813995361328125,
+      "upper": 0.8164885945182653
+     },
+     "local": {
+      "count": 104907,
+      "draws": 131071,
+      "p": 0.800384521484375,
+      "upper": 0.8029461778984102
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "dimming",
+    "z": -1.15522119331954,
+    "sap": -1.1323844739372633,
+    "alt": -1.1630472620276477,
+    "fixed": -0.9581713274431838,
+    "omit_event": -1.3129175431946267,
+    "omit_quarter": -1.3129175431946267,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -6.319508143098302,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.1581585324328807,
+    3.432181796306998,
+    4.692823366763186
+   ],
+   "chance_nominal": 0.18549703812686313,
+   "events_detail": [
+    {
+     "id": 4,
+     "q": 3,
+     "n": -5,
+     "epoch": 282.54588675473667,
+     "index": 1933,
+     "local_start": 1058,
+     "local_end": 2075,
+     "channel": 59,
+     "size": 7843,
+     "z": -0.13837053306388547,
+     "weight": 0.0034522876067313094,
+     "alt_z": -0.13081672417411724,
+     "sap_z": -0.024106852690254046,
+     "fixed_z": -0.21523544391101485,
+     "precision": 0.003848209578086249,
+     "depth": -49.99943182047101,
+     "catalogue": null
+    },
+    {
+     "id": 4,
+     "q": 6,
+     "n": -2,
+     "epoch": 601.9520638399497,
+     "index": 5542,
+     "local_start": 5312,
+     "local_end": 6457,
+     "channel": 19,
+     "size": 8139,
+     "z": -0.8451578059996528,
+     "weight": 0.003973447710857473,
+     "alt_z": -0.8492735796825103,
+     "sap_z": -0.8402738840541203,
+     "fixed_z": -0.6538675172253242,
+     "precision": 0.004216811634216686,
+     "depth": -151.34285574901517,
+     "catalogue": null
+    },
+    {
+     "id": 4,
+     "q": 9,
+     "n": 0,
+     "epoch": 814.8895152300918,
+     "index": 554,
+     "local_start": 0,
+     "local_end": 1082,
+     "channel": 27,
+     "size": 8899,
+     "z": -1.21459000322078,
+     "weight": 0.00396585324229732,
+     "alt_z": -1.2343635332846674,
+     "sap_z": -1.2865437574916836,
+     "fixed_z": -0.9921495135149746,
+     "precision": 0.004265998988035934,
+     "depth": -232.73531995481645,
+     "catalogue": null
+    },
+    {
+     "id": 4,
+     "q": 12,
+     "n": 3,
+     "epoch": 1134.295692315305,
+     "index": 2722,
+     "local_start": 1768,
+     "local_end": 2830,
+     "channel": 67,
+     "size": 6361,
+     "z": -0.04913430830689865,
+     "weight": 0.003895807944781732,
+     "alt_z": -0.04688068637201092,
+     "sap_z": -0.037245835720481575,
+     "fixed_z": -0.015330344650502533,
+     "precision": 0.0039832715388305575,
+     "depth": 0.35413740643351616,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 5,
+   "key": "5442725_smooth_dip_0",
+   "KIC": 5442725,
+   "kind": "science",
+   "sign": 1,
+   "P": 32.035240612809936,
+   "E": 852.5156574727005,
+   "events": 9,
+   "quarters": 4,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": 1.031315256345579,
+    "sap": 1.1862871159496757,
+    "alt": 0.9958122296283696,
+    "fixed": 1.0446853350315026,
+    "omit_event": 0.24465111274609966,
+    "omit_quarter": 0.3493047810517584,
+    "max_event": 0.7841518122939645,
+    "max_quarter": 0.7705852326968048,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -0.736596677120251,
+    "phase": {
+     "quarter": {
+      "count": 128916,
+      "draws": 131071,
+      "p": 0.9835586547851562,
+      "upper": 0.9843649064132045
+     },
+     "local": {
+      "count": 128608,
+      "draws": 131071,
+      "p": 0.9812088012695312,
+      "upper": 0.9820705057991224
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 111136,
+      "draws": 131071,
+      "p": 0.8479080200195312,
+      "upper": 0.8502077199562829
+     },
+     "local": {
+      "count": 110454,
+      "draws": 131071,
+      "p": 0.8427047729492188,
+      "upper": 0.8450365178904069
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -1.031315256345579,
+    "sap": -1.1862871159496757,
+    "alt": -0.9958122296283696,
+    "fixed": -1.0446853350315026,
+    "omit_event": -1.844021523018424,
+    "omit_quarter": -1.844021523018424,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -4.774809509898384,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    1.7887635052660416,
+    2.827056822529693,
+    3.688030641023456
+   ],
+   "chance_nominal": 0.062121408830437916,
+   "events_detail": [
+    {
+     "id": 5,
+     "q": 2,
+     "n": -21,
+     "epoch": 179.7966020425146,
+     "index": 913,
+     "local_start": 0,
+     "local_end": 1003,
+     "channel": 19,
+     "size": 7442,
+     "z": -0.35993866907421246,
+     "weight": 0.0055630892287394035,
+     "alt_z": -0.3365127761367685,
+     "sap_z": 0.24857272518679432,
+     "fixed_z": -0.2666665266050566,
+     "precision": 0.0063860090404918345,
+     "depth": -43.93477622933395,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 2,
+     "n": -20,
+     "epoch": 211.8079067082633,
+     "index": 3517,
+     "local_start": 2961,
+     "local_end": 4056,
+     "channel": 19,
+     "size": 7442,
+     "z": 1.3466570708670345,
+     "weight": 0.005498227735758649,
+     "alt_z": 1.340491616336174,
+     "sap_z": -0.025942942614336634,
+     "fixed_z": 1.420905566282446,
+     "precision": 0.006098155530072368,
+     "depth": 231.76041059101993,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 2,
+     "n": -19,
+     "epoch": 243.82044925130475,
+     "index": 6317,
+     "local_start": 6097,
+     "local_end": 7178,
+     "channel": 19,
+     "size": 7442,
+     "z": -0.1454253894679279,
+     "weight": 0.005465658184843656,
+     "alt_z": -0.13658927885240085,
+     "sap_z": 0.2722733383134031,
+     "fixed_z": -0.20931598249841896,
+     "precision": 0.006202843694503274,
+     "depth": -35.95173664259268,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 7,
+     "n": -5,
+     "epoch": 692.359935982196,
+     "index": 5304,
+     "local_start": 5197,
+     "local_end": 6258,
+     "channel": 59,
+     "size": 7838,
+     "z": -1.2519775618829692,
+     "weight": 0.01211454020385957,
+     "alt_z": -1.2792567020288383,
+     "sap_z": -1.2193841200061495,
+     "fixed_z": -1.107834273921366,
+     "precision": 0.013779364051424735,
+     "depth": -80.57957140416885,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 14,
+     "n": 14,
+     "epoch": 1301.0292792608352,
+     "index": 1716,
+     "local_start": 1433,
+     "local_end": 2440,
+     "channel": 19,
+     "size": 8177,
+     "z": 1.9494810444196535,
+     "weight": 0.010612761511761158,
+     "alt_z": 1.9492598102930059,
+     "sap_z": 2.0748088900505977,
+     "fixed_z": 1.2866609115976912,
+     "precision": 0.013232895158765513,
+     "depth": 98.26640751208562,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 14,
+     "n": 15,
+     "epoch": 1333.0800614513346,
+     "index": 4612,
+     "local_start": 3585,
+     "local_end": 4705,
+     "channel": 19,
+     "size": 8177,
+     "z": -0.5158565154490335,
+     "weight": 0.01074170671739157,
+     "alt_z": -0.529830627897309,
+     "sap_z": -0.5210075668827997,
+     "fixed_z": 0.1852939463068755,
+     "precision": 0.013357372069125078,
+     "depth": 14.932374875693899,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 14,
+     "n": 16,
+     "epoch": 1365.1157647140944,
+     "index": 7582,
+     "local_start": 6898,
+     "local_end": 8073,
+     "channel": 19,
+     "size": 8177,
+     "z": 0.4613806536521628,
+     "weight": 0.011234179962513262,
+     "alt_z": 0.42679944328738567,
+     "sap_z": 0.5541844942838817,
+     "fixed_z": 0.5489437218293612,
+     "precision": 0.013455556871918021,
+     "depth": 41.83774566035997,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 16,
+     "n": 20,
+     "epoch": 1493.1830307963685,
+     "index": 886,
+     "local_start": 464,
+     "local_end": 1144,
+     "channel": 67,
+     "size": 6782,
+     "z": 1.6697038656558443,
+     "weight": 0.006053892895307346,
+     "alt_z": 1.6592187259974276,
+     "sap_z": 1.7890802651610813,
+     "fixed_z": 1.939221100521714,
+     "precision": 0.006717061339171126,
+     "depth": 291.9997054293429,
+     "catalogue": null
+    },
+    {
+     "id": 5,
+     "q": 16,
+     "n": 22,
+     "epoch": 1557.2749147021361,
+     "index": 6727,
+     "local_start": 6611,
+     "local_end": 6782,
+     "channel": 67,
+     "size": 6782,
+     "z": 1.2802098562783697,
+     "weight": 0.005081108317516009,
+     "alt_z": 1.2569660985080355,
+     "sap_z": 1.75421779511855,
+     "fixed_z": 0.2775506335177077,
+     "precision": 0.006591979415536413,
+     "depth": 44.352005263616334,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 6,
+   "key": "5514976_smooth_bright_1",
+   "KIC": 5514976,
+   "kind": "science",
+   "sign": -1,
+   "P": 38.114447894093324,
+   "E": 826.7765829539362,
+   "events": 9,
+   "quarters": 3,
+   "channel_count": 2,
+   "active": true,
+   "same": {
+    "label": "brightening",
+    "z": 0.4563387232510593,
+    "sap": 0.35292276462538674,
+    "alt": 0.47911313228645025,
+    "fixed": 0.2488969903522614,
+    "omit_event": -0.20286030348809572,
+    "omit_quarter": -0.7685671348382511,
+    "max_event": 1.420913154525883,
+    "max_quarter": 2.3887245195508626,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": 0.5442474157204336,
+    "phase": {
+     "quarter": {
+      "count": 130855,
+      "draws": 131071,
+      "p": 0.99835205078125,
+      "upper": 0.9986014529824462
+     },
+     "local": {
+      "count": 130845,
+      "draws": 131071,
+      "p": 0.9982757568359375,
+      "upper": 0.9985311164569564
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 124057,
+      "draws": 131071,
+      "p": 0.9464874267578125,
+      "upper": 0.9479235102192006
+     },
+     "local": {
+      "count": 123516,
+      "draws": 131071,
+      "p": 0.9423599243164062,
+      "upper": 0.9438475591773947
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "dimming",
+    "z": -0.4563387232510593,
+    "sap": -0.35292276462538674,
+    "alt": -0.47911313228645025,
+    "fixed": -0.2488969903522614,
+    "omit_event": -0.8469823733698613,
+    "omit_quarter": -1.3741566848224351,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -3.3408918517640345,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    1.627610184390161,
+    3.75228122054219,
+    5.542757608089336
+   ],
+   "chance_nominal": 0.29377160365892596,
+   "events_detail": [
+    {
+     "id": 6,
+     "q": 2,
+     "n": -17,
+     "epoch": 178.79410145343482,
+     "index": 847,
+     "local_start": 0,
+     "local_end": 1033,
+     "channel": 34,
+     "size": 7609,
+     "z": 0.9294687879138225,
+     "weight": 0.0019006952320870347,
+     "alt_z": 0.9361453972853766,
+     "sap_z": 0.8867981698690159,
+     "fixed_z": 0.7453402977837337,
+     "precision": 0.002558012119920191,
+     "depth": 299.9211988382351,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 2,
+     "n": -16,
+     "epoch": 216.90074299400254,
+     "index": 4055,
+     "local_start": 2998,
+     "local_end": 4115,
+     "channel": 34,
+     "size": 7609,
+     "z": -0.630982974014792,
+     "weight": 0.002034738756265603,
+     "alt_z": -0.7066959098404726,
+     "sap_z": -0.5432457147013076,
+     "fixed_z": -1.1069087478974657,
+     "precision": 0.0022323256052366566,
+     "depth": -485.0531856134791,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 2,
+     "n": -15,
+     "epoch": 255.01286967935815,
+     "index": 7394,
+     "local_start": 7310,
+     "local_end": 7609,
+     "channel": 34,
+     "size": 7609,
+     "z": -0.2682737505029994,
+     "weight": 0.0021672135541690703,
+     "alt_z": -0.25579326432204114,
+     "sap_z": -0.5138461649223746,
+     "fixed_z": -0.23112434891365008,
+     "precision": 0.0025296383956678933,
+     "depth": -82.25533623465616,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 7,
+     "n": -5,
+     "epoch": 636.2473679358095,
+     "index": 310,
+     "local_start": 0,
+     "local_end": 882,
+     "channel": 78,
+     "size": 7945,
+     "z": -2.015814465878598,
+     "weight": 0.0019823970914378355,
+     "alt_z": -1.9995297119333522,
+     "sap_z": -2.1326943228163273,
+     "fixed_z": -1.8429704254020376,
+     "precision": 0.0025560859597550593,
+     "depth": -715.5666487458592,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 7,
+     "n": -4,
+     "epoch": 674.3526281272402,
+     "index": 3777,
+     "local_start": 3006,
+     "local_end": 4140,
+     "channel": 78,
+     "size": 7945,
+     "z": -0.7716385259584208,
+     "weight": 0.0020014331491688556,
+     "alt_z": -0.8348932530081669,
+     "sap_z": -0.6307271492841652,
+     "fixed_z": -0.7858090042683663,
+     "precision": 0.0025585482726739705,
+     "depth": -303.11896693085924,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 7,
+     "n": -3,
+     "epoch": 712.4537337565816,
+     "index": 7291,
+     "local_start": 6364,
+     "local_end": 7449,
+     "channel": 78,
+     "size": 7945,
+     "z": -0.5730217937154303,
+     "weight": 0.002054840442229501,
+     "alt_z": -0.6497117490213461,
+     "sap_z": -0.5603925305883003,
+     "fixed_z": -0.41143959275788244,
+     "precision": 0.0022270054545639865,
+     "depth": -180.7224175082652,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 14,
+     "n": 12,
+     "epoch": 1284.1966430137604,
+     "index": 840,
+     "local_start": 0,
+     "local_end": 1005,
+     "channel": 34,
+     "size": 8265,
+     "z": 1.0610699729204611,
+     "weight": 0.00200211238489347,
+     "alt_z": 1.0779677218130037,
+     "sap_z": 1.2726315441138785,
+     "fixed_z": 1.2363724240383407,
+     "precision": 0.0025167572628494537,
+     "depth": 489.01217094152844,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 14,
+     "n": 13,
+     "epoch": 1322.3062834472385,
+     "index": 3630,
+     "local_start": 3613,
+     "local_end": 4771,
+     "channel": 34,
+     "size": 8265,
+     "z": 0.8588806632568585,
+     "weight": 0.0021050855076493197,
+     "alt_z": 0.861617893750013,
+     "sap_z": 0.976378362276925,
+     "fixed_z": 0.8546105558762593,
+     "precision": 0.002618186826379026,
+     "depth": 324.265997260898,
+     "catalogue": null
+    },
+    {
+     "id": 6,
+     "q": 14,
+     "n": 14,
+     "epoch": 1360.4107820094343,
+     "index": 7213,
+     "local_start": 7004,
+     "local_end": 8159,
+     "channel": 34,
+     "size": 8265,
+     "z": 0.03235730473365928,
+     "weight": 0.00222128155973495,
+     "alt_z": 0.11621463759217233,
+     "sap_z": 0.17864539752289896,
+     "fixed_z": 0.7202467704160824,
+     "precision": 0.0026204457654458945,
+     "depth": 272.7147804681162,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 7,
+   "key": "5603484_linear_bright_0",
+   "KIC": 5603484,
+   "kind": "science",
+   "sign": -1,
+   "P": 36.24561483591596,
+   "E": 841.6990142061369,
+   "events": 8,
+   "quarters": 3,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "brightening",
+    "z": 1.6923522983630575,
+    "sap": 1.8002263077627787,
+    "alt": 1.677091039358746,
+    "fixed": 1.6973687309501213,
+    "omit_event": 1.1736949966109567,
+    "omit_quarter": 0.5666147737343942,
+    "max_event": 0.35287021081116526,
+    "max_quarter": 0.7378877094786944,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -0.33116177279099723,
+    "phase": {
+     "quarter": {
+      "count": 99939,
+      "draws": 131071,
+      "p": 0.762481689453125,
+      "upper": 0.765210306602401
+     },
+     "local": {
+      "count": 97298,
+      "draws": 131071,
+      "p": 0.7423324584960938,
+      "upper": 0.7451372704800736
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 68454,
+      "draws": 131071,
+      "p": 0.5222702026367188,
+      "upper": 0.5254793318445055
+     },
+     "local": {
+      "count": 64756,
+      "draws": 131071,
+      "p": 0.49405670166015625,
+      "upper": 0.4972694254590475
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "dimming",
+    "z": -1.6923522983630575,
+    "sap": -1.8002263077627787,
+    "alt": -1.677091039358746,
+    "fixed": -1.6973687309501213,
+    "omit_event": -1.9214837516262926,
+    "omit_quarter": -1.8691195768033522,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -7.046879976966109,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.9704462723905487,
+    4.183353554619565,
+    5.355422878485142
+   ],
+   "chance_nominal": 0.37974036209742956,
+   "events_detail": [
+    {
+     "id": 7,
+     "q": 3,
+     "n": -16,
+     "epoch": 261.76917683148156,
+     "index": 119,
+     "local_start": 0,
+     "local_end": 1057,
+     "channel": 78,
+     "size": 7670,
+     "z": -0.3616839456164828,
+     "weight": 0.0025645924140028646,
+     "alt_z": -0.3503465810870321,
+     "sap_z": -0.5075776099734158,
+     "fixed_z": -0.1082489814480614,
+     "precision": 0.0026477807457420833,
+     "depth": -33.0385898123844,
+     "catalogue": null
+    },
+    {
+     "id": 7,
+     "q": 3,
+     "n": -15,
+     "epoch": 298.0147916673975,
+     "index": 3197,
+     "local_start": 3030,
+     "local_end": 4147,
+     "channel": 78,
+     "size": 7670,
+     "z": -1.6605691649689664,
+     "weight": 0.002579526638362399,
+     "alt_z": -1.649744407537627,
+     "sap_z": -1.6873767818286114,
+     "fixed_z": -1.5799495234940246,
+     "precision": 0.002813991850719606,
+     "depth": -553.2599875325484,
+     "catalogue": null
+    },
+    {
+     "id": 7,
+     "q": 3,
+     "n": -14,
+     "epoch": 334.26040650331345,
+     "index": 6359,
+     "local_start": 6181,
+     "local_end": 7220,
+     "channel": 78,
+     "size": 7670,
+     "z": -1.448806266114448,
+     "weight": 0.002585677380878361,
+     "alt_z": -1.4525694198233694,
+     "sap_z": -1.514598999826644,
+     "fixed_z": -1.3982147674032364,
+     "precision": 0.002647747458490534,
+     "depth": -519.467835509488,
+     "catalogue": null
+    },
+    {
+     "id": 7,
+     "q": 6,
+     "n": -8,
+     "epoch": 551.7340955188092,
+     "index": 1028,
+     "local_start": 999,
+     "local_end": 2082,
+     "channel": 34,
+     "size": 7864,
+     "z": 0.34381466764655866,
+     "weight": 0.0024232774806501717,
+     "alt_z": 0.36572511205009933,
+     "sap_z": 0.13916302260968194,
+     "fixed_z": -0.012102207425138808,
+     "precision": 0.0025931126919569074,
+     "depth": 3.691449612677065,
+     "catalogue": null
+    },
+    {
+     "id": 7,
+     "q": 6,
+     "n": -7,
+     "epoch": 587.9797103547252,
+     "index": 4178,
+     "local_start": 4147,
+     "local_end": 5078,
+     "channel": 34,
+     "size": 7864,
+     "z": -1.1083259855224452,
+     "weight": 0.0024323436636843245,
+     "alt_z": -1.1096763863943822,
+     "sap_z": -0.8628582260678272,
+     "fixed_z": -1.1595658813916225,
+     "precision": 0.002545332704059866,
+     "depth": -448.7480483055336,
+     "catalogue": null
+    },
+    {
+     "id": 7,
+     "q": 6,
+     "n": -6,
+     "epoch": 624.2253251906411,
+     "index": 7423,
+     "local_start": 7357,
+     "local_end": 7864,
+     "channel": 34,
+     "size": 7864,
+     "z": 0.2363938258014526,
+     "weight": 0.002438686030590483,
+     "alt_z": 0.2423002601845766,
+     "sap_z": 0.1375456915852885,
+     "fixed_z": 0.28272405319729893,
+     "precision": 0.0025279801976571172,
+     "depth": 120.85103583489592,
+     "catalogue": null
+    },
+    {
+     "id": 7,
+     "q": 12,
+     "n": 8,
+     "epoch": 1131.6639328934646,
+     "index": 2389,
+     "local_start": 1723,
+     "local_end": 2747,
+     "channel": 50,
+     "size": 6090,
+     "z": -0.018348616163885462,
+     "weight": 0.002635281967714052,
+     "alt_z": -0.018994935698188692,
+     "sap_z": -0.08788443170296632,
+     "fixed_z": 0.0065098725661456545,
+     "precision": 0.0026700705144283845,
+     "depth": 12.752786382660556,
+     "catalogue": null
+    },
+    {
+     "id": 7,
+     "q": 12,
+     "n": 9,
+     "epoch": 1167.9095477293804,
+     "index": 5245,
+     "local_start": 4919,
+     "local_end": 5587,
+     "channel": 50,
+     "size": 6090,
+     "z": -0.7056723514933124,
+     "weight": 0.0026177014490629267,
+     "alt_z": -0.7057918201570478,
+     "sap_z": -0.6434665513656401,
+     "fixed_z": -0.788221447563346,
+     "precision": 0.0025336132213261385,
+     "depth": -301.7095510385426,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 8,
+   "key": "5603484_smooth_bright_3",
+   "KIC": 5603484,
+   "kind": "science",
+   "sign": -1,
+   "P": 36.246057660089924,
+   "E": 841.6827625394702,
+   "events": 7,
+   "quarters": 3,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "brightening",
+    "z": 1.2472266915249102,
+    "sap": 1.3395207925649129,
+    "alt": 1.2795048317544722,
+    "fixed": 1.5419404223135074,
+    "omit_event": 0.7462922389123684,
+    "omit_quarter": 0.12290384119823777,
+    "max_event": 0.4519807917602203,
+    "max_quarter": 0.9300173538191668,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -1.3217807681268008,
+    "phase": {
+     "quarter": {
+      "count": 124981,
+      "draws": 131071,
+      "p": 0.9535369873046875,
+      "upper": 0.9548793054325648
+     },
+     "local": {
+      "count": 124224,
+      "draws": 131071,
+      "p": 0.9477615356445312,
+      "upper": 0.9491812324331134
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 101581,
+      "draws": 131071,
+      "p": 0.7750091552734375,
+      "upper": 0.7776861753171632
+     },
+     "local": {
+      "count": 99331,
+      "draws": 131071,
+      "p": 0.757843017578125,
+      "upper": 0.760589900349924
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "dimming",
+    "z": -1.2472266915249102,
+    "sap": -1.3395207925649129,
+    "alt": -1.2795048317544722,
+    "fixed": -1.5419404223135074,
+    "omit_event": -1.9988520022940282,
+    "omit_quarter": -1.585604604461992,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -6.053088758434791,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.362090214011827,
+    3.6313213980749737,
+    4.768449119875576
+   ],
+   "chance_nominal": 0.22594653075544546,
+   "events_detail": [
+    {
+     "id": 8,
+     "q": 3,
+     "n": -16,
+     "epoch": 261.77082005446016,
+     "index": 120,
+     "local_start": 0,
+     "local_end": 1057,
+     "channel": 78,
+     "size": 7670,
+     "z": -0.20776411139145445,
+     "weight": 0.002485044204624597,
+     "alt_z": -0.27339783383804256,
+     "sap_z": -0.3739477932334294,
+     "fixed_z": -0.718274409548318,
+     "precision": 0.002421166420863554,
+     "depth": -287.6905526278972,
+     "catalogue": null
+    },
+    {
+     "id": 8,
+     "q": 3,
+     "n": -15,
+     "epoch": 298.0184142855483,
+     "index": 3197,
+     "local_start": 3030,
+     "local_end": 4147,
+     "channel": 78,
+     "size": 7670,
+     "z": -1.2571906093266776,
+     "weight": 0.0024524285588680738,
+     "alt_z": -1.3471238090834219,
+     "sap_z": -1.2438766279156184,
+     "fixed_z": -1.5799495234940246,
+     "precision": 0.002813991850719606,
+     "depth": -553.2599875325484,
+     "catalogue": null
+    },
+    {
+     "id": 8,
+     "q": 3,
+     "n": -14,
+     "epoch": 334.26141203443325,
+     "index": 6359,
+     "local_start": 6181,
+     "local_end": 7220,
+     "channel": 78,
+     "size": 7670,
+     "z": -1.4041020790414085,
+     "weight": 0.002423813057493836,
+     "alt_z": -1.3933057830641826,
+     "sap_z": -1.4767436856232508,
+     "fixed_z": -1.3982147674032364,
+     "precision": 0.002647747458490534,
+     "depth": -519.467835509488,
+     "catalogue": null
+    },
+    {
+     "id": 8,
+     "q": 6,
+     "n": -8,
+     "epoch": 551.6879616157515,
+     "index": 1023,
+     "local_start": 999,
+     "local_end": 2082,
+     "channel": 34,
+     "size": 7864,
+     "z": 1.7949251284893855,
+     "weight": 0.0021058122093551225,
+     "alt_z": 1.8025270125347375,
+     "sap_z": 1.7420437944709195,
+     "fixed_z": 1.3988560734360151,
+     "precision": 0.0025888326306145308,
+     "depth": 550.7674682610522,
+     "catalogue": null
+    },
+    {
+     "id": 8,
+     "q": 6,
+     "n": -7,
+     "epoch": 587.9348421670089,
+     "index": 4174,
+     "local_start": 4147,
+     "local_end": 5078,
+     "channel": 34,
+     "size": 7864,
+     "z": -1.4165340169804728,
+     "weight": 0.002105432170566917,
+     "alt_z": -1.399219767048321,
+     "sap_z": -1.1579155599090545,
+     "fixed_z": -0.8702823439858646,
+     "precision": 0.0025981737975860632,
+     "depth": -327.8610547473698,
+     "catalogue": null
+    },
+    {
+     "id": 8,
+     "q": 12,
+     "n": 8,
+     "epoch": 1131.6257675064446,
+     "index": 2385,
+     "local_start": 1723,
+     "local_end": 2747,
+     "channel": 50,
+     "size": 6090,
+     "z": 0.04633023487195513,
+     "weight": 0.002189268295978034,
+     "alt_z": 0.0955874036187308,
+     "sap_z": -0.2925583368916315,
+     "fixed_z": 0.29394399883982153,
+     "precision": 0.002670070514428384,
+     "depth": 120.90907532161951,
+     "catalogue": null
+    },
+    {
+     "id": 8,
+     "q": 12,
+     "n": 9,
+     "epoch": 1167.8771490194404,
+     "index": 5241,
+     "local_start": 4919,
+     "local_end": 5587,
+     "channel": 50,
+     "size": 6090,
+     "z": -0.6560851078269194,
+     "weight": 0.002173097319612844,
+     "alt_z": -0.6550166846315414,
+     "sap_z": -0.5143654985979607,
+     "fixed_z": -0.9282590912004026,
+     "precision": 0.0026874947017622476,
+     "depth": -336.7861730377133,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 9,
+   "key": "5603484_smooth_bright_4",
+   "KIC": 5603484,
+   "kind": "science",
+   "sign": -1,
+   "P": 80.83491519448208,
+   "E": 818.1908537620687,
+   "events": 3,
+   "quarters": 3,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "brightening",
+    "z": -0.1965662526654845,
+    "sap": 0.13258488030798785,
+    "alt": -0.03328667817654016,
+    "fixed": 0.16577892436706376,
+    "omit_event": -0.5431544166741257,
+    "omit_quarter": -0.5431544166741257,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -6.395809533511088,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "dimming",
+    "z": 0.1965662526654845,
+    "sap": -0.13258488030798785,
+    "alt": 0.03328667817654016,
+    "fixed": -0.16577892436706376,
+    "omit_event": -0.09964312382533336,
+    "omit_quarter": -0.09964312382533336,
+    "max_event": 1.4051318447604029,
+    "max_quarter": 1.4051318447604029,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -4.786296129135787,
+    "phase": {
+     "quarter": {
+      "count": 130922,
+      "draws": 131071,
+      "p": 0.9988632202148438,
+      "upper": 0.9990684936596653
+     },
+     "local": {
+      "count": 130905,
+      "draws": 131071,
+      "p": 0.9987335205078125,
+      "upper": 0.9989508031736554
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 124308,
+      "draws": 131071,
+      "p": 0.9484024047851562,
+      "upper": 0.9498137701949457
+     },
+     "local": {
+      "count": 124467,
+      "draws": 131071,
+      "p": 0.949615478515625,
+      "upper": 0.9510109060476492
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": true,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.4182179943908135,
+    3.6381965178311915,
+    4.690710954151205
+   ],
+   "chance_nominal": 0.21964685680734236,
+   "events_detail": [
+    {
+     "id": 9,
+     "q": 3,
+     "n": -6,
+     "epoch": 333.17052540032245,
+     "index": 6265,
+     "local_start": 6181,
+     "local_end": 7220,
+     "channel": 78,
+     "size": 7670,
+     "z": 0.45952477708910355,
+     "weight": 0.004058529473581092,
+     "alt_z": 0.4303086853478779,
+     "sap_z": 0.5029217015176655,
+     "fixed_z": 0.38279286365911636,
+     "precision": 0.004484665919627476,
+     "depth": 93.75964384845781,
+     "catalogue": null
+    },
+    {
+     "id": 9,
+     "q": 6,
+     "n": -3,
+     "epoch": 575.8030877056294,
+     "index": 3086,
+     "local_start": 3051,
+     "local_end": 4147,
+     "channel": 34,
+     "size": 7864,
+     "z": -0.4725819443086501,
+     "weight": 0.003690435610096534,
+     "alt_z": -0.6040007348033003,
+     "sap_z": -0.4547880717735039,
+     "fixed_z": -0.834417462589324,
+     "precision": 0.004044621178045072,
+     "depth": -200.50543532732675,
+     "catalogue": null
+    },
+    {
+     "id": 9,
+     "q": 12,
+     "n": 4,
+     "epoch": 1141.4730159127062,
+     "index": 3323,
+     "local_start": 2747,
+     "local_end": 3888,
+     "channel": 50,
+     "size": 6090,
+     "z": 0.3063784092911923,
+     "weight": 0.00393732804821336,
+     "alt_z": 0.17965658454680766,
+     "sap_z": -0.3195083223046809,
+     "fixed_z": 0.10321697591974402,
+     "precision": 0.004228446080165498,
+     "depth": 30.912418731961964,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 10,
+   "key": "7298281_smooth_dip_0",
+   "KIC": 7298281,
+   "kind": "science",
+   "sign": 1,
+   "P": 42.87358066884871,
+   "E": 886.2831198747674,
+   "events": 8,
+   "quarters": 4,
+   "channel_count": 4,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": 1.770611325705298,
+    "sap": 1.7812781500203376,
+    "alt": 1.8127262822246963,
+    "fixed": 2.3008257561678183,
+    "omit_event": 0.7191995576003324,
+    "omit_quarter": 0.5864754885055681,
+    "max_event": 0.6190785655726266,
+    "max_quarter": 0.7110758962251671,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": 0.09452294895474811,
+    "phase": {
+     "quarter": {
+      "count": 92944,
+      "draws": 131071,
+      "p": 0.7091140747070312,
+      "upper": 0.7120277184022641
+     },
+     "local": {
+      "count": 90102,
+      "draws": 131071,
+      "p": 0.6874313354492188,
+      "upper": 0.6904056687364848
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 56914,
+      "draws": 131071,
+      "p": 0.43422698974609375,
+      "upper": 0.43741336385123103
+     },
+     "local": {
+      "count": 55614,
+      "draws": 131071,
+      "p": 0.42430877685546875,
+      "upper": 0.42748626581503774
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -1.770611325705298,
+    "sap": -1.7812781500203376,
+    "alt": -1.8127262822246963,
+    "fixed": -2.3008257561678183,
+    "omit_event": -2.1233887736071435,
+    "omit_quarter": -2.2393643362947904,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -5.001591204151719,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    1.7075099455624512,
+    3.106412782178409,
+    4.454989431372491
+   ],
+   "chance_nominal": 0.12948383045040107,
+   "events_detail": [
+    {
+     "id": 10,
+     "q": 3,
+     "n": -14,
+     "epoch": 286.0578680546138,
+     "index": 2276,
+     "local_start": 2109,
+     "local_end": 3113,
+     "channel": 17,
+     "size": 7844,
+     "z": 3.15727278565763,
+     "weight": 0.003952455474868529,
+     "alt_z": 3.155671004694046,
+     "sap_z": 2.9977809854503805,
+     "fixed_z": 3.264654952311417,
+     "precision": 0.0044563687023817895,
+     "depth": 736.0122541820671,
+     "catalogue": null
+    },
+    {
+     "id": 10,
+     "q": 3,
+     "n": -13,
+     "epoch": 328.87577366799707,
+     "index": 5979,
+     "local_start": 5406,
+     "local_end": 6298,
+     "channel": 17,
+     "size": 7844,
+     "z": 0.47301824147776345,
+     "weight": 0.003920402539369107,
+     "alt_z": 0.46813867327150654,
+     "sap_z": 0.5300866130984708,
+     "fixed_z": 0.06339278184285757,
+     "precision": 0.005108628366634959,
+     "depth": 18.538399027807458,
+     "catalogue": null
+    },
+    {
+     "id": 10,
+     "q": 5,
+     "n": -10,
+     "epoch": 457.5849585846993,
+     "index": 1163,
+     "local_start": 965,
+     "local_end": 2076,
+     "channel": 65,
+     "size": 8470,
+     "z": 0.1588339257390993,
+     "weight": 0.00412210878392344,
+     "alt_z": 0.20850491088220716,
+     "sap_z": 0.27840578610899036,
+     "fixed_z": 0.8539028114542756,
+     "precision": 0.005066880524339395,
+     "depth": 170.9689963152638,
+     "catalogue": null
+    },
+    {
+     "id": 10,
+     "q": 5,
+     "n": -9,
+     "epoch": 500.48669022957375,
+     "index": 5047,
+     "local_start": 4182,
+     "local_end": 5340,
+     "channel": 65,
+     "size": 8470,
+     "z": -0.523916034747528,
+     "weight": 0.004280287597518981,
+     "alt_z": -0.5366389106996474,
+     "sap_z": -0.6431073346990583,
+     "fixed_z": -0.19559270031513148,
+     "precision": 0.004931039833569716,
+     "depth": -36.83403541849824,
+     "catalogue": null
+    },
+    {
+     "id": 10,
+     "q": 8,
+     "n": -3,
+     "epoch": 757.7184275525955,
+     "index": 1949,
+     "local_start": 995,
+     "local_end": 2103,
+     "channel": 57,
+     "size": 5899,
+     "z": 0.05876764258303511,
+     "weight": 0.004090521505501912,
+     "alt_z": 0.07403259717576723,
+     "sap_z": 0.0047696697617309125,
+     "fixed_z": -0.25338232633947244,
+     "precision": 0.004899021132764777,
+     "depth": -57.19684647418923,
+     "catalogue": null
+    },
+    {
+     "id": 10,
+     "q": 8,
+     "n": -2,
+     "epoch": 800.5964345149029,
+     "index": 5751,
+     "local_start": 5252,
+     "local_end": 5899,
+     "channel": 57,
+     "size": 5899,
+     "z": 0.7946467999550199,
+     "weight": 0.004024174095438961,
+     "alt_z": 0.8053326712081638,
+     "sap_z": 0.8005086015787647,
+     "fixed_z": 0.5589106742538817,
+     "precision": 0.004751717637416347,
+     "depth": 112.57381484843143,
+     "catalogue": null
+    },
+    {
+     "id": 10,
+     "q": 14,
+     "n": 10,
+     "epoch": 1315.0698099417373,
+     "index": 2902,
+     "local_start": 2425,
+     "local_end": 3582,
+     "channel": 25,
+     "size": 8230,
+     "z": -0.17202966195187808,
+     "weight": 0.004135461579162947,
+     "alt_z": -0.10708644486666084,
+     "sap_z": -0.10094876988203824,
+     "fixed_z": 0.8061020780031131,
+     "precision": 0.0047766434743438235,
+     "depth": 168.42363216142132,
+     "catalogue": null
+    },
+    {
+     "id": 10,
+     "q": 14,
+     "n": 11,
+     "epoch": 1357.9559293249351,
+     "index": 6945,
+     "local_start": 5794,
+     "local_end": 6962,
+     "channel": 25,
+     "size": 8230,
+     "z": 1.285987908452283,
+     "weight": 0.0036430809502865065,
+     "alt_z": 1.280665226332236,
+     "sap_z": 1.409156216184532,
+     "fixed_z": 1.5955201677818982,
+     "precision": 0.005206671069428277,
+     "depth": 305.8092671577394,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 11,
+   "key": "8685007_smooth_bright_1",
+   "KIC": 8685007,
+   "kind": "science",
+   "sign": -1,
+   "P": 40.04532285719202,
+   "E": 842.9249609790546,
+   "events": 4,
+   "quarters": 3,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "brightening",
+    "z": -0.8915573631031478,
+    "sap": -0.6088158275513049,
+    "alt": -0.8868334718074308,
+    "fixed": -0.31326128327412006,
+    "omit_event": -1.116310876644967,
+    "omit_quarter": -0.9628517634082887,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -4.33576731354176,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "dimming",
+    "z": 0.8915573631031478,
+    "sap": 0.6088158275513049,
+    "alt": 0.8868334718074308,
+    "fixed": 0.31326128327412006,
+    "omit_event": 0.4831409457481037,
+    "omit_quarter": 0.4831409457481037,
+    "max_event": 0.540340888651719,
+    "max_quarter": 0.540340888651719,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -0.57619832421216,
+    "phase": {
+     "quarter": {
+      "count": 130006,
+      "draws": 131071,
+      "p": 0.9918746948242188,
+      "upper": 0.9924404866503908
+     },
+     "local": {
+      "count": 129844,
+      "draws": 131071,
+      "p": 0.9906387329101562,
+      "upper": 0.9912464889409638
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 116220,
+      "draws": 131071,
+      "p": 0.8866958618164062,
+      "upper": 0.8887238765934349
+     },
+     "local": {
+      "count": 115746,
+      "draws": 131071,
+      "p": 0.8830795288085938,
+      "upper": 0.8851356488975294
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": true,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    1.5130672953561362,
+    2.667904524668872,
+    3.5560862432358586
+   ],
+   "chance_nominal": 0.04815592089625199,
+   "events_detail": [
+    {
+     "id": 11,
+     "q": 3,
+     "n": -14,
+     "epoch": 282.28380735500997,
+     "index": 1898,
+     "local_start": 1025,
+     "local_end": 2088,
+     "channel": 41,
+     "size": 7725,
+     "z": 0.9095785826303371,
+     "weight": 0.004258777378955201,
+     "alt_z": 0.892110551820541,
+     "sap_z": 0.9536671195001634,
+     "fixed_z": 0.8227126894298569,
+     "precision": 0.004597418122370343,
+     "depth": 183.3510549035612,
+     "catalogue": null
+    },
+    {
+     "id": 11,
+     "q": 13,
+     "n": 9,
+     "epoch": 1203.349176887864,
+     "index": 1606,
+     "local_start": 832,
+     "local_end": 1924,
+     "channel": 43,
+     "size": 7727,
+     "z": -0.17293320805922482,
+     "weight": 0.003907976922981507,
+     "alt_z": -0.17516233081574564,
+     "sap_z": -0.4893978481061941,
+     "fixed_z": -0.22823388638457348,
+     "precision": 0.004690507723377761,
+     "depth": -48.588900289211786,
+     "catalogue": null
+    },
+    {
+     "id": 11,
+     "q": 13,
+     "n": 10,
+     "epoch": 1243.4101577958133,
+     "index": 5136,
+     "local_start": 5078,
+     "local_end": 6108,
+     "channel": 43,
+     "size": 7727,
+     "z": 0.8950355791860513,
+     "weight": 0.0039714415970744646,
+     "alt_z": 0.9559077172317495,
+     "sap_z": 0.8482683919301971,
+     "fixed_z": 0.5214682524158002,
+     "precision": 0.004484101315887359,
+     "depth": 116.54455834742558,
+     "catalogue": null
+    },
+    {
+     "id": 11,
+     "q": 16,
+     "n": 17,
+     "epoch": 1523.6600487264107,
+     "index": 3802,
+     "local_start": 3465,
+     "local_end": 4477,
+     "channel": 42,
+     "size": 6951,
+     "z": 0.1058817662690169,
+     "weight": 0.003933860991679381,
+     "alt_z": 0.055897549773001314,
+     "sap_z": -0.15818646263011027,
+     "fixed_z": -0.5500641457270187,
+     "precision": 0.00474322539842795,
+     "depth": -120.1595544869483,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 12,
+   "key": "9991488_smooth_dip_0",
+   "KIC": 9991488,
+   "kind": "science",
+   "sign": 1,
+   "P": 58.0629070357956,
+   "E": 888.5537555582113,
+   "events": 5,
+   "quarters": 4,
+   "channel_count": 4,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": -0.1664532731065066,
+    "sap": -0.27801466506178124,
+    "alt": -0.14426471134403482,
+    "fixed": -0.1732615609349669,
+    "omit_event": -0.5340894473390407,
+    "omit_quarter": -0.3599825870514617,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -6.741286365638649,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": 0.1664532731065066,
+    "sap": 0.27801466506178124,
+    "alt": 0.14426471134403482,
+    "fixed": 0.1732615609349669,
+    "omit_event": -0.15917386867896685,
+    "omit_quarter": -0.15917386867896685,
+    "max_event": 1.8756740966965015,
+    "max_quarter": 1.8756740966965018,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -5.288835572498861,
+    "phase": {
+     "quarter": {
+      "count": 130923,
+      "draws": 131071,
+      "p": 0.998870849609375,
+      "upper": 0.9990753957243238
+     },
+     "local": {
+      "count": 130907,
+      "draws": 131071,
+      "p": 0.998748779296875,
+      "upper": 0.9989646822173504
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 124941,
+      "draws": 131071,
+      "p": 0.9532318115234375,
+      "upper": 0.9545783538277985
+     },
+     "local": {
+      "count": 124496,
+      "draws": 131071,
+      "p": 0.9498367309570312,
+      "upper": 0.9512292274482432
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": true,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.3611955321639697,
+    3.771683479949339,
+    4.8936494072308
+   ],
+   "chance_nominal": 0.26051922234261615,
+   "events_detail": [
+    {
+     "id": 12,
+     "q": 4,
+     "n": -9,
+     "epoch": 366.0149070210841,
+     "index": 1257,
+     "local_start": 1149,
+     "local_end": 2185,
+     "channel": 11,
+     "size": 7764,
+     "z": -0.6526539747228602,
+     "weight": 0.005028966204927663,
+     "alt_z": -0.6266838504813833,
+     "sap_z": -1.1252001719380507,
+     "fixed_z": -0.594875205326662,
+     "precision": 0.005719427140755457,
+     "depth": -100.83423463336031,
+     "catalogue": null
+    },
+    {
+     "id": 12,
+     "q": 4,
+     "n": -8,
+     "epoch": 424.11195114647853,
+     "index": 6142,
+     "local_start": 5019,
+     "local_end": 6168,
+     "channel": 11,
+     "size": 7764,
+     "z": 0.6579526122099091,
+     "weight": 0.004997536771591074,
+     "alt_z": 0.6224389420052268,
+     "sap_z": 0.9461574639211795,
+     "fixed_z": 0.6382659057468452,
+     "precision": 0.005065008369426508,
+     "depth": 127.46986255262836,
+     "catalogue": null
+    },
+    {
+     "id": 12,
+     "q": 7,
+     "n": -3,
+     "epoch": 714.403736608431,
+     "index": 7067,
+     "local_start": 7049,
+     "local_end": 7537,
+     "channel": 71,
+     "size": 7537,
+     "z": 0.32330852507907626,
+     "weight": 0.005032410803873156,
+     "alt_z": 0.33921273651766637,
+     "sap_z": 0.2215016180220401,
+     "fixed_z": 0.3213685600455725,
+     "precision": 0.00557748893181148,
+     "depth": 65.66762957604786,
+     "catalogue": null
+    },
+    {
+     "id": 12,
+     "q": 10,
+     "n": 1,
+     "epoch": 946.679185701619,
+     "index": 3089,
+     "local_start": 2843,
+     "local_end": 3841,
+     "channel": 75,
+     "size": 7799,
+     "z": -0.014816555304407205,
+     "weight": 0.004590639799837051,
+     "alt_z": -0.004762682989779735,
+     "sap_z": 0.08795866852888093,
+     "fixed_z": -0.24928964011358162,
+     "precision": 0.00508463519624204,
+     "depth": -42.58372802557858,
+     "catalogue": null
+    },
+    {
+     "id": 12,
+     "q": 13,
+     "n": 6,
+     "epoch": 1236.9736327599364,
+     "index": 4658,
+     "local_start": 4151,
+     "local_end": 5209,
+     "channel": 15,
+     "size": 7923,
+     "z": -0.7770042019281702,
+     "weight": 0.004314176669105148,
+     "alt_z": -0.7401674840732461,
+     "sap_z": -0.8282697474186252,
+     "fixed_z": -0.5867331191845924,
+     "precision": 0.005137493239185337,
+     "depth": -102.12644650409125,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 13,
+   "key": "9991488_smooth_dip_2",
+   "KIC": 9991488,
+   "kind": "science",
+   "sign": 1,
+   "P": 68.44745611009893,
+   "E": 880.597114707082,
+   "events": 3,
+   "quarters": 3,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": -0.060590589848902435,
+    "sap": -0.22568265888321548,
+    "alt": 0.02380497198764347,
+    "fixed": 0.05909524578865187,
+    "omit_event": -1.071965411777265,
+    "omit_quarter": -1.071965411777265,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -4.432969867326183,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": 0.060590589848902435,
+    "sap": 0.22568265888321548,
+    "alt": -0.02380497198764347,
+    "fixed": -0.05909524578865187,
+    "omit_event": -1.047440720279865,
+    "omit_quarter": -1.047440720279865,
+    "max_event": 15.02964198577329,
+    "max_quarter": 15.029641985773292,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -4.131471544911283,
+    "phase": {
+     "quarter": {
+      "count": 130925,
+      "draws": 131071,
+      "p": 0.9988861083984375,
+      "upper": 0.9990891924180785
+     },
+     "local": {
+      "count": 130910,
+      "draws": 131071,
+      "p": 0.9987716674804688,
+      "upper": 0.9989854848492763
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 124977,
+      "draws": 131071,
+      "p": 0.9535064697265625,
+      "upper": 0.9548492109915725
+     },
+     "local": {
+      "count": 124532,
+      "draws": 131071,
+      "p": 0.9501113891601562,
+      "upper": 0.951500236593475
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": true,
+   "known_z": null,
+   "known_events": 0,
+   "forecast_z": [
+    2.3456482193981643,
+    3.124282639494485,
+    3.886774251937901
+   ],
+   "chance_nominal": 0.09715742741318323,
+   "events_detail": [
+    {
+     "id": 13,
+     "q": 4,
+     "n": -7,
+     "epoch": 401.4616419341858,
+     "index": 3957,
+     "local_start": 3918,
+     "local_end": 5019,
+     "channel": 11,
+     "size": 7764,
+     "z": -1.5586340231098625,
+     "weight": 0.0056424712699598666,
+     "alt_z": -1.3343815963930779,
+     "sap_z": -1.516312665197405,
+     "fixed_z": -1.1836823023424639,
+     "precision": 0.006630159702979421,
+     "depth": -173.20194893771668,
+     "catalogue": null
+    },
+    {
+     "id": 13,
+     "q": 10,
+     "n": 1,
+     "epoch": 948.9898308449906,
+     "index": 3306,
+     "local_start": 2843,
+     "local_end": 3841,
+     "channel": 75,
+     "size": 7799,
+     "z": 0.03552091379775292,
+     "weight": 0.005693028142011567,
+     "alt_z": 0.032081719914976936,
+     "sap_z": -0.3186801614529408,
+     "fixed_z": 0.03912426129386436,
+     "precision": 0.005882493578955397,
+     "depth": 7.063738121827452,
+     "catalogue": null
+    },
+    {
+     "id": 13,
+     "q": 13,
+     "n": 5,
+     "epoch": 1222.860710080255,
+     "index": 3397,
+     "local_start": 3005,
+     "local_end": 4151,
+     "channel": 15,
+     "size": 7923,
+     "z": 1.486457760724589,
+     "weight": 0.005386751977345983,
+     "alt_z": 1.4064990509587738,
+     "sap_z": 1.5204896656532911,
+     "fixed_z": 1.3044713449913656,
+     "precision": 0.005499358792260529,
+     "depth": 246.16860649220246,
+     "catalogue": null
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 14,
+   "key": "6444896_linear_dip_control",
+   "KIC": 6444896,
+   "kind": "retrospective",
+   "sign": 1,
+   "P": 19.53541309052773,
+   "E": 1066.355768068049,
+   "events": 14,
+   "quarters": 3,
+   "channel_count": 2,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": 4.092817694543897,
+    "sap": 4.048355215325799,
+    "alt": 4.097015938595159,
+    "fixed": 4.163637708350561,
+    "omit_event": 3.5873342837688043,
+    "omit_quarter": 2.5490509389426848,
+    "max_event": 0.1688230465919181,
+    "max_quarter": 0.5603709751501904,
+    "bonferroni": 0.07926627542012328,
+    "log_predictive_vs_zero": 7.725864407686557,
+    "phase": {
+     "quarter": {
+      "count": 397,
+      "draws": 131071,
+      "p": 0.0030364990234375,
+      "upper": 0.0034011525512347967
+     },
+     "local": {
+      "count": 536,
+      "draws": 131071,
+      "p": 0.00409698486328125,
+      "upper": 0.004518524444249983
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 70,
+      "draws": 131071,
+      "p": 0.00054168701171875,
+      "upper": 0.0007022992563719265
+     },
+     "local": {
+      "count": 31,
+      "draws": 131071,
+      "p": 0.000244140625,
+      "upper": 0.00035557563938047127
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -4.092817694543897,
+    "sap": -4.048355215325799,
+    "alt": -4.097015938595159,
+    "fixed": -4.163637708350561,
+    "omit_event": -4.411159486926127,
+    "omit_quarter": -3.913773371733258,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -9.359703222510397,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": 4.021129318203042,
+   "known_events": 14,
+   "forecast_z": [
+    2.012049251512156,
+    2.974792026648883,
+    3.858673842675411
+   ],
+   "chance_nominal": 0.08331517002092159,
+   "events_detail": [
+    {
+     "id": 14,
+     "q": 9,
+     "n": -13,
+     "epoch": 812.3953978911885,
+     "index": 296,
+     "local_start": 0,
+     "local_end": 1000,
+     "channel": 48,
+     "size": 8299,
+     "z": 0.897678437785879,
+     "weight": 0.0007078383078304274,
+     "alt_z": 0.901408411118576,
+     "sap_z": 0.7926566676503047,
+     "fixed_z": 0.7613543319131254,
+     "precision": 0.0007633015802478705,
+     "depth": 980.9424906234889,
+     "catalogue": 0.7613543319131254
+    },
+    {
+     "id": 14,
+     "q": 9,
+     "n": -12,
+     "epoch": 831.9308109817161,
+     "index": 2005,
+     "local_start": 1000,
+     "local_end": 2061,
+     "channel": 48,
+     "size": 8299,
+     "z": 1.2453749211188534,
+     "weight": 0.0007089725499628609,
+     "alt_z": 1.2473409598486096,
+     "sap_z": 1.339440400793599,
+     "fixed_z": 0.9309860643916185,
+     "precision": 0.0007633015802478705,
+     "depth": 1202.6767389903962,
+     "catalogue": 0.9309860643916185
+    },
+    {
+     "id": 14,
+     "q": 9,
+     "n": -11,
+     "epoch": 851.4662240722439,
+     "index": 3634,
+     "local_start": 3117,
+     "local_end": 4075,
+     "channel": 48,
+     "size": 8299,
+     "z": 1.1514747536437624,
+     "weight": 0.0007110702840369037,
+     "alt_z": 1.1471835597786812,
+     "sap_z": 1.0611020027123537,
+     "fixed_z": 1.6401010961554106,
+     "precision": 0.0007633015802478705,
+     "depth": 2129.596993098838,
+     "catalogue": 1.6401010961554106
+    },
+    {
+     "id": 14,
+     "q": 9,
+     "n": -10,
+     "epoch": 871.0016371627717,
+     "index": 5372,
+     "local_start": 5160,
+     "local_end": 6137,
+     "channel": 48,
+     "size": 8299,
+     "z": 2.177036554694889,
+     "weight": 0.0007123744154018015,
+     "alt_z": 2.1785177241244287,
+     "sap_z": 2.102687043533897,
+     "fixed_z": 2.010521285422672,
+     "precision": 0.0007633015802478705,
+     "depth": 2613.7920257559344,
+     "catalogue": 2.1887108343661184
+    },
+    {
+     "id": 14,
+     "q": 9,
+     "n": -9,
+     "epoch": 890.5370502532994,
+     "index": 6915,
+     "local_start": 6137,
+     "local_end": 7092,
+     "channel": 48,
+     "size": 8299,
+     "z": 1.7625394199338524,
+     "weight": 0.0007147433495538287,
+     "alt_z": 1.7733556928513887,
+     "sap_z": 1.8653410191134145,
+     "fixed_z": 2.2078122329337893,
+     "precision": 0.0007633015802478705,
+     "depth": 2871.681038128775,
+     "catalogue": 1.6540495303640035
+    },
+    {
+     "id": 14,
+     "q": 13,
+     "n": 6,
+     "epoch": 1183.5682466112153,
+     "index": 68,
+     "local_start": 0,
+     "local_end": 755,
+     "channel": 48,
+     "size": 7278,
+     "z": 1.9187869820000507,
+     "weight": 0.000666136329336494,
+     "alt_z": 1.9137708210795614,
+     "sap_z": 1.8742894691375165,
+     "fixed_z": 1.5590645582541087,
+     "precision": 0.0006839290107186137,
+     "depth": 2280.414547315933,
+     "catalogue": 1.9810289673889885
+    },
+    {
+     "id": 14,
+     "q": 13,
+     "n": 7,
+     "epoch": 1203.103659701743,
+     "index": 1452,
+     "local_start": 755,
+     "local_end": 1785,
+     "channel": 48,
+     "size": 7278,
+     "z": 0.5726697094642886,
+     "weight": 0.0006684388734205682,
+     "alt_z": 0.5742994005122845,
+     "sap_z": 0.5212931401178844,
+     "fixed_z": 0.6532201684109485,
+     "precision": 0.0006218129736875295,
+     "depth": 1052.133576782195,
+     "catalogue": 0.5740929353398021
+    },
+    {
+     "id": 14,
+     "q": 13,
+     "n": 8,
+     "epoch": 1222.6390727922708,
+     "index": 3038,
+     "local_start": 2716,
+     "local_end": 3739,
+     "channel": 48,
+     "size": 7278,
+     "z": 1.2942736934636225,
+     "weight": 0.0006696847575906402,
+     "alt_z": 1.2988948819278499,
+     "sap_z": 1.312200257477226,
+     "fixed_z": 1.6502920916380046,
+     "precision": 0.0006839290107186137,
+     "depth": 2413.7382128888676,
+     "catalogue": 1.2522137389164465
+    },
+    {
+     "id": 14,
+     "q": 13,
+     "n": 9,
+     "epoch": 1242.1744858827985,
+     "index": 4700,
+     "local_start": 3739,
+     "local_end": 4754,
+     "channel": 48,
+     "size": 7278,
+     "z": 1.6875897670621527,
+     "weight": 0.000669674031289279,
+     "alt_z": 1.6868759611803106,
+     "sap_z": 1.7483327322641735,
+     "fixed_z": 1.6850475545671357,
+     "precision": 0.0007034210394889363,
+     "depth": 2396.2383007807002,
+     "catalogue": 1.6850475545671357
+    },
+    {
+     "id": 14,
+     "q": 13,
+     "n": 10,
+     "epoch": 1261.7098989733263,
+     "index": 6385,
+     "local_start": 5742,
+     "local_end": 6813,
+     "channel": 48,
+     "size": 7278,
+     "z": -0.39343843567771425,
+     "weight": 0.0006697229408240218,
+     "alt_z": -0.39435365945839795,
+     "sap_z": -0.40847296831927865,
+     "fixed_z": -0.4358359253656158,
+     "precision": 0.0007034210394889363,
+     "depth": -617.4185099164273,
+     "catalogue": -0.4358359253656158
+    },
+    {
+     "id": 14,
+     "q": 15,
+     "n": 16,
+     "epoch": 1378.9223775164926,
+     "index": 454,
+     "local_start": 0,
+     "local_end": 1018,
+     "channel": 40,
+     "size": 7691,
+     "z": 0.9882128126278551,
+     "weight": 0.0002616347119437599,
+     "alt_z": 0.9878201297540885,
+     "sap_z": 0.9749581572635567,
+     "fixed_z": 0.6925354793700994,
+     "precision": 0.00027689206135596403,
+     "depth": 2516.863953307656,
+     "catalogue": 0.6925354793700994
+    },
+    {
+     "id": 14,
+     "q": 15,
+     "n": 17,
+     "epoch": 1398.4577906070203,
+     "index": 2117,
+     "local_start": 2032,
+     "local_end": 2989,
+     "channel": 40,
+     "size": 7691,
+     "z": 0.9520435047390287,
+     "weight": 0.0002614482203343766,
+     "alt_z": 0.9516055035475189,
+     "sap_z": 0.9548254071258696,
+     "fixed_z": 0.8218229827427989,
+     "precision": 0.00027954633795757873,
+     "depth": 2953.492016639463,
+     "catalogue": 0.8218229827427989
+    },
+    {
+     "id": 14,
+     "q": 15,
+     "n": 19,
+     "epoch": 1437.5286167880759,
+     "index": 4786,
+     "local_start": 4546,
+     "local_end": 5475,
+     "channel": 40,
+     "size": 7691,
+     "z": -0.12488305506807025,
+     "weight": 0.00026187233805574157,
+     "alt_z": -0.12352264745717348,
+     "sap_z": -0.1803105949289113,
+     "fixed_z": -0.0853427118265355,
+     "precision": 0.00027954633795757873,
+     "depth": -277.8564412217212,
+     "catalogue": -0.1334839636744036
+    },
+    {
+     "id": 14,
+     "q": 15,
+     "n": 20,
+     "epoch": 1457.0640298786036,
+     "index": 6450,
+     "local_start": 5475,
+     "local_end": 6491,
+     "channel": 40,
+     "size": 7691,
+     "z": 0.6462853890334821,
+     "weight": 0.00026220335802571115,
+     "alt_z": 0.6453835584661134,
+     "sap_z": 0.6090113954287769,
+     "fixed_z": 0.6835495496511497,
+     "precision": 0.00027119534343111895,
+     "depth": 2536.739334151504,
+     "catalogue": 0.6835495496511497
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 15,
+   "key": "6497146_linear_dip_control",
+   "KIC": 6497146,
+   "kind": "retrospective",
+   "sign": 1,
+   "P": 35.23292808375511,
+   "E": 875.2588098319702,
+   "events": 8,
+   "quarters": 4,
+   "channel_count": 4,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": 3.5799050947175024,
+    "sap": 3.673760861699888,
+    "alt": 3.5702399638745344,
+    "fixed": 3.525150137971953,
+    "omit_event": 2.79586894250048,
+    "omit_quarter": 2.0341555801891245,
+    "max_event": 0.26896761553100074,
+    "max_quarter": 0.5074031658198841,
+    "bonferroni": 0.639317377316451,
+    "log_predictive_vs_zero": 4.849422367310619,
+    "phase": {
+     "quarter": {
+      "count": 1647,
+      "draws": 131071,
+      "p": 0.0125732421875,
+      "upper": 0.013300126556503877
+     },
+     "local": {
+      "count": 1924,
+      "draws": 131071,
+      "p": 0.01468658447265625,
+      "upper": 0.015470429249418792
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 430,
+      "draws": 131071,
+      "p": 0.00328826904296875,
+      "upper": 0.003667237296913895
+     },
+     "local": {
+      "count": 300,
+      "draws": 131071,
+      "p": 0.00229644775390625,
+      "upper": 0.0026151389368984598
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -3.5799050947175024,
+    "sap": -3.673760861699888,
+    "alt": -3.5702399638745344,
+    "fixed": -3.525150137971953,
+    "omit_event": -3.9293945228303233,
+    "omit_quarter": -4.365757426797441,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -26.88295740883048,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": 3.525150137971953,
+   "known_events": 8,
+   "forecast_z": [
+    4.6674822440272346,
+    5.64213081962161,
+    6.590638244647025
+   ],
+   "chance_nominal": 0.8284310635572742,
+   "events_detail": [
+    {
+     "id": 15,
+     "q": 4,
+     "n": -14,
+     "epoch": 381.9978166593986,
+     "index": 2485,
+     "local_start": 1997,
+     "local_end": 2937,
+     "channel": 31,
+     "size": 7456,
+     "z": 0.12562590513565158,
+     "weight": 0.006857558662597803,
+     "alt_z": 0.12448603396735508,
+     "sap_z": 0.24917921198880333,
+     "fixed_z": 0.18909930969109492,
+     "precision": 0.007046805893117549,
+     "depth": 28.02553353943605,
+     "catalogue": 0.18909930969109492
+    },
+    {
+     "id": 15,
+     "q": 4,
+     "n": -13,
+     "epoch": 417.23074474315376,
+     "index": 5235,
+     "local_start": 4779,
+     "local_end": 5896,
+     "channel": 31,
+     "size": 7456,
+     "z": 0.2675740361868143,
+     "weight": 0.006862797587033748,
+     "alt_z": 0.2601532608736633,
+     "sap_z": 0.3105856010606835,
+     "fixed_z": 0.21664498432078116,
+     "precision": 0.006984090490189959,
+     "depth": 32.22464528585451,
+     "catalogue": 0.21664498432078116
+    },
+    {
+     "id": 15,
+     "q": 6,
+     "n": -8,
+     "epoch": 593.3953851619293,
+     "index": 4631,
+     "local_start": 4099,
+     "local_end": 5069,
+     "channel": 55,
+     "size": 7819,
+     "z": -0.17907264439721698,
+     "weight": 0.004838284031217418,
+     "alt_z": -0.1818716920012173,
+     "sap_z": -0.23561566297972317,
+     "fixed_z": -0.1862763084342367,
+     "precision": 0.005035285524121679,
+     "depth": -33.01434092166469,
+     "catalogue": -0.1862763084342367
+    },
+    {
+     "id": 15,
+     "q": 6,
+     "n": -7,
+     "epoch": 628.6283132456845,
+     "index": 7775,
+     "local_start": 7268,
+     "local_end": 7819,
+     "channel": 55,
+     "size": 7819,
+     "z": 1.589761170525193,
+     "weight": 0.00485091585878148,
+     "alt_z": 1.586071473534927,
+     "sap_z": 1.4832887122113367,
+     "fixed_z": 1.5752464265651234,
+     "precision": 0.005059665408656628,
+     "depth": 315.4974444859361,
+     "catalogue": 1.5752464265651234
+    },
+    {
+     "id": 15,
+     "q": 9,
+     "n": -1,
+     "epoch": 840.025881748215,
+     "index": 3018,
+     "local_start": 2288,
+     "local_end": 3439,
+     "channel": 3,
+     "size": 9017,
+     "z": 2.4180705441738266,
+     "weight": 0.005474346542497769,
+     "alt_z": 2.4203516831387866,
+     "sap_z": 2.4930596451144886,
+     "fixed_z": 2.3907476719471927,
+     "precision": 0.0054670182242791635,
+     "depth": 442.19428568750277,
+     "catalogue": 2.3907476719471927
+    },
+    {
+     "id": 15,
+     "q": 9,
+     "n": 0,
+     "epoch": 875.2588098319702,
+     "index": 6185,
+     "local_start": 5628,
+     "local_end": 6699,
+     "channel": 3,
+     "size": 9017,
+     "z": 2.7361397049455842,
+     "weight": 0.005457477689280134,
+     "alt_z": 2.7266841759083866,
+     "sap_z": 3.5395120192589324,
+     "fixed_z": 2.495641233135526,
+     "precision": 0.005558217379502256,
+     "depth": 453.80116414201007,
+     "catalogue": 2.495641233135526
+    },
+    {
+     "id": 15,
+     "q": 15,
+     "n": 15,
+     "epoch": 1403.752731088297,
+     "index": 2877,
+     "local_start": 2273,
+     "local_end": 3277,
+     "channel": 83,
+     "size": 8354,
+     "z": 1.803855979761132,
+     "weight": 0.004455268619093517,
+     "alt_z": 1.799861569492389,
+     "sap_z": 1.8035466421776496,
+     "fixed_z": 2.003497095804626,
+     "precision": 0.004549802411323297,
+     "depth": 436.3656129950645,
+     "catalogue": 2.003497095804626
+    },
+    {
+     "id": 15,
+     "q": 15,
+     "n": 16,
+     "epoch": 1438.985659172052,
+     "index": 5373,
+     "local_start": 4968,
+     "local_end": 5979,
+     "channel": 83,
+     "size": 8354,
+     "z": 2.1932445390261734,
+     "weight": 0.004453637711387974,
+     "alt_z": 2.1926178401460845,
+     "sap_z": 1.3646200810342484,
+     "fixed_z": 2.1355379714183664,
+     "precision": 0.004530965370306742,
+     "depth": 467.2878487606637,
+     "catalogue": 2.1355379714183664
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 16,
+   "key": "8120608_linear_dip_control",
+   "KIC": 8120608,
+   "kind": "retrospective",
+   "sign": 1,
+   "P": 129.94868846417057,
+   "E": 826.5417636669273,
+   "events": 2,
+   "quarters": 2,
+   "channel_count": 2,
+   "active": false,
+   "same": {
+    "label": "dimming",
+    "z": 3.958750997082638,
+    "sap": 4.978910380984582,
+    "alt": 3.9670076129452134,
+    "fixed": 4.1531485517331,
+    "omit_event": 1.666180911135275,
+    "omit_quarter": 1.666180911135275,
+    "max_event": 0.7447492736429847,
+    "max_quarter": 0.7447492736429846,
+    "bonferroni": 0.14013748795293607,
+    "log_predictive_vs_zero": 9.905617734553879,
+    "phase": {
+     "quarter": {
+      "count": 571,
+      "draws": 131071,
+      "p": 0.004364013671875,
+      "upper": 0.004798656345269052
+     },
+     "local": {
+      "count": 754,
+      "draws": 131071,
+      "p": 0.00576019287109375,
+      "upper": 0.006257527339597577
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 102,
+      "draws": 131071,
+      "p": 0.00078582763671875,
+      "upper": 0.0009770001339736677
+     },
+     "local": {
+      "count": 61,
+      "draws": 131071,
+      "p": 0.0004730224609375,
+      "upper": 0.0006238355724322411
+     }
+    },
+    "fail": [
+     "opportunity",
+     "z",
+     "bonferroni"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -3.958750997082638,
+    "sap": -4.978910380984582,
+    "alt": -3.9670076129452134,
+    "fixed": -4.1531485517331,
+    "omit_event": -3.707996993860512,
+    "omit_quarter": -3.707996993860512,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -16.683067302045885,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "opportunity",
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": 4.733807315918243,
+   "known_events": 2,
+   "forecast_z": [
+    3.374064322332234,
+    4.453479961250427,
+    5.498693893437147
+   ],
+   "chance_nominal": 0.0,
+   "events_detail": [
+    {
+     "id": 16,
+     "q": 7,
+     "n": -1,
+     "epoch": 696.5930752027567,
+     "index": 4488,
+     "local_start": 4048,
+     "local_end": 4874,
+     "channel": 1,
+     "size": 6115,
+     "z": 1.666180911135275,
+     "weight": 0.005859960225511727,
+     "alt_z": 1.6637530461583054,
+     "sap_z": 3.211193090052259,
+     "fixed_z": 1.8563310539435638,
+     "precision": 0.005986968221792733,
+     "depth": 308.6965067627996,
+     "catalogue": 2.2917320872068796
+    },
+    {
+     "id": 16,
+     "q": 9,
+     "n": 0,
+     "epoch": 826.5417636669273,
+     "index": 1377,
+     "local_start": 983,
+     "local_end": 1833,
+     "channel": 81,
+     "size": 7369,
+     "z": 3.707996993860512,
+     "weight": 0.007682818105479582,
+     "alt_z": 3.7202330165605306,
+     "sap_z": 3.81259777605425,
+     "fixed_z": 3.8074531255374318,
+     "precision": 0.0077661214263794985,
+     "depth": 491.7603815186059,
+     "catalogue": 4.205641683724581
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  },
+  {
+   "id": 17,
+   "key": "10027247_linear_dip_control",
+   "KIC": 10027247,
+   "kind": "retrospective",
+   "sign": 1,
+   "P": 86.82710771306579,
+   "E": 883.9090681041406,
+   "events": 4,
+   "quarters": 4,
+   "channel_count": 3,
+   "active": true,
+   "same": {
+    "label": "dimming",
+    "z": 4.015377880222175,
+    "sap": 4.316434825552261,
+    "alt": 4.011538245563462,
+    "fixed": 3.912367660667412,
+    "omit_event": 3.2788749921692735,
+    "omit_quarter": 3.2788749921692735,
+    "max_event": 0.27957759566864804,
+    "max_quarter": 0.27957759566864804,
+    "bonferroni": 0.1103921611631726,
+    "log_predictive_vs_zero": 6.699330343834064,
+    "phase": {
+     "quarter": {
+      "count": 491,
+      "draws": 131071,
+      "p": 0.003753662109375,
+      "upper": 0.004157701700576245
+     },
+     "local": {
+      "count": 646,
+      "draws": 131071,
+      "p": 0.00493621826171875,
+      "upper": 0.005397633788366796
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 87,
+      "draws": 131071,
+      "p": 0.00067138671875,
+      "upper": 0.0008489368636739041
+     },
+     "local": {
+      "count": 43,
+      "draws": 131071,
+      "p": 0.000335693359375,
+      "upper": 0.00046447651919824355
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni"
+    ],
+    "passed": false
+   },
+   "opposite": {
+    "label": "brightening",
+    "z": -4.015377880222175,
+    "sap": -4.316434825552261,
+    "alt": -4.011538245563462,
+    "fixed": -3.912367660667412,
+    "omit_event": -3.703893002045362,
+    "omit_quarter": -3.703893002045362,
+    "max_event": null,
+    "max_quarter": null,
+    "bonferroni": 1.0,
+    "log_predictive_vs_zero": -31.846915898687005,
+    "phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "one_sign_phase": {
+     "quarter": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     },
+     "local": {
+      "count": 131071,
+      "draws": 131071,
+      "p": 1.0,
+      "upper": 1.0
+     }
+    },
+    "fail": [
+     "z",
+     "bonferroni",
+     "both_phase_tests",
+     "event_fraction",
+     "quarter_fraction",
+     "omit_event",
+     "omit_quarter",
+     "alternate_clock",
+     "point",
+     "sap",
+     "predictive"
+    ],
+    "passed": false
+   },
+   "high_negative": false,
+   "opposite_stronger": false,
+   "known_z": 4.262894816622063,
+   "known_events": 4,
+   "forecast_z": [
+    5.120900578655011,
+    6.024856043997479,
+    6.959364077557378
+   ],
+   "chance_nominal": 0.9022972047134614,
+   "events_detail": [
+    {
+     "id": 17,
+     "q": 4,
+     "n": -6,
+     "epoch": 362.9464218257459,
+     "index": 995,
+     "local_start": 0,
+     "local_end": 1135,
+     "channel": 33,
+     "size": 7902,
+     "z": 1.6516797701029584,
+     "weight": 0.004699739399359172,
+     "alt_z": 1.6462324246154652,
+     "sap_z": 1.4296356401170207,
+     "fixed_z": 1.5163028504296334,
+     "precision": 0.004765685078600974,
+     "depth": 320.8046211824634,
+     "catalogue": 1.6918524092642613
+    },
+    {
+     "id": 17,
+     "q": 6,
+     "n": -3,
+     "epoch": 623.4277449649433,
+     "index": 7791,
+     "local_start": 6618,
+     "local_end": 7793,
+     "channel": 49,
+     "size": 8331,
+     "z": 2.371357876968896,
+     "weight": 0.004076439103775153,
+     "alt_z": 2.364959340689125,
+     "sap_z": 3.136738070283698,
+     "fixed_z": 2.311292681293124,
+     "precision": 0.004106329133753434,
+     "depth": 570.2870428610362,
+     "catalogue": 2.4673883027616537
+    },
+    {
+     "id": 17,
+     "q": 9,
+     "n": 0,
+     "epoch": 883.9090681041406,
+     "index": 7052,
+     "local_start": 6720,
+     "local_end": 7705,
+     "channel": 77,
+     "size": 8982,
+     "z": 1.7317236693060152,
+     "weight": 0.004710225322702827,
+     "alt_z": 1.7244807828760431,
+     "sap_z": 1.776096517983293,
+     "fixed_z": 1.7341252458821446,
+     "precision": 0.004867791299435601,
+     "depth": 356.18476760427393,
+     "catalogue": 2.082090064845649
+    },
+    {
+     "id": 17,
+     "q": 13,
+     "n": 4,
+     "epoch": 1231.2174989564037,
+     "index": 4193,
+     "local_start": 4146,
+     "local_end": 5272,
+     "channel": 77,
+     "size": 7987,
+     "z": 2.3845120128533592,
+     "weight": 0.004164065118184652,
+     "alt_z": 2.3969611833883184,
+     "sap_z": 2.475122390692519,
+     "fixed_z": 2.374586887740797,
+     "precision": 0.004204016575202536,
+     "depth": 564.5659067410464,
+     "catalogue": 2.374586887740797
+    }
+   ],
+   "recovered": false,
+   "science_review": false
+  }
+ ],
+ "phase_summary": {
+  "quarter_both": {
+   "sha256": "2021b9f0c4e614fb59f883df0150b6a27d82ac24a4a1119c1fc76b6e6fd70b5f",
+   "observed": 4.092817694543897,
+   "quantiles": [
+    2.0490271338885835,
+    2.8130126321496225,
+    3.0787104878371903,
+    3.659154275244661,
+    4.530748112712906,
+    7.1137078821346496
+   ]
+  },
+  "quarter_dimming": {
+   "sha256": "e4048b04e2fc53bf4fa56806ba7afd5e99b57614c5572aab814dbbd46cfb6b2a",
+   "observed": 4.092817694543897,
+   "quantiles": [
+    1.6708251933436313,
+    2.4826900530755402,
+    2.736434675000366,
+    3.2595814215072116,
+    3.886417407399735,
+    4.734028050730502
+   ]
+  },
+  "quarter_brightening": {
+   "sha256": "9a2d0d2ff12f7342941f3fdb244d05e2b12f78ece464facaacd55504ab8096d4",
+   "observed": 1.6923522983630575,
+   "quantiles": [
+    1.7282091872165202,
+    2.607304621866892,
+    2.903391991569669,
+    3.5507842923788444,
+    4.513945910164236,
+    7.1137078821346496
+   ]
+  },
+  "local_both": {
+   "sha256": "c7bc5fbeff00b56fa5d1e56ed2fcff4146ddaf9a4f11b1bc36eb67e72805f011",
+   "observed": 4.092817694543897,
+   "quantiles": [
+    2.0143625982368647,
+    2.799343096325807,
+    3.080724198411529,
+    3.738088972470012,
+    4.6266161962341865,
+    6.570377269162386
+   ]
+  },
+  "local_dimming": {
+   "sha256": "24e3171d102701c47dca95f58b6c43974239eb6c0a5c933d554f258e958101cf",
+   "observed": 4.092817694543897,
+   "quantiles": [
+    1.6551411969596774,
+    2.4452070567882953,
+    2.693446332758402,
+    3.1962748438264086,
+    3.7797461743328014,
+    5.141163018429941
+   ]
+  },
+  "local_brightening": {
+   "sha256": "eca476bade1676eae264de2a6b18a1d3d097e65788e7177b11f11e5ddca4006b",
+   "observed": 1.6923522983630575,
+   "quantiles": [
+    1.6834894671649043,
+    2.6014131352908882,
+    2.9240372759452997,
+    3.684585805257536,
+    4.620570215021309,
+    6.570377269162386
+   ]
+  }
+ },
+ "exposure": [
+  {
+   "KIC": 4140528,
+   "q": 2,
+   "slots": [
+    [
+     2,
+     -9
+    ]
+   ],
+   "eligible": [
+    [
+     2,
+     -9,
+     0.8864830918260771,
+     0.001939626890572343
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8683,
+   "common": 7558,
+   "support": "6d1de5bdfb470f8ce31dadaf2a73b93aa160ba9f8588f49e36f7f14898b01a3f"
+  },
+  {
+   "KIC": 4140528,
+   "q": 5,
+   "slots": [
+    [
+     2,
+     -5
+    ]
+   ],
+   "eligible": [
+    [
+     2,
+     -5,
+     0.8570419525556496,
+     0.0020911044763203836
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9173,
+   "common": 8519,
+   "support": "75d70a9ec99964acc29d114ea7ce4baf3ef69a95b89fd00389b3b7370e9ba00a"
+  },
+  {
+   "KIC": 4140528,
+   "q": 8,
+   "slots": [
+    [
+     2,
+     -1
+    ]
+   ],
+   "eligible": [
+    [
+     2,
+     -1,
+     0.9164731244319391,
+     0.002315754389928489
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 6555,
+   "common": 5285,
+   "support": "a0c33d7fb685257277a380dbe504316b0870b0a0896e9745ef08a5fc474d6cb6"
+  },
+  {
+   "KIC": 4140528,
+   "q": 15,
+   "slots": [
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ]
+   ],
+   "eligible": [
+    [
+     2,
+     8,
+     0.8917220546591783,
+     0.001987699593095783
+    ],
+    [
+     2,
+     9,
+     0.8547823253444269,
+     0.001911641617378817
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9557,
+   "common": 8163,
+   "support": "f8047658c06410e6b97767ac0b60b55956a1adf7ebcde9878e470d2a154ceefe"
+  },
+  {
+   "KIC": 5002836,
+   "q": 4,
+   "slots": [
+    [
+     3,
+     -9
+    ],
+    [
+     3,
+     -8
+    ]
+   ],
+   "eligible": [
+    [
+     3,
+     -9,
+     0.790172340339635,
+     0.012772016887415402
+    ],
+    [
+     3,
+     -8,
+     0.8134015522400754,
+     0.013152847014035702
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8791,
+   "common": 7896,
+   "support": "116b378871b997c62da03a9966cf1769a8875e20a7882bb8f5419ba79b34ae98"
+  },
+  {
+   "KIC": 5002836,
+   "q": 7,
+   "slots": [
+    [
+     3,
+     -4
+    ],
+    [
+     3,
+     -3
+    ]
+   ],
+   "eligible": [
+    [
+     3,
+     -4,
+     0.8494657339044082,
+     0.017588337749790038
+    ]
+   ],
+   "omitted": [
+    [
+     3,
+     -3,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8747,
+   "common": 7913,
+   "support": "3e3103eb490c1c728e80f80b70b5aa6ee5eb8ef247e0f7d841b4d50907104a42"
+  },
+  {
+   "KIC": 5002836,
+   "q": 10,
+   "slots": [
+    [
+     3,
+     1
+    ]
+   ],
+   "eligible": [
+    [
+     3,
+     1,
+     0.8826273966317206,
+     0.015307683437296531
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9143,
+   "common": 7888,
+   "support": "88eec56c7371940b8d478525b6a6c8adcf4215783065267f4417f754f3f7f16e"
+  },
+  {
+   "KIC": 5002836,
+   "q": 15,
+   "slots": [
+    [
+     3,
+     9
+    ]
+   ],
+   "eligible": [],
+   "omitted": [
+    [
+     3,
+     9,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 9557,
+   "common": 8645,
+   "support": "97c1d93e4152502d09bb902c5f79d640aa8990f14d48c5821fdf3ccb5cc72c98"
+  },
+  {
+   "KIC": 5180528,
+   "q": 3,
+   "slots": [
+    [
+     4,
+     -5
+    ]
+   ],
+   "eligible": [
+    [
+     4,
+     -5,
+     0.8880740925722147,
+     0.0034522876067313094
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8737,
+   "common": 7843,
+   "support": "236b7e1351f4dc1a93f43a22fe6b2a71fac0d8a6d69fd56d32721290225c7370"
+  },
+  {
+   "KIC": 5180528,
+   "q": 6,
+   "slots": [
+    [
+     4,
+     -2
+    ]
+   ],
+   "eligible": [
+    [
+     4,
+     -2,
+     0.939581008480665,
+     0.003973447710857473
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8793,
+   "common": 8139,
+   "support": "05275fb4cf216713b2e118696dff8d35134b0e0092e515fe16f77a4f3daadc3e"
+  },
+  {
+   "KIC": 5180528,
+   "q": 9,
+   "slots": [
+    [
+     4,
+     0
+    ]
+   ],
+   "eligible": [
+    [
+     4,
+     0,
+     0.9624213993899856,
+     0.00396585324229732
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9533,
+   "common": 8899,
+   "support": "9a8e22bba2a98d9ea89896f187706ddd2d9ecdb2d752fa833d08b7727dbfeb55"
+  },
+  {
+   "KIC": 5180528,
+   "q": 12,
+   "slots": [
+    [
+     4,
+     3
+    ]
+   ],
+   "eligible": [
+    [
+     4,
+     3,
+     0.9705486866215343,
+     0.003895807944781732
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8079,
+   "common": 6361,
+   "support": "a666238d76713f602d223044c896b04fd2378d803a5e0b8b77fe01395f824249"
+  },
+  {
+   "KIC": 5442725,
+   "q": 2,
+   "slots": [
+    [
+     5,
+     -21
+    ],
+    [
+     5,
+     -20
+    ],
+    [
+     5,
+     -19
+    ]
+   ],
+   "eligible": [
+    [
+     5,
+     -21,
+     0.9260313616265358,
+     0.0055630892287394035
+    ],
+    [
+     5,
+     -20,
+     0.9183042410865763,
+     0.005498227735758649
+    ],
+    [
+     5,
+     -19,
+     0.9158274629002895,
+     0.005465658184843656
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8683,
+   "common": 7442,
+   "support": "2abbf5ebff8453f7b516b20b0f81b12b392f7d48fb560d770255dd9b486fbf5f"
+  },
+  {
+   "KIC": 5442725,
+   "q": 7,
+   "slots": [
+    [
+     5,
+     -6
+    ],
+    [
+     5,
+     -5
+    ]
+   ],
+   "eligible": [
+    [
+     5,
+     -5,
+     0.8626415660684601,
+     0.01211454020385957
+    ]
+   ],
+   "omitted": [
+    [
+     5,
+     -6,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8747,
+   "common": 7838,
+   "support": "ebb792bdc6723ecf0948ca1f6420b59559e679863eaeb449b26236b7c7649992"
+  },
+  {
+   "KIC": 5442725,
+   "q": 14,
+   "slots": [
+    [
+     5,
+     14
+    ],
+    [
+     5,
+     15
+    ],
+    [
+     5,
+     16
+    ]
+   ],
+   "eligible": [
+    [
+     5,
+     14,
+     0.7620970330900851,
+     0.010612761511761158
+    ],
+    [
+     5,
+     15,
+     0.7718714160246152,
+     0.01074170671739157
+    ],
+    [
+     5,
+     16,
+     0.8136415883612352,
+     0.011234179962513262
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9511,
+   "common": 8177,
+   "support": "f767ffd7a354948bba0657732f5b9e0dea3f88dc9a5b1c993102a00203422eb3"
+  },
+  {
+   "KIC": 5442725,
+   "q": 16,
+   "slots": [
+    [
+     5,
+     20
+    ],
+    [
+     5,
+     21
+    ],
+    [
+     5,
+     22
+    ]
+   ],
+   "eligible": [
+    [
+     5,
+     20,
+     0.9419953153512581,
+     0.006053892895307346
+    ],
+    [
+     5,
+     22,
+     0.7790922938661686,
+     0.005081108317516009
+    ]
+   ],
+   "omitted": [
+    [
+     5,
+     21,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8403,
+   "common": 6782,
+   "support": "b52600a0bba9a75e3798cc0cb426b8099aa07869ca183e2a200fd97dbd09701e"
+  },
+  {
+   "KIC": 5514976,
+   "q": 2,
+   "slots": [
+    [
+     6,
+     -17
+    ],
+    [
+     6,
+     -16
+    ],
+    [
+     6,
+     -15
+    ]
+   ],
+   "eligible": [
+    [
+     6,
+     -17,
+     0.7084459998963549,
+     0.0019006952320870347
+    ],
+    [
+     6,
+     -16,
+     0.7633920906201411,
+     0.002034738756265603
+    ],
+    [
+     6,
+     -15,
+     0.8220518777148027,
+     0.0021672135541690703
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8683,
+   "common": 7609,
+   "support": "6cd5df7613aed13d9eaa93ff7b2efa8e7c75827fdee1459209b4727d3961b7ba"
+  },
+  {
+   "KIC": 5514976,
+   "q": 7,
+   "slots": [
+    [
+     6,
+     -5
+    ],
+    [
+     6,
+     -4
+    ],
+    [
+     6,
+     -3
+    ]
+   ],
+   "eligible": [
+    [
+     6,
+     -5,
+     0.7467706931110203,
+     0.0019823970914378355
+    ],
+    [
+     6,
+     -4,
+     0.7593839418166364,
+     0.0020014331491688556
+    ],
+    [
+     6,
+     -3,
+     0.7754581991919455,
+     0.002054840442229501
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8747,
+   "common": 7945,
+   "support": "afd8ad18242210e209fb67f5743ef3010de85f8f9048e41e378d5eec95954037"
+  },
+  {
+   "KIC": 5514976,
+   "q": 14,
+   "slots": [
+    [
+     6,
+     12
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     6,
+     14
+    ]
+   ],
+   "eligible": [
+    [
+     6,
+     12,
+     0.7281932673936218,
+     0.00200211238489347
+    ],
+    [
+     6,
+     13,
+     0.7768671559330643,
+     0.0021050855076493197
+    ],
+    [
+     6,
+     14,
+     0.8253550133404421,
+     0.00222128155973495
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9511,
+   "common": 8265,
+   "support": "c010dcfa70cbbce6c160582e338b10b1537649faf9348dbef0c9733d8ab1a4f7"
+  },
+  {
+   "KIC": 5603484,
+   "q": 3,
+   "slots": [
+    [
+     7,
+     -16
+    ],
+    [
+     7,
+     -15
+    ],
+    [
+     7,
+     -14
+    ],
+    [
+     8,
+     -16
+    ],
+    [
+     8,
+     -15
+    ],
+    [
+     8,
+     -14
+    ],
+    [
+     9,
+     -6
+    ]
+   ],
+   "eligible": [
+    [
+     7,
+     -16,
+     0.9312809446146096,
+     0.0025645924140028646
+    ],
+    [
+     7,
+     -15,
+     0.9373696451818693,
+     0.002579526638362399
+    ],
+    [
+     7,
+     -14,
+     0.9374564783825786,
+     0.002585677380878361
+    ],
+    [
+     8,
+     -16,
+     0.8994941704457934,
+     0.002485044204624597
+    ],
+    [
+     8,
+     -15,
+     0.8878854703991202,
+     0.0024524285588680738
+    ],
+    [
+     8,
+     -14,
+     0.8717787429073264,
+     0.002423813057493836
+    ],
+    [
+     9,
+     -6,
+     0.8951009172759258,
+     0.004058529473581092
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8737,
+   "common": 7670,
+   "support": "81095ccf21b30f074f446f692452f998416de35bf72b4e356ec2b002ca8d3e53"
+  },
+  {
+   "KIC": 5603484,
+   "q": 6,
+   "slots": [
+    [
+     7,
+     -8
+    ],
+    [
+     7,
+     -7
+    ],
+    [
+     7,
+     -6
+    ],
+    [
+     8,
+     -8
+    ],
+    [
+     8,
+     -7
+    ],
+    [
+     8,
+     -6
+    ],
+    [
+     9,
+     -3
+    ]
+   ],
+   "eligible": [
+    [
+     7,
+     -8,
+     0.9557084859091007,
+     0.0024232774806501717
+    ],
+    [
+     7,
+     -7,
+     0.9600909212380824,
+     0.0024323436636843245
+    ],
+    [
+     7,
+     -6,
+     0.9691498829958243,
+     0.002438686030590483
+    ],
+    [
+     8,
+     -8,
+     0.8167972553185132,
+     0.0021058122093551225
+    ],
+    [
+     8,
+     -7,
+     0.8158720544066419,
+     0.002105432170566917
+    ],
+    [
+     9,
+     -3,
+     0.8808871609729251,
+     0.003690435610096534
+    ]
+   ],
+   "omitted": [
+    [
+     8,
+     -6,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8793,
+   "common": 7864,
+   "support": "eebc1f5a0d85a85a5a3ceaaaf36c95a3ba1477ecc2e2a00c609d82fa80854e0a"
+  },
+  {
+   "KIC": 5603484,
+   "q": 12,
+   "slots": [
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     4
+    ]
+   ],
+   "eligible": [
+    [
+     7,
+     8,
+     0.9835798135290038,
+     0.002635281967714052
+    ],
+    [
+     7,
+     9,
+     0.9755752136191976,
+     0.0026177014490629267
+    ],
+    [
+     8,
+     8,
+     0.8046752352936377,
+     0.002189268295978034
+    ],
+    [
+     8,
+     9,
+     0.7948255274574745,
+     0.002173097319612844
+    ],
+    [
+     9,
+     4,
+     0.9162460749277155,
+     0.00393732804821336
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8085,
+   "common": 6090,
+   "support": "d6975a0011e5f3f8ebbce94add75eb05d743f383901b35658dbc4ac980ebfa68"
+  },
+  {
+   "KIC": 6444896,
+   "q": 9,
+   "slots": [
+    [
+     14,
+     -13
+    ],
+    [
+     14,
+     -12
+    ],
+    [
+     14,
+     -11
+    ],
+    [
+     14,
+     -10
+    ],
+    [
+     14,
+     -9
+    ]
+   ],
+   "eligible": [
+    [
+     14,
+     -13,
+     0.9560980431170912,
+     0.0007078383078304274
+    ],
+    [
+     14,
+     -12,
+     0.9600654851335825,
+     0.0007089725499628609
+    ],
+    [
+     14,
+     -11,
+     0.966738853920218,
+     0.0007110702840369037
+    ],
+    [
+     14,
+     -10,
+     0.9668990571343207,
+     0.0007123744154018015
+    ],
+    [
+     14,
+     -9,
+     0.9665236651077953,
+     0.0007147433495538287
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9533,
+   "common": 8299,
+   "support": "6a858f3dae6c8fc448615a608b91b68d9694f7d6cb8c64409885139068034b71"
+  },
+  {
+   "KIC": 6444896,
+   "q": 13,
+   "slots": [
+    [
+     14,
+     6
+    ],
+    [
+     14,
+     7
+    ],
+    [
+     14,
+     8
+    ],
+    [
+     14,
+     9
+    ],
+    [
+     14,
+     10
+    ]
+   ],
+   "eligible": [
+    [
+     14,
+     6,
+     0.9794764703661807,
+     0.000666136329336494
+    ],
+    [
+     14,
+     7,
+     0.9840518841194883,
+     0.0006684388734205682
+    ],
+    [
+     14,
+     8,
+     0.9839973798288703,
+     0.0006696847575906402
+    ],
+    [
+     14,
+     9,
+     0.9822348520272997,
+     0.000669674031289279
+    ],
+    [
+     14,
+     10,
+     0.9807219401324455,
+     0.0006697229408240218
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8839,
+   "common": 7278,
+   "support": "8a77ccb721ee1a395608dbbf92c01c43047a9195eb47b858ca711c8b18f0b81f"
+  },
+  {
+   "KIC": 6444896,
+   "q": 15,
+   "slots": [
+    [
+     14,
+     16
+    ],
+    [
+     14,
+     17
+    ],
+    [
+     14,
+     18
+    ],
+    [
+     14,
+     19
+    ],
+    [
+     14,
+     20
+    ]
+   ],
+   "eligible": [
+    [
+     14,
+     16,
+     0.94520225964715,
+     0.0002616347119437599
+    ],
+    [
+     14,
+     17,
+     0.9488507203629117,
+     0.0002614482203343766
+    ],
+    [
+     14,
+     19,
+     0.9499649366569531,
+     0.00026187233805574157
+    ],
+    [
+     14,
+     20,
+     0.9506083722648295,
+     0.00026220335802571115
+    ]
+   ],
+   "omitted": [
+    [
+     14,
+     18,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 9557,
+   "common": 7691,
+   "support": "7a0f236533839c5f0e068e69478ca08f4f266e14622825a90d9da102ec9ba8b3"
+  },
+  {
+   "KIC": 6497146,
+   "q": 4,
+   "slots": [
+    [
+     15,
+     -14
+    ],
+    [
+     15,
+     -13
+    ]
+   ],
+   "eligible": [
+    [
+     15,
+     -14,
+     0.9827646792336818,
+     0.006857558662597803
+    ],
+    [
+     15,
+     -13,
+     0.9899996006907913,
+     0.006862797587033748
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8791,
+   "common": 7456,
+   "support": "e0e4d240f215121380fde86d98a66c468351bc64c0684abbbc1e07db6cc82652"
+  },
+  {
+   "KIC": 6497146,
+   "q": 6,
+   "slots": [
+    [
+     15,
+     -9
+    ],
+    [
+     15,
+     -8
+    ],
+    [
+     15,
+     -7
+    ]
+   ],
+   "eligible": [
+    [
+     15,
+     -8,
+     0.9948696357882088,
+     0.004838284031217418
+    ],
+    [
+     15,
+     -7,
+     0.998928598118423,
+     0.00485091585878148
+    ]
+   ],
+   "omitted": [
+    [
+     15,
+     -9,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8779,
+   "common": 7819,
+   "support": "6eb136b9def70732616bd4b084d654426059ac040e672b805733476a0c5c2833"
+  },
+  {
+   "KIC": 6497146,
+   "q": 9,
+   "slots": [
+    [
+     15,
+     -1
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "eligible": [
+    [
+     15,
+     -1,
+     0.9903870605744648,
+     0.005474346542497769
+    ],
+    [
+     15,
+     0,
+     0.989507303615188,
+     0.005457477689280134
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9533,
+   "common": 9017,
+   "support": "0412bebf6b1ee3bdff5c02f38ba0c82399f9d21def7c46f8fd57ee4664bb67b9"
+  },
+  {
+   "KIC": 6497146,
+   "q": 15,
+   "slots": [
+    [
+     15,
+     15
+    ],
+    [
+     15,
+     16
+    ]
+   ],
+   "eligible": [
+    [
+     15,
+     15,
+     0.98399864646115,
+     0.004455268619093517
+    ],
+    [
+     15,
+     16,
+     0.9785061207304278,
+     0.004453637711387974
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9557,
+   "common": 8354,
+   "support": "6cbf258668b1c2712d112aec56fe37d7721e42ae94d199607cb2c050c373ce78"
+  },
+  {
+   "KIC": 7298281,
+   "q": 3,
+   "slots": [
+    [
+     10,
+     -14
+    ],
+    [
+     10,
+     -13
+    ]
+   ],
+   "eligible": [
+    [
+     10,
+     -14,
+     0.7574971590488516,
+     0.003952455474868529
+    ],
+    [
+     10,
+     -13,
+     0.7520261312885695,
+     0.003920402539369107
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8737,
+   "common": 7844,
+   "support": "386c63d4fac44f3aa8ee1ec44367de14e13d0c9f2229adfae8cb0e226aabd626"
+  },
+  {
+   "KIC": 7298281,
+   "q": 5,
+   "slots": [
+    [
+     10,
+     -10
+    ],
+    [
+     10,
+     -9
+    ]
+   ],
+   "eligible": [
+    [
+     10,
+     -10,
+     0.8221943850135404,
+     0.00412210878392344
+    ],
+    [
+     10,
+     -9,
+     0.8563857402349319,
+     0.004280287597518981
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9173,
+   "common": 8470,
+   "support": "932c31d050b978a5f6d395031f38af32a66a6728d22038f2031dd81630389c3d"
+  },
+  {
+   "KIC": 7298281,
+   "q": 8,
+   "slots": [
+    [
+     10,
+     -3
+    ],
+    [
+     10,
+     -2
+    ]
+   ],
+   "eligible": [
+    [
+     10,
+     -3,
+     0.8390387783469229,
+     0.004090521505501912
+    ],
+    [
+     10,
+     -2,
+     0.8183925407405338,
+     0.004024174095438961
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 6555,
+   "common": 5899,
+   "support": "5363497bc7e5aa1d82abc41ea8c5b775c0eb8a00d9cec54f4f101cbeafa822de"
+  },
+  {
+   "KIC": 7298281,
+   "q": 14,
+   "slots": [
+    [
+     10,
+     10
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "eligible": [
+    [
+     10,
+     10,
+     0.7935561314908672,
+     0.004135461579162947
+    ],
+    [
+     10,
+     11,
+     0.6837813080148049,
+     0.0036430809502865065
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9511,
+   "common": 8230,
+   "support": "8c6c706113cbe3988efe4074deeaa117cc5e20b02c34ccc4628d5bc639c610e5"
+  },
+  {
+   "KIC": 8120608,
+   "q": 2,
+   "slots": [
+    [
+     16,
+     -5
+    ]
+   ],
+   "eligible": [],
+   "omitted": [
+    [
+     16,
+     -5,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8683,
+   "common": 5644,
+   "support": "c6eb6453c642fb3b12884f187175feb236e4f105050a847178bea1df1042e49f"
+  },
+  {
+   "KIC": 8120608,
+   "q": 7,
+   "slots": [
+    [
+     16,
+     -1
+    ]
+   ],
+   "eligible": [
+    [
+     16,
+     -1,
+     0.971659203336274,
+     0.005859960225511727
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8747,
+   "common": 6115,
+   "support": "5f2a2a376471b953a07271faa4a319854db4f9b4c146be33f4f4dff665c6a50f"
+  },
+  {
+   "KIC": 8120608,
+   "q": 9,
+   "slots": [
+    [
+     16,
+     0
+    ]
+   ],
+   "eligible": [
+    [
+     16,
+     0,
+     0.9712612558003126,
+     0.007682818105479582
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9533,
+   "common": 7369,
+   "support": "43f393a8d9545d87ba48346971f806b566932ad3dce128867f30b943e177b55e"
+  },
+  {
+   "KIC": 8120608,
+   "q": 12,
+   "slots": [],
+   "eligible": [],
+   "omitted": [],
+   "status": "empty"
+  },
+  {
+   "KIC": 8685007,
+   "q": 3,
+   "slots": [
+    [
+     11,
+     -14
+    ],
+    [
+     11,
+     -13
+    ]
+   ],
+   "eligible": [
+    [
+     11,
+     -14,
+     0.9156050714466598,
+     0.004258777378955201
+    ]
+   ],
+   "omitted": [
+    [
+     11,
+     -13,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8737,
+   "common": 7725,
+   "support": "a7f4ad3fd83bef15084df0130125359afe762c094e0be6f706a3aa1723ed1a88"
+  },
+  {
+   "KIC": 8685007,
+   "q": 10,
+   "slots": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "eligible": [],
+   "omitted": [
+    [
+     11,
+     2,
+     "center outside common support"
+    ],
+    [
+     11,
+     3,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 9143,
+   "common": 5680,
+   "support": "909d62d60c983781cc3b0dbab9b7d4a0d4f8740b96effdfc207bff3f612e65b9"
+  },
+  {
+   "KIC": 8685007,
+   "q": 13,
+   "slots": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     10
+    ]
+   ],
+   "eligible": [
+    [
+     11,
+     9,
+     0.7794438002868486,
+     0.003907976922981507
+    ],
+    [
+     11,
+     10,
+     0.8008639308884122,
+     0.0039714415970744646
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8839,
+   "common": 7727,
+   "support": "562b2b56160765f18d3b442f3988c52a04ffb62a8102db77f3ef5391a2855613"
+  },
+  {
+   "KIC": 8685007,
+   "q": 16,
+   "slots": [
+    [
+     11,
+     16
+    ],
+    [
+     11,
+     17
+    ]
+   ],
+   "eligible": [
+    [
+     11,
+     17,
+     0.8409273065769598,
+     0.003933860991679381
+    ]
+   ],
+   "omitted": [
+    [
+     11,
+     16,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8403,
+   "common": 6951,
+   "support": "9e102d228140e927d1b505b7a2241054aaa9c99f9cf5fd81940f726af72e0419"
+  },
+  {
+   "KIC": 9991488,
+   "q": 4,
+   "slots": [
+    [
+     12,
+     -9
+    ],
+    [
+     12,
+     -8
+    ],
+    [
+     13,
+     -7
+    ]
+   ],
+   "eligible": [
+    [
+     12,
+     -9,
+     0.8864192799628771,
+     0.005028966204927663
+    ],
+    [
+     12,
+     -8,
+     0.8814435324460521,
+     0.004997536771591074
+    ],
+    [
+     13,
+     -7,
+     0.8751819800900846,
+     0.0056424712699598666
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8791,
+   "common": 7764,
+   "support": "e2e8cd034a83ca92478a50825c0113920c2538408bb9a722e720c53f050101f4"
+  },
+  {
+   "KIC": 9991488,
+   "q": 7,
+   "slots": [
+    [
+     12,
+     -4
+    ],
+    [
+     12,
+     -3
+    ],
+    [
+     13,
+     -3
+    ]
+   ],
+   "eligible": [
+    [
+     12,
+     -3,
+     0.8982116272568382,
+     0.005032410803873156
+    ]
+   ],
+   "omitted": [
+    [
+     12,
+     -4,
+     "center outside common support"
+    ],
+    [
+     13,
+     -3,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8747,
+   "common": 7537,
+   "support": "f8c9c3960d22f80834bce314878580dc54d992c0cecd5338a5185c0b9cabbc31"
+  },
+  {
+   "KIC": 9991488,
+   "q": 10,
+   "slots": [
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ]
+   ],
+   "eligible": [
+    [
+     12,
+     1,
+     0.8726919188360348,
+     0.004590639799837051
+    ],
+    [
+     13,
+     1,
+     0.9732157619771081,
+     0.005693028142011567
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9143,
+   "common": 7799,
+   "support": "b39f7f919615f15488b7913bf7d71a22d4733f1022650c725544472bde525b2a"
+  },
+  {
+   "KIC": 9991488,
+   "q": 13,
+   "slots": [
+    [
+     12,
+     6
+    ],
+    [
+     13,
+     5
+    ]
+   ],
+   "eligible": [
+    [
+     12,
+     6,
+     0.8371865520619868,
+     0.004314176669105148
+    ],
+    [
+     13,
+     5,
+     0.975797234690912,
+     0.005386751977345983
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8839,
+   "common": 7923,
+   "support": "57c82e44b654bca746e48509e140d39482ed2bf93f4b46d63c409dff633e1f56"
+  },
+  {
+   "KIC": 10027247,
+   "q": 4,
+   "slots": [
+    [
+     17,
+     -6
+    ]
+   ],
+   "eligible": [
+    [
+     17,
+     -6,
+     0.9882520007422972,
+     0.004699739399359172
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8791,
+   "common": 7902,
+   "support": "d8fd9f0760ae1d1853ca29be10368a6369afe338b0a06c5a3e5b08b466623ee7"
+  },
+  {
+   "KIC": 10027247,
+   "q": 6,
+   "slots": [
+    [
+     17,
+     -3
+    ]
+   ],
+   "eligible": [
+    [
+     17,
+     -3,
+     0.987100412957744,
+     0.004076439103775153
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8793,
+   "common": 8331,
+   "support": "a435e0595f47ef7cf1f4e4f80c894ba28667f85159d8b1d753b4be03ed438f7f"
+  },
+  {
+   "KIC": 10027247,
+   "q": 9,
+   "slots": [
+    [
+     17,
+     0
+    ]
+   ],
+   "eligible": [
+    [
+     17,
+     0,
+     0.9922751094136212,
+     0.004710225322702827
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9533,
+   "common": 8982,
+   "support": "81ff061abb4b5fa767c53499744ea54320ad099c2ef94ed33c9b02a3f341c611"
+  },
+  {
+   "KIC": 10027247,
+   "q": 13,
+   "slots": [
+    [
+     17,
+     4
+    ]
+   ],
+   "eligible": [
+    [
+     17,
+     4,
+     0.9820107775334348,
+     0.004164065118184652
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8839,
+   "common": 7987,
+   "support": "803797e6c4dbc687b46b328c2b14b92c8adac94f03ec934af5d096ba44f5f9f1"
+  },
+  {
+   "KIC": 10426116,
+   "q": 2,
+   "slots": [
+    [
+     0,
+     -7
+    ]
+   ],
+   "eligible": [
+    [
+     0,
+     -7,
+     0.8513162671893706,
+     0.002330228171300356
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8683,
+   "common": 7628,
+   "support": "9d387336fa232f136e972f42bebb811e73c949e9689691779ca8c8745d199d1e"
+  },
+  {
+   "KIC": 10426116,
+   "q": 4,
+   "slots": [
+    [
+     0,
+     -5
+    ]
+   ],
+   "eligible": [],
+   "omitted": [
+    [
+     0,
+     -5,
+     "center outside common support"
+    ]
+   ],
+   "status": "ok",
+   "calendar": 8791,
+   "common": 7901,
+   "support": "d801427174408895ccfa064aa310160f5ae21a036b9aca0af6a1d7c35e7240ae"
+  },
+  {
+   "KIC": 10426116,
+   "q": 9,
+   "slots": [
+    [
+     0,
+     0
+    ]
+   ],
+   "eligible": [
+    [
+     0,
+     0,
+     0.8664669309901636,
+     0.0025568124527085155
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9533,
+   "common": 9072,
+   "support": "bcd7ade4b1d72cc3a58f1fb7503a25ad14a09597a94fc49c81d7e05615e1152d"
+  },
+  {
+   "KIC": 10426116,
+   "q": 14,
+   "slots": [
+    [
+     0,
+     5
+    ]
+   ],
+   "eligible": [
+    [
+     0,
+     5,
+     0.8625710926070961,
+     0.0023049643391827904
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9511,
+   "common": 8342,
+   "support": "e9e386225d1eeec7219f82817ca38c88a905fc376fc08ca7b12b4b386a002504"
+  },
+  {
+   "KIC": 11013072,
+   "q": 2,
+   "slots": [
+    [
+     1,
+     -6
+    ]
+   ],
+   "eligible": [
+    [
+     1,
+     -6,
+     0.6526821198652019,
+     0.001658658345085108
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8683,
+   "common": 7346,
+   "support": "cfcfca09399ddff37e592c27b6412aa1ecf699ab99d447146ac44076937b5c3f"
+  },
+  {
+   "KIC": 11013072,
+   "q": 5,
+   "slots": [
+    [
+     1,
+     -3
+    ]
+   ],
+   "eligible": [
+    [
+     1,
+     -3,
+     0.8564258362226864,
+     0.002158702182441003
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 9173,
+   "common": 8341,
+   "support": "0bd17bcbf7e79536560d8fec243d5f110079ebcb39d8f211916cb84b863e8f0f"
+  },
+  {
+   "KIC": 11013072,
+   "q": 11,
+   "slots": [],
+   "eligible": [],
+   "omitted": [],
+   "status": "empty"
+  },
+  {
+   "KIC": 11013072,
+   "q": 16,
+   "slots": [
+    [
+     1,
+     6
+    ]
+   ],
+   "eligible": [
+    [
+     1,
+     6,
+     0.7537720590747997,
+     0.002070735508963847
+    ]
+   ],
+   "omitted": [],
+   "status": "ok",
+   "calendar": 8403,
+   "common": 6999,
+   "support": "f9517f38fc030e7c1112167185cefacec887e76dd332794de118016c1b38abcc"
+  }
+ ],
+ "lock": "d34cb91fa1348b5a286a3fd41e86737707fb4084c0f15026498b22e71acbc198"
+}

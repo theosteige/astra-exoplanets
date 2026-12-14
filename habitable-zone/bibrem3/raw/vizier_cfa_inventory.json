@@ -1,0 +1,165 @@
+{
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "policy": "VizieR CfA presence check with -out=_r,_tabname ONLY (zero scientific data columns fetched)",
+  "batches": {
+    "batch1_astro_gaia_stellar": [
+      "I/355/gaiadr3",
+      "I/358/vclassre",
+      "IV/39/tic82",
+      "J/MNRAS/506/2269",
+      "J/A+A/657/A7",
+      "V/133/kic",
+      "J/ApJS/211/2",
+      "J/ApJS/229/30",
+      "J/ApJ/866/99",
+      "J/AJ/159/280",
+      "J/AJ/160/108",
+      "B/vsx/vsx"
+    ],
+    "batch2_koi_validation": [
+      "J/ApJS/235/38",
+      "J/ApJS/224/12",
+      "J/ApJS/217/31",
+      "J/ApJS/217/16",
+      "J/ApJS/210/19",
+      "J/ApJS/204/24",
+      "J/ApJ/784/45",
+      "J/ApJ/822/86",
+      "J/ApJ/926/120",
+      "J/AJ/155/94"
+    ],
+    "batch3_single_alt_eb_artifact": [
+      "J/AJ/152/206",
+      "J/ApJ/822/2",
+      "J/AJ/157/218",
+      "J/AJ/157/248",
+      "J/ApJ/815/127",
+      "J/AJ/159/248",
+      "J/AJ/159/124",
+      "J/MNRAS/429/2001",
+      "J/A+A/555/A58",
+      "J/AJ/147/119",
+      "J/AJ/151/68",
+      "J/MNRAS/469/3802"
+    ],
+    "batch4_rot_var_imaging_limits": [
+      "J/ApJS/211/24",
+      "J/ApJS/244/21",
+      "J/ApJS/255/17",
+      "J/ApJ/801/3",
+      "J/A+A/560/A4",
+      "J/A+A/635/A43",
+      "J/A+A/529/A89",
+      "J/AJ/153/71",
+      "J/AJ/153/66",
+      "J/AJ/155/161",
+      "J/AJ/156/83",
+      "J/AJ/152/8",
+      "J/ApJ/791/35",
+      "J/AJ/152/18",
+      "J/AJ/153/117"
+    ]
+  },
+  "targets": {
+    "KIC_9114614": {
+      "coord": "299.5670953 +45.4735302",
+      "table_count": 4,
+      "hits": [
+        {
+          "table": "I/355/gaiadr3,I/358/vclassre,IV/39/tic82,J/MNRAS/506/2269,J/A+A/657/A7,V/133/kic,J/ApJS/211/2,J/ApJS/229/30,J/ApJ/866/99,J/AJ/159/280,J/AJ/160/108,B/vsx/vsx",
+          "title": "Catalog(s) in vizier defined by: -source=I/355/gaiadr3,I/358/vclassre,IV/39/tic82,J/MNRAS/506/2269,J/A+A/657/A7,V/133/kic,J/ApJS/211/2,J/ApJS/229/30,J/ApJ/866/99,J/AJ/159/280,J/AJ/160/108,B/vsx/vsx",
+          "sep_arcsec": 0.153,
+          "source_query": "batch1_astro_gaia_stellar"
+        },
+        {
+          "table": "J/ApJS/211/24,J/ApJS/244/21,J/ApJS/255/17,J/ApJ/801/3,J/A+A/560/A4,J/A+A/635/A43,J/A+A/529/A89,J/AJ/153/71,J/AJ/153/66,J/AJ/155/161,J/AJ/156/83,J/AJ/152/8,J/ApJ/791/35,J/AJ/152/18,J/AJ/153/117",
+          "title": "Catalog(s) in vizier defined by: -source=J/ApJS/211/24,J/ApJS/244/21,J/ApJS/255/17,J/ApJ/801/3,J/A+A/560/A4,J/A+A/635/A43,J/A+A/529/A89,J/AJ/153/71,J/AJ/153/66,J/AJ/155/161,J/AJ/156/83,J/AJ/152/8,J/ApJ/791/35,J/AJ/152/18,J/AJ/153/117",
+          "sep_arcsec": 0.11,
+          "source_query": "batch4_rot_var_imaging_limits"
+        },
+        {
+          "table": "J/ApJS/235/38,J/ApJS/224/12,J/ApJS/217/31,J/ApJS/217/16,J/ApJS/210/19,J/ApJS/204/24,J/ApJ/784/45,J/ApJ/822/86,J/ApJ/926/120,J/AJ/155/94",
+          "title": "Catalog(s) in vizier defined by: -source=J/ApJS/235/38,J/ApJS/224/12,J/ApJS/217/31,J/ApJS/217/16,J/ApJS/210/19,J/ApJS/204/24,J/ApJ/784/45,J/ApJ/822/86,J/ApJ/926/120,J/AJ/155/94",
+          "sep_arcsec": 0.11,
+          "source_query": "batch2_koi_validation"
+        },
+        {
+          "table": "allVizieR",
+          "title": "all VizieR catalogues",
+          "sep_arcsec": 0.11,
+          "source_query": "words:KOI"
+        }
+      ],
+      "errors": []
+    },
+    "KIC_8282651": {
+      "coord": "284.1077688 +44.2458313",
+      "table_count": 5,
+      "hits": [
+        {
+          "table": "I/355/gaiadr3,I/358/vclassre,IV/39/tic82,J/MNRAS/506/2269,J/A+A/657/A7,V/133/kic,J/ApJS/211/2,J/ApJS/229/30,J/ApJ/866/99,J/AJ/159/280,J/AJ/160/108,B/vsx/vsx",
+          "title": "Catalog(s) in vizier defined by: -source=I/355/gaiadr3,I/358/vclassre,IV/39/tic82,J/MNRAS/506/2269,J/A+A/657/A7,V/133/kic,J/ApJS/211/2,J/ApJS/229/30,J/ApJ/866/99,J/AJ/159/280,J/AJ/160/108,B/vsx/vsx",
+          "sep_arcsec": 0.223,
+          "source_query": "batch1_astro_gaia_stellar"
+        },
+        {
+          "table": "J/AJ/152/206,J/ApJ/822/2,J/AJ/157/218,J/AJ/157/248,J/ApJ/815/127,J/AJ/159/248,J/AJ/159/124,J/MNRAS/429/2001,J/A+A/555/A58,J/AJ/147/119,J/AJ/151/68,J/MNRAS/469/3802",
+          "title": "Catalog(s) in vizier defined by: -source=J/AJ/152/206,J/ApJ/822/2,J/AJ/157/218,J/AJ/157/248,J/ApJ/815/127,J/AJ/159/248,J/AJ/159/124,J/MNRAS/429/2001,J/A+A/555/A58,J/AJ/147/119,J/AJ/151/68,J/MNRAS/469/3802",
+          "sep_arcsec": 0.091,
+          "source_query": "batch3_single_alt_eb_artifact"
+        },
+        {
+          "table": "J/ApJS/211/24,J/ApJS/244/21,J/ApJS/255/17,J/ApJ/801/3,J/A+A/560/A4,J/A+A/635/A43,J/A+A/529/A89,J/AJ/153/71,J/AJ/153/66,J/AJ/155/161,J/AJ/156/83,J/AJ/152/8,J/ApJ/791/35,J/AJ/152/18,J/AJ/153/117",
+          "title": "Catalog(s) in vizier defined by: -source=J/ApJS/211/24,J/ApJS/244/21,J/ApJS/255/17,J/ApJ/801/3,J/A+A/560/A4,J/A+A/635/A43,J/A+A/529/A89,J/AJ/153/71,J/AJ/153/66,J/AJ/155/161,J/AJ/156/83,J/AJ/152/8,J/ApJ/791/35,J/AJ/152/18,J/AJ/153/117",
+          "sep_arcsec": 0.09,
+          "source_query": "batch4_rot_var_imaging_limits"
+        },
+        {
+          "table": "J/ApJS/235/38,J/ApJS/224/12,J/ApJS/217/31,J/ApJS/217/16,J/ApJS/210/19,J/ApJS/204/24,J/ApJ/784/45,J/ApJ/822/86,J/ApJ/926/120,J/AJ/155/94",
+          "title": "Catalog(s) in vizier defined by: -source=J/ApJS/235/38,J/ApJS/224/12,J/ApJS/217/31,J/ApJS/217/16,J/ApJS/210/19,J/ApJS/204/24,J/ApJ/784/45,J/ApJ/822/86,J/ApJ/926/120,J/AJ/155/94",
+          "sep_arcsec": 0.09,
+          "source_query": "batch2_koi_validation"
+        },
+        {
+          "table": "allVizieR",
+          "title": "all VizieR catalogues",
+          "sep_arcsec": 0.091,
+          "source_query": "words:KOI"
+        }
+      ],
+      "errors": []
+    },
+    "KIC_6036286": {
+      "coord": "289.8157219 +41.3964237",
+      "table_count": 4,
+      "hits": [
+        {
+          "table": "I/355/gaiadr3,I/358/vclassre,IV/39/tic82,J/MNRAS/506/2269,J/A+A/657/A7,V/133/kic,J/ApJS/211/2,J/ApJS/229/30,J/ApJ/866/99,J/AJ/159/280,J/AJ/160/108,B/vsx/vsx",
+          "title": "Catalog(s) in vizier defined by: -source=I/355/gaiadr3,I/358/vclassre,IV/39/tic82,J/MNRAS/506/2269,J/A+A/657/A7,V/133/kic,J/ApJS/211/2,J/ApJS/229/30,J/ApJ/866/99,J/AJ/159/280,J/AJ/160/108,B/vsx/vsx",
+          "sep_arcsec": 1.103,
+          "source_query": "batch1_astro_gaia_stellar"
+        },
+        {
+          "table": "J/ApJS/211/24,J/ApJS/244/21,J/ApJS/255/17,J/ApJ/801/3,J/A+A/560/A4,J/A+A/635/A43,J/A+A/529/A89,J/AJ/153/71,J/AJ/153/66,J/AJ/155/161,J/AJ/156/83,J/AJ/152/8,J/ApJ/791/35,J/AJ/152/18,J/AJ/153/117",
+          "title": "Catalog(s) in vizier defined by: -source=J/ApJS/211/24,J/ApJS/244/21,J/ApJS/255/17,J/ApJ/801/3,J/A+A/560/A4,J/A+A/635/A43,J/A+A/529/A89,J/AJ/153/71,J/AJ/153/66,J/AJ/155/161,J/AJ/156/83,J/AJ/152/8,J/ApJ/791/35,J/AJ/152/18,J/AJ/153/117",
+          "sep_arcsec": 0.15,
+          "source_query": "batch4_rot_var_imaging_limits"
+        },
+        {
+          "table": "J/ApJS/235/38,J/ApJS/224/12,J/ApJS/217/31,J/ApJS/217/16,J/ApJS/210/19,J/ApJS/204/24,J/ApJ/784/45,J/ApJ/822/86,J/ApJ/926/120,J/AJ/155/94",
+          "title": "Catalog(s) in vizier defined by: -source=J/ApJS/235/38,J/ApJS/224/12,J/ApJS/217/31,J/ApJS/217/16,J/ApJS/210/19,J/ApJS/204/24,J/ApJ/784/45,J/ApJ/822/86,J/ApJ/926/120,J/AJ/155/94",
+          "sep_arcsec": 0.15,
+          "source_query": "batch2_koi_validation"
+        },
+        {
+          "table": "allVizieR",
+          "title": "all VizieR catalogues",
+          "sep_arcsec": 0.15,
+          "source_query": "words:KOI"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "total_bytes": 30158
+}

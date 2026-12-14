@@ -1,0 +1,547 @@
+{
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "policy": "Verified clean-vs-STDB_ERR static allowlist checks",
+  "checks": {
+    "kirk16_60s_9114614": {
+      "table": "J/AJ/151/68/catalog",
+      "filter": {
+        "-c": "299.5670953 +45.4735302",
+        "-c.rs": "60"
+      },
+      "cols": [
+        "_r",
+        "KIC",
+        "Per",
+        "Morph",
+        "Kpmag"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "kirk16_60s_8282651": {
+      "table": "J/AJ/151/68/catalog",
+      "filter": {
+        "-c": "284.1077688 +44.2458313",
+        "-c.rs": "60"
+      },
+      "cols": [
+        "_r",
+        "KIC",
+        "Per",
+        "Morph",
+        "Kpmag"
+      ],
+      "status": "cfa_backend_error",
+      "attempts": 3,
+      "errors": [
+        "#INFO\tError=The database is not currently reachable.",
+        "#INFO\tError=",
+        "#INFO\tError= -- no connection",
+        "#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR"
+      ],
+      "rows": []
+    },
+    "kirk16_60s_6036286": {
+      "table": "J/AJ/151/68/catalog",
+      "filter": {
+        "-c": "289.8157219 +41.3964237",
+        "-c.rs": "60"
+      },
+      "cols": [
+        "_r",
+        "KIC",
+        "Per",
+        "Morph",
+        "Kpmag"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 2,
+      "row_count": 0,
+      "rows": []
+    },
+    "dr25_ephem_9114614": {
+      "table": "J/ApJS/235/38/table8",
+      "filter": {
+        "KIC": "9114614"
+      },
+      "cols": [
+        "KIC",
+        "Pl",
+        "Parent",
+        "Prat",
+        "Sep",
+        "Mech",
+        "Flag"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "dr25_ephem_8282651": {
+      "table": "J/ApJS/235/38/table8",
+      "filter": {
+        "KIC": "8282651"
+      },
+      "cols": [
+        "KIC",
+        "Pl",
+        "Parent",
+        "Prat",
+        "Sep",
+        "Mech",
+        "Flag"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "dr25_ephem_6036286": {
+      "table": "J/ApJS/235/38/table8",
+      "filter": {
+        "KIC": "6036286"
+      },
+      "cols": [
+        "KIC",
+        "Pl",
+        "Parent",
+        "Prat",
+        "Sep",
+        "Mech",
+        "Flag"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "coughlin14_t2_9114614": {
+      "table": "J/AJ/147/119/table2",
+      "filter": {
+        "KIC": "9114614"
+      },
+      "cols": [
+        "Cont",
+        "KOI",
+        "KIC",
+        "PName",
+        "PKIC",
+        "P",
+        "P1:P2",
+        "Dist"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "coughlin14_t2_8282651": {
+      "table": "J/AJ/147/119/table2",
+      "filter": {
+        "KIC": "8282651"
+      },
+      "cols": [
+        "Cont",
+        "KOI",
+        "KIC",
+        "PName",
+        "PKIC",
+        "P",
+        "P1:P2",
+        "Dist"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 2,
+      "row_count": 0,
+      "rows": []
+    },
+    "coughlin14_t2_6036286": {
+      "table": "J/AJ/147/119/table2",
+      "filter": {
+        "KIC": "6036286"
+      },
+      "cols": [
+        "Cont",
+        "KOI",
+        "KIC",
+        "PName",
+        "PKIC",
+        "P",
+        "P1:P2",
+        "Dist"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "elbadry21_9114614": {
+      "table": "J/MNRAS/506/2269/catalog",
+      "filter": {
+        "-c": "299.5670953 +45.4735302",
+        "-c.rs": "5"
+      },
+      "cols": [
+        "Source1",
+        "Source2",
+        "theta",
+        "sepAU",
+        "BinType",
+        "R"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 3,
+      "row_count": 0,
+      "rows": []
+    },
+    "elbadry21_8282651": {
+      "table": "J/MNRAS/506/2269/catalog",
+      "filter": {
+        "-c": "284.1077688 +44.2458313",
+        "-c.rs": "5"
+      },
+      "cols": [
+        "Source1",
+        "Source2",
+        "theta",
+        "sepAU",
+        "BinType",
+        "R"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "elbadry21_6036286": {
+      "table": "J/MNRAS/506/2269/catalog",
+      "filter": {
+        "-c": "289.8157219 +41.3964237",
+        "-c.rs": "5"
+      },
+      "cols": [
+        "Source1",
+        "Source2",
+        "theta",
+        "sepAU",
+        "BinType",
+        "R"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 2,
+      "row_count": 0,
+      "rows": []
+    },
+    "kawahara19_9114614": {
+      "table": "J/AJ/157/218/table3",
+      "filter": {
+        "KIC": "9114614"
+      },
+      "cols": [
+        "KIC",
+        "KOI",
+        "Rp",
+        "P"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "kawahara19_8282651": {
+      "table": "J/AJ/157/218/table3",
+      "filter": {
+        "KIC": "8282651"
+      },
+      "cols": [
+        "KIC",
+        "KOI",
+        "Rp",
+        "P"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 2,
+      "row_count": 0,
+      "rows": []
+    },
+    "kawahara19_6036286": {
+      "table": "J/AJ/157/218/table3",
+      "filter": {
+        "KIC": "6036286"
+      },
+      "cols": [
+        "KIC",
+        "KOI",
+        "Rp",
+        "P"
+      ],
+      "status": "cfa_backend_error",
+      "attempts": 3,
+      "errors": [
+        "#INFO\tError=The database is not currently reachable.",
+        "#INFO\tError=",
+        "#INFO\tError= -- no connection",
+        "#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR"
+      ],
+      "rows": []
+    },
+    "kunimoto20_9114614": {
+      "table": "J/AJ/159/124/table5",
+      "filter": {
+        "KIC": "9114614"
+      },
+      "cols": [
+        "KIC",
+        "P",
+        "R",
+        "FPP",
+        "Status"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "kunimoto20_8282651": {
+      "table": "J/AJ/159/124/table5",
+      "filter": {
+        "KIC": "8282651"
+      },
+      "cols": [
+        "KIC",
+        "P",
+        "R",
+        "FPP",
+        "Status"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "kunimoto20_6036286": {
+      "table": "J/AJ/159/124/table5",
+      "filter": {
+        "KIC": "6036286"
+      },
+      "cols": [
+        "KIC",
+        "P",
+        "R",
+        "FPP",
+        "Status"
+      ],
+      "status": "cfa_backend_error",
+      "attempts": 3,
+      "errors": [
+        "#INFO\tError=The database is not currently reachable.",
+        "#INFO\tError=",
+        "#INFO\tError= -- no connection",
+        "#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR"
+      ],
+      "rows": []
+    },
+    "furlan17_5616": {
+      "table": "J/AJ/153/71/table2",
+      "filter": {
+        "KIC": "9114614"
+      },
+      "cols": [
+        "KOI",
+        "KIC",
+        "Nc",
+        "Tel"
+      ],
+      "status": "cfa_backend_error",
+      "attempts": 3,
+      "errors": [
+        "#INFO\tError=The database is not currently reachable.",
+        "#INFO\tError=",
+        "#INFO\tError= -- no connection",
+        "#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR"
+      ],
+      "rows": []
+    },
+    "ziegler17_5616": {
+      "table": "J/AJ/153/66/table9",
+      "filter": {
+        "KOI": "K05616"
+      },
+      "cols": [
+        "KOI",
+        "Filter",
+        "Det"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 2,
+      "row_count": 0,
+      "rows": []
+    },
+    "ziegler18_5616": {
+      "table": "J/AJ/155/161/table9",
+      "filter": {
+        "KOI": "K05616"
+      },
+      "cols": [
+        "KOI",
+        "Qual",
+        "Comp"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "ziegler18_2193": {
+      "table": "J/AJ/155/161/table9",
+      "filter": {
+        "KOI": "K02193"
+      },
+      "cols": [
+        "KOI",
+        "Qual",
+        "Comp"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 2,
+      "row_count": 0,
+      "rows": []
+    },
+    "ziegler18_5228": {
+      "table": "J/AJ/155/161/table9",
+      "filter": {
+        "KOI": "K05228"
+      },
+      "cols": [
+        "KOI",
+        "Qual",
+        "Comp"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "armstrong17_9114614": {
+      "table": "J/MNRAS/465/2634/table2",
+      "filter": {
+        "KIC": "9114614"
+      },
+      "cols": [
+        "KIC",
+        "theta1",
+        "theta2"
+      ],
+      "status": "cfa_backend_error",
+      "attempts": 3,
+      "errors": [
+        "#INFO\tError=The database is not currently reachable.",
+        "#INFO\tError=",
+        "#INFO\tError= -- no connection",
+        "#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR"
+      ],
+      "rows": []
+    },
+    "armstrong17_6036286": {
+      "table": "J/MNRAS/465/2634/table2",
+      "filter": {
+        "KIC": "6036286"
+      },
+      "cols": [
+        "KIC",
+        "theta1",
+        "theta2"
+      ],
+      "status": "cfa_backend_error",
+      "attempts": 3,
+      "errors": [
+        "#INFO\tError=The database is not currently reachable.",
+        "#INFO\tError=",
+        "#INFO\tError= -- no connection",
+        "#INFO\tError= Report from: stdb_pg,     Status: STDB_ERR"
+      ],
+      "rows": []
+    },
+    "hamer24_t2_8282651": {
+      "table": "J/AJ/167/55/table2",
+      "filter": {
+        "KIC": "8282651"
+      },
+      "cols": [
+        "KIC",
+        "KOI-in",
+        "KOI-out",
+        "Adjacent",
+        "2:1Dist",
+        "3:2Dist",
+        "Res1O",
+        "Res2O"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 3,
+      "row_count": 0,
+      "rows": []
+    },
+    "morton16_2193.02": {
+      "table": "J/ApJ/822/86/table6",
+      "filter": {
+        "KOI": "2193.02"
+      },
+      "cols": [
+        "KOI",
+        "Per",
+        "Rp",
+        "Disp",
+        "FPP",
+        "Fail",
+        "Kepler"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 3,
+      "row_count": 0,
+      "rows": []
+    },
+    "morton16_5616.01": {
+      "table": "J/ApJ/822/86/table6",
+      "filter": {
+        "KOI": "5616.01"
+      },
+      "cols": [
+        "KOI",
+        "Per",
+        "Rp",
+        "Disp",
+        "FPP",
+        "Fail",
+        "Kepler"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    },
+    "morton16_5228.01": {
+      "table": "J/ApJ/822/86/table6",
+      "filter": {
+        "KOI": "5228.01"
+      },
+      "cols": [
+        "KOI",
+        "Per",
+        "Rp",
+        "Disp",
+        "FPP",
+        "Fail",
+        "Kepler"
+      ],
+      "status": "confirmed_clean",
+      "attempts": 1,
+      "row_count": 0,
+      "rows": []
+    }
+  },
+  "total_bytes": 78636
+}

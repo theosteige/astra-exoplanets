@@ -1,0 +1,1809 @@
+{
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "positive_controls": {
+    "kruse19_t7_c6": {
+      "source": "J/ApJS/244/11/table7",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "EPIC",
+        "C",
+        "Per"
+      ],
+      "filter_params": {
+        "C": "=6"
+      },
+      "count": 1,
+      "rows": [
+        {
+          "EPIC": "212270970",
+          "C": "6",
+          "Per": "0.71654610"
+        }
+      ]
+    },
+    "kruse19_t9_c6": {
+      "source": "J/ApJS/244/11/table9",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "EPIC",
+        "C",
+        "Per"
+      ],
+      "filter_params": {
+        "C": "=6"
+      },
+      "count": 1,
+      "rows": [
+        {
+          "EPIC": "212280209",
+          "C": "6",
+          "Per": "4.16404600"
+        }
+      ]
+    },
+    "zink21_t1_c6": {
+      "source": "J/AJ/162/259/table1",
+      "ok": true,
+      "attempts": 2,
+      "cols": [
+        "EPIC",
+        "CAMP",
+        "Per"
+      ],
+      "filter_params": {
+        "CAMP": "=6"
+      },
+      "count": 1,
+      "rows": [
+        {
+          "EPIC": "212276698",
+          "CAMP": "6",
+          "Per": "37.241075"
+        }
+      ]
+    },
+    "petigura18_t1_c6": {
+      "source": "J/AJ/155/21/table1",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "Camp",
+        "K2OI",
+        "Per"
+      ],
+      "filter_params": {
+        "Camp": "=6"
+      },
+      "count": 0,
+      "rows": []
+    },
+    "raetz20_c6": {
+      "source": "J/A+A/637/A22/tableb",
+      "ok": true,
+      "attempts": 2,
+      "cols": [
+        "EPIC",
+        "Campaign",
+        "Prot"
+      ],
+      "filter_params": {
+        "Campaign": "=6"
+      },
+      "count": 0,
+      "rows": []
+    },
+    "barros16_t3_c6": {
+      "source": "J/A+A/594/A100/table3",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "Epic",
+        "Per"
+      ],
+      "filter_params": {
+        "Epic": "212235321..212885935"
+      },
+      "count": 0,
+      "rows": []
+    },
+    "barros16_t5_c6": {
+      "source": "J/A+A/594/A100/table5",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "Epic",
+        "Per"
+      ],
+      "filter_params": {
+        "Epic": "212235321..212885935"
+      },
+      "count": 1,
+      "rows": [
+        {
+          "Epic": "212270970",
+          "Per": "0.71650978"
+        }
+      ]
+    },
+    "mayo18_c6": {
+      "source": "J/AJ/155/136/Planets",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "EPIC",
+        "Per"
+      ],
+      "filter_params": {
+        "EPIC": "212235321..212885935"
+      },
+      "count": 0,
+      "rows": []
+    },
+    "dressing17_c6": {
+      "source": "J/AJ/154/207/table3",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "EPIC",
+        "K2OI",
+        "Per-K2SFF"
+      ],
+      "filter_params": {
+        "EPIC": "212235321..212885935"
+      },
+      "count": 1,
+      "rows": [
+        {
+          "EPIC": "212398486",
+          "K2OI": "1",
+          "Per-K2SFF": "21.75026"
+        }
+      ]
+    },
+    "paudel18_c6": {
+      "source": "J/ApJ/858/55/targets",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "EPIC",
+        "Cam",
+        "Nfl"
+      ],
+      "filter_params": {
+        "Cam": "=6"
+      },
+      "count": 2,
+      "rows": [
+        {
+          "EPIC": "---------",
+          "Cam": "--",
+          "Nfl": "---"
+        },
+        {
+          "EPIC": "212826600",
+          "Cam": "6",
+          "Nfl": "31"
+        }
+      ]
+    },
+    "armstrong17_c6": {
+      "source": "J/MNRAS/465/2634/table3",
+      "ok": true,
+      "attempts": 1,
+      "cols": [
+        "K2",
+        "theta1"
+      ],
+      "filter_params": {
+        "K2": "212235321..212885935"
+      },
+      "count": 0,
+      "rows": []
+    }
+  },
+  "targets": {
+    "EPIC_212596094": {
+      "epic_by_2mass": {
+        "source": "IV/34/epic",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ID",
+          "RAJ2000",
+          "DEJ2000",
+          "UCAC4",
+          "2MASS",
+          "OType",
+          "Kpmag",
+          "Jmag",
+          "Hmag",
+          "Ksmag",
+          "Prox"
+        ],
+        "filter_params": {
+          "2MASS": "13415843-1040383"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gaiadr3_cone60": {
+        "source": "I/355/gaiadr3",
+        "ok": true,
+        "attempts": 3,
+        "cols": [
+          "Source",
+          "RA_ICRS",
+          "DE_ICRS",
+          "Plx",
+          "e_Plx",
+          "pmRA",
+          "pmDE",
+          "RUWE",
+          "Gmag",
+          "BPmag",
+          "RPmag",
+          "BP-RP",
+          "NSS",
+          "2MASS",
+          "AllWISE"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "60",
+          "-sort": "_r"
+        },
+        "count": 5,
+        "rows": [
+          {
+            "Source": "3616627892210910464",
+            "RA_ICRS": "205.49341839424",
+            "DE_ICRS": "-10.67785579776",
+            "Plx": "11.1750",
+            "e_Plx": "0.0581",
+            "pmRA": "-4.325",
+            "pmDE": "-106.833",
+            "RUWE": "0.939",
+            "Gmag": "16.292183",
+            "BPmag": "18.000101",
+            "RPmag": "15.039109",
+            "BP-RP": "2.960992",
+            "NSS": "0",
+            "2MASS": "13415843-1040383",
+            "AllWISE": "J134158.42-104039.6",
+            "sep_arcsec": 1.708
+          },
+          {
+            "Source": "3616627862146605568",
+            "RA_ICRS": "205.49184038879",
+            "DE_ICRS": "-10.67750216154",
+            "Plx": "-0.2380",
+            "e_Plx": "1.4886",
+            "pmRA": "1.204",
+            "pmDE": "0.389",
+            "RUWE": "0.929",
+            "Gmag": "20.632640",
+            "BPmag": "20.735281",
+            "RPmag": "20.349756",
+            "BP-RP": "0.385525",
+            "NSS": "0",
+            "2MASS": "",
+            "AllWISE": "",
+            "sep_arcsec": 5.672
+          },
+          {
+            "Source": "3616627896505894656",
+            "RA_ICRS": "205.49533807214",
+            "DE_ICRS": "-10.66845056053",
+            "Plx": "2.7078",
+            "e_Plx": "0.6395",
+            "pmRA": "6.022",
+            "pmDE": "-11.277",
+            "RUWE": "1.043",
+            "Gmag": "20.098362",
+            "BPmag": "20.920088",
+            "RPmag": "18.862808",
+            "BP-RP": "2.057280",
+            "NSS": "0",
+            "2MASS": "",
+            "AllWISE": "J134158.88-104006.0",
+            "sep_arcsec": 32.847
+          },
+          {
+            "Source": "3616627857851171840",
+            "RA_ICRS": "205.48401012116",
+            "DE_ICRS": "-10.67796960665",
+            "Plx": "0.4298",
+            "e_Plx": "0.2552",
+            "pmRA": "-1.091",
+            "pmDE": "-12.515",
+            "RUWE": "1.085",
+            "Gmag": "18.820091",
+            "BPmag": "19.266542",
+            "RPmag": "18.177155",
+            "BP-RP": "1.089388",
+            "NSS": "0",
+            "2MASS": "",
+            "AllWISE": "J134156.17-104040.2",
+            "sep_arcsec": 33.424
+          },
+          {
+            "Source": "3616627896506342784",
+            "RA_ICRS": "205.50230766794",
+            "DE_ICRS": "-10.66719355113",
+            "Plx": "0.9586",
+            "e_Plx": "0.7948",
+            "pmRA": "-6.493",
+            "pmDE": "-0.362",
+            "RUWE": "1.027",
+            "Gmag": "20.112907",
+            "BPmag": "21.064013",
+            "RPmag": "19.018059",
+            "BP-RP": "2.045954",
+            "NSS": "0",
+            "2MASS": "",
+            "AllWISE": "J134200.55-104001.3",
+            "sep_arcsec": 48.266
+          }
+        ]
+      },
+      "gaiadr3_bright_cone120": {
+        "source": "I/355/gaiadr3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Source",
+          "RA_ICRS",
+          "DE_ICRS",
+          "Plx",
+          "pmRA",
+          "pmDE",
+          "RUWE",
+          "Gmag",
+          "BP-RP",
+          "NSS"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "Gmag": "<16.5",
+          "-sort": "_r"
+        },
+        "count": 4,
+        "rows": [
+          {
+            "Source": "3616627892210910464",
+            "RA_ICRS": "205.49341839424",
+            "DE_ICRS": "-10.67785579776",
+            "Plx": "11.1750",
+            "pmRA": "-4.325",
+            "pmDE": "-106.833",
+            "RUWE": "0.939",
+            "Gmag": "16.292183",
+            "BP-RP": "2.960992",
+            "NSS": "0",
+            "sep_arcsec": 1.708
+          },
+          {
+            "Source": "3616633840741487616",
+            "RA_ICRS": "205.50194067194",
+            "DE_ICRS": "-10.66015977274",
+            "Plx": "0.4191",
+            "pmRA": "-8.434",
+            "pmDE": "1.332",
+            "RUWE": "1.075",
+            "Gmag": "16.070473",
+            "BP-RP": "0.807651",
+            "NSS": "0",
+            "sep_arcsec": 68.909
+          },
+          {
+            "Source": "3616627655988585472",
+            "RA_ICRS": "205.49548905035",
+            "DE_ICRS": "-10.69901542370",
+            "Plx": "1.6272",
+            "pmRA": "-30.160",
+            "pmDE": "-14.268",
+            "RUWE": "0.981",
+            "Gmag": "15.774306",
+            "BP-RP": "1.453673",
+            "NSS": "0",
+            "sep_arcsec": 78.218
+          },
+          {
+            "Source": "3616627582973262336",
+            "RA_ICRS": "205.50243243442",
+            "DE_ICRS": "-10.70162493838",
+            "Plx": "0.2917",
+            "pmRA": "-7.780",
+            "pmDE": "-0.260",
+            "RUWE": "0.995",
+            "Gmag": "16.459166",
+            "BP-RP": "0.862670",
+            "NSS": "0",
+            "sep_arcsec": 92.893
+          }
+        ]
+      },
+      "twomass_cone60": {
+        "source": "II/246/out",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "2MASS",
+          "RAJ2000",
+          "DEJ2000",
+          "Jmag",
+          "e_Jmag",
+          "Hmag",
+          "e_Hmag",
+          "Kmag",
+          "e_Kmag",
+          "Qflg",
+          "Bflg",
+          "Cflg"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "60",
+          "-sort": "_r"
+        },
+        "count": 1,
+        "rows": [
+          {
+            "2MASS": "13415843-1040383",
+            "RAJ2000": "205.493474",
+            "DEJ2000": "-10.677333",
+            "Jmag": "13.281",
+            "e_Jmag": "0.026",
+            "Hmag": "12.673",
+            "e_Hmag": "0.023",
+            "Kmag": "12.390",
+            "e_Kmag": "0.024",
+            "Qflg": "AAA",
+            "Bflg": "111",
+            "Cflg": "000",
+            "sep_arcsec": 0.215
+          }
+        ]
+      },
+      "wds_cone120": {
+        "source": "B/wds/wds",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "WDS",
+          "Disc",
+          "Comp",
+          "pa1",
+          "pa2",
+          "sep1",
+          "sep2",
+          "mag1",
+          "mag2",
+          "Notes",
+          "RAJ2000",
+          "DEJ2000"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gaia3_vclassre_120": {
+        "source": "I/358/vclassre",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Source",
+          "Classifier",
+          "Class",
+          "RA_ICRS",
+          "DE_ICRS"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gaia3_veb_120": {
+        "source": "I/358/veb",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Source",
+          "Rank",
+          "Freq",
+          "ModelType",
+          "DurE1",
+          "DepthE1",
+          "DurE2",
+          "DepthE2",
+          "RA_ICRS",
+          "DE_ICRS"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gaia3_vrm_120": {
+        "source": "I/358/vrm",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Source",
+          "NSeg",
+          "Prot",
+          "Gunsp",
+          "AIGmax",
+          "RA_ICRS",
+          "DE_ICRS"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gcvs_300": {
+        "source": "B/gcvs/gcvs_cat",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "GCVS",
+          "RAJ2000",
+          "DEJ2000",
+          "VarType",
+          "magMax",
+          "Period",
+          "SpType",
+          "VarName"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "300",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "asas3_300": {
+        "source": "II/264/asas3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ASAS",
+          "Per",
+          "Vmax",
+          "Vamp",
+          "Class",
+          "GCVS",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "300",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "crts_120": {
+        "source": "J/ApJS/213/9/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "CRTS",
+          "RAJ2000",
+          "DEJ2000",
+          "<Vmag>",
+          "Per",
+          "Vamp",
+          "Cl",
+          "f_Cl"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "atlas_120": {
+        "source": "J/AJ/156/241/table4",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ATOID",
+          "RAJ2000",
+          "DEJ2000",
+          "fp-period",
+          "fp-lngfitper",
+          "ls-Pday",
+          "ls-c-med",
+          "ls-o-med",
+          "Class"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "asassn_180": {
+        "source": "II/366/catv2021",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ASASSN-V",
+          "RAJ2000",
+          "DEJ2000",
+          "Vmag",
+          "Amp",
+          "Per",
+          "Type",
+          "Prob",
+          "GaiaDR3"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "180",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "ztf_per_120": {
+        "source": "J/ApJS/249/18/table2",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ID",
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "gmag",
+          "rmag",
+          "gAmp",
+          "rAmp",
+          "Type"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "ztf_sus_120": {
+        "source": "J/ApJS/249/18/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ID",
+          "RAJ2000",
+          "DEJ2000",
+          "gmag",
+          "rmag",
+          "Per-g",
+          "Per-r",
+          "gAmp",
+          "rAmp"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kelt_var_120": {
+        "source": "J/AJ/155/39/Variables",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "2MASS",
+          "RAJ2000",
+          "DEJ2000",
+          "Jmag",
+          "Hmag",
+          "Per-LS"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kelt_rot_120": {
+        "source": "J/AJ/155/39/table6",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "2MASS",
+          "Vmag",
+          "Prot",
+          "FAP",
+          "Var",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kruse19_cand_c6_120": {
+        "source": "J/ApJS/244/11/table7",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "m_EPIC",
+          "C",
+          "Per",
+          "Dur",
+          "Depth",
+          "Rp/R*",
+          "Rp",
+          "R*",
+          "a/R*",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "C": "=6",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kruse19_cand_c6_exact": {
+        "source": "J/ApJS/244/11/table7",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "m_EPIC",
+          "C",
+          "Per",
+          "Dur",
+          "Depth",
+          "Rp/R*",
+          "Rp",
+          "R*",
+          "a/R*"
+        ],
+        "filter_params": {
+          "C": "=6",
+          "EPIC": "=212596094"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kruse19_eb_c6_exact": {
+        "source": "J/ApJS/244/11/table9",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "EPIC",
+          "m_EPIC",
+          "C",
+          "Per",
+          "Dur",
+          "Depth"
+        ],
+        "filter_params": {
+          "C": "=6",
+          "EPIC": "=212596094"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "zink21_cand_c6_exact": {
+        "source": "J/AJ/162/259/table1",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "CAMP",
+          "CAND",
+          "MUTI",
+          "Score",
+          "Per",
+          "Ratio",
+          "Rad",
+          "b",
+          "MajAxis",
+          "tDur",
+          "R*",
+          "M*",
+          "VFlag"
+        ],
+        "filter_params": {
+          "CAMP": "=6",
+          "EPIC": "=212596094"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "petigura18_cand_c6_120": {
+        "source": "J/AJ/155/21/table1",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Camp",
+          "K2OI",
+          "Kpmag",
+          "R*",
+          "Per",
+          "Rp/R*",
+          "T14",
+          "b",
+          "Rp",
+          "EB",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "Camp": "=6",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "raetz20_mdwarf_c6_120": {
+        "source": "J/A+A/637/A22/tableb",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "Campaign",
+          "Kpmag",
+          "Rs",
+          "Ms",
+          "Teff",
+          "SpType",
+          "Prot",
+          "Rper",
+          "Sph",
+          "Nflares(LC)",
+          "nu(LC)",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "Campaign": "=6",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "barros16_t3_c6_120": {
+        "source": "J/A+A/594/A100/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Epic",
+          "mag",
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "Depth",
+          "T1-4",
+          "Sec",
+          "Gra"
+        ],
+        "filter_params": {
+          "Epic": "212235321..212885935",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "barros16_t5_c6_120": {
+        "source": "J/A+A/594/A100/table5",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Epic",
+          "mag",
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "Depth",
+          "T1-4",
+          "Sec",
+          "Gra"
+        ],
+        "filter_params": {
+          "Epic": "212235321..212885935",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "mayo18_cand_c6_exact": {
+        "source": "J/AJ/155/136/Planets",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "Per",
+          "a/R*",
+          "Inc",
+          "Rp/R*",
+          "Rp/Re",
+          "Kpmag",
+          "PEB",
+          "AFPP"
+        ],
+        "filter_params": {
+          "EPIC": "=212596094"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "dressing17_cand_c6_120": {
+        "source": "J/AJ/154/207/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "K2OI",
+          "Old-disp",
+          "New-disp",
+          "FPP-low",
+          "FPP-high",
+          "Rp/R*-K2SFF",
+          "Per-K2SFF",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "EPIC": "212235321..212885935",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "paudel18_ucd_c6_120": {
+        "source": "J/ApJ/858/55/targets",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Name",
+          "EPIC",
+          "Kpmag",
+          "Jmag",
+          "Cam",
+          "SpT",
+          "Nfl",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "Cam": "=6",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "armstrong17_c6_120": {
+        "source": "J/MNRAS/465/2634/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "K2",
+          "theta1",
+          "theta2",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "K2": "212235321..212885935",
+          "-c": "205.4934391 -10.6773818",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      }
+    },
+    "EPIC_212790999": {
+      "epic_by_2mass": {
+        "source": "IV/34/epic",
+        "ok": true,
+        "attempts": 3,
+        "cols": [
+          "ID",
+          "RAJ2000",
+          "DEJ2000",
+          "UCAC4",
+          "2MASS",
+          "OType",
+          "Kpmag",
+          "Jmag",
+          "Hmag",
+          "Ksmag",
+          "Prox"
+        ],
+        "filter_params": {
+          "2MASS": "13463225-0548428"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gaiadr3_cone60": {
+        "source": "I/355/gaiadr3",
+        "ok": true,
+        "attempts": 3,
+        "cols": [
+          "Source",
+          "RA_ICRS",
+          "DE_ICRS",
+          "Plx",
+          "e_Plx",
+          "pmRA",
+          "pmDE",
+          "RUWE",
+          "Gmag",
+          "BPmag",
+          "RPmag",
+          "BP-RP",
+          "NSS",
+          "2MASS",
+          "AllWISE"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "60",
+          "-sort": "_r"
+        },
+        "count": 3,
+        "rows": [
+          {
+            "Source": "3632722135397125504",
+            "RA_ICRS": "206.63446251200",
+            "DE_ICRS": "-05.81213801366",
+            "Plx": "7.5752",
+            "e_Plx": "0.0840",
+            "pmRA": "14.666",
+            "pmDE": "-54.391",
+            "RUWE": "0.927",
+            "Gmag": "16.986858",
+            "BPmag": "18.512339",
+            "RPmag": "15.778053",
+            "BP-RP": "2.734285",
+            "NSS": "0",
+            "2MASS": "13463225-0548428",
+            "AllWISE": "J134632.26-054843.4",
+            "sep_arcsec": 0.894
+          },
+          {
+            "Source": "3632722131101449344",
+            "RA_ICRS": "206.64311965762",
+            "DE_ICRS": "-05.80766562356",
+            "Plx": "0.7297",
+            "e_Plx": "0.3935",
+            "pmRA": "-18.391",
+            "pmDE": "-9.093",
+            "RUWE": "1.401",
+            "Gmag": "19.090609",
+            "BPmag": "20.204557",
+            "RPmag": "17.923326",
+            "BP-RP": "2.281231",
+            "NSS": "0",
+            "2MASS": "13463432-0548277",
+            "AllWISE": "J134634.35-054827.4",
+            "sep_arcsec": 34.762
+          },
+          {
+            "Source": "3632721345122900608",
+            "RA_ICRS": "206.64106390164",
+            "DE_ICRS": "-05.82430645156",
+            "Plx": "0.2976",
+            "e_Plx": "0.9816",
+            "pmRA": "-5.129",
+            "pmDE": "-4.959",
+            "RUWE": "1.017",
+            "Gmag": "20.509155",
+            "BPmag": "20.993510",
+            "RPmag": "19.816338",
+            "BP-RP": "1.177172",
+            "NSS": "0",
+            "2MASS": "",
+            "AllWISE": "J134633.81-054928.3",
+            "sep_arcsec": 50.651
+          }
+        ]
+      },
+      "gaiadr3_bright_cone120": {
+        "source": "I/355/gaiadr3",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "Source",
+          "RA_ICRS",
+          "DE_ICRS",
+          "Plx",
+          "pmRA",
+          "pmDE",
+          "RUWE",
+          "Gmag",
+          "BP-RP",
+          "NSS"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "Gmag": "<16.5",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "twomass_cone60": {
+        "source": "II/246/out",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "2MASS",
+          "RAJ2000",
+          "DEJ2000",
+          "Jmag",
+          "e_Jmag",
+          "Hmag",
+          "e_Hmag",
+          "Kmag",
+          "e_Kmag",
+          "Qflg",
+          "Bflg",
+          "Cflg"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "60",
+          "-sort": "_r"
+        },
+        "count": 2,
+        "rows": [
+          {
+            "2MASS": "13463225-0548428",
+            "RAJ2000": "206.634385",
+            "DEJ2000": "-05.811912",
+            "Jmag": "14.130",
+            "e_Jmag": "0.036",
+            "Hmag": "13.560",
+            "e_Hmag": "0.035",
+            "Kmag": "13.270",
+            "e_Kmag": "0.046",
+            "Qflg": "AAA",
+            "Bflg": "111",
+            "Cflg": "000",
+            "sep_arcsec": 0.063
+          },
+          {
+            "2MASS": "13463432-0548277",
+            "RAJ2000": "206.643005",
+            "DEJ2000": "-05.807695",
+            "Jmag": "16.364",
+            "e_Jmag": "0.126",
+            "Hmag": "15.567",
+            "e_Hmag": "0.116",
+            "Kmag": "15.672",
+            "e_Kmag": "0.245",
+            "Qflg": "BBD",
+            "Bflg": "111",
+            "Cflg": "000",
+            "sep_arcsec": 34.346
+          }
+        ]
+      },
+      "wds_cone120": {
+        "source": "B/wds/wds",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "WDS",
+          "Disc",
+          "Comp",
+          "pa1",
+          "pa2",
+          "sep1",
+          "sep2",
+          "mag1",
+          "mag2",
+          "Notes",
+          "RAJ2000",
+          "DEJ2000"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gaia3_vclassre_120": {
+        "source": "I/358/vclassre",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "Source",
+          "Classifier",
+          "Class",
+          "RA_ICRS",
+          "DE_ICRS"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gaia3_veb_120": {
+        "source": "I/358/veb",
+        "ok": false,
+        "attempts": 5,
+        "cols": [
+          "Source",
+          "Rank",
+          "Freq",
+          "ModelType",
+          "DurE1",
+          "DepthE1",
+          "DurE2",
+          "DepthE2",
+          "RA_ICRS",
+          "DE_ICRS"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": [],
+        "error": "#INFO\tError=The database is not currently reachable."
+      },
+      "gaia3_vrm_120": {
+        "source": "I/358/vrm",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "Source",
+          "NSeg",
+          "Prot",
+          "Gunsp",
+          "AIGmax",
+          "RA_ICRS",
+          "DE_ICRS"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "gcvs_300": {
+        "source": "B/gcvs/gcvs_cat",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "GCVS",
+          "RAJ2000",
+          "DEJ2000",
+          "VarType",
+          "magMax",
+          "Period",
+          "SpType",
+          "VarName"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "300",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "asas3_300": {
+        "source": "II/264/asas3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ASAS",
+          "Per",
+          "Vmax",
+          "Vamp",
+          "Class",
+          "GCVS",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "300",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "crts_120": {
+        "source": "J/ApJS/213/9/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "CRTS",
+          "RAJ2000",
+          "DEJ2000",
+          "<Vmag>",
+          "Per",
+          "Vamp",
+          "Cl",
+          "f_Cl"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "atlas_120": {
+        "source": "J/AJ/156/241/table4",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "ATOID",
+          "RAJ2000",
+          "DEJ2000",
+          "fp-period",
+          "fp-lngfitper",
+          "ls-Pday",
+          "ls-c-med",
+          "ls-o-med",
+          "Class"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "asassn_180": {
+        "source": "II/366/catv2021",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "ASASSN-V",
+          "RAJ2000",
+          "DEJ2000",
+          "Vmag",
+          "Amp",
+          "Per",
+          "Type",
+          "Prob",
+          "GaiaDR3"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "180",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "ztf_per_120": {
+        "source": "J/ApJS/249/18/table2",
+        "ok": true,
+        "attempts": 4,
+        "cols": [
+          "ID",
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "gmag",
+          "rmag",
+          "gAmp",
+          "rAmp",
+          "Type"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "ztf_sus_120": {
+        "source": "J/ApJS/249/18/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "ID",
+          "RAJ2000",
+          "DEJ2000",
+          "gmag",
+          "rmag",
+          "Per-g",
+          "Per-r",
+          "gAmp",
+          "rAmp"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kelt_var_120": {
+        "source": "J/AJ/155/39/Variables",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "2MASS",
+          "RAJ2000",
+          "DEJ2000",
+          "Jmag",
+          "Hmag",
+          "Per-LS"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kelt_rot_120": {
+        "source": "J/AJ/155/39/table6",
+        "ok": true,
+        "attempts": 3,
+        "cols": [
+          "2MASS",
+          "Vmag",
+          "Prot",
+          "FAP",
+          "Var",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120",
+          "-sort": "_r"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kruse19_cand_c6_120": {
+        "source": "J/ApJS/244/11/table7",
+        "ok": true,
+        "attempts": 4,
+        "cols": [
+          "EPIC",
+          "m_EPIC",
+          "C",
+          "Per",
+          "Dur",
+          "Depth",
+          "Rp/R*",
+          "Rp",
+          "R*",
+          "a/R*",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "C": "=6",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kruse19_cand_c6_exact": {
+        "source": "J/ApJS/244/11/table7",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "m_EPIC",
+          "C",
+          "Per",
+          "Dur",
+          "Depth",
+          "Rp/R*",
+          "Rp",
+          "R*",
+          "a/R*"
+        ],
+        "filter_params": {
+          "C": "=6",
+          "EPIC": "=212790999"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "kruse19_eb_c6_exact": {
+        "source": "J/ApJS/244/11/table9",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "EPIC",
+          "m_EPIC",
+          "C",
+          "Per",
+          "Dur",
+          "Depth"
+        ],
+        "filter_params": {
+          "C": "=6",
+          "EPIC": "=212790999"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "zink21_cand_c6_exact": {
+        "source": "J/AJ/162/259/table1",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "CAMP",
+          "CAND",
+          "MUTI",
+          "Score",
+          "Per",
+          "Ratio",
+          "Rad",
+          "b",
+          "MajAxis",
+          "tDur",
+          "R*",
+          "M*",
+          "VFlag"
+        ],
+        "filter_params": {
+          "CAMP": "=6",
+          "EPIC": "=212790999"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "petigura18_cand_c6_120": {
+        "source": "J/AJ/155/21/table1",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Camp",
+          "K2OI",
+          "Kpmag",
+          "R*",
+          "Per",
+          "Rp/R*",
+          "T14",
+          "b",
+          "Rp",
+          "EB",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "Camp": "=6",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "raetz20_mdwarf_c6_120": {
+        "source": "J/A+A/637/A22/tableb",
+        "ok": false,
+        "attempts": 5,
+        "cols": [
+          "EPIC",
+          "Campaign",
+          "Kpmag",
+          "Rs",
+          "Ms",
+          "Teff",
+          "SpType",
+          "Prot",
+          "Rper",
+          "Sph",
+          "Nflares(LC)",
+          "nu(LC)",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "Campaign": "=6",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": [],
+        "error": "#INFO\tError=The database is not currently reachable."
+      },
+      "barros16_t3_c6_120": {
+        "source": "J/A+A/594/A100/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Epic",
+          "mag",
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "Depth",
+          "T1-4",
+          "Sec",
+          "Gra"
+        ],
+        "filter_params": {
+          "Epic": "212235321..212885935",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "barros16_t5_c6_120": {
+        "source": "J/A+A/594/A100/table5",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "Epic",
+          "mag",
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "Depth",
+          "T1-4",
+          "Sec",
+          "Gra"
+        ],
+        "filter_params": {
+          "Epic": "212235321..212885935",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "mayo18_cand_c6_exact": {
+        "source": "J/AJ/155/136/Planets",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "EPIC",
+          "Per",
+          "a/R*",
+          "Inc",
+          "Rp/R*",
+          "Rp/Re",
+          "Kpmag",
+          "PEB",
+          "AFPP"
+        ],
+        "filter_params": {
+          "EPIC": "=212790999"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "dressing17_cand_c6_120": {
+        "source": "J/AJ/154/207/table3",
+        "ok": true,
+        "attempts": 1,
+        "cols": [
+          "EPIC",
+          "K2OI",
+          "Old-disp",
+          "New-disp",
+          "FPP-low",
+          "FPP-high",
+          "Rp/R*-K2SFF",
+          "Per-K2SFF",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "EPIC": "212235321..212885935",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "paudel18_ucd_c6_120": {
+        "source": "J/ApJ/858/55/targets",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "Name",
+          "EPIC",
+          "Kpmag",
+          "Jmag",
+          "Cam",
+          "SpT",
+          "Nfl",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "Cam": "=6",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      },
+      "armstrong17_c6_120": {
+        "source": "J/MNRAS/465/2634/table3",
+        "ok": true,
+        "attempts": 2,
+        "cols": [
+          "K2",
+          "theta1",
+          "theta2",
+          "_RA",
+          "_DE"
+        ],
+        "filter_params": {
+          "K2": "212235321..212885935",
+          "-c": "206.6343961 -5.8118985",
+          "-c.rs": "120"
+        },
+        "count": 0,
+        "rows": []
+      }
+    }
+  },
+  "cumulative_network_bytes": 1559822
+}

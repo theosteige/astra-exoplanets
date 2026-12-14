@@ -1,0 +1,3187 @@
+{
+  "schemas": {
+    "IV/34/epic": {
+      "source": "IV/34/epic",
+      "status": 200,
+      "title": "K2 Ecliptic Plane Input Catalog (EPIC) (Huber+, 2017)",
+      "tables": {
+        "IV/34": {
+          "title": "",
+          "columns": []
+        },
+        "IV/34/epic": {
+          "title": "K2 Ecliptic Plane Input Catalog (EPIC) (Huber+, 2017)",
+          "columns": [
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "UCAC4",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "2MASS",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "SDSS",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "OType",
+              "desc": "[ucd=src.class]"
+            },
+            {
+              "name": "Kpflag",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "pmRA",
+              "desc": "[ucd=pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "e_pmRA",
+              "desc": "[ucd=stat.error;pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "pmDEC",
+              "desc": "[ucd=pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "e_pmDEC",
+              "desc": "[ucd=stat.error;pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "Jmag",
+              "desc": "[ucd=phot.mag;em.IR.J]"
+            },
+            {
+              "name": "e_Jmag",
+              "desc": "[ucd=stat.error;phot.mag]"
+            },
+            {
+              "name": "Hmag",
+              "desc": "[ucd=phot.mag;em.IR.H]"
+            },
+            {
+              "name": "e_Hmag",
+              "desc": "[ucd=stat.error;phot.mag]"
+            },
+            {
+              "name": "Ksmag",
+              "desc": "[ucd=phot.mag;em.IR.K]"
+            },
+            {
+              "name": "e_Ksmag",
+              "desc": "[ucd=stat.error;phot.mag]"
+            },
+            {
+              "name": "Kpmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "NOMAD1",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "f_2MASS",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Prox",
+              "desc": "[ucd=pos.angDistance]"
+            },
+            {
+              "name": "Kflag",
+              "desc": "[ucd=meta.code]"
+            }
+          ]
+        }
+      }
+    },
+    "I/355/gaiadr3": {
+      "source": "I/355/gaiadr3",
+      "status": 200,
+      "title": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
+      "tables": {
+        "I/355": {
+          "title": "",
+          "columns": []
+        },
+        "I/355/gaiadr3": {
+          "title": "Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)",
+          "columns": [
+            {
+              "name": "RA_ICRS",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DE_ICRS",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Source",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "e_RA_ICRS",
+              "desc": "[ucd=stat.error;pos.eq.ra]"
+            },
+            {
+              "name": "e_DE_ICRS",
+              "desc": "[ucd=stat.error;pos.eq.dec]"
+            },
+            {
+              "name": "Plx",
+              "desc": "[ucd=pos.parallax.trig]"
+            },
+            {
+              "name": "e_Plx",
+              "desc": "[ucd=stat.error;pos.parallax.trig]"
+            },
+            {
+              "name": "PM",
+              "desc": "[ucd=pos.pm;pos.eq]"
+            },
+            {
+              "name": "pmRA",
+              "desc": "[ucd=pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "e_pmRA",
+              "desc": "[ucd=stat.error;pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "pmDE",
+              "desc": "[ucd=pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "e_pmDE",
+              "desc": "[ucd=stat.error;pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "RUWE",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "FG",
+              "desc": "[ucd=phot.flux;em.opt]"
+            },
+            {
+              "name": "e_FG",
+              "desc": "[ucd=stat.error;phot.flux;em.opt]"
+            },
+            {
+              "name": "Gmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "FBP",
+              "desc": "[ucd=phot.flux;em.opt.B]"
+            },
+            {
+              "name": "e_FBP",
+              "desc": "[ucd=stat.error;phot.flux;em.opt.B]"
+            },
+            {
+              "name": "BPmag",
+              "desc": "[ucd=phot.mag;em.opt.B]"
+            },
+            {
+              "name": "FRP",
+              "desc": "[ucd=phot.flux;em.opt.R]"
+            },
+            {
+              "name": "e_FRP",
+              "desc": "[ucd=stat.error;phot.flux;em.opt.R]"
+            },
+            {
+              "name": "RPmag",
+              "desc": "[ucd=phot.mag;em.opt.R]"
+            },
+            {
+              "name": "BP-RP",
+              "desc": "[ucd=phot.color;em.opt.B;em.opt.R]"
+            },
+            {
+              "name": "RV",
+              "desc": "[ucd=spect.dopplerVeloc.opt;em.opt.I]"
+            },
+            {
+              "name": "e_RV",
+              "desc": "[ucd=stat.error;spect.dopplerVeloc.opt;em.opt.I]"
+            },
+            {
+              "name": "Vbroad",
+              "desc": "[ucd=spect.dopplerVeloc.opt;em.opt.I]"
+            },
+            {
+              "name": "GRVSmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "QSO",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "Gal",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "NSS",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "XPcont",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "XPsamp",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "RVS",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "EpochPh",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "EpochRV",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "MCMCGSP",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "MCMCMSC",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "And",
+              "desc": "[ucd=meta.code.status]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "logg",
+              "desc": "[ucd=phys.gravity]"
+            },
+            {
+              "name": "[Fe/H]",
+              "desc": "[ucd=phys.abund.Z]"
+            },
+            {
+              "name": "Dist",
+              "desc": "[ucd=pos.distance;pos.eq]"
+            },
+            {
+              "name": "A0",
+              "desc": "[ucd=phys.absorption;em.opt]"
+            },
+            {
+              "name": "HIP",
+              "desc": "[ucd=meta.number;phys.atmol.number]"
+            },
+            {
+              "name": "PS1",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "SDSS13",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "SKYM2",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "TYC2",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "URAT1",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "AllWISE",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "APASS9",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "GSC23",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "RAVE5",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "2MASS",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "RAVE6",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec]"
+            }
+          ]
+        }
+      }
+    },
+    "II/246/out": {
+      "source": "II/246/out",
+      "status": 200,
+      "title": "2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)",
+      "tables": {
+        "II/246": {
+          "title": "",
+          "columns": []
+        },
+        "II/246/out": {
+          "title": "2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)",
+          "columns": [
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "2MASS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Jmag",
+              "desc": "[ucd=phot.mag;em.IR.J]"
+            },
+            {
+              "name": "e_Jmag",
+              "desc": "[ucd=stat.error;phot.mag]"
+            },
+            {
+              "name": "Hmag",
+              "desc": "[ucd=phot.mag;em.IR.H]"
+            },
+            {
+              "name": "e_Hmag",
+              "desc": "[ucd=stat.error;phot.mag]"
+            },
+            {
+              "name": "Kmag",
+              "desc": "[ucd=phot.mag;em.IR.K]"
+            },
+            {
+              "name": "e_Kmag",
+              "desc": "[ucd=stat.error;phot.mag]"
+            },
+            {
+              "name": "Qflg",
+              "desc": "[ucd=meta.code.qual;phot]"
+            },
+            {
+              "name": "Rflg",
+              "desc": "[ucd=meta.ref]"
+            },
+            {
+              "name": "Bflg",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Cflg",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Xflg",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Aflg",
+              "desc": "[ucd=meta.code]"
+            }
+          ]
+        }
+      }
+    },
+    "B/wds/wds": {
+      "source": "B/wds/wds",
+      "status": 200,
+      "title": "The Washington Visual Double Star Catalog (Mason+ 2001-) Supersedes {\\bf I/237}",
+      "tables": {
+        "B/wds": {
+          "title": "",
+          "columns": []
+        },
+        "B/wds/wds": {
+          "title": "The Washington Visual Double Star Catalog (Mason+ 2001-) Supersedes {\\bf I/237}",
+          "columns": [
+            {
+              "name": "WDS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Disc",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Comp",
+              "desc": "[ucd=meta.code.multip]"
+            },
+            {
+              "name": "Obs1",
+              "desc": "[ucd=time]"
+            },
+            {
+              "name": "pa1",
+              "desc": "[ucd=pos.posAng]"
+            },
+            {
+              "name": "pa2",
+              "desc": "[ucd=pos.posAng]"
+            },
+            {
+              "name": "sep1",
+              "desc": "[ucd=pos.angDistance;src.orbital]"
+            },
+            {
+              "name": "sep2",
+              "desc": "[ucd=pos.angDistance;src.orbital]"
+            },
+            {
+              "name": "mag1",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "mag2",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "DM",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Notes",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "n_RAh",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "I/358/vclassre": {
+      "source": "I/358/vclassre",
+      "status": 200,
+      "title": "Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)",
+      "tables": {
+        "I/358": {
+          "title": "",
+          "columns": []
+        },
+        "I/358/vclassre": {
+          "title": "Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)",
+          "columns": [
+            {
+              "name": "Source",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "SolID",
+              "desc": "[ucd=meta.version]"
+            },
+            {
+              "name": "Classifier",
+              "desc": "[ucd=meta.title]"
+            },
+            {
+              "name": "Class",
+              "desc": "[ucd=meta.code.class]"
+            },
+            {
+              "name": "RA_ICRS",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DE_ICRS",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "I/358/veb": {
+      "source": "I/358/veb",
+      "status": 200,
+      "title": "Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)",
+      "tables": {
+        "I/358": {
+          "title": "",
+          "columns": []
+        },
+        "I/358/veb": {
+          "title": "Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)",
+          "columns": [
+            {
+              "name": "Source",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "SolID",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Rank",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "TimeRef",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Freq",
+              "desc": "[ucd=src.orbital]"
+            },
+            {
+              "name": "magModRef",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "PhaseGauss1",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "sigPhaseGauss1",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "DepthGauss1",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "PhaseGauss2",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "sigPhaseGauss2",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "DepthGauss2",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "AmpCHP",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "PhaseCHP",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "ModelType",
+              "desc": "[ucd=meta.code.class]"
+            },
+            {
+              "name": "Nparam",
+              "desc": "[ucd=stat.fit.param]"
+            },
+            {
+              "name": "rchi2",
+              "desc": "[ucd=stat.fit.chi2]"
+            },
+            {
+              "name": "PhaseE1",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "DurE1",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "DepthE1",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "PhaseE2",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "DurE2",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "DepthE2",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "RA_ICRS",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DE_ICRS",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "I/358/vrm": {
+      "source": "I/358/vrm",
+      "status": 200,
+      "title": "Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)",
+      "tables": {
+        "I/358": {
+          "title": "",
+          "columns": []
+        },
+        "I/358/vrm": {
+          "title": "Gaia DR3 Part 4. Variability (Gaia Collaboration, 2022)",
+          "columns": [
+            {
+              "name": "Source",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "SolID",
+              "desc": "[ucd=meta.id;stat.fit]"
+            },
+            {
+              "name": "NSeg",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "NOut",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "Prot",
+              "desc": "[ucd=phys.veloc.rotat;time.period]"
+            },
+            {
+              "name": "Gunsp",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "BPunsp",
+              "desc": "[ucd=phot.mag;em.opt.B]"
+            },
+            {
+              "name": "RPunsp",
+              "desc": "[ucd=phot.mag;em.opt.R]"
+            },
+            {
+              "name": "AIGmax",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "RA_ICRS",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DE_ICRS",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "B/gcvs/gcvs_cat": {
+      "source": "B/gcvs/gcvs_cat",
+      "status": 200,
+      "title": "General Catalogue of Variable Stars (Samus+, 2007-2017)",
+      "tables": {
+        "B/gcvs": {
+          "title": "",
+          "columns": []
+        },
+        "B/gcvs/gcvs_cat": {
+          "title": "General Catalogue of Variable Stars (Samus+, 2007-2017)",
+          "columns": [
+            {
+              "name": "GCVS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "n_GCVS",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "VarType",
+              "desc": "[ucd=meta.code;src.var]"
+            },
+            {
+              "name": "magMax",
+              "desc": "[ucd=phot.mag]"
+            },
+            {
+              "name": "Period",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "SpType",
+              "desc": "[ucd=src.spType]"
+            },
+            {
+              "name": "Exists",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "VarName",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        }
+      }
+    },
+    "II/264/asas3": {
+      "source": "II/264/asas3",
+      "status": 200,
+      "title": "ASAS Variable Stars in Southern hemisphere (Pojmanski+, 2002-2005)",
+      "tables": {
+        "II/264": {
+          "title": "",
+          "columns": []
+        },
+        "II/264/asas3": {
+          "title": "ASAS Variable Stars in Southern hemisphere (Pojmanski+, 2002-2005)",
+          "columns": [
+            {
+              "name": "ASAS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Vmax",
+              "desc": "[ucd=phot.mag;em.opt.V]"
+            },
+            {
+              "name": "Vamp",
+              "desc": "[ucd=arith.rate;phot.mag;em.opt.V]"
+            },
+            {
+              "name": "Class",
+              "desc": "[ucd=meta.code.class]"
+            },
+            {
+              "name": "GCVS",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "LC",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "J/ApJS/213/9": {
+      "source": "J/ApJS/213/9",
+      "status": 200,
+      "title": "Catalina Surveys periodic variable stars (Drake+, 2014)",
+      "tables": {
+        "J/ApJS/213/9": {
+          "title": "",
+          "columns": []
+        },
+        "J/ApJS/213/9/table3": {
+          "title": "Catalina Surveys periodic variable stars (Drake+, 2014)",
+          "columns": [
+            {
+              "name": "CRTS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "<Vmag>",
+              "desc": "[ucd=phot.mag;em.opt.V]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Vamp",
+              "desc": "[ucd=phot.mag]"
+            },
+            {
+              "name": "Cl",
+              "desc": "[ucd=meta.code.class]"
+            },
+            {
+              "name": "f_Cl",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/ApJS/213/9/table8": {
+          "title": "Periodic Variable Catalog",
+          "columns": [
+            {
+              "name": "CRTS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Date",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "z",
+              "desc": "[ucd=src.redshift]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/ApJS/213/9/table9": {
+          "title": "Parameters of newly discovered Supernovae",
+          "columns": [
+            {
+              "name": "CRTS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "<Vmag>",
+              "desc": "[ucd=phot.mag;em.opt.V]"
+            },
+            {
+              "name": "umag",
+              "desc": "[ucd=phot.mag;em.opt.U]"
+            },
+            {
+              "name": "gmag",
+              "desc": "[ucd=phot.mag;em.opt.B]"
+            },
+            {
+              "name": "rmag",
+              "desc": "[ucd=phot.mag;em.opt.R]"
+            },
+            {
+              "name": "imag",
+              "desc": "[ucd=phot.mag;em.opt.I]"
+            },
+            {
+              "name": "zmag",
+              "desc": "[ucd=phot.mag;em.opt.I]"
+            },
+            {
+              "name": "f_zmag",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        }
+      }
+    },
+    "J/AJ/155/39": {
+      "source": "J/AJ/155/39",
+      "status": 200,
+      "title": "Variability properties of TIC sources with KELT (Oelkers+, 2018)",
+      "tables": {
+        "J/AJ/155/39": {
+          "title": "",
+          "columns": []
+        },
+        "J/AJ/155/39/Variables": {
+          "title": "Variability properties of TIC sources with KELT (Oelkers+, 2018)",
+          "columns": [
+            {
+              "name": "2MASS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "TIC",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "pmRA",
+              "desc": "[ucd=pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "pmDE",
+              "desc": "[ucd=pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "Tmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "Bmag",
+              "desc": "[ucd=phot.mag;em.opt.B]"
+            },
+            {
+              "name": "Jmag",
+              "desc": "[ucd=phot.mag;em.IR.J]"
+            },
+            {
+              "name": "Hmag",
+              "desc": "[ucd=phot.mag;em.IR.H]"
+            },
+            {
+              "name": "Js",
+              "desc": "[ucd=src.var.index]"
+            },
+            {
+              "name": "Ls",
+              "desc": "[ucd=src.var.index]"
+            },
+            {
+              "name": "Per-LS",
+              "desc": "[ucd=time.period]"
+            }
+          ]
+        },
+        "J/AJ/155/39/table5": {
+          "title": "Astrometric Information (table 2) , Magnitude Information (table 3) and Variability Information (table 4) for KELT Variables",
+          "columns": [
+            {
+              "name": "2MASS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "m_2MASS",
+              "desc": "[ucd=meta.code.multip]"
+            },
+            {
+              "name": "TIC",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Tmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "rms30m",
+              "desc": "[ucd=stat.stdev;phot.mag;obs.exposure]"
+            },
+            {
+              "name": "rms2h",
+              "desc": "[ucd=stat.stdev;phot.mag;obs.exposure]"
+            },
+            {
+              "name": "rms1d",
+              "desc": "[ucd=stat.stdev;phot.mag;obs.exposure]"
+            },
+            {
+              "name": "2M",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/AJ/155/39/table6": {
+          "title": "Variability Upper Limits for Non-Variable Sources in the TESS Input Catalog",
+          "columns": [
+            {
+              "name": "2MASS",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "TIC",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Vmag",
+              "desc": "[ucd=phot.mag;em.opt.V]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "log(g)",
+              "desc": "[ucd=phys.gravity]"
+            },
+            {
+              "name": "Prot",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "FAP",
+              "desc": "[ucd=stat.fit.goodness]"
+            },
+            {
+              "name": "Pwr",
+              "desc": "[ucd=src.var.index]"
+            },
+            {
+              "name": "Var",
+              "desc": "[ucd=meta.code.error;meta.table]"
+            },
+            {
+              "name": "SimbadName",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "II/366": {
+      "source": "II/366",
+      "status": 200,
+      "title": "ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)",
+      "tables": {
+        "II/366": {
+          "title": "",
+          "columns": []
+        },
+        "II/366/catv2021": {
+          "title": "ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)",
+          "columns": [
+            {
+              "name": "ASASSN-V",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Vmag",
+              "desc": "[ucd=phot.mag;em.opt.V]"
+            },
+            {
+              "name": "Amp",
+              "desc": "[ucd=phot.mag]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Type",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "Prob",
+              "desc": "[ucd=meta.code.class;stat.probability]"
+            },
+            {
+              "name": "HJD",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Plx",
+              "desc": "[ucd=pos.parallax]"
+            },
+            {
+              "name": "e_Plx",
+              "desc": "[ucd=stat.error;pos.parallax]"
+            },
+            {
+              "name": "pmRA",
+              "desc": "[ucd=pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "e_pmRA",
+              "desc": "[ucd=stat.error;pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "pmDE",
+              "desc": "[ucd=pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "e_pmDE",
+              "desc": "[ucd=stat.error;pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "Vt",
+              "desc": "[ucd=phys.veloc]"
+            },
+            {
+              "name": "Dist",
+              "desc": "[ucd=pos.distance;pos.heliocentric]"
+            },
+            {
+              "name": "WISEA",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "J-K",
+              "desc": "[ucd=phot.color;em.IR.J;em.IR.K]"
+            },
+            {
+              "name": "W1-W2",
+              "desc": "[ucd=phot.color;em.IR;em.IR]"
+            },
+            {
+              "name": "APASS",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "B-V",
+              "desc": "[ucd=phot.color;em.opt.B;em.opt.V]"
+            },
+            {
+              "name": "E(B-V)",
+              "desc": "[ucd=phot.color.excess]"
+            },
+            {
+              "name": "Ref",
+              "desc": "[ucd=meta.ref;pos.frame]"
+            },
+            {
+              "name": "GaiaDR3",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "GALEX",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "TIC",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "pm",
+              "desc": "[ucd=pos.pm]"
+            },
+            {
+              "name": "URL",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "2M",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        }
+      }
+    },
+    "J/ApJS/249/18": {
+      "source": "J/ApJS/249/18",
+      "status": 200,
+      "title": "The ZTF catalog of periodic variable stars (Chen+, 2020)",
+      "tables": {
+        "J/ApJS/249/18": {
+          "title": "",
+          "columns": []
+        },
+        "J/ApJS/249/18/table2": {
+          "title": "The ZTF catalog of periodic variable stars (Chen+, 2020)",
+          "columns": [
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Seq",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "R21",
+              "desc": "[ucd=phot.mag;arith.ratio]"
+            },
+            {
+              "name": "phi21",
+              "desc": "[ucd=time;arith.diff]"
+            },
+            {
+              "name": "T0",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "gmag",
+              "desc": "[ucd=phot.mag;em.opt.B]"
+            },
+            {
+              "name": "rmag",
+              "desc": "[ucd=phot.mag;em.opt.R]"
+            },
+            {
+              "name": "Per-g",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Per-r",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Ng",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "Nr",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "gAmp",
+              "desc": "[ucd=phot.mag;arith.ratio]"
+            },
+            {
+              "name": "rAmp",
+              "desc": "[ucd=phot.mag;arith.ratio]"
+            },
+            {
+              "name": "log(FAP-g)",
+              "desc": "[ucd=stat.fit.goodness]"
+            },
+            {
+              "name": "log(FAP-r)",
+              "desc": "[ucd=stat.fit.goodness]"
+            },
+            {
+              "name": "Type",
+              "desc": "[ucd=src.class]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/ApJS/249/18/table3": {
+          "title": "ZTF variables catalog",
+          "columns": [
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "gmag",
+              "desc": "[ucd=phot.mag;em.opt.B]"
+            },
+            {
+              "name": "rmag",
+              "desc": "[ucd=phot.mag;em.opt.R]"
+            },
+            {
+              "name": "Per-g",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Per-r",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "gAmp",
+              "desc": "[ucd=phot.mag;arith.ratio]"
+            },
+            {
+              "name": "rAmp",
+              "desc": "[ucd=phot.mag;arith.ratio]"
+            },
+            {
+              "name": "Ng",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "Nr",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "log(FAP-g)",
+              "desc": "[ucd=stat.fit.goodness]"
+            },
+            {
+              "name": "log(FAP-r)",
+              "desc": "[ucd=stat.fit.goodness]"
+            }
+          ]
+        }
+      }
+    },
+    "J/MNRAS/461/3399": {
+      "source": "J/MNRAS/461/3399",
+      "status": 200,
+      "title": "",
+      "tables": {}
+    },
+    "J/A+A/594/A100": {
+      "source": "J/A+A/594/A100",
+      "status": 200,
+      "title": "K2 new planetary and EB candidates (Barros+, 2016)",
+      "tables": {
+        "J/A+A/594/A100": {
+          "title": "",
+          "columns": []
+        },
+        "J/A+A/594/A100/table3": {
+          "title": "K2 new planetary and EB candidates (Barros+, 2016)",
+          "columns": [
+            {
+              "name": "Epic",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "mag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Epoch",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Depth",
+              "desc": "[ucd=phys.absorption.opticalDepth;arith.ratio]"
+            },
+            {
+              "name": "e_Depth",
+              "desc": "[ucd=stat.error;phys.absorption.opticalDepth]"
+            },
+            {
+              "name": "T1-4",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "e_T1-4",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "T1-2",
+              "desc": "[ucd=time.interval]"
+            },
+            {
+              "name": "e_T1-2",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Sec",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Gra",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/A+A/594/A100/table5": {
+          "title": "Parameters for the planetary candidates",
+          "columns": [
+            {
+              "name": "Epic",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "mag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Epoch",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Depth",
+              "desc": "[ucd=phys.absorption.opticalDepth;arith.ratio]"
+            },
+            {
+              "name": "e_Depth",
+              "desc": "[ucd=stat.error;phys.absorption.opticalDepth]"
+            },
+            {
+              "name": "T1-4",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "e_T1-4",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "T1-2",
+              "desc": "[ucd=time.interval]"
+            },
+            {
+              "name": "e_T1-2",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Sec",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Gra",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        }
+      }
+    },
+    "J/AJ/154/207": {
+      "source": "J/AJ/154/207",
+      "status": 200,
+      "title": "K2 planetary systems orbiting low-mass stars (Dressing+, 2017)",
+      "tables": {
+        "J/AJ/154/207": {
+          "title": "",
+          "columns": []
+        },
+        "J/AJ/154/207/table1": {
+          "title": "K2 planetary systems orbiting low-mass stars (Dressing+, 2017)",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Tel",
+              "desc": "[ucd=meta.id;instr.tel]"
+            },
+            {
+              "name": "Inst",
+              "desc": "[ucd=meta.id;instr]"
+            },
+            {
+              "name": "Filt",
+              "desc": "[ucd=instr.setup;instr.filter]"
+            },
+            {
+              "name": "Scale",
+              "desc": "[ucd=instr.scale]"
+            },
+            {
+              "name": "PSF",
+              "desc": "[ucd=instr.det.psf]"
+            },
+            {
+              "name": "Comp",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "n_Comp",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "Dmag",
+              "desc": "[ucd=phot.mag;arith.diff]"
+            },
+            {
+              "name": "Sep",
+              "desc": "[ucd=pos.angDistance]"
+            },
+            {
+              "name": "Cont",
+              "desc": "[ucd=stat.fit.param]"
+            },
+            {
+              "name": "Date",
+              "desc": "[ucd=time.epoch;obs]"
+            },
+            {
+              "name": "Upload",
+              "desc": "[ucd=obs.observer]"
+            },
+            {
+              "name": "epic",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "SimbadName",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        },
+        "J/AJ/154/207/table3": {
+          "title": "Speckle and AO Observations Used in VESPA Analysis",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "n_EPIC",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "K2OI",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Old-disp",
+              "desc": "[ucd=src.class]"
+            },
+            {
+              "name": "New-disp",
+              "desc": "[ucd=src.class]"
+            },
+            {
+              "name": "FPP-low",
+              "desc": "[ucd=stat.fit.goodness]"
+            },
+            {
+              "name": "FPP-high",
+              "desc": "[ucd=stat.fit.goodness]"
+            },
+            {
+              "name": "Comp",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "Rp/R*-K2SFF",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "Rp/R*-k2phot",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "Rp/R*-K2SC",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "Per-K2SFF",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "e_Per-K2SFF",
+              "desc": "[ucd=stat.error;stat.min]"
+            },
+            {
+              "name": "E_Per-K2SFF",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "t0-K2SFF",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "e_t0-K2SFF",
+              "desc": "[ucd=stat.error;stat.min]"
+            },
+            {
+              "name": "E_t0-K2SFF",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "epic",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "SimbadName",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        },
+        "J/AJ/154/207/table4": {
+          "title": "K2OI False Positive Probabilities and Dispositions",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "K2OI",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "t0-K2SFF",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "a/R*-K2SFF",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "i-K2SFF",
+              "desc": "[ucd=src.orbital.inclination]"
+            },
+            {
+              "name": "t0-k2phot",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "a/R*-k2phot",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "i-k2phot",
+              "desc": "[ucd=src.orbital.inclination]"
+            },
+            {
+              "name": "t0-K2SC",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "a/R*-K2SC",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "i-K2SC",
+              "desc": "[ucd=src.orbital.inclination]"
+            }
+          ]
+        }
+      }
+    },
+    "J/AJ/155/136": {
+      "source": "J/AJ/155/136",
+      "status": 200,
+      "title": "Planets orbiting bright stars in K2 campaigns 0-10 (Mayo+, 2018)",
+      "tables": {
+        "J/AJ/155/136": {
+          "title": "",
+          "columns": []
+        },
+        "J/AJ/155/136/table1": {
+          "title": "Planets orbiting bright stars in K2 campaigns 0-10 (Mayo+, 2018)",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Filter",
+              "desc": "[ucd=instr.setup;instr.filter]"
+            },
+            {
+              "name": "Inst",
+              "desc": "[ucd=meta.id;instr]"
+            }
+          ]
+        },
+        "J/AJ/155/136/Planets": {
+          "title": "High-resolution imaging",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "T0",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "a/R*",
+              "desc": "[ucd=phys.angSize.smajAxis]"
+            },
+            {
+              "name": "Inc",
+              "desc": "[ucd=src.orbital.inclination]"
+            },
+            {
+              "name": "Rp/R*",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "Rp/Re",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "R*",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "M*",
+              "desc": "[ucd=phys.mass]"
+            },
+            {
+              "name": "Kpmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "Thres",
+              "desc": "[ucd=phot.mag;stat.min]"
+            },
+            {
+              "name": "ApRad",
+              "desc": "[ucd=phys.angSize;src]"
+            },
+            {
+              "name": "l_PEB",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "PEB",
+              "desc": "[ucd=stat.fit.goodness]"
+            },
+            {
+              "name": "l_AFPP",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "AFPP",
+              "desc": "[ucd=stat.fit.goodness]"
+            }
+          ]
+        },
+        "J/AJ/155/136/table3": {
+          "title": "Planet candidate parameters (table 2) and detailed FPP table (table 5)",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "n_EPIC",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "Npl",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "e_Teff",
+              "desc": "[ucd=stat.error;phys.temperature.effective]"
+            },
+            {
+              "name": "[M/H]",
+              "desc": "[ucd=phys.abund.Z]"
+            },
+            {
+              "name": "e_[M/H]",
+              "desc": "[ucd=stat.error;phys.abund]"
+            },
+            {
+              "name": "log(g)",
+              "desc": "[ucd=phys.gravity]"
+            },
+            {
+              "name": "e_log(g)",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "R*",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "E_R*",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_R*",
+              "desc": "[ucd=stat.error;stat.min]"
+            },
+            {
+              "name": "M*",
+              "desc": "[ucd=phys.mass]"
+            },
+            {
+              "name": "E_M*",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_M*",
+              "desc": "[ucd=stat.error;stat.min]"
+            },
+            {
+              "name": "Kpmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        },
+        "J/AJ/155/136/table4": {
+          "title": "Stellar parameters",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Date",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "SHK",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "e_SHK",
+              "desc": "[ucd=stat.error;stat.min]"
+            },
+            {
+              "name": "E_SHK",
+              "desc": "[ucd=stat.error;stat.max]"
+            }
+          ]
+        }
+      }
+    },
+    "J/ApJS/244/11": {
+      "source": "J/ApJS/244/11",
+      "status": 200,
+      "title": "Planet candidates and EBs in K2 campaigns 0-8 (Kruse+, 2019)",
+      "tables": {
+        "J/ApJS/244/11": {
+          "title": "",
+          "columns": []
+        },
+        "J/ApJS/244/11/table7": {
+          "title": "Planet candidates and EBs in K2 campaigns 0-8 (Kruse+, 2019)",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id.part;meta.main]"
+            },
+            {
+              "name": "m_EPIC",
+              "desc": "[ucd=meta.id.part;meta.main]"
+            },
+            {
+              "name": "C",
+              "desc": "[ucd=meta.id;obs]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "t0",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Dur",
+              "desc": "[ucd=time.duration]"
+            },
+            {
+              "name": "Depth",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "Rp/R*",
+              "desc": "[ucd=phys.size.radius;arith.ratio]"
+            },
+            {
+              "name": "Rp",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "R*",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "a/R*",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "Sinc",
+              "desc": "[ucd=phot.flux;arith.ratio]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        },
+        "J/ApJS/244/11/table9": {
+          "title": "Our planet candidates from C0-8",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id.part;meta.main]"
+            },
+            {
+              "name": "m_EPIC",
+              "desc": "[ucd=meta.id.part;meta.main]"
+            },
+            {
+              "name": "C",
+              "desc": "[ucd=meta.id;obs]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "t0",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Dur",
+              "desc": "[ucd=time.duration]"
+            },
+            {
+              "name": "Depth",
+              "desc": "[ucd=src.var.amplitude]"
+            }
+          ]
+        }
+      }
+    },
+    "J/AJ/157/169": {
+      "source": "J/AJ/157/169",
+      "status": 200,
+      "title": "",
+      "tables": {
+        "": {
+          "title": "",
+          "columns": []
+        }
+      }
+    },
+    "J/AJ/162/259": {
+      "source": "J/AJ/162/259",
+      "status": 200,
+      "title": "",
+      "tables": {}
+    },
+    "J/A+A/635/A43": {
+      "source": "J/A+A/635/A43",
+      "status": 200,
+      "title": "",
+      "tables": {}
+    },
+    "J/ApJS/247/28": {
+      "source": "J/ApJS/247/28",
+      "status": 200,
+      "title": "K2 star parameters from Gaia & LAMOST (Hardegree-Ullman+, 2020)",
+      "tables": {
+        "J/ApJS/247/28": {
+          "title": "",
+          "columns": []
+        },
+        "J/ApJS/247/28/table1": {
+          "title": "K2 star parameters from Gaia & LAMOST (Hardegree-Ullman+, 2020)",
+          "columns": [
+            {
+              "name": "Np",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Camp",
+              "desc": "[ucd=meta.id;obs]"
+            },
+            {
+              "name": "PS",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "Gaia",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "LAMOST",
+              "desc": "[ucd=meta.id.cross]"
+            },
+            {
+              "name": "gmag",
+              "desc": "[ucd=phot.mag;em.opt.B]"
+            },
+            {
+              "name": "rmag",
+              "desc": "[ucd=phot.mag;em.opt.R]"
+            },
+            {
+              "name": "imag",
+              "desc": "[ucd=phot.mag;em.opt.I]"
+            },
+            {
+              "name": "Jmag",
+              "desc": "[ucd=phot.mag;em.IR.J]"
+            },
+            {
+              "name": "Hmag",
+              "desc": "[ucd=phot.mag;em.IR.H]"
+            },
+            {
+              "name": "Ksmag",
+              "desc": "[ucd=phot.mag;em.IR.K]"
+            },
+            {
+              "name": "Kpmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "Dist",
+              "desc": "[ucd=pos.distance;pos.heliocentric]"
+            },
+            {
+              "name": "Ag",
+              "desc": "[ucd=phys.absorption]"
+            },
+            {
+              "name": "Ar",
+              "desc": "[ucd=phys.absorption]"
+            },
+            {
+              "name": "Ai",
+              "desc": "[ucd=phys.absorption]"
+            },
+            {
+              "name": "AJ",
+              "desc": "[ucd=phys.absorption]"
+            },
+            {
+              "name": "AH",
+              "desc": "[ucd=phys.absorption]"
+            },
+            {
+              "name": "AKs",
+              "desc": "[ucd=phys.absorption]"
+            },
+            {
+              "name": "gMag",
+              "desc": "[ucd=phys.magAbs]"
+            },
+            {
+              "name": "rMag",
+              "desc": "[ucd=phys.magAbs]"
+            },
+            {
+              "name": "iMag",
+              "desc": "[ucd=phys.magAbs]"
+            },
+            {
+              "name": "JMag",
+              "desc": "[ucd=phys.magAbs]"
+            },
+            {
+              "name": "HMag",
+              "desc": "[ucd=phys.magAbs]"
+            },
+            {
+              "name": "KsMag",
+              "desc": "[ucd=phys.magAbs]"
+            },
+            {
+              "name": "SpT",
+              "desc": "[ucd=src.spType]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "logg",
+              "desc": "[ucd=phys.gravity]"
+            },
+            {
+              "name": "[Fe/H]",
+              "desc": "[ucd=phys.abund.Z]"
+            },
+            {
+              "name": "Rstar",
+              "desc": "[ucd=meta.unit;phys.size.radius]"
+            },
+            {
+              "name": "Mstar",
+              "desc": "[ucd=meta.unit;phys.mass]"
+            },
+            {
+              "name": "2M",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        },
+        "J/ApJS/247/28/table3": {
+          "title": "K2 stellar parameters",
+          "columns": [
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id.parent]"
+            },
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Planet",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Rp/R*",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "r_Per",
+              "desc": "[ucd=meta.ref;pos.frame]"
+            },
+            {
+              "name": "SpT",
+              "desc": "[ucd=src.spType]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "Rstar",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "Mstar",
+              "desc": "[ucd=phys.mass]"
+            },
+            {
+              "name": "Lstar",
+              "desc": "[ucd=phys.luminosity]"
+            },
+            {
+              "name": "a",
+              "desc": "[ucd=phys.angSize.smajAxis;src.orbital]"
+            },
+            {
+              "name": "Fp",
+              "desc": "[ucd=phot.flux;arith.ratio]"
+            },
+            {
+              "name": "Rp",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "PCat",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "J/ApJ/876/127": {
+      "source": "J/ApJ/876/127",
+      "status": 200,
+      "title": "",
+      "tables": {}
+    },
+    "J/AJ/157/62": {
+      "source": "J/AJ/157/62",
+      "status": 200,
+      "title": "",
+      "tables": {}
+    },
+    "J/MNRAS/495/4924": {
+      "source": "J/MNRAS/495/4924",
+      "status": 200,
+      "title": "Exoplanets in Southern open clusters (Nardiello+, 2020)",
+      "tables": {
+        "J/MNRAS/495/4924": {
+          "title": "",
+          "columns": []
+        },
+        "J/MNRAS/495/4924/table1": {
+          "title": "Exoplanets in Southern open clusters (Nardiello+, 2020)",
+          "columns": [
+            {
+              "name": "Cluster",
+              "desc": "[ucd=meta.id.parent]"
+            },
+            {
+              "name": "Age",
+              "desc": "[ucd=time.age]"
+            },
+            {
+              "name": "Dist",
+              "desc": "[ucd=pos.distance]"
+            },
+            {
+              "name": "E(B-V)",
+              "desc": "[ucd=phot.color.excess]"
+            },
+            {
+              "name": "plx",
+              "desc": "[ucd=pos.parallax.trig]"
+            },
+            {
+              "name": "Ref",
+              "desc": "[ucd=meta.ref;pos.frame]"
+            },
+            {
+              "name": "SimbadName",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        },
+        "J/MNRAS/495/4924/table2": {
+          "title": "Cluster parameters",
+          "columns": [
+            {
+              "name": "TIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "PATHOS",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Cluster",
+              "desc": "[ucd=meta.id.parent]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "plx",
+              "desc": "[ucd=pos.parallax.trig]"
+            },
+            {
+              "name": "Tmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "R*",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "M*",
+              "desc": "[ucd=phys.mass]"
+            },
+            {
+              "name": "rho*a",
+              "desc": "[ucd=phot.flux.density.sb;arith.ratio]"
+            },
+            {
+              "name": "rho*b",
+              "desc": "[ucd=phot.flux.density.sb;arith.ratio]"
+            },
+            {
+              "name": "Pera",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Perb",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "T0a",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "T0b",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "LDc1a",
+              "desc": "[ucd=phot.limbDark]"
+            },
+            {
+              "name": "LDc1b",
+              "desc": "[ucd=phot.limbDark]"
+            },
+            {
+              "name": "LDc2a",
+              "desc": "[ucd=phot.limbDark]"
+            },
+            {
+              "name": "LDc2b",
+              "desc": "[ucd=phot.limbDark]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/MNRAS/495/4924/tablea1": {
+          "title": "Star parameters and priors for the modelling",
+          "columns": [
+            {
+              "name": "TIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "PATHOS",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "Cluster",
+              "desc": "[ucd=meta.id.parent]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "T0",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Rp/R*",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "b",
+              "desc": "[ucd=src.impactParam]"
+            },
+            {
+              "name": "a/R*",
+              "desc": "[ucd=phys.size;arith.ratio]"
+            },
+            {
+              "name": "rho*",
+              "desc": "[ucd=phot.flux.density.sb;arith.ratio]"
+            },
+            {
+              "name": "LDc1",
+              "desc": "[ucd=phot.limbDark]"
+            },
+            {
+              "name": "LDc2",
+              "desc": "[ucd=phot.limbDark]"
+            },
+            {
+              "name": "i",
+              "desc": "[ucd=src.orbital.inclination]"
+            },
+            {
+              "name": "Rp1",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "Rp2",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "Note",
+              "desc": "[ucd=meta.note]"
+            }
+          ]
+        }
+      }
+    },
+    "J/ApJ/913/70": {
+      "source": "J/ApJ/913/70",
+      "status": 200,
+      "title": "",
+      "tables": {}
+    },
+    "J/A+A/645/A42": {
+      "source": "J/A+A/645/A42",
+      "status": 200,
+      "title": "Flares in 5 open clusters (Ilin+, 2021)",
+      "tables": {
+        "J/A+A/645/A42": {
+          "title": "",
+          "columns": []
+        },
+        "J/A+A/645/A42/stars": {
+          "title": "Flares in 5 open clusters (Ilin+, 2021)",
+          "columns": [
+            {
+              "name": "Flares",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Campaign",
+              "desc": "[ucd=meta.id;obs]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Pmemb",
+              "desc": "[ucd=stat.probability;stat.mean]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "e_Teff",
+              "desc": "[ucd=stat.error;phys.temperature.effective]"
+            },
+            {
+              "name": "R",
+              "desc": "[ucd=phys.size.radius]"
+            },
+            {
+              "name": "e_R",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Lbol",
+              "desc": "[ucd=phys.luminosity]"
+            },
+            {
+              "name": "e_Lbol",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "LKepler",
+              "desc": "[ucd=phys.luminosity]"
+            },
+            {
+              "name": "e_LKepler",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/A+A/645/A42/flares": {
+          "title": "Stellar parameters",
+          "columns": [
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Campaign",
+              "desc": "[ucd=meta.id;obs]"
+            },
+            {
+              "name": "cstart",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "cstop",
+              "desc": "[ucd=meta.id]"
+            },
+            {
+              "name": "tstart",
+              "desc": "[ucd=time.start]"
+            },
+            {
+              "name": "tstop",
+              "desc": "[ucd=time.end]"
+            },
+            {
+              "name": "ED",
+              "desc": "[ucd=time.duration]"
+            },
+            {
+              "name": "e_ED",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Ampl-rec",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "Note",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "dtp",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "LKepler",
+              "desc": "[ucd=phys.luminosity]"
+            },
+            {
+              "name": "e_LKepler",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Teff-med",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "e_Teff-med",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Lbol",
+              "desc": "[ucd=phys.luminosity]"
+            },
+            {
+              "name": "e_Lbol",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Cluster",
+              "desc": "[ucd=meta.id.parent]"
+            }
+          ]
+        },
+        "J/A+A/645/A42/ffds": {
+          "title": "Stellar flares law fit parameters (table 2)",
+          "columns": [
+            {
+              "name": "Teffmin",
+              "desc": "[ucd=phys.temperature.effective;stat.min]"
+            },
+            {
+              "name": "Teffmax",
+              "desc": "[ucd=phys.temperature.effective;stat.max]"
+            },
+            {
+              "name": "Cluster",
+              "desc": "[ucd=meta.id.parent]"
+            },
+            {
+              "name": "alpha",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "E_alpha",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_alpha",
+              "desc": "[ucd=stat.error;pos.eq.ra]"
+            },
+            {
+              "name": "beta",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "E_beta",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_beta",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Nflares",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "Nfit",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "Age",
+              "desc": "[ucd=time.age]"
+            },
+            {
+              "name": "E_Age",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_Age",
+              "desc": "[ucd=stat.error;time.age]"
+            },
+            {
+              "name": "EDmin",
+              "desc": "[ucd=time.interval]"
+            },
+            {
+              "name": "EDmax",
+              "desc": "[ucd=time.interval]"
+            },
+            {
+              "name": "alpha-en",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "E_alpha-en",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_alpha-en",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "beta-en",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "E_beta-en",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_beta-en",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Nflares-en",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "Nfit-en",
+              "desc": "[ucd=meta.number]"
+            },
+            {
+              "name": "alphaD",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "betaD",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "EKpmin",
+              "desc": "[ucd=phys.energy]"
+            },
+            {
+              "name": "EKpmax",
+              "desc": "[ucd=phys.energy]"
+            }
+          ]
+        }
+      }
+    },
+    "J/ApJS/255/17": {
+      "source": "J/ApJS/255/17",
+      "status": 200,
+      "title": "Surface rotation & activity for Kepler stars. II. (Santos+, 2021)",
+      "tables": {
+        "J/ApJS/255/17": {
+          "title": "",
+          "columns": []
+        },
+        "J/ApJS/255/17/table1": {
+          "title": "Surface rotation & activity for Kepler stars. II. (Santos+, 2021)",
+          "columns": [
+            {
+              "name": "KIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Kpmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "Q",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "E_Teff",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_Teff",
+              "desc": "[ucd=stat.error;phys.temperature.effective]"
+            },
+            {
+              "name": "logg",
+              "desc": "[ucd=phys.gravity]"
+            },
+            {
+              "name": "E_logg",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_logg",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Mass",
+              "desc": "[ucd=phys.mass]"
+            },
+            {
+              "name": "E_Mass",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_Mass",
+              "desc": "[ucd=stat.error;phys.mass]"
+            },
+            {
+              "name": "Prot",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "E_Prot",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "Sph",
+              "desc": "[ucd=spect.index]"
+            },
+            {
+              "name": "E_Sph",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "flag1",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag2",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag3",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag4",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag5",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "KCat",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        },
+        "J/ApJS/255/17/table2": {
+          "title": "Stellar properties for stars with successfully recovered rotation period",
+          "columns": [
+            {
+              "name": "KIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "Kpmag",
+              "desc": "[ucd=phot.mag;em.opt]"
+            },
+            {
+              "name": "Q",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "Teff",
+              "desc": "[ucd=phys.temperature.effective]"
+            },
+            {
+              "name": "E_Teff",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_Teff",
+              "desc": "[ucd=stat.error;phys.temperature.effective]"
+            },
+            {
+              "name": "logg",
+              "desc": "[ucd=phys.gravity]"
+            },
+            {
+              "name": "E_logg",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_logg",
+              "desc": "[ucd=stat.error]"
+            },
+            {
+              "name": "Mass",
+              "desc": "[ucd=phys.mass]"
+            },
+            {
+              "name": "E_Mass",
+              "desc": "[ucd=stat.error;stat.max]"
+            },
+            {
+              "name": "e_Mass",
+              "desc": "[ucd=stat.error;phys.mass]"
+            },
+            {
+              "name": "flag1",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag2",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag3",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag4",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "flag5",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "KCat",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            },
+            {
+              "name": "_RA",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "_DE",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            }
+          ]
+        }
+      }
+    },
+    "J/AJ/154/224": {
+      "source": "J/AJ/154/224",
+      "status": 200,
+      "title": "Transiting planets in young clusters from K2 (Rizzuto+, 2017)",
+      "tables": {
+        "J/AJ/154/224": {
+          "title": "",
+          "columns": []
+        },
+        "J/AJ/154/224/table2": {
+          "title": "Transiting planets in young clusters from K2 (Rizzuto+, 2017)",
+          "columns": [
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id.parent]"
+            },
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Gmag",
+              "desc": "[ucd=phot.mag;em.opt.R]"
+            },
+            {
+              "name": "Ksmag",
+              "desc": "[ucd=phot.mag;em.IR.K]"
+            },
+            {
+              "name": "pmRA",
+              "desc": "[ucd=pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "pmDE",
+              "desc": "[ucd=pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "plx",
+              "desc": "[ucd=pos.parallax.trig]"
+            },
+            {
+              "name": "f_plx",
+              "desc": "[ucd=meta.code]"
+            },
+            {
+              "name": "pmRAc",
+              "desc": "[ucd=pos.pm;pos.eq.ra]"
+            },
+            {
+              "name": "pmDEc",
+              "desc": "[ucd=pos.pm;pos.eq.dec]"
+            },
+            {
+              "name": "Pmemb",
+              "desc": "[ucd=stat]"
+            },
+            {
+              "name": "l_Prot",
+              "desc": "[ucd=meta.code.error]"
+            },
+            {
+              "name": "Prot",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Ref",
+              "desc": "[ucd=meta.ref;pos.frame]"
+            },
+            {
+              "name": "Simbad",
+              "desc": "[ucd=meta.ref.url]"
+            }
+          ]
+        },
+        "J/AJ/154/224/Transit": {
+          "title": "Candidate members in the young clusters and associations observed by K2",
+          "columns": [
+            {
+              "name": "Pipeline",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "EPIC",
+              "desc": "[ucd=meta.id;meta.main]"
+            },
+            {
+              "name": "ID",
+              "desc": "[ucd=meta.id.parent]"
+            },
+            {
+              "name": "RAJ2000",
+              "desc": "[ucd=pos.eq.ra;meta.main]"
+            },
+            {
+              "name": "DEJ2000",
+              "desc": "[ucd=pos.eq.dec;meta.main]"
+            },
+            {
+              "name": "Per",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "T0",
+              "desc": "[ucd=time.epoch]"
+            },
+            {
+              "name": "Depth",
+              "desc": "[ucd=src.var.amplitude]"
+            },
+            {
+              "name": "Prot",
+              "desc": "[ucd=time.period]"
+            },
+            {
+              "name": "Com",
+              "desc": "[ucd=meta.note]"
+            },
+            {
+              "name": "n_Com",
+              "desc": "[ucd=meta.note]"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cumulative_bytes": 819649
+}

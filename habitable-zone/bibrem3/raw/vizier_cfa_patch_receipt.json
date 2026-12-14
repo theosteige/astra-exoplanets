@@ -1,0 +1,1361 @@
+{
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "policy": "VizieR CfA surgical cone/format patch, programmatically enforced static allowlist only",
+  "targets": {
+    "KIC_9114614": {
+      "morton16_t5_cone": {
+        "table": "J/ApJ/822/86/table5",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "Np",
+          "M*",
+          "R*",
+          "Teff",
+          "logg",
+          "[Fe/H]",
+          "Dist"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "morton16_t6_fpp_match": {
+        "table": "J/ApJ/822/86/table6",
+        "filter": {
+          "KOI": "~*5616*"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "HZ",
+          "Per",
+          "Rp",
+          "SNR",
+          "dsec",
+          "rexcl",
+          "PrEB",
+          "PrEB2",
+          "PrHEB",
+          "PrHEB2",
+          "PrBEB",
+          "PrBEB2",
+          "Prboxy",
+          "Prlong",
+          "fp",
+          "pos",
+          "sos",
+          "Disp",
+          "FPP",
+          "e_FPP",
+          "Fail",
+          "Kepler"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "berger20_planets_cone": {
+        "table": "J/AJ/160/108/table1",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "KOIs",
+          "PD",
+          "Radius",
+          "E_Radius",
+          "e_Radius",
+          "a",
+          "Flux",
+          "Flag"
+        ],
+        "bytes": 800,
+        "row_count": 0,
+        "rows": []
+      },
+      "armstrong17_som_cone": {
+        "table": "J/MNRAS/465/2634/table2",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "theta1",
+          "theta2"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "hamer24_mmr_cone": {
+        "table": "J/AJ/167/55/table2",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI-in",
+          "KOI-out",
+          "Adjacent",
+          "2:1Dist",
+          "3:2Dist",
+          "4:3Dist",
+          "3:1Dist",
+          "Res1O",
+          "Res2O"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "santos19_t3_cone": {
+        "table": "J/ApJS/244/21/table3",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Kpmag",
+          "Teff",
+          "logg",
+          "Mass",
+          "Prot",
+          "E_Prot",
+          "Sph",
+          "E_Sph",
+          "Fl1",
+          "DMK",
+          "Fl2",
+          "Fl3",
+          "Fl4",
+          "Fl5"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "santos19_t5_cone": {
+        "table": "J/ApJS/244/21/table5",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Kpmag",
+          "Teff",
+          "logg",
+          "Mass",
+          "Prot1",
+          "E_Prot1",
+          "Sph1",
+          "Prot2",
+          "E_Prot2",
+          "Sph2",
+          "Fl1",
+          "DMK",
+          "Fl2",
+          "Fl3",
+          "Fl4",
+          "Fl5"
+        ],
+        "bytes": 849,
+        "row_count": 0,
+        "rows": []
+      },
+      "mazeh15_cone": {
+        "table": "J/ApJ/801/3/table1",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Teff",
+          "log(g)",
+          "Prot",
+          "e_Prot",
+          "Rvar",
+          "LPH",
+          "w",
+          "D",
+          "N",
+          "C",
+          "G",
+          "T",
+          "F",
+          "R"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "mcquillan13_cone": {
+        "table": "J/ApJ/775/L11/table1",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Teff",
+          "Rp",
+          "Porb",
+          "Prot",
+          "e_Prot",
+          "Rvar",
+          "Flag"
+        ],
+        "bytes": 2460,
+        "row_count": 0,
+        "rows": []
+      },
+      "walkowicz13_cone": {
+        "table": "J/MNRAS/436/1883/table2",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "Teff",
+          "logg",
+          "logVar",
+          "Per",
+          "e_Per",
+          "Ro",
+          "Age"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "mathur23_cone": {
+        "table": "J/ApJ/952/131/table1",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Teff",
+          "logg",
+          "Mstar",
+          "Rstar",
+          "Age",
+          "RUWE",
+          "flSp",
+          "flKOI",
+          "flBin",
+          "flag"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "furlan17_t2_cone": {
+        "table": "J/AJ/153/71/table2",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Nc",
+          "corr",
+          "Ncp",
+          "Npc",
+          "Nfp",
+          "Rp",
+          "Kpmag",
+          "Tel"
+        ],
+        "bytes": 2731,
+        "row_count": 0,
+        "rows": []
+      },
+      "furlan17_t3_koi": {
+        "table": "J/AJ/153/71/table3",
+        "filter": {
+          "KOI": "5616"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Nc",
+          "corr",
+          "Tel",
+          "Inst",
+          "Flt",
+          "PSF",
+          "Dmag",
+          "Sep"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "ziegler17_t9_cone": {
+        "table": "J/AJ/153/66/table9",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "imag",
+          "Filter",
+          "SpType",
+          "Det"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "ofir13_cone": {
+        "table": "J/A+A/555/A58/fits",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "New",
+          "Per",
+          "e_Per",
+          "Depth",
+          "r/R*",
+          "d/R*",
+          "incl",
+          "Rp",
+          "a",
+          "Teq"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "swift15_fpp_exact": {
+        "table": "J/ApJS/218/26/table4",
+        "filter": {
+          "KOI": "5616.01"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "f_KOI",
+          "FPP",
+          "f_FPP",
+          "P",
+          "fps",
+          "fpv"
+        ],
+        "bytes": 2359,
+        "row_count": 0,
+        "rows": []
+      },
+      "thompson18_kic_cone": {
+        "table": "J/ApJS/235/38/kic",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "PapVII",
+          "M17",
+          "HZ",
+          "FP"
+        ],
+        "bytes": 2327,
+        "row_count": 0,
+        "rows": []
+      },
+      "gaidos16_mdwarf_cone": {
+        "table": "J/MNRAS/457/2877/table1",
+        "filter": {
+          "-c": "299.5670953 +45.4735302",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Teff",
+          "R*",
+          "M*",
+          "Prot"
+        ],
+        "bytes": 2004,
+        "row_count": 0,
+        "rows": []
+      }
+    },
+    "KIC_8282651": {
+      "morton16_t5_cone": {
+        "table": "J/ApJ/822/86/table5",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "Np",
+          "M*",
+          "R*",
+          "Teff",
+          "logg",
+          "[Fe/H]",
+          "Dist"
+        ],
+        "bytes": 2621,
+        "row_count": 1,
+        "rows": [
+          {
+            "KIC": "8282651",
+            "KOI": "2193",
+            "Np": "1",
+            "M*": "0.72",
+            "R*": "0.68",
+            "Teff": "4512",
+            "logg": "4.63",
+            "[Fe/H]": "0.03",
+            "Dist": "545"
+          }
+        ]
+      },
+      "morton16_t6_fpp_match": {
+        "table": "J/ApJ/822/86/table6",
+        "filter": {
+          "KOI": "~*2193*"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "HZ",
+          "Per",
+          "Rp",
+          "SNR",
+          "dsec",
+          "rexcl",
+          "PrEB",
+          "PrEB2",
+          "PrHEB",
+          "PrHEB2",
+          "PrBEB",
+          "PrBEB2",
+          "Prboxy",
+          "Prlong",
+          "fp",
+          "pos",
+          "sos",
+          "Disp",
+          "FPP",
+          "e_FPP",
+          "Fail",
+          "Kepler"
+        ],
+        "bytes": 870,
+        "row_count": 0,
+        "rows": []
+      },
+      "berger20_planets_cone": {
+        "table": "J/AJ/160/108/table1",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "KOIs",
+          "PD",
+          "Radius",
+          "E_Radius",
+          "e_Radius",
+          "a",
+          "Flux",
+          "Flag"
+        ],
+        "bytes": 800,
+        "row_count": 0,
+        "rows": []
+      },
+      "armstrong17_som_cone": {
+        "table": "J/MNRAS/465/2634/table2",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "theta1",
+          "theta2"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "hamer24_mmr_cone": {
+        "table": "J/AJ/167/55/table2",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI-in",
+          "KOI-out",
+          "Adjacent",
+          "2:1Dist",
+          "3:2Dist",
+          "4:3Dist",
+          "3:1Dist",
+          "Res1O",
+          "Res2O"
+        ],
+        "bytes": 3205,
+        "row_count": 0,
+        "rows": []
+      },
+      "santos19_t3_cone": {
+        "table": "J/ApJS/244/21/table3",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Kpmag",
+          "Teff",
+          "logg",
+          "Mass",
+          "Prot",
+          "E_Prot",
+          "Sph",
+          "E_Sph",
+          "Fl1",
+          "DMK",
+          "Fl2",
+          "Fl3",
+          "Fl4",
+          "Fl5"
+        ],
+        "bytes": 3250,
+        "row_count": 1,
+        "rows": [
+          {
+            "KIC": "8282651",
+            "Kpmag": "15.658",
+            "Teff": "4478",
+            "logg": "4.615",
+            "Mass": "0.637",
+            "Prot": "29.18",
+            "E_Prot": "2.37",
+            "Sph": "908.3",
+            "E_Sph": "31.0",
+            "Fl2": "0",
+            "Fl3": "0",
+            "Fl4": "0",
+            "Fl5": "0"
+          }
+        ]
+      },
+      "santos19_t5_cone": {
+        "table": "J/ApJS/244/21/table5",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Kpmag",
+          "Teff",
+          "logg",
+          "Mass",
+          "Prot1",
+          "E_Prot1",
+          "Sph1",
+          "Prot2",
+          "E_Prot2",
+          "Sph2",
+          "Fl1",
+          "DMK",
+          "Fl2",
+          "Fl3",
+          "Fl4",
+          "Fl5"
+        ],
+        "bytes": 3199,
+        "row_count": 0,
+        "rows": []
+      },
+      "mazeh15_cone": {
+        "table": "J/ApJ/801/3/table1",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Teff",
+          "log(g)",
+          "Prot",
+          "e_Prot",
+          "Rvar",
+          "LPH",
+          "w",
+          "D",
+          "N",
+          "C",
+          "G",
+          "T",
+          "F",
+          "R"
+        ],
+        "bytes": 3515,
+        "row_count": 1,
+        "rows": [
+          {
+            "KOI": "2193",
+            "KIC": "8282651",
+            "Teff": "4322",
+            "log(g)": "4.578",
+            "Prot": "30.78",
+            "e_Prot": "1.12",
+            "Rvar": "3554",
+            "LPH": "0.499032",
+            "w": "0.330116",
+            "D": "0",
+            "N": "0",
+            "C": "0",
+            "G": "0",
+            "T": "0",
+            "F": "0",
+            "R": "0"
+          }
+        ]
+      },
+      "mcquillan13_cone": {
+        "table": "J/ApJ/775/L11/table1",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Teff",
+          "Rp",
+          "Porb",
+          "Prot",
+          "e_Prot",
+          "Rvar",
+          "Flag"
+        ],
+        "bytes": 2644,
+        "row_count": 1,
+        "rows": [
+          {
+            "KOI": "2193",
+            "KIC": "8282651",
+            "Teff": "4322",
+            "Rp": "1.71",
+            "Porb": "2.362",
+            "Prot": "30.821",
+            "e_Prot": "1.655",
+            "Rvar": "3.40"
+          }
+        ]
+      },
+      "walkowicz13_cone": {
+        "table": "J/MNRAS/436/1883/table2",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "Teff",
+          "logg",
+          "logVar",
+          "Per",
+          "e_Per",
+          "Ro",
+          "Age"
+        ],
+        "bytes": 791,
+        "row_count": 0,
+        "rows": []
+      },
+      "mathur23_cone": {
+        "table": "J/ApJ/952/131/table1",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Teff",
+          "logg",
+          "Mstar",
+          "Rstar",
+          "Age",
+          "RUWE",
+          "flSp",
+          "flKOI",
+          "flBin",
+          "flag"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "furlan17_t2_cone": {
+        "table": "J/AJ/153/71/table2",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Nc",
+          "corr",
+          "Ncp",
+          "Npc",
+          "Nfp",
+          "Rp",
+          "Kpmag",
+          "Tel"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "furlan17_t3_koi": {
+        "table": "J/AJ/153/71/table3",
+        "filter": {
+          "KOI": "2193"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Nc",
+          "corr",
+          "Tel",
+          "Inst",
+          "Flt",
+          "PSF",
+          "Dmag",
+          "Sep"
+        ],
+        "bytes": 760,
+        "row_count": 0,
+        "rows": []
+      },
+      "ziegler17_t9_cone": {
+        "table": "J/AJ/153/66/table9",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "imag",
+          "Filter",
+          "SpType",
+          "Det"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "ofir13_cone": {
+        "table": "J/A+A/555/A58/fits",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "New",
+          "Per",
+          "e_Per",
+          "Depth",
+          "r/R*",
+          "d/R*",
+          "incl",
+          "Rp",
+          "a",
+          "Teq"
+        ],
+        "bytes": 3023,
+        "row_count": 2,
+        "rows": [
+          {
+            "KOI": "2193.01",
+            "Per": "2.361720",
+            "e_Per": "1.6e-05",
+            "Depth": "506",
+            "r/R*": "0.02640",
+            "d/R*": "6.650",
+            "incl": "82.2700"
+          },
+          {
+            "KOI": "2193",
+            "New": "+",
+            "Per": "4.162900",
+            "e_Per": "2.6e-05",
+            "Depth": "473",
+            "r/R*": "0.12500",
+            "d/R*": "9.700",
+            "incl": "83.5600",
+            "Rp": "7.76",
+            "a": "0.043",
+            "Teq": "695"
+          }
+        ]
+      },
+      "swift15_fpp_exact": {
+        "table": "J/ApJS/218/26/table4",
+        "filter": {
+          "KOI": "2193.01"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "f_KOI",
+          "FPP",
+          "f_FPP",
+          "P",
+          "fps",
+          "fpv"
+        ],
+        "bytes": 2359,
+        "row_count": 0,
+        "rows": []
+      },
+      "thompson18_kic_cone": {
+        "table": "J/ApJS/235/38/kic",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "PapVII",
+          "M17",
+          "HZ",
+          "FP"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "gaidos16_mdwarf_cone": {
+        "table": "J/MNRAS/457/2877/table1",
+        "filter": {
+          "-c": "284.1077688 +44.2458313",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Teff",
+          "R*",
+          "M*",
+          "Prot"
+        ],
+        "bytes": 2004,
+        "row_count": 0,
+        "rows": []
+      }
+    },
+    "KIC_6036286": {
+      "morton16_t5_cone": {
+        "table": "J/ApJ/822/86/table5",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "Np",
+          "M*",
+          "R*",
+          "Teff",
+          "logg",
+          "[Fe/H]",
+          "Dist"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "morton16_t6_fpp_match": {
+        "table": "J/ApJ/822/86/table6",
+        "filter": {
+          "KOI": "~*5228*"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "HZ",
+          "Per",
+          "Rp",
+          "SNR",
+          "dsec",
+          "rexcl",
+          "PrEB",
+          "PrEB2",
+          "PrHEB",
+          "PrHEB2",
+          "PrBEB",
+          "PrBEB2",
+          "Prboxy",
+          "Prlong",
+          "fp",
+          "pos",
+          "sos",
+          "Disp",
+          "FPP",
+          "e_FPP",
+          "Fail",
+          "Kepler"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "berger20_planets_cone": {
+        "table": "J/AJ/160/108/table1",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "KOIs",
+          "PD",
+          "Radius",
+          "E_Radius",
+          "e_Radius",
+          "a",
+          "Flux",
+          "Flag"
+        ],
+        "bytes": 2883,
+        "row_count": 1,
+        "rows": [
+          {
+            "KIC": "6036286",
+            "KOI": "5228.01",
+            "KOIs": "1",
+            "PD": "CANDIDATE",
+            "Radius": "1.24",
+            "E_Radius": "0.03",
+            "e_Radius": "0.16",
+            "a": "0.9841",
+            "Flux": "0.03"
+          }
+        ]
+      },
+      "armstrong17_som_cone": {
+        "table": "J/MNRAS/465/2634/table2",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "theta1",
+          "theta2"
+        ],
+        "bytes": 2091,
+        "row_count": 0,
+        "rows": []
+      },
+      "hamer24_mmr_cone": {
+        "table": "J/AJ/167/55/table2",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI-in",
+          "KOI-out",
+          "Adjacent",
+          "2:1Dist",
+          "3:2Dist",
+          "4:3Dist",
+          "3:1Dist",
+          "Res1O",
+          "Res2O"
+        ],
+        "bytes": 826,
+        "row_count": 0,
+        "rows": []
+      },
+      "santos19_t3_cone": {
+        "table": "J/ApJS/244/21/table3",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Kpmag",
+          "Teff",
+          "logg",
+          "Mass",
+          "Prot",
+          "E_Prot",
+          "Sph",
+          "E_Sph",
+          "Fl1",
+          "DMK",
+          "Fl2",
+          "Fl3",
+          "Fl4",
+          "Fl5"
+        ],
+        "bytes": 3250,
+        "row_count": 1,
+        "rows": [
+          {
+            "KIC": "6036286",
+            "Kpmag": "15.347",
+            "Teff": "3439",
+            "logg": "4.901",
+            "Mass": "0.351",
+            "Prot": "52.96",
+            "E_Prot": "3.61",
+            "Sph": "2867.0",
+            "E_Sph": "56.0",
+            "Fl2": "0",
+            "Fl3": "0",
+            "Fl4": "1",
+            "Fl5": "0"
+          }
+        ]
+      },
+      "santos19_t5_cone": {
+        "table": "J/ApJS/244/21/table5",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Kpmag",
+          "Teff",
+          "logg",
+          "Mass",
+          "Prot1",
+          "E_Prot1",
+          "Sph1",
+          "Prot2",
+          "E_Prot2",
+          "Sph2",
+          "Fl1",
+          "DMK",
+          "Fl2",
+          "Fl3",
+          "Fl4",
+          "Fl5"
+        ],
+        "bytes": 3199,
+        "row_count": 0,
+        "rows": []
+      },
+      "mazeh15_cone": {
+        "table": "J/ApJ/801/3/table1",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Teff",
+          "log(g)",
+          "Prot",
+          "e_Prot",
+          "Rvar",
+          "LPH",
+          "w",
+          "D",
+          "N",
+          "C",
+          "G",
+          "T",
+          "F",
+          "R"
+        ],
+        "bytes": 3515,
+        "row_count": 1,
+        "rows": [
+          {
+            "KOI": "5228",
+            "KIC": "6036286",
+            "Teff": "3428",
+            "log(g)": "4.902",
+            "D": "1",
+            "N": "0",
+            "C": "0",
+            "G": "0",
+            "T": "1",
+            "F": "0",
+            "R": "0"
+          }
+        ]
+      },
+      "mcquillan13_cone": {
+        "table": "J/ApJ/775/L11/table1",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Teff",
+          "Rp",
+          "Porb",
+          "Prot",
+          "e_Prot",
+          "Rvar",
+          "Flag"
+        ],
+        "bytes": 2460,
+        "row_count": 0,
+        "rows": []
+      },
+      "walkowicz13_cone": {
+        "table": "J/MNRAS/436/1883/table2",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "KOI",
+          "Teff",
+          "logg",
+          "logVar",
+          "Per",
+          "e_Per",
+          "Ro",
+          "Age"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "mathur23_cone": {
+        "table": "J/ApJ/952/131/table1",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Teff",
+          "logg",
+          "Mstar",
+          "Rstar",
+          "Age",
+          "RUWE",
+          "flSp",
+          "flKOI",
+          "flBin",
+          "flag"
+        ],
+        "bytes": 2908,
+        "row_count": 1,
+        "rows": [
+          {
+            "KIC": "6036286",
+            "Teff": "3692",
+            "logg": "4.730",
+            "Mstar": "0.44",
+            "Rstar": "0.42",
+            "Age": "10.01",
+            "RUWE": "1.2",
+            "flSp": "1",
+            "flKOI": "1",
+            "flBin": "0",
+            "flag": "0"
+          }
+        ]
+      },
+      "furlan17_t2_cone": {
+        "table": "J/AJ/153/71/table2",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Nc",
+          "corr",
+          "Ncp",
+          "Npc",
+          "Nfp",
+          "Rp",
+          "Kpmag",
+          "Tel"
+        ],
+        "bytes": 787,
+        "row_count": 0,
+        "rows": []
+      },
+      "furlan17_t3_koi": {
+        "table": "J/AJ/153/71/table3",
+        "filter": {
+          "KOI": "5228"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "KIC",
+          "Nc",
+          "corr",
+          "Tel",
+          "Inst",
+          "Flt",
+          "PSF",
+          "Dmag",
+          "Sep"
+        ],
+        "bytes": 3166,
+        "row_count": 1,
+        "rows": [
+          {
+            "KOI": "5228",
+            "KIC": "6036286",
+            "Nc": "0",
+            "Tel": "Pal1.5",
+            "Inst": "Robo-AO",
+            "Flt": "LP600",
+            "PSF": "0.15"
+          }
+        ]
+      },
+      "ziegler17_t9_cone": {
+        "table": "J/AJ/153/66/table9",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "imag",
+          "Filter",
+          "SpType",
+          "Det"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "ofir13_cone": {
+        "table": "J/A+A/555/A58/fits",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "New",
+          "Per",
+          "e_Per",
+          "Depth",
+          "r/R*",
+          "d/R*",
+          "incl",
+          "Rp",
+          "a",
+          "Teq"
+        ],
+        "bytes": 2705,
+        "row_count": 0,
+        "rows": []
+      },
+      "swift15_fpp_exact": {
+        "table": "J/ApJS/218/26/table4",
+        "filter": {
+          "KOI": "5228.01"
+        },
+        "allowlisted_cols": [
+          "KOI",
+          "f_KOI",
+          "FPP",
+          "f_FPP",
+          "P",
+          "fps",
+          "fpv"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "thompson18_kic_cone": {
+        "table": "J/ApJS/235/38/kic",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "PapVII",
+          "M17",
+          "HZ",
+          "FP"
+        ],
+        "bytes": 1327,
+        "row_count": 0,
+        "rows": []
+      },
+      "gaidos16_mdwarf_cone": {
+        "table": "J/MNRAS/457/2877/table1",
+        "filter": {
+          "-c": "289.8157219 +41.3964237",
+          "-c.rs": "5"
+        },
+        "allowlisted_cols": [
+          "KIC",
+          "Teff",
+          "R*",
+          "M*",
+          "Prot"
+        ],
+        "bytes": 2086,
+        "row_count": 1,
+        "rows": [
+          {
+            "KIC": "6036286",
+            "Teff": "3556",
+            "R*": "0.46",
+            "M*": "0.48"
+          }
+        ]
+      }
+    }
+  },
+  "total_bytes": 101641
+}
