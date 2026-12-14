@@ -1,0 +1,1747 @@
+{
+  "files": {
+    "QA_PLAN.md": "3298814dc7cb2b2d4e34b538cf181ead37405cd3c30a6e29490c86734c4ec180",
+    "QA_TIME.md": "2b76fe7b5b3a8931a31fefd0ec9021eabb45cd8b7640d096654cf738cd87f654",
+    "co_candidate_counts.py": "6656f61c8bf0c2a9ea444d23d593043c7d6ede18a854baeb3c3bb56b14844895",
+    "co_claims.py": "15a02048b43e18d4269dd838a45c927b7c847c2290fb8372c5b924e64abd7814",
+    "co_counts.py": "530916aea356d45ae3c55eb52e9385be1d43b94181f8fd97f31001b780a9a602",
+    "co_geometry.py": "10128235647575088b80f07bce3d7c19e39861537bad9679a77f604191603371",
+    "co_guard.py": "218cffee600db935bd71a00d95c79841fa7b55784049f10a44e7750eb820fcd6",
+    "co_join.py": "99e9a55952651ae6e0354aae6317846316504414ef6c970fd3367c644b3af4f4",
+    "co_known.py": "82959bb6de7559a89669440ee39720fbeb0a7fb48d74a0c85e126d5042350035",
+    "co_match.py": "46d1c138b25951f16fb5d5f336d2209ec83afa9e5d38b892d6832914bcbefd61",
+    "co_overlap.py": "f37c3b494f80a8e3c538b8aadaf74fae6ecf64f0457f1cb2ade86775c156b16f",
+    "co_query.py": "0dd0c59e462a9f9b2dbe502268a42f895137a612e86442e23e28be240be119cc",
+    "co_safety.py": "ee9836f776b38ac08e067202fc6852105361349a014f2bb8b57e5c00ab28fc3c",
+    "co_time.py": "f8fad4ea11646f2a80a046eab19e0ca9329c52fc06c7d4ebbd346afe7a59c401",
+    "g687/nightly.csv.gz": "62e4f583d8cffadfec02f6ab87538ed2aeaae82dd1b47f4e9d862caff8b959a1",
+    "gx_gcns.py": "904c7ead195bb94f885807d98da6d4bd6228fcab035d7bd09ee04a5d20433d66",
+    "gx_guard.py": "5b9a5a483cb8303497b23ea72008f6fcb7ed4b3574c6cf86f37c1c73aa3ef0b3",
+    "gx_schema.py": "bc37d1cb3d5ed7105b64eb0a67d6619799021af5c86d8f0963d6efa2738d6e9a",
+    "hx_audit.py": "25e3f60ff0e471b8c32881fb53ba57c23f6c574f38bcfdc34595bfcba2806682",
+    "hx_forms.py": "d3aca91b674079a1f977b74c7efa59cf8c611da9511c1090340a802bb1bf5c9e",
+    "hx_guard.py": "a07b479b3a0f0de744406cd702e0ee31fd7dbf930d693f74ff6106658ae9984a",
+    "hx_match.py": "05aa5728a9773ba8711423a1d5523f628268f4fcd2af4f975ed5d30713a7273e",
+    "hx_nights.py": "0d5c1825621bb44b8c287040014b7e1b52588781da09aef9788045111c0f43b4",
+    "hx_power.py": "623899d6a34ad49ee9ab53f4936273d96902b404545791d1b142636837cc2b84",
+    "hx_time.py": "9c0b40ec2729317a0575657cdafe2f2e39040500a13452055fed65ba1694058a",
+    "joint1151/allocation.json": "92afd40b0c98a4b71bd9197ef8e07d478599cdde0c1612120179010e531c9959",
+    "joint1151/potential.csv": "1f0bfda515537d6fc289a2c6cbf27c0b465d0fb02ee9f90099990420cf75738d",
+    "joint1151/precheck.json": "db90eff3c16b205204da92a4ec6b6d157ba246ec47d6be98736208c2b85793c6",
+    "joint1151/qr_manifest.json": "a6ee4500efd4a30ddfb9277cc589a04bcd1f0e12914b9e560b7d36853004c86c",
+    "joint1151/withheld.csv": "a7c0ed2d6fe141510ad3a8e47f252d44f1a07895a4a9c2205792feb73b4ad59c",
+    "joint725/aux_geometry.csv.gz": "4c641875c274a05c5fc642e6f7755b8dc3afae5c5f84b68b3799fc9b6b274a35",
+    "joint725/aux_power.csv": "94fc614cf9f242b58d52ff86adc39f1b9fc490b463ef5cc87a6d691664936f0c",
+    "joint725/claims.json": "e7f241a9364f38cb12a12f25a22d9466e6cf9760d2bf43242cb49a7dc5e5d6e2",
+    "joint725/companion.csv": "1c5eaa87b91dada991c7dd112128ce4e2e7b11ad0b0896bf82812a38acef2bc8",
+    "joint725/crossref.json": "3e76cc261dfc717f8170fba75bece25a8631f4b363cccadb2b899d34b1bf454c",
+    "joint725/dates/optical.csv": "d1915196ed2872b6aa01d48363c5277414bbb3cf9fba7efa8009cecb2604cc89",
+    "joint725/dates/optical.json": "cbc3d0ffe120cf77704717be501df16d6cc327701d73169c8b76bdd73a31f2f4",
+    "joint725/dates/p00.csv.gz": "8c4729f757e38487f91121419a9d19707ce323d7fa3b81b805caa1cd25d1a344",
+    "joint725/dates/p00.json": "d0766b5ca2441d8eec49a9d5349ab80de5b122038a59f0d3b6707722d96dd980",
+    "joint725/dates/p01.csv.gz": "ff14d2b392b9b57d39fedeef2aff8106be2390d654ea28d6a93bf08a9f42f24e",
+    "joint725/dates/p01.json": "0964ae0ca0985a9b88219e5f3a5b27ad845d83275849a02b240543ae453fd02e",
+    "joint725/dates/p02.csv.gz": "c7d436426ffeec20da6768e35c02498e73b9c76286f79987bc4c5ea0535291a5",
+    "joint725/dates/p02.json": "d49ae7e4dcf2e5a70998c9e061ee80356c8b4b584ef9d5fb1b6931f92ae8192e",
+    "joint725/dates/p03.csv.gz": "218369e77047a19638c3b97bd83905867bcd03dc24d3007129253af14c5e5b9c",
+    "joint725/dates/p03.json": "4546d9706cb28d5a80b776b8e2827594a66baf7fd8727eda8077e5552d6958be",
+    "joint725/dates/p04.csv.gz": "df28ea300853ee486a7d8eb8e896c4d1950ca5b88b2618873d031d5d7fd57a37",
+    "joint725/dates/p04.json": "5ad324146af6786a29e7274367aa54e3556d2c214354e05cc07fdcebbb54acdc",
+    "joint725/dates/p05.csv.gz": "3d3ed9540402b10dd39e070ccd12be0f90b412e1307b856ee27076a6a931fa94",
+    "joint725/dates/p05.json": "5f3e5b6f73c31777fc4b07d840a7b5b6e4813db139acb3cab9b06a7521deffda",
+    "joint725/dates/p06.csv.gz": "45a92f11b2a6b9419be1860afcb561f0966100721239308b6a5dcbd61462b0b6",
+    "joint725/dates/p06.json": "5f410b4de2938736c08a7342129d6a82d67ee50b7c4b106acfbd10a37b53aae5",
+    "joint725/dates/p07.csv.gz": "63785c623cbdb1db3ad12d6b679e9c81fa2b62396d95aed652fcd7459d938cad",
+    "joint725/dates/p07.json": "6e14175d35bf0b217e6251f07eb5552c3c1e347ec64ace684d8d2b3ca643ba19",
+    "joint725/dates/p08.csv.gz": "a27d6f025f3eb82690d4a653e3949e214a28f79f962568f9ff46d9969ba5f64e",
+    "joint725/dates/p08.json": "b51e7f80cbaf58aa1d54a29cdf9b74d68127c240ba581b63c2eaef00df5e8f47",
+    "joint725/dates/p09.csv.gz": "265fc2c4027b05a729fbc13189045240535677d62c35ab2d8d71497db79cfb16",
+    "joint725/dates/p09.json": "3dcf3e4d93fa47b154f530e91b18b68407dde2bb53c9ac7e2fd2c9a8dd7e52fa",
+    "joint725/dates/p10.csv.gz": "931997fda2db6e1234cc8ec6f47555b1735abf222e09a5ed33ce14107bede508",
+    "joint725/dates/p10.json": "30e52eb636618b0593a1191f3f9cb9050f408f688cbbe79a0a7f3b0dd0a0bcbe",
+    "joint725/dates/p11.csv.gz": "d90a349147a80127b21cff87449016d34b46421c3e696a466cabc0eda534d433",
+    "joint725/dates/p11.json": "db4c163e75d8e2b5f872aa94b21426fab102cc229a2de4c9c49b824426b2dbfd",
+    "joint725/dates/p12.csv.gz": "800930ed2337d995053bac145669fc2d7f76d1ecb762c963a52f5801034e42bd",
+    "joint725/dates/p12.json": "d725f3ebb08337acd33a880a77a13539b8442363d6a150b982609f6da819b6d8",
+    "joint725/dates/p13.csv.gz": "dc0bab74f9b10447aa30785a222c42c4c70e062dd635772b4eba3ca549a20dfc",
+    "joint725/dates/p13.json": "014f35d541d4537957aa417c8c7eb8186a9d2c9a89b2031183e5a7905e1f8b20",
+    "joint725/dates/p14.csv.gz": "a69cf265ef8b1f460baf25f08870158a19f20785b9c32554253a3e85f1c34cb8",
+    "joint725/dates/p14.json": "93fde1d4e7d044a258e235c23c7d8f1c906a3c25abbf022b62a4004c0016dd95",
+    "joint725/dr.csv": "7b91792722e8e85e917d35bdb30c89af9df100b99243b888ab108c82cee7cd06",
+    "joint725/dryrun.json": "31dee53e3d2ed3635b2c2caae6d026b6a5e442a87413d5e996e51ceae2d1e120",
+    "joint725/ir.csv.gz": "d978244c63a097218e990b91ef10cee99333458fafe07180bdca049a6c72f0bd",
+    "joint725/objects.csv": "eb9f5c166ae63d8c8a99cfaf3989b9bb82e994a4c6a552bb4cb9812ad251089b",
+    "joint725/overlap.csv": "5210b59ac241f41c65dccb750de086f9d6c1a66eca75d7b98a23547dc83ffbc2",
+    "joint725/power.csv": "0bdac91978a3b9d6dfd1bf57f1c18fe13f228afa600bedef68acf86e232a0b51",
+    "joint725/public/359676790/exofop.json": "f879fd8919f91d061702f2202dbbf6f96aafaa7b6187df30df719c325229e052",
+    "joint725/public/359676790/exofop.json.origin": "0d04a6813e3f9a3bbf07605f6dcb2590c0434417b21ca21c94eb89ffc3a76838",
+    "joint725/public/359676790/metadata.json": "cce81cf265d83d9ec8259454f8dbdc6ab580cf6108aadaf0ab8ee4d7e2464c48",
+    "joint725/public/392572237/exofop.json": "839b580548b76b02d32c53e716f6fcb3dc07c7dc262d4c743ac29f07557cd659",
+    "joint725/public/392572237/exofop.json.origin": "81ce5ce3e17fcfaa33ba38764792c86eeb2097b6433fc0da77c9c767dad3238b",
+    "joint725/public/392572237/metadata.json": "6cef4e74ae7df77412fde43257c45cfb7a79dd1c68de8d0843e28e241b03a310",
+    "joint725/public/models.csv.gz": "e4aca904775474a5566037f062f3af2483d9c9c7677644ce83346bd77aa611e1",
+    "joint725/public/models.json": "7ce368fcf9d57a5955f81819b4175848cb0dc57f7aed98b4460271c869bed6c5",
+    "joint725/secondary.json": "6971ee0c1784548b75244cac87cf5b02394e50ef8fd06f34f45386c5343bf4f2",
+    "joint725/sky_match.json": "6c3c6f361dae8194accff5eba4aad5fe367eeacc6d505ac864efdfbc6a8bad84",
+    "joint725/so.csv": "e2a0c241342d3df24ff7c55574269eace52249f62595151b184e8c3d75d3ac9d",
+    "joint725/sources.csv": "778ab5453f188ed67b93b2b42dcafdf7fdcfdada946466f32551a27e6ad7b881",
+    "joint725/stars.csv": "2cd1181d13cbb88b782ff83bbd37dffe5cdd49fb49b55bba2aab52f5f410f477",
+    "joint725/time_lock.json": "10f8ad9c323c6780f90a828baa5c1ca57e8e4f13b0238deb71599c1c9b16cbf3",
+    "jv_fetch.py": "a053dd506d739da22158e9d9979ec137fb3c281d4be3463ce56d315b19f4880a",
+    "jv_fit.py": "8cfdd248e2f51e4b5416d7328ef5b09e1628f218b6cf6732f474e5f3b5b5dbd3",
+    "jv_power.py": "0aa9825611f48d6421864761ff5726f08bcae474f34c55527c3d784790c77bd9",
+    "jv_reduce.py": "7aa20ae259473e4cd269157551bcdb464e3a540791f1cd66292dad0c3193a90e",
+    "kp_guard.py": "0c0ab2c5d6b128f854cd617d6fabe2455a508de78cb0b45d8bf5eee4a5fa8891",
+    "kp_schema.py": "153bb0934fabe7ec8e97025ad507016236471cf3ba13259a0aa30592b32bf52c",
+    "north/parts.csv": "04d4b1f5e55f9c8e42ff3cbbdeab8071749f300e82559ae5bf0d6d0577ebe33c",
+    "north/tables.csv": "df963f409d7eaaad2e8d59acfce7cb52ab4b5f9230bc588f2b136ee0c5ce51af",
+    "nr_counts.py": "b03dc028bbe0aca6792d039f80b707cdc9903015b3e118dd1f64d4bc7831684d",
+    "nr_gcns.py": "d86ccbbad6baebc1b567a35b67980ae2b8213fa22082e898519c4c909254f8c9",
+    "nr_group.py": "4f5aa0b5c29a4a18d46554abae8361b2d2cbf9e3cedd58905e3b954a88180e7b",
+    "nr_guard.py": "66eeea8249b51c983cb0f87911897bc0c4099a083a4119263d9ad5b50b126983",
+    "nv_base.py": "8b7b8d9dfd6ddb8dd81f776de59c356b3cc8b05f3d836e13868012d5af4963ba",
+    "nv_disjoint.py": "80cc2a91a73e69a7c4ea443e8d3eca9f875c6aced629fe308ae1c029091f67f5",
+    "nv_guard.py": "b25fe0109ba30f94f970e4889b12b9684fe57afc4e52d4c691f4af1b90babe0f",
+    "nv_meta.py": "2fe4edac6e18f150eab021d063a83f1de140457f0ca1cde5e50bd91750f77114",
+    "nv_roster.py": "e264003bdbb9819812d885021a3233921f6a41af67f332926675c1f4e9159fee",
+    "nv_schema.py": "2050996a7ca33f89716b657e0f5baae1b576e4b5e2d2f4c3173c66dd55eae2fa",
+    "nv_viz.py": "53f8705d2af8fc3f486c1f49ec6f9f748b917955673316dccde3768f35d53d5b",
+    "prior_art.py": "af70bce1994b4b26ff95f1cff46357fede2b02586233b011290cb31f7c64a93b",
+    "qa_component.py": "73c414382c717f72c0fcac4209cebe31d70c62cf10ee2804f2b1e49e6cf25677",
+    "qa_dates.py": "3c907aabe7d04daad08eaae9c8ae3ad0ca5fecbb9e474f22167f1dfa3ae801c5",
+    "qa_diag.py": "04644b51e3bfe2c0d3d8b4dd31e61d19dff98d95282e6a5eac48e2090657c8d7",
+    "qa_fetch.py": "70e4ed443868432accd7867ff1ee1c792612c2ae0dd44d48c9340ebbfbcf7f4b",
+    "qa_geometry.py": "fa1ec7e61817bf30b5c887127bb8417f5c54c40e0e0e3d812c24a6293e3dc4b2",
+    "qa_lock.py": "32d46c5ee7f1de239f4786484276d4ae898567267f9e27ca0691f1bf036b9ae2",
+    "qa_model.py": "688fb717b4a505d995c0512b6ba072edaf5ec4bc19cb085310b1110c446d8fda",
+    "qa_point.py": "53c8bbed775e93003821696affc4118438dc29cbd0785b46d02800f5bb61a7c4",
+    "qa_power.py": "b9ca216895a8a188274f92fa29bf9326d4bee9c0c03a8dd1aca563f368bb4999",
+    "qa_round.py": "89664b59f8efc67d3ba0c522e7aa1ab5eb03136196ce23492e4eea284398072c",
+    "qa_scan.py": "1500a6edf1d17d9225f3b453dcc978cceaa6589a28cd408e6be05a06afd82189",
+    "qa_seal.py": "545332abe20cfd0a4883edcdd7ca74ec080ac19d1006a437b530af71ced03327",
+    "qa_sim.py": "ef3304435956081dfdb4f1246ecae461f0e7d5bd02b10e2c18da3eda79f5dddb",
+    "qa_static.py": "6c597c70c9e5b5d0e86b4eca8e341c8735b5c4df0e65ba675eef01bc01a5276f",
+    "qr_nasa.py": "cc9c5f7d2a4d3f0f0204431485fc417cf1a3d6636a750c30f766d748e428c6f8",
+    "qr_prior.py": "df30011c826537fd0096bd5e7dc06f93b2d238a85cacd10f7469b27d2318f1a2",
+    "qr_viz.py": "19de2da4a14830d159679c19c8fd0e7ccdf45bab5df49a52302a73b5817e0baf",
+    "quiet/dates/q05.csv": "e88bcbd20b4c459b0db79b17c4e5fe44fad5bb98f5e5733528603bfe6b98fd58",
+    "quiet/dates/q05.json": "0f99bbef9eaad94403d4898cb3dba8cc78c0d392f63f751207c979ea1f8f73ee",
+    "quiet/discovery/q05.csv": "3f37f919eae7e66533c8edf422369bb6160ac2cdc01e234f78202666231cbc29",
+    "quiet/discovery/q05.json": "3d5eea0eca1d1ccc498e8cef0601e40c594574b5aed88e36fe52fd60a2de4a7d",
+    "quiet/guard.csv": "7b5d26f72f5462a71db00406d96bb256bf65290292b72c2b065b225d0026bb70",
+    "quiet/historical.csv.gz": "5f809b101a5de7ccd55d84b985fdb5c7a730f76878f64d0ffd66b0bc1f66c775",
+    "quiet/hosts.csv": "ba6533a63d246dfede1012b3209fbc5ae4c1c8bbf74a330d9b0e554b05e2a9dd",
+    "quiet/parts.csv": "edafbfe66381b57c014736da49fec7d32cfaa591ba4eac181ccc1da19313ab3b",
+    "quiet/public/claims.json": "c6b930d95935641c043b9d872cf82740064b5ffdd6aa53e02413cf8d42513b30",
+    "quiet/public/reports.json": "37f384396222f4289dd8135b471df0847acfe2ac4eea7a99e156e148b4ac4e7c",
+    "quiet/reaudit.json": "9f97cda46cd7703ead1d1998f4fa367e241f26e960d6a2078ecdea9f7b1fb2ce",
+    "quiet/recovery.csv": "96653ebb63fcd3fae95d9517504a0592b1569c0766e7887421f6b352b446eae0",
+    "quiet/tables.csv": "9472d0b0f8fc21ee81aa9402fd0815591959ffbf9a94fe42863473c56a8c4640",
+    "sj_dates.py": "cc37391956436b298df64f1d520d6b548432eab06e06ab4189ab2cdd189f3585",
+    "sj_guard.py": "b13d1865e8230965742d48e70de52edf857ada16bbcf0717bc8f910a1b0ecaf6",
+    "sj_power.py": "3ed2903083bf7b1e4c9f0d6560d025564f2b98eba4cb7f655fe4364c2cdfdbf7",
+    "sj_resume.py": "a8c7e165c7e54e29c20508a4c3a0f2ebe98b2b7622f89ea97eabf2956f11e045",
+    "sp_canonical.py": "bb835ec6516129d6ae499fc9cbc79e4fabacd740ff9c2bc62249949c1176b5bc",
+    "sp_claims.py": "7c8166ab4ad6c0cbd81fd76980d58b31060c7cae5d892dc7b0e545ca52655cba",
+    "sp_fetch.py": "93ee7d132e717b2f0629be9cc0f8325ce9ec675e5cda26173c094168679b065a",
+    "sp_guard.py": "cc8c19a3be9ae795f8de093a1b1168d783ba7f154b38338b4d05c312e30b313e",
+    "sp_meta.py": "14e3ae70c27ff811e001be18b0a68fdda35cb3300926c570b01412de4c888af4",
+    "sp_names.py": "8373f3da554ecf3874dda7f1c70c5c2c992f42f133b0425af224a25414448491",
+    "sp_positions.py": "256f37a1338feca29d68556b49ee084e79dcdd50550cc9c21266a66d846873c1",
+    "sp_split.py": "4cd9b688598952130e277dcee8cf6656fdbbfa5aff4f6ed390f8d96a04dee327",
+    "sp_storage.py": "1fcdda3da9759e008a51c05d31d15f56bdee07fb0be56eaf662707970e67187f",
+    "sp_time.py": "dcf9b8627ae234f0a1a86522e87de49007cd899ef83cd08a7b54379f01618cbf",
+    "spirou/allocation.csv.gz": "d39bf98d953a7e8e37363746e3c21dd4938c37ce4be798dba3bff4f9010b19c7",
+    "spirou/epochs/previous.csv.gz": "9fcede7f4a3cada26ca77b3a1b28727f5c86efe55a92a33e4002544819c215f3",
+    "spirou/gcns.csv": "bd6e8a1ae8d3221dacae6646d37c686a22d2a56d2f2c7ad5bcbc9153b63ec188",
+    "spirou/guard.csv": "d4164fc701cb64ac2e48b65f43b0876bd064942b6c208520725ba09ac3e7abb8",
+    "spirou/prior_files.csv": "6b5fefe0b974ef7b3ca1431249fa44fb9dd812165e63134afc7507a042912b93",
+    "spirou/prior_positions.csv": "a531143fe830e4e31a59f1fc5f704ffb2a318053e7748f577b105d567d1976ca",
+    "spjoint/calendar.csv": "187f8a499e16f6fd1fc2ce49693f549f8750672cb256b296acc0c2fe889b6ddc",
+    "spjoint/counts.csv": "37da8a3daca2252834f504b2e00d83cd74ac74c35549510e0cad22de30a9a29b",
+    "spjoint/epochs/m00.csv.gz": "1010ab38109705336aab6eac74a34fe58cd01925b9bdb6848fe9a8c145fa792b",
+    "spjoint/epochs/m00.json": "55b725fcf8d21549395162d2d910041d2ab5bffcf938339167d94a3a99c99e65",
+    "spjoint/epochs/m01.csv.gz": "7e58774226bb4746440a93c552a097697aac5c7529f8893784e4cbbf6818c070",
+    "spjoint/epochs/m01.json": "02592b026de7e293b15652379b9f39cfd7dbb572ae31aa34b3ae67dcb3ea6d04",
+    "spjoint/epochs/m02.csv.gz": "a76190fb48995f3bca710ac66abf2e826e5d8dcd36850a963758dedb74813f99",
+    "spjoint/epochs/m02.json": "924542e1488e51ed28145ceaaab59a9f654b27cf4bce1781f3afd8901e07ae52",
+    "spjoint/epochs/m03.csv.gz": "a7593c788e4a94331a961f8097639f2b6cbbfa2d362a20ab41c231bdd7110360",
+    "spjoint/epochs/m03.json": "238a03b374c50854f15bb6529c0188992d9f4bad0bdbdda6358bd03636594c42",
+    "spjoint/epochs/m04.csv.gz": "2877e867105a3d95dde9928f887e76288aadc3673f92cc070df6d6554da6ad4c",
+    "spjoint/epochs/m04.json": "74bac477240d732ba9d934866769a4f07d87ae2d74d790e11aa2dd40d23535ca",
+    "spjoint/epochs/m05.csv.gz": "1cbdbc098cb654c1c77d994c9482f2696e563f3cf87a027a6f532f98f135e6f1",
+    "spjoint/epochs/m05.json": "ae6ac1763cee0c612f2a405ad0b1273b4674fe11ebd3b31b3b379cd8ad27779c",
+    "spjoint/historical.csv": "d918d929f8b9d2a1ffa0c17cecd5a808b097a62a288831067effd879583b4899",
+    "spjoint/stars.csv": "8c07c381d2d87d665ba0e27286c909372be1bd5e10df0cccdb4c58a907235824",
+    "tt_public.py": "6017f6257e4d02f723a93adbfe4490681cd9c0c778f7aae384a3b508e1ddd348",
+    "tt_rank.py": "240490c6765bfcc99fb8c25fb5deec7a6bcfe569d958e87e645dd972a2ff1f2d",
+    "tt_reports.py": "3de5582b2d7acc94874d7855f484c71951febe219df6de7f34440221043213eb",
+    "tt_roster.py": "e01d98eccb4d9ed571828451f7df230938a5e487e1424ddb2ff8cf03a7f0df80",
+    "uf_catalog.py": "712415fcc679395ad4e5d737b6840a88df82029d2709f1c288c63e41a382f7a3",
+    "uf_noise.py": "1a8f7de8f1809622ec12a85c24f575c11c9727f1798293aa7a60a28d53c6e732",
+    "uf_prior.py": "4fdb480b7f207b3e3adaa00489373e743bfb2c1081c268d6db0cd89a0ff5cb9e",
+    "uv_guard.py": "82941e6b02d796d761be27d5a80ab2d9d0418bd4ad3cdab0ddb097a9d4804daf",
+    "uv_history.py": "a4372d69bdf719ac00a53ac59490dc8c0c302992fd48c52cac54e3f6bf1bf005",
+    "uv_meta.py": "aef6fd9178ae1a2325d97499dcab24ec4f7b9e0915a73652cc17a79af3603e3c",
+    "uv_names.py": "e44ab52581f7c1b0d53627c1e1c6a5d00c302e0a3b5acba233330a8f6c173a8d",
+    "uv_positions.py": "c73a8a7e1e1b85dba7ed1b3869033599f461c5bf313edb7d56b834a86b5816c1",
+    "uv_roster.py": "a5154dc50cedd18d1a7d514cc4d96c11778a12de2b268b5ac1e2deacaefa854f",
+    "uv_safety.py": "312b5320416c8a45b557ded9b3d78ee52943fa1cd8808d870f4fb49d36879f3f",
+    "wx_meta.py": "ce0348dc64f9ea6a91c0ae03cba4ea2a1ec440d81592adf053fc8b708bd0d8e2",
+    "xg_guard.py": "d2fde41b3a860be4418522cfe777c7971d20cfde90ce6ec9a1becac0962292b5",
+    "xg_inventory.py": "612b7721b8d1176b341003bc3ad76b28f5e4caf8765ed15250b3f94899b1fa22"
+  },
+  "policy": "Gl 725 A spent SOPHIE 84 rows, DR1 55, IR 204, public imaging 2. No B, other records, new velocities, reserve or test data.",
+  "scope": {
+    "DR1": [
+      2458682.405448745,
+      2458684.6209368785,
+      2458686.5628479244,
+      2458688.4663998103,
+      2458690.4323799643,
+      2458693.5580541757,
+      2458695.5485030883,
+      2458697.67049955,
+      2458699.500392574,
+      2458701.3850015933,
+      2458704.4123970163,
+      2458706.410745941,
+      2458708.403154772,
+      2458710.3673112947,
+      2458712.3645411963,
+      2458714.3827156904,
+      2458718.386214475,
+      2458721.6191057707,
+      2458724.35421332,
+      2458727.503141435,
+      2458731.571415589,
+      2458737.3676539906,
+      2458741.47585057,
+      2458743.353225456,
+      2458745.310037155,
+      2458756.3283543256,
+      2458759.388188425,
+      2458761.2933238694,
+      2458763.3480323493,
+      2458765.293443113,
+      2458767.412873171,
+      2458771.400560933,
+      2458774.3174661007,
+      2458777.4064170783,
+      2458782.273276041,
+      2458784.4410586376,
+      2458786.327161913,
+      2458794.3707921496,
+      2458796.294305887,
+      2458804.3165839985,
+      2458807.335720263,
+      2458815.2569310563,
+      2458817.3454410383,
+      2458834.2621350647,
+      2458836.2458156925,
+      2458842.2614476983,
+      2458851.2547249645,
+      2458855.7676084046,
+      2458861.7673128876,
+      2458863.7405949025,
+      2458864.742517448,
+      2458881.731963035,
+      2458884.7435697285,
+      2458893.736545953,
+      2459034.6386362035
+    ],
+    "DR1_archive": "rv_neon/data/carmenes_rvs.parquet",
+    "DR1_fields": [
+      "object",
+      "bjd",
+      "a_rv",
+      "err_a_rv",
+      "rv",
+      "err_rv",
+      "dlw",
+      "ccf_fwhm",
+      "ccf_bis",
+      "halpha",
+      "berv",
+      "nad1",
+      "nad2",
+      "drift"
+    ],
+    "IR": [
+      {
+        "bjd": 2458529.1771471994,
+        "key": "2375014",
+        "night": 58528
+      },
+      {
+        "bjd": 2458529.1782328044,
+        "key": "2375015",
+        "night": 58528
+      },
+      {
+        "bjd": 2458589.0761182974,
+        "key": "2399644",
+        "night": 58588
+      },
+      {
+        "bjd": 2458589.0772760143,
+        "key": "2399645",
+        "night": 58588
+      },
+      {
+        "bjd": 2458592.051411156,
+        "key": "2400168",
+        "night": 58591
+      },
+      {
+        "bjd": 2458592.052514672,
+        "key": "2400169",
+        "night": 58591
+      },
+      {
+        "bjd": 2458593.074702138,
+        "key": "2400342",
+        "night": 58592
+      },
+      {
+        "bjd": 2458593.0757963536,
+        "key": "2400343",
+        "night": 58592
+      },
+      {
+        "bjd": 2458595.08186887,
+        "key": "2400808",
+        "night": 58594
+      },
+      {
+        "bjd": 2458595.0830198866,
+        "key": "2400809",
+        "night": 58594
+      },
+      {
+        "bjd": 2458596.061217445,
+        "key": "2400990",
+        "night": 58595
+      },
+      {
+        "bjd": 2458596.0623778617,
+        "key": "2400991",
+        "night": 58595
+      },
+      {
+        "bjd": 2458598.048702113,
+        "key": "2401328",
+        "night": 58597
+      },
+      {
+        "bjd": 2458598.049801729,
+        "key": "2401329",
+        "night": 58597
+      },
+      {
+        "bjd": 2458599.107351235,
+        "key": "2401503",
+        "night": 58598
+      },
+      {
+        "bjd": 2458599.1085043517,
+        "key": "2401504",
+        "night": 58598
+      },
+      {
+        "bjd": 2458601.059093833,
+        "key": "2402547",
+        "night": 58600
+      },
+      {
+        "bjd": 2458601.0602577506,
+        "key": "2402548",
+        "night": 58600
+      },
+      {
+        "bjd": 2458618.121000121,
+        "key": "2412966",
+        "night": 58617
+      },
+      {
+        "bjd": 2458618.122165237,
+        "key": "2412967",
+        "night": 58617
+      },
+      {
+        "bjd": 2458648.117271627,
+        "key": "2425440",
+        "night": 58647
+      },
+      {
+        "bjd": 2458648.1183695374,
+        "key": "2425441",
+        "night": 58647
+      },
+      {
+        "bjd": 2458648.894912774,
+        "key": "2425560",
+        "night": 58648
+      },
+      {
+        "bjd": 2458648.896009386,
+        "key": "2425561",
+        "night": 58648
+      },
+      {
+        "bjd": 2458649.923819319,
+        "key": "2425744",
+        "night": 58649
+      },
+      {
+        "bjd": 2458649.924970931,
+        "key": "2425745",
+        "night": 58649
+      },
+      {
+        "bjd": 2458650.925687902,
+        "key": "2425934",
+        "night": 58650
+      },
+      {
+        "bjd": 2458650.9268460143,
+        "key": "2425935",
+        "night": 58650
+      },
+      {
+        "bjd": 2458653.9260708634,
+        "key": "2426465",
+        "night": 58653
+      },
+      {
+        "bjd": 2458653.927222775,
+        "key": "2426466",
+        "night": 58653
+      },
+      {
+        "bjd": 2458654.8503262843,
+        "key": "2426620",
+        "night": 58654
+      },
+      {
+        "bjd": 2458654.851486196,
+        "key": "2426621",
+        "night": 58654
+      },
+      {
+        "bjd": 2458655.961535847,
+        "key": "2426763",
+        "night": 58655
+      },
+      {
+        "bjd": 2458655.9626926575,
+        "key": "2426764",
+        "night": 58655
+      },
+      {
+        "bjd": 2458744.833593221,
+        "key": "2437227",
+        "night": 58744
+      },
+      {
+        "bjd": 2458744.83463071,
+        "key": "2437228",
+        "night": 58744
+      },
+      {
+        "bjd": 2458745.7509904252,
+        "key": "2437435",
+        "night": 58745
+      },
+      {
+        "bjd": 2458745.752024114,
+        "key": "2437436",
+        "night": 58745
+      },
+      {
+        "bjd": 2458750.767398287,
+        "key": "2437998",
+        "night": 58750
+      },
+      {
+        "bjd": 2458750.768429675,
+        "key": "2437999",
+        "night": 58750
+      },
+      {
+        "bjd": 2458751.761170982,
+        "key": "2438254",
+        "night": 58751
+      },
+      {
+        "bjd": 2458751.76220937,
+        "key": "2438255",
+        "night": 58751
+      },
+      {
+        "bjd": 2458752.7541153333,
+        "key": "2438474",
+        "night": 58752
+      },
+      {
+        "bjd": 2458752.7551392214,
+        "key": "2438475",
+        "night": 58752
+      },
+      {
+        "bjd": 2458758.743311037,
+        "key": "2445952",
+        "night": 58758
+      },
+      {
+        "bjd": 2458758.7443424235,
+        "key": "2445953",
+        "night": 58758
+      },
+      {
+        "bjd": 2458760.7417482124,
+        "key": "2446227",
+        "night": 58760
+      },
+      {
+        "bjd": 2458760.742787499,
+        "key": "2446228",
+        "night": 58760
+      },
+      {
+        "bjd": 2458761.7446145187,
+        "key": "2446341",
+        "night": 58761
+      },
+      {
+        "bjd": 2458761.745647605,
+        "key": "2446342",
+        "night": 58761
+      },
+      {
+        "bjd": 2458762.7454814333,
+        "key": "2446523",
+        "night": 58762
+      },
+      {
+        "bjd": 2458762.7465134193,
+        "key": "2446524",
+        "night": 58762
+      },
+      {
+        "bjd": 2458764.723860841,
+        "key": "2446955",
+        "night": 58764
+      },
+      {
+        "bjd": 2458764.7248927266,
+        "key": "2446956",
+        "night": 58764
+      },
+      {
+        "bjd": 2458765.831550749,
+        "key": "2447164",
+        "night": 58765
+      },
+      {
+        "bjd": 2458765.8325782344,
+        "key": "2447165",
+        "night": 58765
+      },
+      {
+        "bjd": 2458768.742289772,
+        "key": "2447443",
+        "night": 58768
+      },
+      {
+        "bjd": 2458768.7433863566,
+        "key": "2447444",
+        "night": 58768
+      },
+      {
+        "bjd": 2458769.7221226627,
+        "key": "2447659",
+        "night": 58769
+      },
+      {
+        "bjd": 2458769.7232163474,
+        "key": "2447660",
+        "night": 58769
+      },
+      {
+        "bjd": 2458770.715123882,
+        "key": "2447908",
+        "night": 58770
+      },
+      {
+        "bjd": 2458770.7161494675,
+        "key": "2447909",
+        "night": 58770
+      },
+      {
+        "bjd": 2458771.708885308,
+        "key": "2448110",
+        "night": 58771
+      },
+      {
+        "bjd": 2458771.7099194927,
+        "key": "2448111",
+        "night": 58771
+      },
+      {
+        "bjd": 2458772.7234232565,
+        "key": "2448291",
+        "night": 58772
+      },
+      {
+        "bjd": 2458772.724455942,
+        "key": "2448292",
+        "night": 58772
+      },
+      {
+        "bjd": 2458787.735868584,
+        "key": "2454127",
+        "night": 58787
+      },
+      {
+        "bjd": 2458787.7369639673,
+        "key": "2454128",
+        "night": 58787
+      },
+      {
+        "bjd": 2458788.7221587403,
+        "key": "2454350",
+        "night": 58788
+      },
+      {
+        "bjd": 2458788.7231870247,
+        "key": "2454351",
+        "night": 58788
+      },
+      {
+        "bjd": 2458789.721474894,
+        "key": "2454555",
+        "night": 58789
+      },
+      {
+        "bjd": 2458789.722506678,
+        "key": "2454556",
+        "night": 58789
+      },
+      {
+        "bjd": 2458790.720858145,
+        "key": "2454701",
+        "night": 58790
+      },
+      {
+        "bjd": 2458790.7218801295,
+        "key": "2454702",
+        "night": 58790
+      },
+      {
+        "bjd": 2458791.7191382158,
+        "key": "2454925",
+        "night": 58791
+      },
+      {
+        "bjd": 2458791.7201725002,
+        "key": "2454926",
+        "night": 58791
+      },
+      {
+        "bjd": 2458794.721280991,
+        "key": "2455394",
+        "night": 58794
+      },
+      {
+        "bjd": 2458794.729147159,
+        "key": "2455395",
+        "night": 58794
+      },
+      {
+        "bjd": 2458796.716684172,
+        "key": "2455853",
+        "night": 58796
+      },
+      {
+        "bjd": 2458796.717711856,
+        "key": "2455854",
+        "night": 58796
+      },
+      {
+        "bjd": 2458797.759088981,
+        "key": "2456088",
+        "night": 58797
+      },
+      {
+        "bjd": 2458797.7601131657,
+        "key": "2456089",
+        "night": 58797
+      },
+      {
+        "bjd": 2458798.715632525,
+        "key": "2456249",
+        "night": 58798
+      },
+      {
+        "bjd": 2458798.7166598095,
+        "key": "2456250",
+        "night": 58798
+      },
+      {
+        "bjd": 2458799.715037156,
+        "key": "2456433",
+        "night": 58799
+      },
+      {
+        "bjd": 2458799.71606254,
+        "key": "2456434",
+        "night": 58799
+      },
+      {
+        "bjd": 2458800.720542736,
+        "key": "2457076",
+        "night": 58800
+      },
+      {
+        "bjd": 2458800.7215699204,
+        "key": "2457077",
+        "night": 58800
+      },
+      {
+        "bjd": 2458801.7155944193,
+        "key": "2459297",
+        "night": 58801
+      },
+      {
+        "bjd": 2458801.7166262036,
+        "key": "2459298",
+        "night": 58801
+      },
+      {
+        "bjd": 2458977.093262705,
+        "key": "2487055",
+        "night": 58976
+      },
+      {
+        "bjd": 2458977.0942926193,
+        "key": "2487056",
+        "night": 58976
+      },
+      {
+        "bjd": 2458980.0567184566,
+        "key": "2487661",
+        "night": 58979
+      },
+      {
+        "bjd": 2458980.057751371,
+        "key": "2487662",
+        "night": 58979
+      },
+      {
+        "bjd": 2458984.0621584505,
+        "key": "2488344",
+        "night": 58983
+      },
+      {
+        "bjd": 2458984.0631926646,
+        "key": "2488345",
+        "night": 58983
+      },
+      {
+        "bjd": 2458985.0464076963,
+        "key": "2488524",
+        "night": 58984
+      },
+      {
+        "bjd": 2458985.0474406113,
+        "key": "2488525",
+        "night": 58984
+      },
+      {
+        "bjd": 2459000.0439187223,
+        "key": "2491256",
+        "night": 58999
+      },
+      {
+        "bjd": 2459000.044951135,
+        "key": "2491257",
+        "night": 58999
+      },
+      {
+        "bjd": 2459005.9821617682,
+        "key": "2492420",
+        "night": 59005
+      },
+      {
+        "bjd": 2459005.9831914804,
+        "key": "2492421",
+        "night": 59005
+      },
+      {
+        "bjd": 2459008.9207159346,
+        "key": "2492984",
+        "night": 59008
+      },
+      {
+        "bjd": 2459008.9218060477,
+        "key": "2492985",
+        "night": 59008
+      },
+      {
+        "bjd": 2459009.9657178246,
+        "key": "2493368",
+        "night": 59009
+      },
+      {
+        "bjd": 2459009.966749537,
+        "key": "2493369",
+        "night": 59009
+      },
+      {
+        "bjd": 2459035.885367787,
+        "key": "2498652",
+        "night": 59035
+      },
+      {
+        "bjd": 2459035.886335493,
+        "key": "2498653",
+        "night": 59035
+      },
+      {
+        "bjd": 2459039.9647588613,
+        "key": "2499702",
+        "night": 59039
+      },
+      {
+        "bjd": 2459039.9657269665,
+        "key": "2499703",
+        "night": 59039
+      },
+      {
+        "bjd": 2459057.9486120464,
+        "key": "2502732",
+        "night": 59057
+      },
+      {
+        "bjd": 2459057.949579547,
+        "key": "2502733",
+        "night": 59057
+      },
+      {
+        "bjd": 2459063.867115757,
+        "key": "2503803",
+        "night": 59063
+      },
+      {
+        "bjd": 2459063.8680844563,
+        "key": "2503804",
+        "night": 59063
+      },
+      {
+        "bjd": 2459064.9839101126,
+        "key": "2504022",
+        "night": 59064
+      },
+      {
+        "bjd": 2459064.9848777116,
+        "key": "2504023",
+        "night": 59064
+      },
+      {
+        "bjd": 2459065.9082181826,
+        "key": "2504207",
+        "night": 59065
+      },
+      {
+        "bjd": 2459065.9091857816,
+        "key": "2504208",
+        "night": 59065
+      },
+      {
+        "bjd": 2459068.931423536,
+        "key": "2504569",
+        "night": 59068
+      },
+      {
+        "bjd": 2459068.932391234,
+        "key": "2504570",
+        "night": 59068
+      },
+      {
+        "bjd": 2459069.8930155914,
+        "key": "2504701",
+        "night": 59069
+      },
+      {
+        "bjd": 2459069.8939825897,
+        "key": "2504702",
+        "night": 59069
+      },
+      {
+        "bjd": 2459070.903179262,
+        "key": "2504894",
+        "night": 59070
+      },
+      {
+        "bjd": 2459070.9041458596,
+        "key": "2504895",
+        "night": 59070
+      },
+      {
+        "bjd": 2459071.8424509545,
+        "key": "2505073",
+        "night": 59071
+      },
+      {
+        "bjd": 2459071.8434184524,
+        "key": "2505074",
+        "night": 59071
+      },
+      {
+        "bjd": 2459072.875642892,
+        "key": "2505272",
+        "night": 59072
+      },
+      {
+        "bjd": 2459072.87661049,
+        "key": "2505273",
+        "night": 59072
+      },
+      {
+        "bjd": 2459087.7782034087,
+        "key": "2509199",
+        "night": 59087
+      },
+      {
+        "bjd": 2459087.779170003,
+        "key": "2509200",
+        "night": 59087
+      },
+      {
+        "bjd": 2459088.78004139,
+        "key": "2509404",
+        "night": 59088
+      },
+      {
+        "bjd": 2459088.781008884,
+        "key": "2509405",
+        "night": 59088
+      },
+      {
+        "bjd": 2459089.7852369263,
+        "key": "2509622",
+        "night": 59089
+      },
+      {
+        "bjd": 2459089.7862021206,
+        "key": "2509623",
+        "night": 59089
+      },
+      {
+        "bjd": 2459090.738757677,
+        "key": "2509824",
+        "night": 59090
+      },
+      {
+        "bjd": 2459090.7397251707,
+        "key": "2509825",
+        "night": 59090
+      },
+      {
+        "bjd": 2459091.7847178075,
+        "key": "2510110",
+        "night": 59091
+      },
+      {
+        "bjd": 2459091.785686501,
+        "key": "2510111",
+        "night": 59091
+      },
+      {
+        "bjd": 2459092.7359863585,
+        "key": "2510313",
+        "night": 59092
+      },
+      {
+        "bjd": 2459092.7369513516,
+        "key": "2510314",
+        "night": 59092
+      },
+      {
+        "bjd": 2459093.791231069,
+        "key": "2510548",
+        "night": 59093
+      },
+      {
+        "bjd": 2459093.7921997616,
+        "key": "2510549",
+        "night": 59093
+      },
+      {
+        "bjd": 2459094.7940365286,
+        "key": "2510796",
+        "night": 59094
+      },
+      {
+        "bjd": 2459094.795004121,
+        "key": "2510797",
+        "night": 59094
+      },
+      {
+        "bjd": 2459095.727433805,
+        "key": "2512270",
+        "night": 59095
+      },
+      {
+        "bjd": 2459095.728401398,
+        "key": "2512271",
+        "night": 59095
+      },
+      {
+        "bjd": 2459096.838672393,
+        "key": "2512562",
+        "night": 59096
+      },
+      {
+        "bjd": 2459096.839639985,
+        "key": "2512563",
+        "night": 59096
+      },
+      {
+        "bjd": 2459097.9278495666,
+        "key": "2512734",
+        "night": 59097
+      },
+      {
+        "bjd": 2459097.928816758,
+        "key": "2512735",
+        "night": 59097
+      },
+      {
+        "bjd": 2459098.7812588564,
+        "key": "2512898",
+        "night": 59098
+      },
+      {
+        "bjd": 2459098.782226348,
+        "key": "2512899",
+        "night": 59098
+      },
+      {
+        "bjd": 2459099.802382815,
+        "key": "2513095",
+        "night": 59099
+      },
+      {
+        "bjd": 2459099.803350107,
+        "key": "2513096",
+        "night": 59099
+      },
+      {
+        "bjd": 2459100.8943974124,
+        "key": "2513231",
+        "night": 59100
+      },
+      {
+        "bjd": 2459100.895365903,
+        "key": "2513232",
+        "night": 59100
+      },
+      {
+        "bjd": 2459101.8255358734,
+        "key": "2513421",
+        "night": 59101
+      },
+      {
+        "bjd": 2459101.8265033644,
+        "key": "2513422",
+        "night": 59101
+      },
+      {
+        "bjd": 2459102.834470021,
+        "key": "2513621",
+        "night": 59102
+      },
+      {
+        "bjd": 2459102.835434812,
+        "key": "2513622",
+        "night": 59102
+      },
+      {
+        "bjd": 2459110.742907346,
+        "key": "2515193",
+        "night": 59110
+      },
+      {
+        "bjd": 2459110.743874236,
+        "key": "2515194",
+        "night": 59110
+      },
+      {
+        "bjd": 2459111.7276469977,
+        "key": "2515402",
+        "night": 59111
+      },
+      {
+        "bjd": 2459111.728614287,
+        "key": "2515403",
+        "night": 59111
+      },
+      {
+        "bjd": 2459112.716515439,
+        "key": "2515642",
+        "night": 59112
+      },
+      {
+        "bjd": 2459112.7174836285,
+        "key": "2515643",
+        "night": 59112
+      },
+      {
+        "bjd": 2459113.7248000028,
+        "key": "2515858",
+        "night": 59113
+      },
+      {
+        "bjd": 2459113.725767192,
+        "key": "2515859",
+        "night": 59113
+      },
+      {
+        "bjd": 2459114.7752707186,
+        "key": "2516087",
+        "night": 59114
+      },
+      {
+        "bjd": 2459114.7762384075,
+        "key": "2516088",
+        "night": 59114
+      },
+      {
+        "bjd": 2459115.769234111,
+        "key": "2516297",
+        "night": 59115
+      },
+      {
+        "bjd": 2459115.7702023997,
+        "key": "2516298",
+        "night": 59115
+      },
+      {
+        "bjd": 2459117.795544874,
+        "key": "2516574",
+        "night": 59117
+      },
+      {
+        "bjd": 2459117.796510062,
+        "key": "2516575",
+        "night": 59117
+      },
+      {
+        "bjd": 2459118.7693165517,
+        "key": "2516785",
+        "night": 59118
+      },
+      {
+        "bjd": 2459118.7702834397,
+        "key": "2516786",
+        "night": 59118
+      },
+      {
+        "bjd": 2459119.759991982,
+        "key": "2516976",
+        "night": 59119
+      },
+      {
+        "bjd": 2459119.7609565705,
+        "key": "2516977",
+        "night": 59119
+      },
+      {
+        "bjd": 2459120.7221504212,
+        "key": "2517185",
+        "night": 59120
+      },
+      {
+        "bjd": 2459120.72311871,
+        "key": "2517186",
+        "night": 59120
+      },
+      {
+        "bjd": 2459121.7230808483,
+        "key": "2517400",
+        "night": 59121
+      },
+      {
+        "bjd": 2459121.7240483365,
+        "key": "2517401",
+        "night": 59121
+      },
+      {
+        "bjd": 2459122.7315572435,
+        "key": "2517611",
+        "night": 59122
+      },
+      {
+        "bjd": 2459122.7325245314,
+        "key": "2517612",
+        "night": 59122
+      },
+      {
+        "bjd": 2459123.7253264883,
+        "key": "2517817",
+        "night": 59123
+      },
+      {
+        "bjd": 2459123.7262936765,
+        "key": "2517818",
+        "night": 59123
+      },
+      {
+        "bjd": 2459125.7247995404,
+        "key": "2518068",
+        "night": 59125
+      },
+      {
+        "bjd": 2459125.7257653284,
+        "key": "2518069",
+        "night": 59125
+      },
+      {
+        "bjd": 2459126.7316646357,
+        "key": "2518356",
+        "night": 59126
+      },
+      {
+        "bjd": 2459126.7326290235,
+        "key": "2518357",
+        "night": 59126
+      },
+      {
+        "bjd": 2459127.7217564313,
+        "key": "2518568",
+        "night": 59127
+      },
+      {
+        "bjd": 2459127.722720818,
+        "key": "2518569",
+        "night": 59127
+      },
+      {
+        "bjd": 2459128.7078457647,
+        "key": "2518777",
+        "night": 59128
+      },
+      {
+        "bjd": 2459128.708814252,
+        "key": "2518778",
+        "night": 59128
+      },
+      {
+        "bjd": 2459129.7119998466,
+        "key": "2518982",
+        "night": 59129
+      },
+      {
+        "bjd": 2459129.7129679336,
+        "key": "2518983",
+        "night": 59129
+      },
+      {
+        "bjd": 2459130.697318073,
+        "key": "2519197",
+        "night": 59130
+      },
+      {
+        "bjd": 2459130.6982851597,
+        "key": "2519198",
+        "night": 59130
+      },
+      {
+        "bjd": 2459154.7025506883,
+        "key": "2539906",
+        "night": 59154
+      },
+      {
+        "bjd": 2459154.7035147734,
+        "key": "2539907",
+        "night": 59154
+      },
+      {
+        "bjd": 2459158.702449698,
+        "key": "2540651",
+        "night": 59158
+      },
+      {
+        "bjd": 2459158.7034797827,
+        "key": "2540652",
+        "night": 59158
+      },
+      {
+        "bjd": 2459159.7034387575,
+        "key": "2540894",
+        "night": 59159
+      },
+      {
+        "bjd": 2459159.7044703416,
+        "key": "2540895",
+        "night": 59159
+      }
+    ],
+    "IR_archive": "rv_infrared/data/prong1_spirou_headers/Gl725A_vfits_headers.csv",
+    "IR_fields": [
+      "uri",
+      "version",
+      "drsobjn",
+      "bjd",
+      "mjdmid",
+      "berv",
+      "airmass",
+      "rv_corr_kms",
+      "rv_drift_kms",
+      "wfpdrift_kms",
+      "mkt_arv_ms",
+      "mkt_aerv_ms",
+      "ccf_fwhm",
+      "ccf_cont",
+      "ccf_bis",
+      "tlpeh2o"
+    ],
+    "SO": [
+      {
+        "bjd": 2459303.6284,
+        "id": "1"
+      },
+      {
+        "bjd": 2459342.5254,
+        "id": "6"
+      },
+      {
+        "bjd": 2459343.4874,
+        "id": "7"
+      },
+      {
+        "bjd": 2459359.4885,
+        "id": "8"
+      },
+      {
+        "bjd": 2459362.6085,
+        "id": "9"
+      },
+      {
+        "bjd": 2459368.524,
+        "id": "10"
+      },
+      {
+        "bjd": 2459374.5448,
+        "id": "11"
+      },
+      {
+        "bjd": 2459376.5103,
+        "id": "12"
+      },
+      {
+        "bjd": 2459379.499,
+        "id": "13"
+      },
+      {
+        "bjd": 2459405.5215,
+        "id": "17"
+      },
+      {
+        "bjd": 2459407.4875,
+        "id": "18"
+      },
+      {
+        "bjd": 2459411.501,
+        "id": "19"
+      },
+      {
+        "bjd": 2459418.4138,
+        "id": "21"
+      },
+      {
+        "bjd": 2459425.5281,
+        "id": "23"
+      },
+      {
+        "bjd": 2459432.4387,
+        "id": "24"
+      },
+      {
+        "bjd": 2459435.4794,
+        "id": "25"
+      },
+      {
+        "bjd": 2459454.4516,
+        "id": "29"
+      },
+      {
+        "bjd": 2459457.4454,
+        "id": "30"
+      },
+      {
+        "bjd": 2459463.3335,
+        "id": "31"
+      },
+      {
+        "bjd": 2459468.344,
+        "id": "32"
+      },
+      {
+        "bjd": 2459470.4531,
+        "id": "33"
+      },
+      {
+        "bjd": 2459485.3871,
+        "id": "35"
+      },
+      {
+        "bjd": 2459488.3988,
+        "id": "36"
+      },
+      {
+        "bjd": 2459520.2527,
+        "id": "43"
+      },
+      {
+        "bjd": 2459524.2421,
+        "id": "44"
+      },
+      {
+        "bjd": 2459527.3459,
+        "id": "45"
+      },
+      {
+        "bjd": 2459712.5126,
+        "id": "47"
+      },
+      {
+        "bjd": 2459722.5668,
+        "id": "48"
+      },
+      {
+        "bjd": 2459728.5983,
+        "id": "49"
+      },
+      {
+        "bjd": 2459732.5703,
+        "id": "50"
+      },
+      {
+        "bjd": 2459736.5039,
+        "id": "51"
+      },
+      {
+        "bjd": 2459738.5623,
+        "id": "52"
+      },
+      {
+        "bjd": 2459744.5103,
+        "id": "53"
+      },
+      {
+        "bjd": 2459747.584,
+        "id": "54"
+      },
+      {
+        "bjd": 2459750.4467,
+        "id": "55"
+      },
+      {
+        "bjd": 2459774.5409,
+        "id": "56"
+      },
+      {
+        "bjd": 2459777.4971,
+        "id": "57"
+      },
+      {
+        "bjd": 2459779.4406,
+        "id": "58"
+      },
+      {
+        "bjd": 2459784.3909,
+        "id": "59"
+      },
+      {
+        "bjd": 2459799.4436,
+        "id": "60"
+      },
+      {
+        "bjd": 2459801.4705,
+        "id": "61"
+      },
+      {
+        "bjd": 2459805.5566,
+        "id": "62"
+      },
+      {
+        "bjd": 2459808.3948,
+        "id": "63"
+      },
+      {
+        "bjd": 2459811.4441,
+        "id": "64"
+      },
+      {
+        "bjd": 2459813.3479,
+        "id": "65"
+      },
+      {
+        "bjd": 2459816.3732,
+        "id": "66"
+      },
+      {
+        "bjd": 2459824.4539,
+        "id": "67"
+      },
+      {
+        "bjd": 2459827.3669,
+        "id": "68"
+      },
+      {
+        "bjd": 2459828.3534,
+        "id": "69"
+      },
+      {
+        "bjd": 2459833.397,
+        "id": "70"
+      },
+      {
+        "bjd": 2459835.3997,
+        "id": "71"
+      },
+      {
+        "bjd": 2459841.3689,
+        "id": "72"
+      },
+      {
+        "bjd": 2459855.3499,
+        "id": "73"
+      },
+      {
+        "bjd": 2459866.4344,
+        "id": "74"
+      },
+      {
+        "bjd": 2459868.3551,
+        "id": "75"
+      },
+      {
+        "bjd": 2459869.2934,
+        "id": "76"
+      },
+      {
+        "bjd": 2459870.2656,
+        "id": "77"
+      },
+      {
+        "bjd": 2459881.3261,
+        "id": "78"
+      },
+      {
+        "bjd": 2459882.3223,
+        "id": "79"
+      },
+      {
+        "bjd": 2459885.2859,
+        "id": "80"
+      },
+      {
+        "bjd": 2459886.3633,
+        "id": "81"
+      },
+      {
+        "bjd": 2459890.2374,
+        "id": "82"
+      },
+      {
+        "bjd": 2459891.2332,
+        "id": "83"
+      },
+      {
+        "bjd": 2459988.7225,
+        "id": "84"
+      },
+      {
+        "bjd": 2460007.6942,
+        "id": "85"
+      },
+      {
+        "bjd": 2460015.675,
+        "id": "86"
+      },
+      {
+        "bjd": 2460042.6232,
+        "id": "87"
+      },
+      {
+        "bjd": 2460045.6269,
+        "id": "88"
+      },
+      {
+        "bjd": 2460073.6275,
+        "id": "89"
+      },
+      {
+        "bjd": 2460076.544,
+        "id": "90"
+      },
+      {
+        "bjd": 2460079.5266,
+        "id": "91"
+      },
+      {
+        "bjd": 2460086.5906,
+        "id": "92"
+      },
+      {
+        "bjd": 2460088.5527,
+        "id": "93"
+      },
+      {
+        "bjd": 2460090.4779,
+        "id": "94"
+      },
+      {
+        "bjd": 2460091.4819,
+        "id": "95"
+      },
+      {
+        "bjd": 2460097.5925,
+        "id": "96"
+      },
+      {
+        "bjd": 2460098.5249,
+        "id": "97"
+      },
+      {
+        "bjd": 2460106.5114,
+        "id": "98"
+      },
+      {
+        "bjd": 2460111.4514,
+        "id": "99"
+      },
+      {
+        "bjd": 2460112.4853,
+        "id": "100"
+      },
+      {
+        "bjd": 2460113.5962,
+        "id": "101"
+      },
+      {
+        "bjd": 2460115.586,
+        "id": "102"
+      },
+      {
+        "bjd": 2460116.4447,
+        "id": "103"
+      },
+      {
+        "bjd": 2460120.5017,
+        "id": "104"
+      }
+    ],
+    "SO_file": "quiet/discovery/q05.csv",
+    "attachments": [
+      {
+        "fid": "48345",
+        "name": "TIC359676790I-cl20200115summary.pdf",
+        "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=48345"
+      },
+      {
+        "fid": "42638",
+        "name": "TIC359676790I-cl20200115contrastcurve.txt",
+        "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=42638"
+      }
+    ],
+    "closed": [
+      2,
+      3,
+      4,
+      5,
+      14,
+      15,
+      16,
+      20,
+      22,
+      26,
+      27,
+      28,
+      34,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      46,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164
+    ]
+  },
+  "timing": "10f8ad9c323c6780f90a828baa5c1ca57e8e4f13b0238deb71599c1c9b16cbf3",
+  "utc": "2026-12-14T09:05:12.378232+00:00"
+}

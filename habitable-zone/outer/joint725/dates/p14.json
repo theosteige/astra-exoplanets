@@ -1,0 +1,12 @@
+{
+  "digest": "a69cf265ef8b1f460baf25f08870158a19f20785b9c32554253a3e85f1c34cb8",
+  "meta": {
+    "nbytes": 6638,
+    "sha256": "8a8b556ef360d2da25ac2b08d9e5a968eb8f268328a9ec7b585a8b8238ef3f5c",
+    "status": 200,
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+o.target_name%2Co.obsID+AS+obs_id%2Cp.productID+AS+product_id%2Ca.uri%2Cp.time_bounds_lower+AS+mjd_start%2Cp.time_bounds_upper+AS+mjd_end%2Cp.time_exposure+AS+exposure%2CCOORD1%28CENTROID%28p.position_bounds%29%29+AS+ra%2CCOORD2%28CENTROID%28p.position_bounds%29%29+AS+dec%2Cp.dataRelease+AS+public_date+FROM+caom2.Observation+AS+o+JOIN+caom2.Plane+AS+p+ON+o.obsID+%3D+p.obsID+JOIN+caom2.Artifact+AS+a+ON+p.planeID+%3D+a.planeID+WHERE+o.collection+%3D+%27CFHT%27+AND+o.instrument_name+%3D+%27SPIRou%27+AND+p.productID+LIKE+%27%25v%27+AND+p.dataRelease+%3C%3D+%272026-12-13%27+AND+a.uri+LIKE+%27%25v.fits%27+AND+p.productID+IN+%28%272631501v%27%2C%272631726v%27%2C%272631945v%27%2C%272632172v%27%2C%272632670v%27%2C%272632887v%27%2C%272636440v%27%2C%272636921v%27%2C%272637146v%27%2C%272637369v%27%2C%272637595v%27%2C%272637858v%27%2C%272638090v%27%2C%272638312v%27%2C%272662549v%27%2C%272662745v%27%2C%272662965v%27%2C%272663171v%27%2C%272663289v%27%2C%272663454v%27%2C%272663803v%27%2C%272664226v%27%2C%272664450v%27%2C%272664829v%27%2C%272665097v%27%2C%272665301v%27%2C%272688050v%27%2C%272688621v%27%2C%272688858v%27%2C%272689104v%27%2C%272747415v%27%2C%273183293v%27%2C%273183520v%27%2C%273183655v%27%2C%273183937v%27%2C%273184103v%27%2C%273184455v%27%29+ORDER+BY+p.time_bounds_lower+ASC&MAXREC=100",
+    "utc": "2026-12-14T08:59:45.780502+00:00"
+  },
+  "n": 37,
+  "seal": "10f8ad9c323c6780f90a828baa5c1ca57e8e4f13b0238deb71599c1c9b16cbf3"
+}
