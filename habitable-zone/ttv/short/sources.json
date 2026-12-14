@@ -1,0 +1,1012 @@
+{
+ "inputs": {
+  "REFS/ks.csv.gz": {
+   "sha256": "79cc7255929bdd6c0da38c898adf1079e8c54f3503e6177a3320b5c83e962b37",
+   "public": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Cra%2Cdec%2Ckepmag%2Cteff%2Cradius%2Cmass%2Crrmscdpp01p5%2Crrmscdpp03p0%2Crrmscdpp06p0%2Crrmscdpp12p0%2Cdutycycle%2Cdataspan%2Cst_quarters%2Ctm_designation+from+q1_q17_dr25_ks+where+kepmag%3C18.8&format=csv",
+    "status": 200,
+    "time": "2026-12-13T22:56:43.685104+00:00",
+    "bytes": 29480050,
+    "sha256": "5483db7df3f27702590b4d022059972846858517b67fb94af15bea80e056ecc3"
+   }
+  },
+  "REFS/input.tsv.gz": {
+   "sha256": "fe81aca7db8cfabaaf0c21f4bfc7f114a0e3f6d47b8cdd08082c7b0f01af6acf",
+   "public": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable1&-out=KIC%2Cgmag%2CKsmag%2Cplx%2Ce_plx%2CRUWE%2CNcomp%2C_RA%2C_DE&-out.max=250000",
+    "status": 200,
+    "time": "2026-12-13T22:55:43.661988+00:00",
+    "bytes": 14366854,
+    "sha256": "11821313e6bd4785131b1d2e5f79bdb89731b5270a287d56802ec5a6bd333ca8"
+   }
+  },
+  "REFS/output.tsv.gz": {
+   "sha256": "eeb4e63dbddc205d8debd577b0144c332165f41bc4b7c883a90eff59d1bfb653",
+   "public": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable2&-out=KIC%2CMass%2CE_Mass%2Ce_Mass%2CTeff%2CE_Teff%2Ce_Teff%2CRad%2CE_Rad%2Ce_Rad%2CLum%2CE_Lum%2Ce_Lum%2CGOF%2CDist&-out.max=100000&Teff=%3C5000&Rad=%3C0.9",
+    "status": 200,
+    "time": "2026-12-13T22:55:57.365527+00:00",
+    "bytes": 2228761,
+    "sha256": "09b7c7e102c17db56be594b382976680772690d51a662cf852be0d6aa5063e19"
+   }
+  },
+  "REFS/tempered.tsv.gz": {
+   "sha256": "af97b8fe0043852c27fd5dfd9bfd58bfcb884a2b17301dbfcdd92ac04d92a4a5",
+   "public": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable2&-out=KIC%2CMass%2CE_Mass%2Ce_Mass%2CTeff%2CE_Teff%2Ce_Teff%2CRad%2CE_Rad%2Ce_Rad%2CLum%2CE_Lum%2Ce_Lum%2CGOF%2CDist&-out.max=250000&Teff=%3C6300&Rad=%3C1.3",
+    "status": 200,
+    "time": "2026-12-14T04:34:10.968050+00:00",
+    "bytes": 10347416,
+    "sha256": "33e9b6dc31c52cc2d6df95433000c9badcb34079e77cf3a33bb3f1e3645f21c6"
+   }
+  },
+  "REFS/koi.csv.gz": {
+   "sha256": "a43383d103767cd02664b01736d2505c571b0d71baf703ea333b44b388eb8e54",
+   "public": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_time0bk%2Ckoi_duration%2Ckoi_depth%2Ckoi_prad%2Ckoi_insol%2Ckoi_model_snr%2Ckoi_srad+from+cumulative&format=csv",
+    "status": 200,
+    "time": "2026-12-13T22:56:03.162000+00:00",
+    "bytes": 932430,
+    "sha256": "518a8c676115aeb163311b7d180f5a92321f21b5ec4ea06ea921e968505c880a"
+   }
+  },
+  "REFS/tce.csv.gz": {
+   "sha256": "716508bec3fdc1a70a2a1c63d22a0a1122f2b79f288210e413404d3a8f4ada62",
+   "public": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ctce_plnt_num%2Ctce_period%2Ctce_time0bk%2Ctce_duration%2Ctce_depth%2Ctce_prad%2Ctce_max_mult_ev%2Ctce_model_snr+from+q1_q17_dr25_tce&format=csv",
+    "status": 200,
+    "time": "2026-12-13T22:56:01.395176+00:00",
+    "bytes": 1886744,
+    "sha256": "09a3e52558298ab0ef7f12370bdf091c2d4ba4f472bae00f4c5e68a39b386826"
+   }
+  },
+  "REFS/ps.csv.gz": {
+   "sha256": "d0c37fa3394d277fe29f09aa2ce467425ce5fc33304223b83aeaaf804da868a1",
+   "public": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Ctic_id%2Cgaia_dr3_id%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandur%2Cpl_rade%2Cpl_insol+from+ps+where+default_flag%3D1&format=csv",
+    "status": 200,
+    "time": "2026-12-13T22:56:05.088426+00:00",
+    "bytes": 884386,
+    "sha256": "fb9c8eea424f5c5d23dbf298e77dddf38d9ad5b1c189f5d90fab50e56825ddf9"
+   }
+  },
+  "TTV/ridge/periphery.py": {
+   "sha256": "5d20864e481f4f8f6efae144296ee407ff6bfd2eee3c83f1b8670ee365aa2f9f"
+  },
+  "TTV/ridge/photo_q.py": {
+   "sha256": "232b667a59ca8888bb53af8809a1a6912f3e9d57ef79b0673e62d77a5704d6c1"
+  },
+  "TTV/ridge/inherited.json": {
+   "sha256": "007cc5c0323f6a6fd8b52ad76b5edd5713a1df9b4f4848b0d7ca7083cae90b21"
+  },
+  "TTV/ridge/guard_extra.json": {
+   "sha256": "08ec5da4e72275fd9298380ebcac87a84ab9926b66e17e952017f488fc5bd46e"
+  },
+  "TTV/census.py": {
+   "sha256": "a0c429fbd7ce2fac722e8bb2a3e9c6881fff4516962d7b90878a4410635a08d0"
+  },
+  "TTV/frontier/inventory.py": {
+   "sha256": "415fdbe32a5a8b5a4dd9f28e6f90cc62f530cb5918758dfc86f5c2a571382244"
+  },
+  "TTV/frontier/census3.py": {
+   "sha256": "0343541ce8e0ec6fc66400f76c920ea43b47e19b64e5e38a85668a5c84df2a43"
+  },
+  "TTV/frontier/color_catalog.py": {
+   "sha256": "f7522a76fcecbe52b2a44dfa2dfd101727c136201e0aeef545ad441084da80b7"
+  },
+  "TTV/frontier/gkr_red.tsv": {
+   "sha256": "7dc643ae8ec2ce4f9780c4c1321cf2fa8a77b930dd5c58cfd729c5d3cd4857a4"
+  },
+  "TTV/frontier/roster.csv": {
+   "sha256": "7aa8711d9ac8d1ca38b370a59b7435b3ff16e06ba6a26e660c6cebdd30f76560"
+  },
+  "TTV/frontier/published.csv": {
+   "sha256": "ea586fa06082add43e33d2d9906e14609af836ce4ea0f091fdd0a73f9ca8e183"
+  }
+ },
+ "metadata": {
+  "objects/10345684.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0103%2F010345684%2F",
+   "requested": "2026-12-14T05:34:58.140478+00:00",
+   "received": "2026-12-14T05:34:58.460543+00:00",
+   "n": 1661,
+   "sha256": "91c8751a6997d8178b823ea9e1394c6ba8c27645f9ae59be908fdd32135f9347"
+  },
+  "objects/10422930.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0104%2F010422930%2F",
+   "requested": "2026-12-14T05:35:09.390025+00:00",
+   "received": "2026-12-14T05:35:09.778568+00:00",
+   "n": 2211,
+   "sha256": "a9e50939233443e96083a899b1c83e63d6e32d10c37c55f7ab9c3ab62f4eb6b0"
+  },
+  "objects/10454492.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0104%2F010454492%2F",
+   "requested": "2026-12-14T05:34:56.301510+00:00",
+   "received": "2026-12-14T05:34:56.623566+00:00",
+   "n": 1661,
+   "sha256": "397a3c2fd8297d37091b15310bb77d7c3f6ad40fcb4779282c530ef6dfa1301e"
+  },
+  "objects/10459524.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0104%2F010459524%2F",
+   "requested": "2026-12-14T05:34:51.537701+00:00",
+   "received": "2026-12-14T05:34:51.899402+00:00",
+   "n": 1661,
+   "sha256": "d2a64d85a18667318e4611c3f85211b0a7626cdd853754c715d81c2623caff23"
+  },
+  "objects/10614279.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0106%2F010614279%2F",
+   "requested": "2026-12-14T05:35:11.157332+00:00",
+   "received": "2026-12-14T05:35:11.471586+00:00",
+   "n": 1386,
+   "sha256": "f4a7ecddb103c200e05fac859d9be397d90a697c26a14d046359e9093707da6b"
+  },
+  "objects/10647424.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0106%2F010647424%2F",
+   "requested": "2026-12-14T05:35:01.854661+00:00",
+   "received": "2026-12-14T05:35:02.180450+00:00",
+   "n": 1661,
+   "sha256": "4bba906833a14f7deb0d1b6e622db1b89aa1faeed6316dc1973064c3504796e9"
+  },
+  "objects/10683958.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0106%2F010683958%2F",
+   "requested": "2026-12-14T05:35:06.483849+00:00",
+   "received": "2026-12-14T05:35:06.850333+00:00",
+   "n": 1386,
+   "sha256": "a10fdcad2bc7f592293b72b58d37c0df9fec8d0f84f6f0fcd25e9283ef549e16"
+  },
+  "objects/10722814.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0107%2F010722814%2F",
+   "requested": "2026-12-14T05:35:14.891815+00:00",
+   "received": "2026-12-14T05:35:15.238781+00:00",
+   "n": 1661,
+   "sha256": "0d22e79f8e1e793a632717d3bea92324e0af10f08b32f2ba9fce4eaddf96fb52"
+  },
+  "objects/10737373.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0107%2F010737373%2F",
+   "requested": "2026-12-14T05:34:52.631105+00:00",
+   "received": "2026-12-14T05:34:52.952379+00:00",
+   "n": 1661,
+   "sha256": "d32983ac4dc3c149c5d352b3e4d7a304ad255dff0c549704f79af43e656ae1ac"
+  },
+  "objects/10778169.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0107%2F010778169%2F",
+   "requested": "2026-12-14T05:35:12.576921+00:00",
+   "received": "2026-12-14T05:35:12.901740+00:00",
+   "n": 1661,
+   "sha256": "46c4892f3e1bca5ffe72427565d5a5c366fd380be9aecf601ea3b06373c682b4"
+  },
+  "objects/10911018.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0109%2F010911018%2F",
+   "requested": "2026-12-14T05:34:43.930289+00:00",
+   "received": "2026-12-14T05:34:44.259315+00:00",
+   "n": 1386,
+   "sha256": "6c878590cffdac70bc6ec01d28563283ac65553251cb5b8e72c4b0b0408ddda0"
+  },
+  "objects/10931959.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0109%2F010931959%2F",
+   "requested": "2026-12-14T05:34:57.533585+00:00",
+   "received": "2026-12-14T05:34:57.849536+00:00",
+   "n": 1386,
+   "sha256": "83ad986698c60e0670b30bbec20ed27f92445bef2744f9f7b315bd42a9fe8a62"
+  },
+  "objects/10960093.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0109%2F010960093%2F",
+   "requested": "2026-12-14T05:34:55.296271+00:00",
+   "received": "2026-12-14T05:34:55.629410+00:00",
+   "n": 1661,
+   "sha256": "b2b1d7f635832a75ba8133cc2cc9bc3350a7c206fcf33b66dabacc4312f9c5ef"
+  },
+  "objects/10963537.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0109%2F010963537%2F",
+   "requested": "2026-12-14T05:34:46.996902+00:00",
+   "received": "2026-12-14T05:34:47.337768+00:00",
+   "n": 1386,
+   "sha256": "3f5aa11a0b5ed4c07275c79ead688aa46482f9d244831408f66d970eb6317340"
+  },
+  "objects/10966125.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0109%2F010966125%2F",
+   "requested": "2026-12-14T05:35:18.701528+00:00",
+   "received": "2026-12-14T05:35:19.073149+00:00",
+   "n": 1661,
+   "sha256": "97154e42d05ccce0ac78fc0a69f5be5fec78641d89ec0a224635b7df66cc1937"
+  },
+  "objects/10983961.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0109%2F010983961%2F",
+   "requested": "2026-12-14T05:35:03.967375+00:00",
+   "received": "2026-12-14T05:35:04.313028+00:00",
+   "n": 1661,
+   "sha256": "29fda1194f2536a946e9d6357e25750e553bfd599fd6a57163c550ab16590879"
+  },
+  "objects/11073492.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0110%2F011073492%2F",
+   "requested": "2026-12-14T05:35:15.239951+00:00",
+   "received": "2026-12-14T05:35:15.546247+00:00",
+   "n": 1386,
+   "sha256": "c6a584128de23254fc2e970aa6017b61bca388c1e6c30ed9f2a646a9f3171150"
+  },
+  "objects/11083299.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0110%2F011083299%2F",
+   "requested": "2026-12-14T05:35:08.657613+00:00",
+   "received": "2026-12-14T05:35:09.010900+00:00",
+   "n": 1661,
+   "sha256": "79d6c4a550db4ea3ecbf31d78e55130243f8b8864643bc55d7fe2038304e6044"
+  },
+  "objects/11237082.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0112%2F011237082%2F",
+   "requested": "2026-12-14T05:34:50.155711+00:00",
+   "received": "2026-12-14T05:34:50.481331+00:00",
+   "n": 1386,
+   "sha256": "de8a6aadce81a5a92416821d6d46f11a5b584f0a7301b39f47c7c60a2e0b9bf7"
+  },
+  "objects/11341162.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0113%2F011341162%2F",
+   "requested": "2026-12-14T05:35:01.521399+00:00",
+   "received": "2026-12-14T05:35:01.853453+00:00",
+   "n": 1386,
+   "sha256": "f7b63fa678a0efc3b97ffc4be8041d97569cb5af95caf55bc03d0da67d611394"
+  },
+  "objects/11357841.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0113%2F011357841%2F",
+   "requested": "2026-12-14T05:35:16.248960+00:00",
+   "received": "2026-12-14T05:35:17.002290+00:00",
+   "n": 1661,
+   "sha256": "ded2a5198f8ce341ca5f9f91ddfcfea118160f8682b771300d75fa036a2188d4"
+  },
+  "objects/11503111.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0115%2F011503111%2F",
+   "requested": "2026-12-14T05:35:00.192050+00:00",
+   "received": "2026-12-14T05:35:00.521512+00:00",
+   "n": 1661,
+   "sha256": "f8bdb8a98f60353f52da2d93ec357f25c3cd9e896e4f9635b462dc2432745ed5"
+  },
+  "objects/11597669.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0115%2F011597669%2F",
+   "requested": "2026-12-14T05:34:41.301193+00:00",
+   "received": "2026-12-14T05:34:41.615979+00:00",
+   "n": 1386,
+   "sha256": "281157dd80b2fe74b21afaa598a45e4d6921a8665eb9c5401870c562c18fa4a6"
+  },
+  "objects/11652732.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0116%2F011652732%2F",
+   "requested": "2026-12-14T05:34:54.292504+00:00",
+   "received": "2026-12-14T05:34:54.672020+00:00",
+   "n": 1386,
+   "sha256": "8510d4279eeaf55011d40fb23849d3d981185271f56ee5b6c27e66a1fdb40100"
+  },
+  "objects/11701589.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0117%2F011701589%2F",
+   "requested": "2026-12-14T05:35:17.003504+00:00",
+   "received": "2026-12-14T05:35:17.339831+00:00",
+   "n": 1936,
+   "sha256": "aac70aaf73b125002f23349aa8b0da9a07e356168f5ecff823116434e35a6c07"
+  },
+  "objects/11754973.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0117%2F011754973%2F",
+   "requested": "2026-12-14T05:35:13.562797+00:00",
+   "received": "2026-12-14T05:35:13.911907+00:00",
+   "n": 1386,
+   "sha256": "ad7863c5564a47d6c892528569a2bace8df3d47977801bde6dca549831b41a13"
+  },
+  "objects/11861787.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0118%2F011861787%2F",
+   "requested": "2026-12-14T05:34:47.339103+00:00",
+   "received": "2026-12-14T05:34:47.659693+00:00",
+   "n": 1661,
+   "sha256": "9be03ca24da061da68a99ca68388e25b7616a4fb64e1a591775377a5534d9289"
+  },
+  "objects/11920155.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0119%2F011920155%2F",
+   "requested": "2026-12-14T05:35:17.693091+00:00",
+   "received": "2026-12-14T05:35:18.021367+00:00",
+   "n": 1661,
+   "sha256": "3c400f3fb3b91f12a87ff968f1974558144bebd4ef6b73dbf3de759816fd3127"
+  },
+  "objects/12101934.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0121%2F012101934%2F",
+   "requested": "2026-12-14T05:35:02.182060+00:00",
+   "received": "2026-12-14T05:35:02.522071+00:00",
+   "n": 1386,
+   "sha256": "60097a9d19535ff2725c5a93ff1ee784299cee5ad83df5685312baa43b97f6b9"
+  },
+  "objects/12108566.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0121%2F012108566%2F",
+   "requested": "2026-12-14T05:35:00.523091+00:00",
+   "received": "2026-12-14T05:35:00.825216+00:00",
+   "n": 1661,
+   "sha256": "535bc6a58249219cb1a0322455b60d12bed11fabbce6c205cd54b4edc257da9b"
+  },
+  "objects/12215115.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0122%2F012215115%2F",
+   "requested": "2026-12-14T05:35:11.817672+00:00",
+   "received": "2026-12-14T05:35:12.138222+00:00",
+   "n": 1661,
+   "sha256": "07e99a8c8243b9281835d9d0afe407caad82cd6349ae76b7148624ce357fc0e9"
+  },
+  "objects/12644136.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0126%2F012644136%2F",
+   "requested": "2026-12-14T05:34:42.282113+00:00",
+   "received": "2026-12-14T05:34:42.864023+00:00",
+   "n": 1661,
+   "sha256": "6ddd82d00eadb185f8a13a4de8906c46317670343a85afc95ed487a2d3b341c7"
+  },
+  "objects/12735831.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0127%2F012735831%2F",
+   "requested": "2026-12-14T05:34:48.363207+00:00",
+   "received": "2026-12-14T05:34:48.715637+00:00",
+   "n": 1661,
+   "sha256": "bf39b9ab5ab9ea89a112d3f5122763392ee0a87cbb4f1c165867ba93659d4ed0"
+  },
+  "objects/12884812.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0128%2F012884812%2F",
+   "requested": "2026-12-14T05:34:59.485740+00:00",
+   "received": "2026-12-14T05:34:59.810127+00:00",
+   "n": 1661,
+   "sha256": "679ed1859af2bf390fadaf9feca47d7b6694542f99659cb6ce0a82e036235236"
+  },
+  "objects/1293177.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0012%2F001293177%2F",
+   "requested": "2026-12-14T05:34:57.226455+00:00",
+   "received": "2026-12-14T05:34:57.532309+00:00",
+   "n": 1661,
+   "sha256": "4eda4e035ed639a652aaad1e70df2331f3499ff8bb87a5be3d048c9a4844a8b2"
+  },
+  "objects/1432978.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0014%2F001432978%2F",
+   "requested": "2026-12-14T05:35:05.830065+00:00",
+   "received": "2026-12-14T05:35:06.138879+00:00",
+   "n": 1661,
+   "sha256": "df1560584b17a6f0b43ff52b107b3b427bfe24899d314d3927756ee69d159e46"
+  },
+  "objects/2971472.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0029%2F002971472%2F",
+   "requested": "2026-12-14T05:34:48.004972+00:00",
+   "received": "2026-12-14T05:34:48.360993+00:00",
+   "n": 1661,
+   "sha256": "723838cd8ee541d6e0ba86ec2dd711923bce0b9e455658c475ed7488b4c99fe0"
+  },
+  "objects/2983661.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0029%2F002983661%2F",
+   "requested": "2026-12-14T05:34:55.631048+00:00",
+   "received": "2026-12-14T05:34:55.947502+00:00",
+   "n": 1661,
+   "sha256": "542997e78b23e82bbd2c2b80657e98699bad9c05d6a14252902df98e2a4ec643"
+  },
+  "objects/3629595.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0036%2F003629595%2F",
+   "requested": "2026-12-14T05:34:53.929558+00:00",
+   "received": "2026-12-14T05:34:54.290525+00:00",
+   "n": 1661,
+   "sha256": "fecc89b4b3865958bc119b5a2ab38873db327138745e7d7934124c43933d4e74"
+  },
+  "objects/3735000.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0037%2F003735000%2F",
+   "requested": "2026-12-14T05:34:41.959450+00:00",
+   "received": "2026-12-14T05:34:42.280891+00:00",
+   "n": 1661,
+   "sha256": "e46d3cc7dc568c056db24c67e772a0a8cacfc22a78ac9878eae41de5d638df4d"
+  },
+  "objects/3941669.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0039%2F003941669%2F",
+   "requested": "2026-12-14T05:34:50.482910+00:00",
+   "received": "2026-12-14T05:34:50.807783+00:00",
+   "n": 1661,
+   "sha256": "40827d1d0128ac276694413099c8886f06243fc0bc5952edf452c7d26d155ea1"
+  },
+  "objects/4039602.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0040%2F004039602%2F",
+   "requested": "2026-12-14T05:34:44.628453+00:00",
+   "received": "2026-12-14T05:34:44.948722+00:00",
+   "n": 1661,
+   "sha256": "be6e31746e94c47322ee535ad3a4f404df9d93a375fde16415049501b2073885"
+  },
+  "objects/4040880.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0040%2F004040880%2F",
+   "requested": "2026-12-14T05:35:05.499876+00:00",
+   "received": "2026-12-14T05:35:05.828767+00:00",
+   "n": 1661,
+   "sha256": "49aac32c8bb6c652fc1dfc8f7c416b754360e318b86245eda9db987e3efc52df"
+  },
+  "objects/4078409.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0040%2F004078409%2F",
+   "requested": "2026-12-14T05:34:55.948902+00:00",
+   "received": "2026-12-14T05:34:56.300373+00:00",
+   "n": 1386,
+   "sha256": "276ec8101aff9a6190756e6fb19f506fa2352bd5c9ecdefd52f37a2cf1b12c8b"
+  },
+  "objects/4140231.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0041%2F004140231%2F",
+   "requested": "2026-12-14T05:34:56.624851+00:00",
+   "received": "2026-12-14T05:34:56.929653+00:00",
+   "n": 1661,
+   "sha256": "6cf95d1fbb8d45f8d96fd21a83eb64fbf361ac70acd52949e15d339013a9e11e"
+  },
+  "objects/4466520.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0044%2F004466520%2F",
+   "requested": "2026-12-14T05:35:04.692647+00:00",
+   "received": "2026-12-14T05:35:05.156629+00:00",
+   "n": 1661,
+   "sha256": "474af882952ab2256be9d2a65f75d7f9882514520eb8f5d6784a59c7c952a0ca"
+  },
+  "objects/4544639.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0045%2F004544639%2F",
+   "requested": "2026-12-14T05:35:06.140117+00:00",
+   "received": "2026-12-14T05:35:06.482437+00:00",
+   "n": 1936,
+   "sha256": "5808164997da622cdcb85b2f4967ece543d5dc74ce09ff42d51d56510975c049"
+  },
+  "objects/4548115.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0045%2F004548115%2F",
+   "requested": "2026-12-14T05:35:01.198597+00:00",
+   "received": "2026-12-14T05:35:01.520080+00:00",
+   "n": 1661,
+   "sha256": "aaaae861c6dac43ceb5b882b5088d34de6b3d19576addf0e757c83701ccbd0c6"
+  },
+  "objects/4568065.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0045%2F004568065%2F",
+   "requested": "2026-12-14T05:34:54.992934+00:00",
+   "received": "2026-12-14T05:34:55.295031+00:00",
+   "n": 1386,
+   "sha256": "bc539bddbd103f5c459856115543f49d228e535286ac657a8a84b1477d72459e"
+  },
+  "objects/4730040.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0047%2F004730040%2F",
+   "requested": "2026-12-14T05:35:07.218389+00:00",
+   "received": "2026-12-14T05:35:07.601916+00:00",
+   "n": 1661,
+   "sha256": "68a368af8c461c00a2c2c4e70e13a64d2907903767ff10889eb2b39be9666d89"
+  },
+  "objects/4741907.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0047%2F004741907%2F",
+   "requested": "2026-12-14T05:35:05.158251+00:00",
+   "received": "2026-12-14T05:35:05.498295+00:00",
+   "n": 1661,
+   "sha256": "fa0a8c8f6b9aefa184f41ceb770819743b9f53793e2e0aae9acd0af89a6ea40a"
+  },
+  "objects/4913121.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0049%2F004913121%2F",
+   "requested": "2026-12-14T05:34:39.007709+00:00",
+   "received": "2026-12-14T05:34:39.358019+00:00",
+   "n": 1661,
+   "sha256": "a1871e5d31a7638aa7951bbc2a5cfbd03367685a329404d495d111866e385493"
+  },
+  "objects/5175854.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0051%2F005175854%2F",
+   "requested": "2026-12-14T05:34:39.359452+00:00",
+   "received": "2026-12-14T05:34:39.678270+00:00",
+   "n": 1661,
+   "sha256": "ae95eaf7e418822b53323b4dc4ec3caad70f5fb133e8e1ec515ea9e0af0a849f"
+  },
+  "objects/5181762.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0051%2F005181762%2F",
+   "requested": "2026-12-14T05:35:17.346967+00:00",
+   "received": "2026-12-14T05:35:17.691746+00:00",
+   "n": 1661,
+   "sha256": "30fbc7e3ca4f262b6138e4fd6c4dcef812c8092925bdd54499e0522a92e9cd3f"
+  },
+  "objects/5256612.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0052%2F005256612%2F",
+   "requested": "2026-12-14T05:34:45.621331+00:00",
+   "received": "2026-12-14T05:34:45.958925+00:00",
+   "n": 1386,
+   "sha256": "b616fad774fc102c339e4e61c120044cf28fc24a7cde768b6b3efc245df6d07d"
+  },
+  "objects/5597723.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0055%2F005597723%2F",
+   "requested": "2026-12-14T05:35:02.895293+00:00",
+   "received": "2026-12-14T05:35:03.279442+00:00",
+   "n": 1386,
+   "sha256": "b0bd028ab3082229bccacd8eb259baba4a192407b0a9201a69c21dbed59d8094"
+  },
+  "objects/5603847.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0056%2F005603847%2F",
+   "requested": "2026-12-14T05:34:46.647739+00:00",
+   "received": "2026-12-14T05:34:46.995461+00:00",
+   "n": 1386,
+   "sha256": "684bba03e9b0cfe6ff59423072041b34494a2d89e4b9339d907b17884473ac36"
+  },
+  "objects/5630476.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0056%2F005630476%2F",
+   "requested": "2026-12-14T05:34:51.198278+00:00",
+   "received": "2026-12-14T05:34:51.536014+00:00",
+   "n": 1386,
+   "sha256": "083408e9268558b5190d75bd10aab7359ecb389c4c6f38fdc2f0a0f1b024cebb"
+  },
+  "objects/5859447.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0058%2F005859447%2F",
+   "requested": "2026-12-14T05:35:08.288337+00:00",
+   "received": "2026-12-14T05:35:08.656081+00:00",
+   "n": 1386,
+   "sha256": "f8fbcdaafeae79a79bed4d03db01710ca10c81c57b5e9f47eb2c1cdef05bdb41"
+  },
+  "objects/5868793.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0058%2F005868793%2F",
+   "requested": "2026-12-14T05:34:39.998541+00:00",
+   "received": "2026-12-14T05:34:40.328995+00:00",
+   "n": 1661,
+   "sha256": "f6afa221fb820a36ce73826e57dd9267f41510b9255c67f18d00517b8a3013ed"
+  },
+  "objects/6183400.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0061%2F006183400%2F",
+   "requested": "2026-12-14T05:34:50.809178+00:00",
+   "received": "2026-12-14T05:34:51.196917+00:00",
+   "n": 1386,
+   "sha256": "cb81c879fa3aeefc18add2db68def427e792dfa5d6c88185e37eef84f89037b0"
+  },
+  "objects/6201164.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0062%2F006201164%2F",
+   "requested": "2026-12-14T05:34:40.330368+00:00",
+   "received": "2026-12-14T05:34:40.640959+00:00",
+   "n": 1661,
+   "sha256": "a7b8c39fb52d5f53156e89474e3df53e2b1f4a373056950f46fe3a659c3c3b31"
+  },
+  "objects/6209585.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0062%2F006209585%2F",
+   "requested": "2026-12-14T05:34:46.321520+00:00",
+   "received": "2026-12-14T05:34:46.646516+00:00",
+   "n": 1661,
+   "sha256": "6d122496d0a0ef9c84d1f9effd4cbc15be2b1245409cbec6290f9e0048494a7a"
+  },
+  "objects/6233711.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0062%2F006233711%2F",
+   "requested": "2026-12-14T05:34:43.244389+00:00",
+   "received": "2026-12-14T05:34:43.601371+00:00",
+   "n": 1661,
+   "sha256": "8d96bf957d8759881995f7e394f0d4589ac165f39470770c19d5abd112975860"
+  },
+  "objects/6752691.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0067%2F006752691%2F",
+   "requested": "2026-12-14T05:34:57.851033+00:00",
+   "received": "2026-12-14T05:34:58.139088+00:00",
+   "n": 1661,
+   "sha256": "d1996896324bdd94bc85d3ad4ed10f3cbc2ac11efb0d5d9d0325a5ebf1e5a3d5"
+  },
+  "objects/6763082.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0067%2F006763082%2F",
+   "requested": "2026-12-14T05:35:13.237289+00:00",
+   "received": "2026-12-14T05:35:13.561483+00:00",
+   "n": 1661,
+   "sha256": "a342e913173dfca14b87fb9f3902b02d79161823e475a8c28d51c5bef6abdf0f"
+  },
+  "objects/6768613.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0067%2F006768613%2F",
+   "requested": "2026-12-14T05:35:15.547654+00:00",
+   "received": "2026-12-14T05:35:15.907364+00:00",
+   "n": 1661,
+   "sha256": "52a4455528639d83e90251a01eebf5031c4f9f67870d948de5bdfe91472adb06"
+  },
+  "objects/6784339.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0067%2F006784339%2F",
+   "requested": "2026-12-14T05:35:04.314464+00:00",
+   "received": "2026-12-14T05:35:04.690840+00:00",
+   "n": 1661,
+   "sha256": "1e13e3ef536bc5fa82fba969783b22a277bc5264dee1c99ac049556087127e48"
+  },
+  "objects/6925256.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0069%2F006925256%2F",
+   "requested": "2026-12-14T05:35:14.216191+00:00",
+   "received": "2026-12-14T05:35:14.554334+00:00",
+   "n": 1661,
+   "sha256": "36714a058ceb8b4aa98fb97e4fe38124313503d67d6d5c5b62ec29de769020be"
+  },
+  "objects/7091150.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0070%2F007091150%2F",
+   "requested": "2026-12-14T05:34:58.804051+00:00",
+   "received": "2026-12-14T05:34:59.125877+00:00",
+   "n": 1661,
+   "sha256": "7852f53cdfe82548ec99377c03c5c1e0c3cd9dec70238a947e9609189891cf54"
+  },
+  "objects/7093310.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0070%2F007093310%2F",
+   "requested": "2026-12-14T05:35:18.375025+00:00",
+   "received": "2026-12-14T05:35:18.700266+00:00",
+   "n": 1661,
+   "sha256": "8372fe57c30ca2c00d2d73e9d735bab8cedbf2c5651c214ada72e2c23aeb636f"
+  },
+  "objects/7094777.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0070%2F007094777%2F",
+   "requested": "2026-12-14T05:35:07.603085+00:00",
+   "received": "2026-12-14T05:35:07.944269+00:00",
+   "n": 1661,
+   "sha256": "b2a698bcb4e50e329e7920a05fe5e9b281ce774d9c450dc7ec0711fae447f591"
+  },
+  "objects/7102366.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0071%2F007102366%2F",
+   "requested": "2026-12-14T05:35:09.012224+00:00",
+   "received": "2026-12-14T05:35:09.388683+00:00",
+   "n": 1661,
+   "sha256": "691cfa705f4fdc9004d98f1fa6f9a5d969fac0f684f4b926ddee612eaa082182"
+  },
+  "objects/7125880.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0071%2F007125880%2F",
+   "requested": "2026-12-14T05:35:19.074423+00:00",
+   "received": "2026-12-14T05:35:19.463123+00:00",
+   "n": 1936,
+   "sha256": "8bbf23c4bae805d0c3512de87bc5dce6634ec38f1a78bfa71cf5c4f4efe4c8f5"
+  },
+  "objects/7173933.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0071%2F007173933%2F",
+   "requested": "2026-12-14T05:35:09.780707+00:00",
+   "received": "2026-12-14T05:35:10.490345+00:00",
+   "n": 1661,
+   "sha256": "2c20690fe559578d572a633c67b49b8478eeb65dc0ca0c57e34af0580db1d590"
+  },
+  "objects/7265390.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0072%2F007265390%2F",
+   "requested": "2026-12-14T05:34:49.731464+00:00",
+   "received": "2026-12-14T05:34:50.154133+00:00",
+   "n": 1661,
+   "sha256": "741cd4cdf1af5f223bfe60486882977dbb425a5345f46373269a3c0863eab478"
+  },
+  "objects/7272205.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0072%2F007272205%2F",
+   "requested": "2026-12-14T05:35:10.829586+00:00",
+   "received": "2026-12-14T05:35:11.155736+00:00",
+   "n": 1661,
+   "sha256": "2de1aeecd1b9b1648194d7bce0b3692bfe076e2cf67fb60392c7817e103cb601"
+  },
+  "objects/7659103.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0076%2F007659103%2F",
+   "requested": "2026-12-14T05:34:51.900925+00:00",
+   "received": "2026-12-14T05:34:52.256466+00:00",
+   "n": 1661,
+   "sha256": "134d794eefa6ef5115ccfd717f7c0520a1aaef0aef7cbb8f5f288dd564471829"
+  },
+  "objects/7663056.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0076%2F007663056%2F",
+   "requested": "2026-12-14T05:34:59.811362+00:00",
+   "received": "2026-12-14T05:35:00.190412+00:00",
+   "n": 1661,
+   "sha256": "28ed552f93edeb9421f2ea63bb8bf6b699f324fbd6e5e3aa591ea4478092277a"
+  },
+  "objects/7708807.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0077%2F007708807%2F",
+   "requested": "2026-12-14T05:34:54.673733+00:00",
+   "received": "2026-12-14T05:34:54.991569+00:00",
+   "n": 1661,
+   "sha256": "fc574f811fbdb9292657cbdc4bcc835b675215aed763bd6bea96772a32742244"
+  },
+  "objects/7830804.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0078%2F007830804%2F",
+   "requested": "2026-12-14T05:34:41.617522+00:00",
+   "received": "2026-12-14T05:34:41.957964+00:00",
+   "n": 1661,
+   "sha256": "d31d337c6cd116349965e7e62637c2203973d93df7b741f0592dc66ed18efe3b"
+  },
+  "objects/7849191.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0078%2F007849191%2F",
+   "requested": "2026-12-14T05:34:43.603212+00:00",
+   "received": "2026-12-14T05:34:43.929135+00:00",
+   "n": 1661,
+   "sha256": "b2479055a69f8a59f39178f06ab6fcad5f18e5938d856ec121cb6b3807ed50a9"
+  },
+  "objects/7898114.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0078%2F007898114%2F",
+   "requested": "2026-12-14T05:35:13.913906+00:00",
+   "received": "2026-12-14T05:35:14.214331+00:00",
+   "n": 1661,
+   "sha256": "e081a622ddb122040b2767dc0c299d19a7dc028c069619d900a2c4ff3eb747d3"
+  },
+  "objects/8119884.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0081%2F008119884%2F",
+   "requested": "2026-12-14T05:34:53.588344+00:00",
+   "received": "2026-12-14T05:34:53.928383+00:00",
+   "n": 1661,
+   "sha256": "8cf40f8ff8ef1df46072dd3b3ff01e4f2cc1ed6475e8ad94fb62f02e5608e7c3"
+  },
+  "objects/8190958.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0081%2F008190958%2F",
+   "requested": "2026-12-14T05:34:52.257802+00:00",
+   "received": "2026-12-14T05:34:52.629742+00:00",
+   "n": 1661,
+   "sha256": "3bf3d0d4b2a350fd87bfb052eb7cff06a3e86732fcdfb14eddac7a61edf5a378"
+  },
+  "objects/8221528.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0082%2F008221528%2F",
+   "requested": "2026-12-14T05:34:48.717027+00:00",
+   "received": "2026-12-14T05:34:49.049715+00:00",
+   "n": 1661,
+   "sha256": "796df4b88fcb561cdfc137507ae60ef5582366ca1e0fe0f175f8ff1716f093f9"
+  },
+  "objects/8236114.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0082%2F008236114%2F",
+   "requested": "2026-12-14T05:34:49.382825+00:00",
+   "received": "2026-12-14T05:34:49.730311+00:00",
+   "n": 1661,
+   "sha256": "f49f6273c56132860642eb0679aca3eb3cad27ead02b5388e1c68e7b67134558"
+  },
+  "objects/8240269.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0082%2F008240269%2F",
+   "requested": "2026-12-14T05:35:14.555381+00:00",
+   "received": "2026-12-14T05:35:14.890665+00:00",
+   "n": 1661,
+   "sha256": "21faebcdd7ded32fcfa87b1754e87fd12cd92e2f24bf3b644d0c2acb510ad248"
+  },
+  "objects/8387281.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0083%2F008387281%2F",
+   "requested": "2026-12-14T05:34:56.930930+00:00",
+   "received": "2026-12-14T05:34:57.224991+00:00",
+   "n": 2211,
+   "sha256": "e793da221bfc49e047cbe3421a79aaeca18c3599ef48d3bc34be2990b44c665c"
+  },
+  "objects/8443074.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0084%2F008443074%2F",
+   "requested": "2026-12-14T05:34:59.127461+00:00",
+   "received": "2026-12-14T05:34:59.484688+00:00",
+   "n": 1661,
+   "sha256": "61f1eea853e86383f3cf9a618b713fee49e508fe8bf8637140a049879a42749f"
+  },
+  "objects/8452193.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0084%2F008452193%2F",
+   "requested": "2026-12-14T05:34:58.462129+00:00",
+   "received": "2026-12-14T05:34:58.802872+00:00",
+   "n": 1661,
+   "sha256": "c7ab5880f54c306d7ef3d63437a7208105c1f40b49403ada9a44924c9d741158"
+  },
+  "objects/8482923.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0084%2F008482923%2F",
+   "requested": "2026-12-14T05:34:39.679952+00:00",
+   "received": "2026-12-14T05:34:39.997291+00:00",
+   "n": 1661,
+   "sha256": "11a06b9412bf4383a3cb5f501d699d2d0e593a2dd944a4851d64fbc9fcc77d61"
+  },
+  "objects/8573327.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0085%2F008573327%2F",
+   "requested": "2026-12-14T05:34:42.865718+00:00",
+   "received": "2026-12-14T05:34:43.241914+00:00",
+   "n": 1661,
+   "sha256": "19c875149c3bd1dc8576a37daa339c75cdb20e3bd7232c750d15e991a429bab8"
+  },
+  "objects/8604803.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0086%2F008604803%2F",
+   "requested": "2026-12-14T05:35:03.619637+00:00",
+   "received": "2026-12-14T05:35:03.966084+00:00",
+   "n": 1661,
+   "sha256": "7c51e9a2731c43b21e17c2307b9bb40376d29b6bd3a29faecce6e95c0451006b"
+  },
+  "objects/8780557.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0087%2F008780557%2F",
+   "requested": "2026-12-14T05:35:00.826733+00:00",
+   "received": "2026-12-14T05:35:01.197231+00:00",
+   "n": 1661,
+   "sha256": "0d7466b45a99befca9b8e09e62656b4600ae5790668e254b94d380eb98e30769"
+  },
+  "objects/8837541.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0088%2F008837541%2F",
+   "requested": "2026-12-14T05:35:11.472955+00:00",
+   "received": "2026-12-14T05:35:11.816517+00:00",
+   "n": 1661,
+   "sha256": "fc63ca0493a46c9b610f1bc5010932a3f8f94cfc330eeef1f6a5c370273038c0"
+  },
+  "objects/8837812.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0088%2F008837812%2F",
+   "requested": "2026-12-14T05:35:02.524198+00:00",
+   "received": "2026-12-14T05:35:02.885657+00:00",
+   "n": 1661,
+   "sha256": "3e54675373e83db7716d2fa398c943481718515a50c9c1a48afd8b7aef3ee05f"
+  },
+  "objects/8869922.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0088%2F008869922%2F",
+   "requested": "2026-12-14T05:34:44.950170+00:00",
+   "received": "2026-12-14T05:34:45.292366+00:00",
+   "n": 1661,
+   "sha256": "9bee29fcc4305e82aa71787ca326f0a28f428e3a270ba7262b4cb3050dc45b82"
+  },
+  "objects/8881388.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0088%2F008881388%2F",
+   "requested": "2026-12-14T05:34:52.954132+00:00",
+   "received": "2026-12-14T05:34:53.273230+00:00",
+   "n": 1661,
+   "sha256": "2f389532996ed401b8075f70a64cb772f2cadc44bdddcae8c7059faed97c0f4c"
+  },
+  "objects/8956025.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0089%2F008956025%2F",
+   "requested": "2026-12-14T05:35:12.139571+00:00",
+   "received": "2026-12-14T05:35:12.575640+00:00",
+   "n": 1661,
+   "sha256": "fff8e12de62d26b00c5bba4dda499c0adb016e79569f1365cc231d9f9ff9959a"
+  },
+  "objects/9005690.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0090%2F009005690%2F",
+   "requested": "2026-12-14T05:34:45.293811+00:00",
+   "received": "2026-12-14T05:34:45.619766+00:00",
+   "n": 1661,
+   "sha256": "8de5251c0828dcfe3e41ab8de39fd69b05f4f9808e48629d59013a985639f64c"
+  },
+  "objects/9111293.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0091%2F009111293%2F",
+   "requested": "2026-12-14T05:34:49.050988+00:00",
+   "received": "2026-12-14T05:34:49.377522+00:00",
+   "n": 1661,
+   "sha256": "9ec9f525822789270c16bb5456ad92f0efc0fbd1a3376af0ad7456a969026351"
+  },
+  "objects/9210374.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0092%2F009210374%2F",
+   "requested": "2026-12-14T05:35:03.280443+00:00",
+   "received": "2026-12-14T05:35:03.618547+00:00",
+   "n": 1386,
+   "sha256": "fd98bdf3b54b8d31e334d339c85ca4d0fd3c108425667129a6997bfbc55f4bca"
+  },
+  "objects/9214183.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0092%2F009214183%2F",
+   "requested": "2026-12-14T05:34:53.274861+00:00",
+   "received": "2026-12-14T05:34:53.586889+00:00",
+   "n": 1661,
+   "sha256": "930fc45e792bfbff0bd55a7c4f7dfc9063f4fe13b4e553ffd617bd86297395f9"
+  },
+  "objects/9282203.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0092%2F009282203%2F",
+   "requested": "2026-12-14T05:35:19.464332+00:00",
+   "received": "2026-12-14T05:35:19.809199+00:00",
+   "n": 1661,
+   "sha256": "fb1928e39a509fb2413c720b1147fb18741a520b50e1a03897e5e8048ed57c51"
+  },
+  "objects/9396972.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0093%2F009396972%2F",
+   "requested": "2026-12-14T05:34:40.951612+00:00",
+   "received": "2026-12-14T05:34:41.299747+00:00",
+   "n": 1661,
+   "sha256": "5700c1cea36b05edc9d8f6cf91770a8afb3b8c1540ea09b674cb4c38d7613f7c"
+  },
+  "objects/9475080.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0094%2F009475080%2F",
+   "requested": "2026-12-14T05:34:40.642195+00:00",
+   "received": "2026-12-14T05:34:40.950189+00:00",
+   "n": 1661,
+   "sha256": "68e8ca04719d46f16bebe6f44c8fc73711d014d2235e335e4ca8229482b47ebd"
+  },
+  "objects/9508489.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0095%2F009508489%2F",
+   "requested": "2026-12-14T05:34:47.661043+00:00",
+   "received": "2026-12-14T05:34:48.003675+00:00",
+   "n": 1661,
+   "sha256": "44fc7db2ee4dc9a6cf1a59e8148a8765bdf05210223b25562650c18a7fb971c4"
+  },
+  "objects/9516961.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0095%2F009516961%2F",
+   "requested": "2026-12-14T05:35:10.491568+00:00",
+   "received": "2026-12-14T05:35:10.828328+00:00",
+   "n": 1661,
+   "sha256": "93d58058646b2cadfcdc48299c6f13931e7631225a0b9b1b1dd20e11e4ac238b"
+  },
+  "objects/9611538.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0096%2F009611538%2F",
+   "requested": "2026-12-14T05:35:06.852763+00:00",
+   "received": "2026-12-14T05:35:07.217033+00:00",
+   "n": 1661,
+   "sha256": "9522f5cedf4bc32e15157165bd5e8c79c959abdbc4ea26469ebfa71576a8b6c3"
+  },
+  "objects/9697054.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0096%2F009697054%2F",
+   "requested": "2026-12-14T05:35:15.908571+00:00",
+   "received": "2026-12-14T05:35:16.247337+00:00",
+   "n": 1661,
+   "sha256": "57d6b14f7f2267dba155ef195c1c7f0875f2e9ff44fb4bf3f9ebecc91e9c1953"
+  },
+  "objects/9713959.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0097%2F009713959%2F",
+   "requested": "2026-12-14T05:34:44.260884+00:00",
+   "received": "2026-12-14T05:34:44.626826+00:00",
+   "n": 1661,
+   "sha256": "49811f132df400ee10b9ce148d819bec723a5d9bc9af0f7ec000ec42cd9453b3"
+  },
+  "objects/9817857.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0098%2F009817857%2F",
+   "requested": "2026-12-14T05:34:45.960679+00:00",
+   "received": "2026-12-14T05:34:46.319856+00:00",
+   "n": 1661,
+   "sha256": "6c1fd1c8bf7b4e0ec313029d680a8465a547b8fa345ca706bae9e88eff1af921"
+  },
+  "objects/9826844.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0098%2F009826844%2F",
+   "requested": "2026-12-14T05:35:18.023012+00:00",
+   "received": "2026-12-14T05:35:18.373921+00:00",
+   "n": 1661,
+   "sha256": "69c2a3f292862661fe694f7fc3a607a221692a18731b84ec51993d67a98be3d5"
+  },
+  "objects/9933524.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0099%2F009933524%2F",
+   "requested": "2026-12-14T05:35:12.903227+00:00",
+   "received": "2026-12-14T05:35:13.235906+00:00",
+   "n": 1661,
+   "sha256": "aa36d8ee626742f1ebb1ad002b966d009d162d8d7f092490392743e53118bf86"
+  },
+  "objects/9995651.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0099%2F009995651%2F",
+   "requested": "2026-12-14T05:35:07.946070+00:00",
+   "received": "2026-12-14T05:35:08.286937+00:00",
+   "n": 1661,
+   "sha256": "686c08ea113bcc91488edcf99521d1e02ea898426257e782cd587168e2c81c70"
+  },
+  "field/0fb28c57d1415e8d.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.53378%2C44.371239%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.06366%2C36.994308%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.74261%2C48.340851%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.26193%2C42.292587%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.19678%2C47.417828%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.55014%2C44.497478%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.14969%2C42.636059%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.14471%2C44.456043%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.9425%2C52.207626%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.28757%2C43.323177%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.57352%2C49.47224%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.09799%2C50.621159%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C300.23413%2C44.969158%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:24.700656+00:00",
+   "received": "2026-12-14T05:34:27.536597+00:00",
+   "n": 20885,
+   "sha256": "ee1f3a51cedad2bf7572e3b7566a44fb86321c73d7878301174a7d2d2bb4f7a3"
+  },
+  "field/3faa60b64fdbcb33.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.4173%2C39.694408%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.72876%2C49.198166%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.89688%2C47.925316%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.84958%2C50.624908%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.1265%2C45.052006%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.30823%2C40.831879%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.2038%2C45.69939%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.12708%2C44.773338%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.59781%2C48.493938%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C293.84567%2C42.227875%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.23502%2C39.517288%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.30441%2C39.832722%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.42941%2C39.153282%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:27.541816+00:00",
+   "received": "2026-12-14T05:34:30.148231+00:00",
+   "n": 20098,
+   "sha256": "c910fdf710053845619eb56ac9ecbfdfb8d3751df67b99d2216ca363eadc6601"
+  },
+  "field/5449bcd53d8d84ca.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.66138%2C42.887249%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C297.00641%2C47.87767%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.05554%2C45.037682%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.01419%2C50.890072%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.98102%2C45.24966%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.54984%2C48.159298%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.06381%2C46.878597%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.93274%2C42.27737%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.0647%2C49.970879%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.25082%2C43.685417%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.8064%2C42.45631%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.27487%2C44.11253%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.38641%2C48.031635%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:32.902971+00:00",
+   "received": "2026-12-14T05:34:35.964469+00:00",
+   "n": 20273,
+   "sha256": "081d3b640dabe2e1fa6336fec8ecf140443a7b484142a8d7c1f88b1c422e549d"
+  },
+  "field/613aba16da763e38.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.26236%2C48.099239%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.29193%2C45.172184%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.155%2C45.651741%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.47748%2C43.910469%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.23914%2C38.774151%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.35947%2C49.703209%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C299.12866%2C43.365929%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C293.47531%2C39.647156%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.57675%2C48.444469%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.00259%2C38.105801%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.52927%2C39.142559%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.3656%2C47.65353%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.24768%2C39.268269%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:22.058130+00:00",
+   "received": "2026-12-14T05:34:24.695033+00:00",
+   "n": 26454,
+   "sha256": "d54de390bb191967aab6afbe9c4bdf846030bbbddbf94c1209fc93014e31dba1"
+  },
+  "field/68145b5351b42998.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.53964%2C37.070702%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.90536%2C39.631371%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.22391%2C47.908283%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C299.69113%2C46.201321%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.94589%2C39.84119%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.98218%2C42.656078%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.72632%2C46.999973%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.55145%2C41.128529%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.43213%2C48.605263%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.47491%2C42.690342%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.09564%2C47.526001%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.21698%2C42.765202%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.21695%2C46.131859%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:30.153104+00:00",
+   "received": "2026-12-14T05:34:32.898331+00:00",
+   "n": 19110,
+   "sha256": "2d07ae1627e8cf7ac6ac8ce64aaab530cdafec593cc46b157de7d42e9ea95573"
+  },
+  "field/a78d0f89513e64c7.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.33505%2C38.174313%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.82074%2C51.965393%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.91238%2C44.1021%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.59848%2C45.461151%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.83722%2C44.100792%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.85144%2C42.844849%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.13074%2C48.922741%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.58591%2C39.081429%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.33759%2C41.58049%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.8609%2C40.815952%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.98175%2C47.613972%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C280.84076%2C43.343071%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C299.21228%2C44.018188%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:19.338328+00:00",
+   "received": "2026-12-14T05:34:22.052967+00:00",
+   "n": 21798,
+   "sha256": "2b1436a56b56fffe5de65281427dab8d131f9e119a2f7f5bf8ea7df5e014c3be"
+  },
+  "field/alias_4913121.tsv": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-out=TIC%2CRAJ2000%2CDEJ2000%2CGAIA%2CKIC%2CTmag%2C2MASS&-out.max=120&-c=288.52455083+%2B40.06764585&-c.rs=10.0",
+   "requested": "2026-12-14T05:38:57.466665+00:00",
+   "received": "2026-12-14T05:38:59.214381+00:00",
+   "n": 2641,
+   "sha256": "3c82a24f911dbb969cc8ec28a352f2ae9127e8b066cf16c56ab31ca631626cb2"
+  },
+  "field/alias_7663056.tsv": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-out=TIC%2CRAJ2000%2CDEJ2000%2CGAIA%2CKIC%2CTmag%2C2MASS&-out.max=120&-c=283.28791413+%2B43.32304213&-c.rs=10.0",
+   "requested": "2026-12-14T05:38:59.215771+00:00",
+   "received": "2026-12-14T05:39:01.172614+00:00",
+   "n": 2641,
+   "sha256": "3ff99e83918f261df953d914e91bea6a217e03847fc0b717f232070c9d7c89ca"
+  },
+  "field/alias_8837541.tsv": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-out=TIC%2CRAJ2000%2CDEJ2000%2CGAIA%2CKIC%2CTmag%2C2MASS&-out.max=120&-c=298.05555360+%2B45.03765397&-c.rs=10.0",
+   "requested": "2026-12-14T05:39:49.119246+00:00",
+   "received": "2026-12-14T05:39:50.910698+00:00",
+   "n": 2819,
+   "sha256": "c2f1beb2880fd156215c7a421d29ce74da98cf3972dd4e3c8260bbb395fd24f1"
+  },
+  "field/b12417d51b879fa9.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.52454%2C40.067635%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.37881%2C40.37413%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.35675%2C44.513519%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.37668%2C41.158672%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.56467%2C41.550007%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.66879%2C46.07008%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.54385%2C45.996861%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.85638%2C49.631149%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.59732%2C43.513653%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.74896%2C38.862549%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.68451%2C51.785332%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.55173%2C44.639439%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C299.09137%2C41.530056%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:13.969142+00:00",
+   "received": "2026-12-14T05:34:16.786915+00:00",
+   "n": 19347,
+   "sha256": "1b24053802dea14d156cca1bd33661f45a3891db265ca5e8b686b6a67e4eaa56"
+  },
+  "field/bfdd05260ad3e4d7.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.86459%2C48.61866%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.04398%2C42.292179%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.01935%2C46.410728%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.38889%2C49.181606%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.25644%2C49.811722%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.21838%2C40.33931%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.83264%2C50.205559%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.05048%2C46.686062%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.2955%2C42.617764%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.72806%2C48.480911%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.17337%2C42.659088%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.38309%2C45.739689%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:35.968734+00:00",
+   "received": "2026-12-14T05:34:38.777478+00:00",
+   "n": 16163,
+   "sha256": "fe2dd58cf559bad6c3ec87d16391b8b832569314a2a7a566bc3c655cfdfa0c62"
+  },
+  "field/f1b392729be1299f.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cref_epoch%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cteff%2Cruwe%2Cipd_frac_multi_peak%2Cphot_variable_flag%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C299.41858%2C43.59996%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.07867%2C48.392555%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C293.37488%2C46.486824%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.94247%2C39.139908%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.02353%2C45.118362%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.94595%2C45.391571%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.19778%2C40.4244%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.91034%2C46.610641%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C293.27087%2C41.588593%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.29538%2C40.821079%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.12091%2C48.414383%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.5383%2C50.16367%2C0.007%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.18411%2C46.198418%2C0.007%29%29",
+   "requested": "2026-12-14T05:34:16.793753+00:00",
+   "received": "2026-12-14T05:34:19.335024+00:00",
+   "n": 13466,
+   "sha256": "e7474fe2f013cf13b90e23f12d329c74d7cbf94b84a61150b46804aac4420bac"
+  },
+  "field/prior_pm.csv": {
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cparallax%2Cparallax_error%2Cphot_g_mean_mag%2Cruwe%2Cipd_frac_multi_peak+FROM+gaiadr3.gaia_source+WHERE+source_id+IN+%282099583393876910208%2C2130053472422579712%2C2116914033591564800%2C2143721535824744832%2C2130986128860862336%2C2101287396383172224%2C2105100296547412096%29",
+   "requested": "2026-12-14T05:39:57.841940+00:00",
+   "received": "2026-12-14T05:39:59.830716+00:00",
+   "n": 1109,
+   "sha256": "1f8d687ad7df1aa192707da7d59d780739b175a2d83a75159d0793cde800cd05"
+  }
+ }
+}
