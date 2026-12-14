@@ -1,0 +1,15 @@
+# TESS discovery cache integrity and restoration
+
+The [inventory](cache_review.csv.gz) names 3,561 public two-minute discovery arrays from 639 TICs. The [manifest](cache_manifest.json) covers the inventory, all six original source and test schedules compressed without changing the text, [original JSON receipts](receipts.json.gz) as base64 strings, the review and restoration code, and the [pre-cleanup audit](proof.json). All SHA-256 values refer to exact bytes. The package contains no light curves.
+
+Each array must be marked discovery in its designated schedule. A test flag in any plan or a TIC and sector match to any of the three forecast lists disqualifies it. The 13 protected examples on TIC 100608026 and 286813592 are excluded from restoration as well as cleanup. The remaining 3,548 arrays occupy 892,139,072 bytes. All original JSON receipts stay in place and the package independently preserves them.
+
+Run `python -B cache_replay.py` inside this directory to check all files, plans, identities, URLs, receipt bytes, array digests, and the two proof records offline. No network requests occur in this mode. The live pre-cleanup audit independently hashed every original array. In the original work tree, `python -B cache_replay.py --live` requires all 3,561 original receipts and all 13 protected arrays, verifies the bytes of all remaining arrays, and allows missing eligible arrays. To reconstruct the pre-cleanup package from a complete original work tree, run `python -B cache_prepare.py` from the original parent directory before a release exists.
+
+The commands below use NumPy, Astropy and Requests. Versions are in the proof record. Public files can change or disappear. Restoration rejects mismatched bytes and stops on errors, refused access or redirects. Only two public files were independently re-fetched for the pre-cleanup audit.
+
+* `python -B cache_replay.py --proof` replays TIC 100103200 sector 2 and TIC 182992572 sector 109 in memory. These test both an early, fresh download and a late discovery product previously cached from the archive.
+* `python -B cache_replay.py --restore observations/100103200/002.npz` recreates a single available discovery array and original receipt under `recovered/` within this package. An unlisted name or protected example is refused.
+* `python -B cache_replay.py --restore-all` serially restores all eligible arrays. This optional operation takes several gigabytes of network traffic and about 851 MiB of storage. It verifies previously restored products on restart and keeps 12 GiB free.
+
+The exact public S3 URL, raw length and digest, internal FITS checksums, TIC and sector, BJD reference 2457000 and TDB scale must match before extraction. The code selects quality-zero cadences with finite TIME plus PDCSAP_FLUX and strictly positive PDCSAP_FLUX. It saves TIME, PDCSAP_FLUX and SAP_FLUX in that order as little-endian 64-bit, 32-bit and 32-bit floating point arrays named t, f and raw. Both the NPZ length and SHA-256 must agree. The CLI never deletes arrays, requests additional sectors or writes into the original cache.
