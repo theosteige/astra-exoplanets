@@ -1,0 +1,4043 @@
+{
+  "generated_utc": "2026-12-14T13:09:27Z",
+  "runtime_seconds": 1543.3,
+  "script_path": "bibfar3/audit_bibfar3.py",
+  "input_paths": [
+    "astra-exoplanets/habitable-zone/far/far1/stars.csv"
+  ],
+  "output_paths": [
+    "bibfar3/schema_manifest.json",
+    "bibfar3/results.json",
+    "bibfar3/provenance.json",
+    "bibfar3/report.md"
+  ],
+  "allowed_hosts": [
+    "api.crossref.org",
+    "api.datacite.org",
+    "simbad.cfa.harvard.edu",
+    "talk.zooniverse.org",
+    "vizier.cfa.harvard.edu",
+    "www.zooniverse.org",
+    "zenodo.org"
+  ],
+  "halted_hosts_429": [],
+  "network_bytes_total": 1379992,
+  "network_mb_total": 1.3161,
+  "bytes_by_host": {
+    "simbad.cfa.harvard.edu": 40139,
+    "vizier.cfa.harvard.edu": 861295,
+    "api.crossref.org": 450073,
+    "api.datacite.org": 2473,
+    "zenodo.org": 7161,
+    "talk.zooniverse.org": 8349,
+    "www.zooniverse.org": 10502
+  },
+  "requests_by_host": {
+    "simbad.cfa.harvard.edu": 36,
+    "vizier.cfa.harvard.edu": 228,
+    "api.crossref.org": 22,
+    "api.datacite.org": 16,
+    "zenodo.org": 16,
+    "talk.zooniverse.org": 21,
+    "www.zooniverse.org": 1
+  },
+  "total_requests": 350,
+  "failure_or_retry_count": 93,
+  "failures_and_retries": [
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/355/gaiadr3",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1325,
+      "dt_s": 7.873,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IV/39/tic82",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.439,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:II/328/allwise",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.386,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/10A/1rxs",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 17.244,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/10A/1rxs",
+      "attempt": 2,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.008,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/10A/1rxs",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 16.758,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/29/rass_fsc",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.601,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/29/rass_fsc",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.711,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tboeb",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 9.395,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tboeb",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 14.804,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tboeb",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.681,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tbooc",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.769,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tbooc",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.443,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tbooc",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.518,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/A+A/657/A7/tablea2",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.149,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/A+A/657/A7/tablea2",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 14.033,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:B/vsx/vsx",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.98,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/258/16/tess-ebs",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.52,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/254/39/table2",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.256,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/259/33/table1",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.948,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/259/33/table1",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.732,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/AJ/163/156/table5",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.181,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_refs_A",
+      "attempt": 1,
+      "status": 400,
+      "bytes": 697,
+      "dt_s": 0.304,
+      "error": "HTTP 400"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 9.865,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.523,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_A",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 8.682,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.278,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.668,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.29,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/AJ/163/156/table5_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.081,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_A",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.013,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_A",
+      "attempt": 2,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.217,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_A",
+      "attempt": 3,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.217,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.455,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_A",
+      "attempt": 2,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.003,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_A",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 23.225,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/328/allwise_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.89,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/365/catwise_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.739,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/349/ps1_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.771,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.826,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.422,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 8.525,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_A_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.094,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_A_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.105,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_refs_B",
+      "attempt": 1,
+      "status": 400,
+      "bytes": 697,
+      "dt_s": 0.37,
+      "error": "HTTP 400"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_B",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.057,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_B",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.057,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 5.231,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_B",
+      "attempt": 3,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.116,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/336/apass9_r10_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 7.112,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/varisum_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.134,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/varisum_c120_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.596,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 15.046,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_B_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.09,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_B_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.096,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_refs_C",
+      "attempt": 1,
+      "status": 400,
+      "bytes": 697,
+      "dt_s": 0.427,
+      "error": "HTTP 400"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.162,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 9.784,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.412,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.611,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_C",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.007,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.997,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_C",
+      "attempt": 3,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.003,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/328/allwise_r10_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.849,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/336/apass9_r10_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.802,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.428,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.067,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 7.679,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.066,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.693,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/258/16/tess-ebs_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.333,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/259/33/table1_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.599,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.587,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.38,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.808,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table2_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.045,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table2_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.575,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.49,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.077,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 5.924,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_widebin600_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.189,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_C_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.126,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_C_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.136,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:IX/10A/1rxs",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.721,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:I/357/tboeb",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.092,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:B/vsx/vsx",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.193,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/345/gaia2_c5_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 0.663,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_II/366/catv2021_r120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.081,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_elbadry_c60_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.179,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_IX/10A/1rxs_r60_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.062,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_J/A+A/657/A7/tablea1_r15_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 0.651,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/158/81/catalog_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.524,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/158/81/catalog_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 14.583,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    }
+  ],
+  "disk_bibfar3_bytes": 467787,
+  "disk_bibfar3_mb": 0.4461,
+  "free_disk_gib": 9.73,
+  "request_log": [
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_schema_verify",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 5410,
+      "dt_s": 0.514,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/355/gaiadr3",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1325,
+      "dt_s": 7.873,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/355/gaiadr3",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 28741,
+      "dt_s": 1.827,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/355/paramp",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 36071,
+      "dt_s": 2.867,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/352/gedr3dis",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2699,
+      "dt_s": 5.41,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/354/starhorse2021",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 5788,
+      "dt_s": 6.206,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/345/gaia2",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 13681,
+      "dt_s": 5.081,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IV/39/tic82",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.439,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IV/39/tic82",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 12664,
+      "dt_s": 2.247,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:II/328/allwise",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.386,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:II/328/allwise",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 8085,
+      "dt_s": 2.673,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:II/365/catwise",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 8499,
+      "dt_s": 1.11,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:II/336/apass9",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3551,
+      "dt_s": 1.891,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:II/349/ps1",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9278,
+      "dt_s": 13.623,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/10A/1rxs",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 17.244,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/10A/1rxs",
+      "attempt": 2,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.008,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/10A/1rxs",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 16.758,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/29/rass_fsc",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.601,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/29/rass_fsc",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.711,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:IX/29/rass_fsc",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 3894,
+      "dt_s": 2.19,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/358/varisum",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9471,
+      "dt_s": 10.921,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/358/vclassre",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2434,
+      "dt_s": 2.606,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tboeb",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 9.395,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tboeb",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 14.804,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tboeb",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.681,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tbooc",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.769,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tbooc",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.443,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:I/357/tbooc",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.518,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/MNRAS/506/2269/catalog",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 25919,
+      "dt_s": 3.964,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/A+A/657/A7/tablea1",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 681,
+      "dt_s": 11.704,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/A+A/657/A7/tablea2",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.149,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/A+A/657/A7/tablea2",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 14.033,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/A+A/657/A7/tablea2",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 681,
+      "dt_s": 6.377,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:B/wds/wds",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 664,
+      "dt_s": 2.828,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:B/vsx/vsx",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.98,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:B/vsx/vsx",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 664,
+      "dt_s": 6.755,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:II/366/catv2021",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 670,
+      "dt_s": 14.034,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/258/16/tess-ebs",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.52,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/258/16/tess-ebs",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 5357,
+      "dt_s": 15.085,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/254/39/table2",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.256,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/254/39/table2",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 4008,
+      "dt_s": 8.306,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/259/33/table1",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.948,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/259/33/table1",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.732,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/259/33/table1",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 3062,
+      "dt_s": 13.357,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/268/4/table1",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4791,
+      "dt_s": 2.841,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/268/4/table2",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7274,
+      "dt_s": 4.786,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/ApJS/268/4/table3",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4019,
+      "dt_s": 1.838,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/AJ/163/156/table5",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.181,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "vizier_schema:J/AJ/163/156/table5",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3393,
+      "dt_s": 1.993,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_ident_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 319,
+      "dt_s": 0.859,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_cone120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2445,
+      "dt_s": 0.328,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_allids_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 268,
+      "dt_s": 0.433,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_otypes_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 692,
+      "dt_s": 0.338,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_fluxes_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1822,
+      "dt_s": 0.499,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesVar_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1128,
+      "dt_s": 0.343,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesRot_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 731,
+      "dt_s": 0.823,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesFe_h_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1076,
+      "dt_s": 0.404,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesDistance_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 893,
+      "dt_s": 0.333,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_refs_A",
+      "attempt": 1,
+      "status": 400,
+      "bytes": 697,
+      "dt_s": 0.304,
+      "error": "HTTP 400"
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_nbr_mesVar_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1128,
+      "dt_s": 0.416,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 9.865,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.523,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_A",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 8.682,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/paramp_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 10776,
+      "dt_s": 7.135,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3142,
+      "dt_s": 4.098,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.278,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.668,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_A",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 4544,
+      "dt_s": 4.136,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.29,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_id_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 8411,
+      "dt_s": 2.525,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/AJ/163/156/table5_id_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.081,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/AJ/163/156/table5_id_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 2479,
+      "dt_s": 3.042,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_A",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.013,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_A",
+      "attempt": 2,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.217,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_A",
+      "attempt": 3,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.217,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.455,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_A",
+      "attempt": 2,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.003,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_A",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 23.225,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/345/gaia2_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4094,
+      "dt_s": 24.772,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/328/allwise_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.89,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/328/allwise_r10_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 4091,
+      "dt_s": 13.778,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/365/catwise_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.739,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/365/catwise_r10_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3185,
+      "dt_s": 8.367,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/336/apass9_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3149,
+      "dt_s": 4.479,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/349/ps1_r10_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.771,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/349/ps1_r10_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3271,
+      "dt_s": 9.301,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IX/29/rass_fsc_r60_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2536,
+      "dt_s": 3.382,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.826,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 14700,
+      "dt_s": 5.619,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.422,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_c120_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 11072,
+      "dt_s": 4.312,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/varisum_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4981,
+      "dt_s": 3.045,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 8.525,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 2383,
+      "dt_s": 8.503,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/258/16/tess-ebs_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3288,
+      "dt_s": 10.212,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/254/39/table2_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2426,
+      "dt_s": 9.026,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/259/33/table1_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2313,
+      "dt_s": 2.083,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2926,
+      "dt_s": 7.309,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table2_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3226,
+      "dt_s": 1.507,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2919,
+      "dt_s": 1.804,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_widebin600_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4324,
+      "dt_s": 5.723,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_A_TIC 306508608",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11849,
+      "dt_s": 2.802,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_A_306508608",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 198,
+      "dt_s": 2.937,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_A_07554196-6658045",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 205,
+      "dt_s": 2.431,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_A_5274565605834718336",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 208,
+      "dt_s": 1.886,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_A_UCAC4 116-016063",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 75262,
+      "dt_s": 3.095,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_A_TIC 306508608",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 152,
+      "dt_s": 0.86,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_A_306508608",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 148,
+      "dt_s": 0.745,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_A_07554196-6658045",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 155,
+      "dt_s": 0.223,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_A_5274565605834718336",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 158,
+      "dt_s": 0.471,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_A_UCAC4 116-016063",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 155,
+      "dt_s": 3.775,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_A_TIC 306508608",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 445,
+      "dt_s": 1.658,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_A_306508608",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 441,
+      "dt_s": 0.282,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_A_07554196-6658045",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 448,
+      "dt_s": 0.239,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_A_5274565605834718336",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 451,
+      "dt_s": 1.141,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_A_UCAC4 116-016063",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 448,
+      "dt_s": 1.112,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_pht_7929_A_comments",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 420,
+      "dt_s": 0.384,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_pht_7929_A_discussions",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 426,
+      "dt_s": 0.138,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_A_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.094,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_A_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.105,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_ident_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 319,
+      "dt_s": 0.604,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_cone120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2314,
+      "dt_s": 0.497,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_allids_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 193,
+      "dt_s": 0.315,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_otypes_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 570,
+      "dt_s": 0.328,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_fluxes_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1811,
+      "dt_s": 0.311,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesVar_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1128,
+      "dt_s": 0.326,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesRot_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 624,
+      "dt_s": 0.485,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesFe_h_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 878,
+      "dt_s": 0.306,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesDistance_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 896,
+      "dt_s": 0.306,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_refs_B",
+      "attempt": 1,
+      "status": 400,
+      "bytes": 697,
+      "dt_s": 0.37,
+      "error": "HTTP 400"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 12292,
+      "dt_s": 3.12,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/paramp_id_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 10776,
+      "dt_s": 5.259,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3142,
+      "dt_s": 2.886,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4544,
+      "dt_s": 3.119,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_id_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 8411,
+      "dt_s": 3.524,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/AJ/163/156/table5_id_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 773,
+      "dt_s": 3.053,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_B",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.057,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 925,
+      "dt_s": 5.69,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_B",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.057,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 5.231,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_B",
+      "attempt": 3,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.116,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/345/gaia2_r10_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4096,
+      "dt_s": 7.555,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/328/allwise_r10_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4093,
+      "dt_s": 5.454,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/365/catwise_r10_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3187,
+      "dt_s": 9.61,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/336/apass9_r10_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 7.112,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/336/apass9_r10_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3151,
+      "dt_s": 8.225,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/349/ps1_r10_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3273,
+      "dt_s": 5.235,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IX/29/rass_fsc_r60_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2538,
+      "dt_s": 1.608,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7646,
+      "dt_s": 3.65,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 6043,
+      "dt_s": 12.353,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/varisum_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.134,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/varisum_c120_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.596,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/varisum_c120_B",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 4983,
+      "dt_s": 24.18,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 15.046,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 2385,
+      "dt_s": 8.902,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/258/16/tess-ebs_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 825,
+      "dt_s": 6.206,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/254/39/table2_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2428,
+      "dt_s": 2.357,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/259/33/table1_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2315,
+      "dt_s": 3.05,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2928,
+      "dt_s": 3.066,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table2_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3228,
+      "dt_s": 14.6,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2921,
+      "dt_s": 7.434,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_widebin600_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3990,
+      "dt_s": 12.817,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_B_TIC 441717644",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11850,
+      "dt_s": 2.655,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_B_441717644",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 198,
+      "dt_s": 1.978,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_B_16582751+7626466",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 205,
+      "dt_s": 2.508,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_B_1704732069505911808",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 208,
+      "dt_s": 2.167,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_B_J165827.51+762645.5",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 22489,
+      "dt_s": 3.872,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_B_TIC 441717644",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 152,
+      "dt_s": 1.082,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_B_441717644",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 148,
+      "dt_s": 0.253,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_B_16582751+7626466",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 157,
+      "dt_s": 0.353,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_B_1704732069505911808",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 158,
+      "dt_s": 0.92,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_B_J165827.51+762645.5",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 160,
+      "dt_s": 1.915,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_B_TIC 441717644",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 445,
+      "dt_s": 1.047,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_B_441717644",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 441,
+      "dt_s": 0.232,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_B_16582751+7626466",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 450,
+      "dt_s": 0.243,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_B_1704732069505911808",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 451,
+      "dt_s": 0.229,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_B_J165827.51+762645.5",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 453,
+      "dt_s": 1.215,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_pht_7929_B_comments",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 420,
+      "dt_s": 0.32,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_pht_7929_B_discussions",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 426,
+      "dt_s": 0.105,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_B_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.09,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_B_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.096,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_ident_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 318,
+      "dt_s": 0.852,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_cone120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2411,
+      "dt_s": 0.494,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_allids_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 305,
+      "dt_s": 0.33,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_otypes_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 596,
+      "dt_s": 0.438,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_fluxes_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1823,
+      "dt_s": 0.339,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesVar_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1128,
+      "dt_s": 0.393,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesRot_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 624,
+      "dt_s": 0.612,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesFe_h_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 878,
+      "dt_s": 0.312,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_mesDistance_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 973,
+      "dt_s": 0.328,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_refs_C",
+      "attempt": 1,
+      "status": 400,
+      "bytes": 697,
+      "dt_s": 0.427,
+      "error": "HTTP 400"
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "simbad_nbr_mesVar_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1128,
+      "dt_s": 0.341,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 12292,
+      "dt_s": 4.398,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/paramp_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 10776,
+      "dt_s": 8.148,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 4.162,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 9.784,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/352/gedr3dis_id_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.412,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.611,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/354/starhorse2021_id_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 4544,
+      "dt_s": 6.661,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 8410,
+      "dt_s": 10.02,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/AJ/163/156/table5_id_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2478,
+      "dt_s": 2.321,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_C",
+      "attempt": 1,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.007,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.997,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source1_C",
+      "attempt": 3,
+      "status": "EXCEPTION",
+      "bytes": 0,
+      "dt_s": 25.003,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='vizier.cfa.harvard.edu', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_elbadry_Source2_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 925,
+      "dt_s": 2.191,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/345/gaia2_r10_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4093,
+      "dt_s": 3.937,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/328/allwise_r10_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.849,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/328/allwise_r10_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 4090,
+      "dt_s": 4.18,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/365/catwise_r10_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3184,
+      "dt_s": 7.126,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/336/apass9_r10_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.802,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/336/apass9_r10_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3148,
+      "dt_s": 4.492,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_II/349/ps1_r10_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3270,
+      "dt_s": 3.409,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IX/29/rass_fsc_r60_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2535,
+      "dt_s": 3.046,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.428,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.067,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/355/gaiadr3_c120_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 7.679,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.066,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_IV/39/tic82_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 6391,
+      "dt_s": 3.665,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/varisum_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 5664,
+      "dt_s": 7.33,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.693,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_I/358/vclassre_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 2661,
+      "dt_s": 2.039,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/258/16/tess-ebs_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.333,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/258/16/tess-ebs_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3287,
+      "dt_s": 4.623,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/254/39/table2_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2425,
+      "dt_s": 3.423,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/259/33/table1_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.599,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/259/33/table1_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 2312,
+      "dt_s": 4.217,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.587,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 3.38,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table1_c120_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.808,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table2_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.045,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table2_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.575,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table2_c120_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 3225,
+      "dt_s": 1.825,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.49,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.077,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_J/ApJS/268/4/table3_c120_C",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 5.924,
+      "error": "CfA VizieR stdb_pg error persisted after retries"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_widebin600_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 6.189,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "viz_widebin600_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3987,
+      "dt_s": 11.454,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_C_TIC 32034254",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11852,
+      "dt_s": 3.753,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_C_32034254",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 197,
+      "dt_s": 2.735,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_C_03453113-6820039",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 205,
+      "dt_s": 2.183,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_C_4667711122321035520",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 208,
+      "dt_s": 2.745,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_C_UCAC4 109-003029",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 67355,
+      "dt_s": 4.41,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_C_WISEA J034531.16-682004.",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 90068,
+      "dt_s": 3.63,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "crossref_C_J034531.16-682004.5",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 28631,
+      "dt_s": 2.566,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_C_TIC 32034254",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 151,
+      "dt_s": 1.376,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_C_32034254",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 147,
+      "dt_s": 1.753,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_C_03453113-6820039",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 155,
+      "dt_s": 1.556,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_C_4667711122321035520",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 158,
+      "dt_s": 2.56,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_C_UCAC4 109-003029",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 155,
+      "dt_s": 0.263,
+      "error": null
+    },
+    {
+      "host": "api.datacite.org",
+      "purpose": "datacite_C_WISEA J034531.16-682004.",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 164,
+      "dt_s": 0.246,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_C_TIC 32034254",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 444,
+      "dt_s": 1.383,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_C_32034254",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 440,
+      "dt_s": 1.152,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_C_03453113-6820039",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 448,
+      "dt_s": 0.762,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_C_4667711122321035520",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 451,
+      "dt_s": 0.895,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_C_UCAC4 109-003029",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 448,
+      "dt_s": 0.308,
+      "error": null
+    },
+    {
+      "host": "zenodo.org",
+      "purpose": "zenodo_C_WISEA J034531.16-682004.",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 457,
+      "dt_s": 0.5,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_pht_7929_C_comments",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2087,
+      "dt_s": 0.597,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_pht_7929_C_discussions",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 424,
+      "dt_s": 0.157,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_C_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.126,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "zooniverse_global_talk_C_comments",
+      "attempt": 1,
+      "status": 422,
+      "bytes": 59,
+      "dt_s": 0.136,
+      "error": "HTTP 422"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:IX/10A/1rxs",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 666,
+      "dt_s": 2.625,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:IX/10A/1rxs",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.721,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:IX/10A/1rxs",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3734,
+      "dt_s": 1.03,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:I/357/tboeb",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.092,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:I/357/tboeb",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 9812,
+      "dt_s": 11.681,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:I/357/tbooc",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 15650,
+      "dt_s": 1.485,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:J/A+A/657/A7/tablea1",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9291,
+      "dt_s": 1.843,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:J/A+A/657/A7/tablea2",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 5629,
+      "dt_s": 2.508,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:B/wds/wds",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3319,
+      "dt_s": 10.544,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:B/vsx/vsx",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 2.193,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:B/vsx/vsx",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 3646,
+      "dt_s": 1.29,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_schema:II/366/catv2021",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9194,
+      "dt_s": 1.029,
+      "error": null
+    },
+    {
+      "host": "www.zooniverse.org",
+      "purpose": "supp_zooniverse_ebp_id",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 10502,
+      "dt_s": 0.423,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "supp_simbad_refs_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1253,
+      "dt_s": 0.577,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/355/gaiadr3_c5_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 12355,
+      "dt_s": 2.531,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/355/paramp_c5_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 10839,
+      "dt_s": 5.061,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/354/starhorse2021_c5_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4607,
+      "dt_s": 2.269,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/345/gaia2_c5_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4091,
+      "dt_s": 4.056,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_elbadry_c60_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3918,
+      "dt_s": 1.405,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_B/wds/wds_r60_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2725,
+      "dt_s": 1.9,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_IX/10A/1rxs_r60_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2506,
+      "dt_s": 1.268,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_J/A+A/657/A7/tablea1_r15_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2025,
+      "dt_s": 2.306,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_B/vsx/vsx_r120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2473,
+      "dt_s": 2.608,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_II/366/catv2021_r120_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2711,
+      "dt_s": 1.784,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-18983_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 422,
+      "dt_s": 0.306,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-34264_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 422,
+      "dt_s": 0.12,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-22939_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 422,
+      "dt_s": 0.131,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "supp_crossref_A_AP J07554196-6658045",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9543,
+      "dt_s": 4.412,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "supp_crossref_A_WISE J075541.91-6658",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 8888,
+      "dt_s": 2.258,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "supp_simbad_refs_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 880,
+      "dt_s": 0.302,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/355/paramp_c5_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 10841,
+      "dt_s": 5.467,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/354/starhorse2021_c5_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4609,
+      "dt_s": 3.689,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/345/gaia2_c5_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 0.663,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/345/gaia2_c5_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 4093,
+      "dt_s": 5.032,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_elbadry_c60_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3920,
+      "dt_s": 2.212,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_B/wds/wds_r60_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2727,
+      "dt_s": 2.927,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_IX/10A/1rxs_r60_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2508,
+      "dt_s": 1.555,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_J/A+A/657/A7/tablea1_r15_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 753,
+      "dt_s": 3.187,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_B/vsx/vsx_r120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 779,
+      "dt_s": 8.069,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_II/366/catv2021_r120_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.081,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_II/366/catv2021_r120_B",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 2713,
+      "dt_s": 2.795,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-18983_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 422,
+      "dt_s": 0.125,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-34264_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 422,
+      "dt_s": 0.104,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-22939_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 422,
+      "dt_s": 0.18,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "supp_crossref_B_UCAC4 833-015172",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 38672,
+      "dt_s": 2.361,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "supp_crossref_B_WISEA J165827.51+762",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 62711,
+      "dt_s": 3.92,
+      "error": null
+    },
+    {
+      "host": "simbad.cfa.harvard.edu",
+      "purpose": "supp_simbad_refs_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1086,
+      "dt_s": 0.318,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/355/paramp_c5_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 10838,
+      "dt_s": 4.822,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/354/starhorse2021_c5_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4606,
+      "dt_s": 4.496,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/352/gedr3dis_c5_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3204,
+      "dt_s": 4.123,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_I/345/gaia2_c5_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4090,
+      "dt_s": 5.305,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_elbadry_c60_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.179,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_elbadry_c60_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 930,
+      "dt_s": 1.365,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_B/wds/wds_r60_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2724,
+      "dt_s": 1.817,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_IX/10A/1rxs_r60_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 1.062,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_IX/10A/1rxs_r60_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 796,
+      "dt_s": 1.235,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_J/A+A/657/A7/tablea1_r15_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 0.651,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_J/A+A/657/A7/tablea1_r15_C",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 2024,
+      "dt_s": 3.63,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_B/vsx/vsx_r120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2472,
+      "dt_s": 2.835,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_II/366/catv2021_r120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2710,
+      "dt_s": 1.587,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_gaiadr3_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 8483,
+      "dt_s": 2.98,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_J/ApJS/268/4/table1_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 812,
+      "dt_s": 3.928,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "supp_J/ApJS/268/4/table3_c120_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 811,
+      "dt_s": 3.182,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-18983_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 420,
+      "dt_s": 0.142,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-34264_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 420,
+      "dt_s": 0.139,
+      "error": null
+    },
+    {
+      "host": "talk.zooniverse.org",
+      "purpose": "supp_zoo_project-22939_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 420,
+      "dt_s": 0.17,
+      "error": null
+    },
+    {
+      "host": "api.crossref.org",
+      "purpose": "supp_crossref_C_WISE J034531.14-6820",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9071,
+      "dt_s": 3.2,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_schema:J/AJ/158/81/catalog",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4253,
+      "dt_s": 2.013,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_schema:J/AJ/161/233/table3",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3626,
+      "dt_s": 5.929,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_schema:J/AJ/161/233/table5",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3659,
+      "dt_s": 4.071,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/355/paramp_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 6462,
+      "dt_s": 10.515,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/354/starhorse2021_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2724,
+      "dt_s": 17.189,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/345/gaia2_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3067,
+      "dt_s": 21.279,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/158/81/catalog_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 12.524,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/158/81/catalog_A",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 1326,
+      "dt_s": 14.583,
+      "error": "Transient CfA VizieR stdb_pg error; retrying"
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/158/81/catalog_A",
+      "attempt": 3,
+      "status": 200,
+      "bytes": 3039,
+      "dt_s": 3.563,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/161/233/table3_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2874,
+      "dt_s": 3.832,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/161/233/table5_A",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2907,
+      "dt_s": 2.654,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/355/paramp_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 6464,
+      "dt_s": 5.947,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/354/starhorse2021_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2726,
+      "dt_s": 12.447,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/345/gaia2_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3069,
+      "dt_s": 3.087,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/158/81/catalog_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3041,
+      "dt_s": 5.373,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/161/233/table3_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2876,
+      "dt_s": 2.639,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/161/233/table5_B",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3195,
+      "dt_s": 1.246,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/355/paramp_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 6461,
+      "dt_s": 4.755,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/354/starhorse2021_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2723,
+      "dt_s": 11.085,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_I/345/gaia2_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3066,
+      "dt_s": 5.876,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/158/81/catalog_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3376,
+      "dt_s": 1.248,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/161/233/table3_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2873,
+      "dt_s": 6.212,
+      "error": null
+    },
+    {
+      "host": "vizier.cfa.harvard.edu",
+      "purpose": "enrich_J/AJ/161/233/table5_C",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 3192,
+      "dt_s": 2.399,
+      "error": null
+    }
+  ],
+  "supplement_runtime_seconds": 226.33,
+  "enrich_runtime_seconds": 185.61,
+  "free_disk_gib_statvfs": 10.72
+}
