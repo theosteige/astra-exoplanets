@@ -1,0 +1,53 @@
+{
+  "allocation": "e3f00a8291458583d0fade7af790a63bd041c131eb8922aaf431a0327f3a2890",
+  "files": {
+    "jr_confirm.py": "6622dc8a8219f5b4a294a1635e60ee2224dc5b5cd4ee754cde5d8a902fb8109d",
+    "novelrv/allocation.json": "e3f00a8291458583d0fade7af790a63bd041c131eb8922aaf431a0327f3a2890",
+    "novelrv/preflight/bl.csv": "b892c3e3cc55a68f0bc78f5a2cd26ee7094e45111326a63091e38291f4602016",
+    "novelrv/preflight/bl.json": "210de90621eca4a887a23c5f89f623144c53f88aa7f2fb609938d40b2e2aa33b",
+    "novelrv/preflight/dtemp.csv": "f1438549a3c78963e06149767a5287170e56e2658510528a87a46ac3a7bcccd8",
+    "novelrv/preflight/dtemp.json": "a2bf244dfdc329e4c3083c080d3cc0dec305101d27aaebac2b0fb477fc307faa",
+    "novelrv/preflight/rv.csv": "6d65db1e4f6a43fc0457e0a433fa59cf7ed59388b637b9e46c2157100fcde413",
+    "novelrv/preflight/rv.json": "b0560ee7fdd53d71ffeb7f0aed3a0d1aecb043dfba6de327a4c444d4cb06bdf4"
+  },
+  "proof": [
+    {
+      "digest": "6d65db1e4f6a43fc0457e0a433fa59cf7ed59388b637b9e46c2157100fcde413",
+      "key": "rv",
+      "n": 57,
+      "params": {
+        "-out": "recno,BJD",
+        "-out.form": "TSV",
+        "-out.max": "58",
+        "-source": "J/A+A/705/A243/rv",
+        "recno": "1..13,18..32,35..36,38..39,42,45..49,51..52,54,56,58,60..62,65,68..71,73..77,79"
+      }
+    },
+    {
+      "digest": "f1438549a3c78963e06149767a5287170e56e2658510528a87a46ac3a7bcccd8",
+      "key": "dtemp",
+      "n": 57,
+      "params": {
+        "-out": "recno,BJD",
+        "-out.form": "TSV",
+        "-out.max": "58",
+        "-source": "J/A+A/705/A243/dtemp",
+        "recno": "1..9,11..14,20..32,34..35,38..39,41..42,45,48..52,54..55,57,59,62,64..66,69,72..75,78..82,84"
+      }
+    },
+    {
+      "digest": "b892c3e3cc55a68f0bc78f5a2cd26ee7094e45111326a63091e38291f4602016",
+      "key": "bl",
+      "n": 52,
+      "params": {
+        "-out": "recno,BJD",
+        "-out.form": "TSV",
+        "-out.max": "53",
+        "-source": "J/A+A/705/A243/bl",
+        "recno": "1..4,6..9,14..28,31..32,34..35,38,41..45,47..48,50,52,55,57..59,62,65..68,70..75"
+      }
+    }
+  ],
+  "scope": "57 discovery LBL rows, 57 dTemp and 52 Bl. Reuse prior SP discovery headers only. No other science or observations.",
+  "utc": "2026-12-14T11:31:49.919647+00:00"
+}
