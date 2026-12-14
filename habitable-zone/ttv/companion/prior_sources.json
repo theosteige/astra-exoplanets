@@ -1,0 +1,1718 @@
+{
+ "11194032": {
+  "receipts": {
+   "target.json": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=26962715&json",
+    "requested": "2026-12-14T09:53:25.825119+00:00",
+    "received": "2026-12-14T09:53:29.376797+00:00",
+    "n": 32369,
+    "sha256": "d6f9f790738a10a07b44bea810d3d33d38059fa3034a2b70a32c06a78ff17eae"
+   },
+   "target.html": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=26962715",
+    "requested": "2026-12-14T09:53:29.378277+00:00",
+    "received": "2026-12-14T09:53:32.008228+00:00",
+    "n": 102463,
+    "sha256": "306b47b50c916b483ceef4cc3e497827affc09ee7f62b86f21b90499c3a79933"
+   },
+   "toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper+from+toi+where+tid%3D26962715&format=csv",
+    "requested": "2026-12-14T09:53:32.010470+00:00",
+    "received": "2026-12-14T09:53:32.923530+00:00",
+    "n": 18,
+    "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8"
+   },
+   "koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_period+from+cumulative+where+kepid%3D11194032&format=csv",
+    "requested": "2026-12-14T09:53:32.924364+00:00",
+    "received": "2026-12-14T09:53:34.020186+00:00",
+    "n": 89,
+    "sha256": "7474dcee255eb12183b5365b77cfd7f4e1ccf938e207566f7dfa28158b3a482c"
+   },
+   "confirmed.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+default_flag%3D1+and+tic_id%3D%27TIC+26962715%27&format=csv",
+    "requested": "2026-12-14T09:53:34.021499+00:00",
+    "received": "2026-12-14T09:53:35.322572+00:00",
+    "n": 70,
+    "sha256": "6557030c3efeb57e624d7fbea4a42474b018fbc8cbed69e91a6d3776cb064c95"
+   },
+   "datacite.json": {
+    "url": "https://api.datacite.org/dois?query=%28%22KIC+11194032%22+OR+%22KIC11194032%22+OR+%22TIC+26962715%22+OR+%2226962715%22+OR+%222128970419109836160%22+OR+%22J19344457%2B4849305%22+OR+%2219344457%2B4849305%22+OR+%222MASS+J19344457%2B4849305%22+OR+%22KOI-348%22+OR+%22KOI+348%22+OR+%22KOI348%22+OR+%22K00348.01%22+OR+%22Kepler-533%22%29&page%5Bsize%5D=50",
+    "requested": "2026-12-14T09:53:35.323438+00:00",
+    "received": "2026-12-14T09:53:37.022593+00:00",
+    "n": 1141697,
+    "sha256": "f9ccfb93c5d2ff00386705656006d10c4196a17dc35b18036f25f6e32a7afa79"
+   },
+   "zenodo.json": {
+    "url": "https://zenodo.org/api/records?q=%22KIC+11194032%22+OR+%22KIC11194032%22+OR+%22TIC+26962715%22+OR+%2226962715%22+OR+%222128970419109836160%22+OR+%22J19344457%2B4849305%22+OR+%2219344457%2B4849305%22+OR+%222MASS+J19344457%2B4849305%22+OR+%22KOI-348%22+OR+%22KOI+348%22+OR+%22KOI348%22+OR+%22K00348.01%22+OR+%22Kepler-533%22&size=25",
+    "requested": "2026-12-14T09:53:37.027192+00:00",
+    "received": "2026-12-14T09:53:50.692145+00:00",
+    "n": 715,
+    "sha256": "7495b0c5c643959db4a925e1aa37af9942921d2c99359faffc046bad92e4761f"
+   }
+  },
+  "screen": "5ae877dd000abe12b1113f1338ccbe2502b476f58b9f4093e831d84ed68f84e4",
+  "sentinel": [
+   "CTOIs 0",
+   "",
+   "Community Planet Candidates 0",
+   ""
+  ],
+  "counts": {
+   "tois": 0,
+   "ctois": 0,
+   "planet_parameters": 4,
+   "stellar_companions": 1,
+   "imaging": 3,
+   "spectroscopy": 3,
+   "time_series": 0,
+   "files": 26
+  },
+  "uploads": [
+   {
+    "ftype": "Light_Curve",
+    "fname": "348Lp-jr20100505.pdf",
+    "fdesc": "Q2+Q3 Lightcurve and Fit; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63128",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "348Lp-jr20110808a.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63128",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "348Lp-jr20110119a.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63128",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "348Lp-jr20100711.pdf",
+    "fdesc": "Q1-Q4 Lightcurve and Fit; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63128",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-dc20140206UKJ.fits",
+    "fdesc": "UKIRT J-band Image: 1.0x1.0 arcmin; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "73189",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-dc20140206UKJ.src",
+    "fdesc": "Source Detections from UKIRT J-band Survey; 30 arcsec search radius; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "73189",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-dc20140206UKJ.jpg",
+    "fdesc": "UKIRT J-band Image preview: 1.0x1.0 arcmin; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "73189",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-dc20140203UBV.src",
+    "fdesc": "Source Detections from UBV Survey (Everett, Howell, Kinemuchi 2012); 30 arcsec search radius; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "81717",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Is-SH20130924b.fits",
+    "fdesc": "WIYN speckle image at 880nm; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "42068",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Is-SH20130924a.fits",
+    "fdesc": "WIYN speckle image at 692nm; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "42068",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-SH20110626v.fits",
+    "fdesc": "WIYN-0.9m V-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67564",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-SH20110626b.fits",
+    "fdesc": "WIYN-0.9m B-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67564",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-SH20110626u.fits",
+    "fdesc": "WIYN-0.9m U-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67564",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-hi20100711.pdf",
+    "fdesc": "Lick 1-m image(I-band). 1.2'x1.2' and close-up(pdf version); Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63127",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "348Ic-hi20100711.fits",
+    "fdesc": "Lick 1-m image(I-band). 1.2'x1.2' raw image; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63127",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "348Pd-SH20130924a.dat",
+    "fdesc": "WIYN speckle background limit table at 692nm; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "42068",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "348Pp-SH20130924b.ps",
+    "fdesc": "WIYN speckle background limit plot at 880nm; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "42068",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "348Pp-SH20130924a.ps",
+    "fdesc": "WIYN speckle background limit plot at 692nm; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "42068",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "348Pd-SH20130924b.dat",
+    "fdesc": "WIYN speckle background limit table at 880nm; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "42068",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "348S-hi55791.03493i.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "90923",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "348S-hi55791.03493r.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "90923",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "348S-hi55791.03493b.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "90923",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "348Sr-ME55524.65419a.fits",
+    "fdesc": "McDonald 2.7m R=60k recon spectrum; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63129",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "348Sr-pm55341.85744a.fits",
+    "fdesc": "McDonald 2.7m 60k recon spectrum; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63129",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Other",
+    "fname": "348C-sq20120727b.ps",
+    "fdesc": "McDonald Classification; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63126",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Other",
+    "fname": "348C-sq20120727a.ps",
+    "fdesc": "McDonald Classification; Extracted KOI348 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63126",
+    "fplname": "",
+    "ftoi": ""
+   }
+  ],
+  "periods": [
+   28.51117639,
+   28.51120525
+  ],
+  "new_periods": [],
+  "prior_error": null
+ },
+ "2438264": {
+  "receipts": {
+   "target.json": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=122374620&json",
+    "requested": "2026-12-14T09:52:46.561027+00:00",
+    "received": "2026-12-14T09:52:50.321117+00:00",
+    "n": 37804,
+    "sha256": "575443f5537d55a07525538992e1f6a56b10b24b0bd38a937fdbbf0e4c1c56bd"
+   },
+   "target.html": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=122374620",
+    "requested": "2026-12-14T09:52:50.324312+00:00",
+    "received": "2026-12-14T09:52:53.014682+00:00",
+    "n": 106089,
+    "sha256": "cc36fc3adf29a7d8c3e55f9669cb776f15cd95fd5710079e4b3c24772753a379"
+   },
+   "toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper+from+toi+where+tid%3D122374620&format=csv",
+    "requested": "2026-12-14T09:52:53.017146+00:00",
+    "received": "2026-12-14T09:52:54.250961+00:00",
+    "n": 18,
+    "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8"
+   },
+   "koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_period+from+cumulative+where+kepid%3D2438264&format=csv",
+    "requested": "2026-12-14T09:52:54.251976+00:00",
+    "received": "2026-12-14T09:52:55.343873+00:00",
+    "n": 132,
+    "sha256": "2569d3e25833e693d66e93ea4e892e37f2ce08ca632d0731215b5848f812a99c"
+   },
+   "confirmed.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+default_flag%3D1+and+tic_id%3D%27TIC+122374620%27&format=csv",
+    "requested": "2026-12-14T09:52:55.344772+00:00",
+    "received": "2026-12-14T09:52:56.659478+00:00",
+    "n": 116,
+    "sha256": "440743945eb7675a35eab13d7b7206b845b5d7cb8d704af3e59150e8ce3014ff"
+   },
+   "datacite.json": {
+    "url": "https://api.datacite.org/dois?query=%28%22KIC+2438264%22+OR+%22KIC2438264%22+OR+%22TIC+122374620%22+OR+%22122374620%22+OR+%222051105410816218368%22+OR+%22J19211116%2B3744581%22+OR+%2219211116%2B3744581%22+OR+%222MASS+J19211116%2B3744581%22+OR+%22KOI-440%22+OR+%22KOI+440%22+OR+%22KOI440%22+OR+%22K00440.01%22+OR+%22Kepler-156%22+OR+%22K00440.02%22%29&page%5Bsize%5D=50",
+    "requested": "2026-12-14T09:52:56.660417+00:00",
+    "received": "2026-12-14T09:52:58.550023+00:00",
+    "n": 1141716,
+    "sha256": "cd7004dc03f4d9b3ae7626da4174461e5126a87bc068d16a80248a9a632c7410"
+   },
+   "zenodo.json": {
+    "url": "https://zenodo.org/api/records?q=%22KIC+2438264%22+OR+%22KIC2438264%22+OR+%22TIC+122374620%22+OR+%22122374620%22+OR+%222051105410816218368%22+OR+%22J19211116%2B3744581%22+OR+%2219211116%2B3744581%22+OR+%222MASS+J19211116%2B3744581%22+OR+%22KOI-440%22+OR+%22KOI+440%22+OR+%22KOI440%22+OR+%22K00440.01%22+OR+%22Kepler-156%22+OR+%22K00440.02%22&size=25",
+    "requested": "2026-12-14T09:52:58.555257+00:00",
+    "received": "2026-12-14T09:53:25.821095+00:00",
+    "n": 734,
+    "sha256": "867ce58de10605d7d01bd1c8d932d8affd0d9ead203a212d62013271180d9fc9"
+   }
+  },
+  "screen": "b590d3f450715f307fbd39fa9786d3e9b9d8bc61e06ec77537765f5a3ea79317",
+  "sentinel": [
+   "CTOIs 0",
+   "",
+   "Community Planet Candidates 0",
+   ""
+  ],
+  "counts": {
+   "tois": 0,
+   "ctois": 0,
+   "planet_parameters": 6,
+   "stellar_companions": 1,
+   "imaging": 3,
+   "spectroscopy": 3,
+   "time_series": 0,
+   "files": 28
+  },
+  "uploads": [
+   {
+    "ftype": "Light_Curve",
+    "fname": "440Lp-jr20100711a.pdf",
+    "fdesc": "Q1-Q4 Lightcurve and Fit; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63397",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "440Lp-jr20100711b.pdf",
+    "fdesc": "Q1-Q4 Lightcurve and Fit; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63397",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "440Lp-jr20110808b.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63397",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "440Lp-jr20110119b.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63397",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "440Lp-jr20110808a.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63397",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "440Lp-jr20110119a.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63397",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-dc20140206UKJ.fits",
+    "fdesc": "UKIRT J-band Image: 1.0x1.0 arcmin; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "72103",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-dc20140206UKJ.src",
+    "fdesc": "Source Detections from UKIRT J-band Survey; 30 arcsec search radius; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "72103",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-dc20140206UKJ.jpg",
+    "fdesc": "UKIRT J-band Image preview: 1.0x1.0 arcmin; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "72103",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-dc20140203UBV.src",
+    "fdesc": "Source Detections from UBV Survey (Everett, Howell, Kinemuchi 2012); 30 arcsec search radius; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "78431",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Is-SH20121005a.fits",
+    "fdesc": "WIYN speckle image at 692nm; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "41197",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Is-SH20121005b.fits",
+    "fdesc": "WIYN speckle image at 880nm; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "41197",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-SH20110625v.fits",
+    "fdesc": "WIYN-0.9m V-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67653",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-SH20110625b.fits",
+    "fdesc": "WIYN-0.9m B-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67653",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-SH20110625u.fits",
+    "fdesc": "WIYN-0.9m U-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67653",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-hi20100711.fits",
+    "fdesc": "Lick 1-m image(I-band). 1.2'x1.2' raw image; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63396",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "440Ic-hi20100711.pdf",
+    "fdesc": "Lick 1-m image(I-band). 1.2'x1.2' and close-up(pdf version); Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63396",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "440Pd-SH20121005a.dat",
+    "fdesc": "WIYN speckle background limit table at 692nm; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "41197",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "440Pp-SH20121005b.ps",
+    "fdesc": "WIYN speckle background limit plot at 880nm; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "41197",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "440Pp-SH20121005a.ps",
+    "fdesc": "WIYN speckle background limit plot at 692nm; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "41197",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "440Pd-SH20121005b.dat",
+    "fdesc": "WIYN speckle background limit table at 880nm; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "41197",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "440S-hi56167.01033i.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "90963",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "440S-hi56167.01033r.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "90963",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "440S-hi56167.01033b.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "90963",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "440Sp-hi20100702.fits",
+    "fdesc": "Lick Recon Spectrum; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63396",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "440Sp-hi20100723.fits",
+    "fdesc": "Lick Recon Spectrum; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63396",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Other",
+    "fname": "440C-lb20100831b.ps",
+    "fdesc": "Lick classification; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63395",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Other",
+    "fname": "440C-lb20100831.ps",
+    "fdesc": "Lick classification; Extracted KOI440 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "63395",
+    "fplname": "",
+    "ftoi": ""
+   }
+  ],
+  "periods": [
+   15.90688891,
+   4.973455252,
+   4.973456,
+   15.906801
+  ],
+  "new_periods": [],
+  "prior_error": null
+ },
+ "7439316": {
+  "receipts": {
+   "target.json": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=159307214&json",
+    "requested": "2026-12-14T09:53:50.694686+00:00",
+    "received": "2026-12-14T09:53:54.366253+00:00",
+    "n": 20402,
+    "sha256": "8c83a5558684e3aad0542ca3ac87f27e6e44c6967ba0e540f544b7b420b30b58"
+   },
+   "target.html": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=159307214",
+    "requested": "2026-12-14T09:53:54.368089+00:00",
+    "received": "2026-12-14T09:53:56.717572+00:00",
+    "n": 95775,
+    "sha256": "e2624adde370789d9aa3f66a9f36d06e9ff88c3007a87abe8ba9d1dee7c1be16"
+   },
+   "toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper+from+toi+where+tid%3D159307214&format=csv",
+    "requested": "2026-12-14T09:53:56.720036+00:00",
+    "received": "2026-12-14T09:53:58.014735+00:00",
+    "n": 18,
+    "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8"
+   },
+   "koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_period+from+cumulative+where+kepid%3D7439316&format=csv",
+    "requested": "2026-12-14T09:53:58.019518+00:00",
+    "received": "2026-12-14T09:53:59.237789+00:00",
+    "n": 88,
+    "sha256": "d7a0d39d56b52a69f27e00acc58790242a17538003c107f5748dca80459f5077"
+   },
+   "confirmed.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+default_flag%3D1+and+tic_id%3D%27TIC+159307214%27&format=csv",
+    "requested": "2026-12-14T09:53:59.239309+00:00",
+    "received": "2026-12-14T09:54:00.458477+00:00",
+    "n": 70,
+    "sha256": "4161606d70c90bc2f0051c3b34ac75d12faadb8c8e6f6619024cb9ac2fc316e5"
+   },
+   "datacite.json": {
+    "url": "https://api.datacite.org/dois?query=%28%22KIC+7439316%22+OR+%22KIC7439316%22+OR+%22TIC+159307214%22+OR+%22159307214%22+OR+%222102794517586604288%22+OR+%22J19202936%2B4305080%22+OR+%2219202936%2B4305080%22+OR+%222MASS+J19202936%2B4305080%22+OR+%22KOI-1501%22+OR+%22KOI+1501%22+OR+%22KOI1501%22+OR+%22K01501.01%22+OR+%22Kepler-866%22%29&page%5Bsize%5D=50",
+    "requested": "2026-12-14T09:54:00.460600+00:00",
+    "received": "2026-12-14T09:54:02.358012+00:00",
+    "n": 1141700,
+    "sha256": "7144d3b05ed4a12cd17814256edb4c1eeb1aad5461c796ab22a7af4fa7c13f1a"
+   },
+   "zenodo.json": {
+    "url": "https://zenodo.org/api/records?q=%22KIC+7439316%22+OR+%22KIC7439316%22+OR+%22TIC+159307214%22+OR+%22159307214%22+OR+%222102794517586604288%22+OR+%22J19202936%2B4305080%22+OR+%2219202936%2B4305080%22+OR+%222MASS+J19202936%2B4305080%22+OR+%22KOI-1501%22+OR+%22KOI+1501%22+OR+%22KOI1501%22+OR+%22K01501.01%22+OR+%22Kepler-866%22&size=25",
+    "requested": "2026-12-14T09:54:02.367235+00:00",
+    "received": "2026-12-14T09:54:24.667781+00:00",
+    "n": 718,
+    "sha256": "a44797d2ba6d2c8badb575a64a7a980ed8d9689ede36344735fb463fc6f81c43"
+   }
+  },
+  "screen": "1eed37b89f39d2687ae615e626412ea99226a2e4e9f1299c3b9bf3b6a98664ea",
+  "sentinel": [
+   "CTOIs 0",
+   "",
+   "Community Planet Candidates 0",
+   ""
+  ],
+  "counts": {
+   "tois": 0,
+   "ctois": 0,
+   "planet_parameters": 4,
+   "stellar_companions": 1,
+   "imaging": 1,
+   "spectroscopy": 0,
+   "time_series": 0,
+   "files": 12
+  },
+  "uploads": [
+   {
+    "ftype": "Light_Curve",
+    "fname": "1501Lp-jr20110808a.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "65423",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "1501Lp-jr20110119a.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "65423",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1501Ic-dc20140206UKJ.fits",
+    "fdesc": "UKIRT J-band Image: 1.0x1.0 arcmin; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "80529",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1501Ic-dc20140206UKJ.src",
+    "fdesc": "Source Detections from UKIRT J-band Survey; 30 arcsec search radius; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "80529",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1501Ic-dc20140206UKJ.jpg",
+    "fdesc": "UKIRT J-band Image preview: 1.0x1.0 arcmin; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "80529",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1501Ic-dc20140203UBV.src",
+    "fdesc": "Source Detections from UBV Survey (Everett, Howell, Kinemuchi 2012); 30 arcsec search radius; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "85290",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1501Ic-SH20110626v.fits",
+    "fdesc": "WIYN-0.9m V-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "66044",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1501Ic-SH20110626b.fits",
+    "fdesc": "WIYN-0.9m B-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "66044",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1501Ic-SH20110626u.fits",
+    "fdesc": "WIYN-0.9m U-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "66044",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "1501S-hi58360.95418i.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92472",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "1501S-hi58360.95418r.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92472",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "1501S-hi58360.95418b.fits",
+    "fdesc": "California Kepler Survey: Keck/HIRES, for more information: http://astro.caltech.edu/~howard/cks/; Extracted KOI1501 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92472",
+    "fplname": "",
+    "ftoi": ""
+   }
+  ],
+  "periods": [
+   2.617028373,
+   2.617032536
+  ],
+  "new_periods": [],
+  "prior_error": null
+ },
+ "7871954": {
+  "receipts": {
+   "target.json": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=164460208&json",
+    "requested": "2026-12-14T09:51:41.795374+00:00",
+    "received": "2026-12-14T09:51:45.463735+00:00",
+    "n": 32739,
+    "sha256": "e856d3a8edadb9aadb634735e4de902f94c674d6ed33eb0d30fff7e8df4c493a"
+   },
+   "target.html": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=164460208",
+    "requested": "2026-12-14T09:51:45.465447+00:00",
+    "received": "2026-12-14T09:51:48.073586+00:00",
+    "n": 103013,
+    "sha256": "69e664c58326af6c4c7f602119c19e369be935d15c36cc912c245664a1a6cca7"
+   },
+   "toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper+from+toi+where+tid%3D164460208&format=csv",
+    "requested": "2026-12-14T09:51:48.076076+00:00",
+    "received": "2026-12-14T09:51:49.276416+00:00",
+    "n": 18,
+    "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8"
+   },
+   "koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_period+from+cumulative+where+kepid%3D7871954&format=csv",
+    "requested": "2026-12-14T09:51:49.277317+00:00",
+    "received": "2026-12-14T09:51:50.459952+00:00",
+    "n": 131,
+    "sha256": "6d9765349e87579c4db750cfe60a0a927bfefc6ddb1188980a29c11340000bf6"
+   },
+   "confirmed.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+default_flag%3D1+and+tic_id%3D%27TIC+164460208%27&format=csv",
+    "requested": "2026-12-14T09:51:50.460803+00:00",
+    "received": "2026-12-14T09:51:51.805295+00:00",
+    "n": 115,
+    "sha256": "09eb20b89d320e7f6d5f9ac08de566139c260e0e67430b2ac4987d15b651835d"
+   },
+   "datacite.json": {
+    "url": "https://api.datacite.org/dois?query=%28%22KIC+7871954%22+OR+%22KIC7871954%22+OR+%22TIC+164460208%22+OR+%22164460208%22+OR+%222105113765565227648%22+OR+%22J18523251%2B4339253%22+OR+%2218523251%2B4339253%22+OR+%222MASS+J18523251%2B4339253%22+OR+%22KOI-1515%22+OR+%22KOI+1515%22+OR+%22KOI1515%22+OR+%22K01515.01%22+OR+%22Kepler-303%22+OR+%22K01515.02%22%29&page%5Bsize%5D=50",
+    "requested": "2026-12-14T09:51:51.806173+00:00",
+    "received": "2026-12-14T09:51:53.484730+00:00",
+    "n": 1141719,
+    "sha256": "8a9a9fb2a50790ce08dea3b87caa4630bbe82d6e1624677b8e27115fabf0a217"
+   },
+   "zenodo.json": {
+    "url": "https://zenodo.org/api/records?q=%22KIC+7871954%22+OR+%22KIC7871954%22+OR+%22TIC+164460208%22+OR+%22164460208%22+OR+%222105113765565227648%22+OR+%22J18523251%2B4339253%22+OR+%2218523251%2B4339253%22+OR+%222MASS+J18523251%2B4339253%22+OR+%22KOI-1515%22+OR+%22KOI+1515%22+OR+%22KOI1515%22+OR+%22K01515.01%22+OR+%22Kepler-303%22+OR+%22K01515.02%22&size=25",
+    "requested": "2026-12-14T09:51:53.489639+00:00",
+    "received": "2026-12-14T09:52:02.927498+00:00",
+    "n": 737,
+    "sha256": "06363c846ee5941e2c10a2ef79f4d1d7b0bb07755e4347c3b93d9cc597e3c7dd"
+   }
+  },
+  "screen": "166471ff853e8886b5fdc6e035f18b3c3e5a23021fc160af5c87ee7e657cc1c4",
+  "sentinel": [
+   "CTOIs 0",
+   "",
+   "Community Planet Candidates 0",
+   ""
+  ],
+  "counts": {
+   "tois": 0,
+   "ctois": 0,
+   "planet_parameters": 7,
+   "stellar_companions": 1,
+   "imaging": 3,
+   "spectroscopy": 3,
+   "time_series": 0,
+   "files": 15
+  },
+  "uploads": [
+   {
+    "ftype": "Light_Curve",
+    "fname": "1515Lp-jr20110808a.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "65444",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "1515Lp-jr20110119a.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "65444",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ia-aw20170808a.tbl",
+    "fdesc": "Lick-3m IRCAL-AO KOI-1515 H-band contrast curve table (5-sigma limit); Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92145",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ia-aw20170808a.eps",
+    "fdesc": "Lick-3m IRCAL-AO KOI-1515 H-band contrast curve (5-sigma limit); Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92145",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ia-aw20170808a.fits",
+    "fdesc": "Lick-3m IRCAL-AO KOI-1515 H-band; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92145",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ic-dc20140206UKJ.fits",
+    "fdesc": "UKIRT J-band Image: 1.0x1.0 arcmin; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "80514",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ic-dc20140206UKJ.src",
+    "fdesc": "Source Detections from UKIRT J-band Survey; 30 arcsec search radius; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "80514",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ic-dc20140206UKJ.jpg",
+    "fdesc": "UKIRT J-band Image preview: 1.0x1.0 arcmin; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "80514",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ic-dc20140203UBV.src",
+    "fdesc": "Source Detections from UBV Survey (Everett, Howell, Kinemuchi 2012); 30 arcsec search radius; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "85275",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ic-SH20110623v.fits",
+    "fdesc": "WIYN-0.9m V-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "66058",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ic-SH20110623b.fits",
+    "fdesc": "WIYN-0.9m B-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "66058",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "1515Ic-SH20110623u.fits",
+    "fdesc": "WIYN-0.9m U-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "66058",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "1515Sc-sh110514s.fits",
+    "fdesc": "KPNO 4m RCSpec R=3k spectrum; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "74398",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "1515Sr-WC55722.82139a.fits",
+    "fdesc": "McDonald 2.7m R=60k recon spectrum; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "65445",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Other",
+    "fname": "1515C-SQ20110613.ps",
+    "fdesc": "McDonald classification; Extracted KOI1515 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "65442",
+    "fplname": "",
+    "ftoi": ""
+   }
+  ],
+  "periods": [
+   1.937029968,
+   7.06117322,
+   7.061149,
+   1.937055
+  ],
+  "new_periods": [],
+  "prior_error": null
+ },
+ "7907423": {
+  "receipts": {
+   "target.json": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=272942100&json",
+    "requested": "2026-12-14T09:50:23.081237+00:00",
+    "received": "2026-12-14T09:50:26.502169+00:00",
+    "n": 45452,
+    "sha256": "baa3d84cc880790c0443524e5c370ae05edd0e92fb4a1ed444c896bc96761dbb"
+   },
+   "target.html": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=272942100",
+    "requested": "2026-12-14T09:50:26.504168+00:00",
+    "received": "2026-12-14T09:50:29.030679+00:00",
+    "n": 111241,
+    "sha256": "0e26763587ca720eea1ef35eb5129395d631c6a6a690e24cfd64239b02d06ad9"
+   },
+   "toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper+from+toi+where+tid%3D272942100&format=csv",
+    "requested": "2026-12-14T09:50:29.033775+00:00",
+    "received": "2026-12-14T09:50:30.180508+00:00",
+    "n": 18,
+    "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8"
+   },
+   "koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_period+from+cumulative+where+kepid%3D7907423&format=csv",
+    "requested": "2026-12-14T09:50:30.182540+00:00",
+    "received": "2026-12-14T09:50:31.260474+00:00",
+    "n": 175,
+    "sha256": "92a914a8f4dcfd458724c5b084c240e92ec7c99732e34b60b0e315bf1d24b8e2"
+   },
+   "confirmed.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+default_flag%3D1+and+tic_id%3D%27TIC+272942100%27&format=csv",
+    "requested": "2026-12-14T09:50:31.261560+00:00",
+    "received": "2026-12-14T09:50:32.413326+00:00",
+    "n": 161,
+    "sha256": "03a6eadd7ac66b347efd8790ad14a0c113dc49d3309100c2f9fd2d27e4aff5b7"
+   },
+   "datacite.json": {
+    "url": "https://api.datacite.org/dois?query=%28%22KIC+7907423%22+OR+%22KIC7907423%22+OR+%22TIC+272942100%22+OR+%22272942100%22+OR+%222078807228323035008%22+OR+%22J19475641%2B4339306%22+OR+%2219475641%2B4339306%22+OR+%222MASS+J19475641%2B4339306%22+OR+%22KOI-899%22+OR+%22KOI+899%22+OR+%22KOI899%22+OR+%22K00899.01%22+OR+%22Kepler-249%22+OR+%22K00899.02%22+OR+%22K00899.03%22%29&page%5Bsize%5D=50",
+    "requested": "2026-12-14T09:50:32.418777+00:00",
+    "received": "2026-12-14T09:50:34.381911+00:00",
+    "n": 1141735,
+    "sha256": "f290d8bc19abef81d55fea2e7893097e8ef2665120b983f428507bc0956a9772"
+   },
+   "zenodo.json": {
+    "url": "https://zenodo.org/api/records?q=%22KIC+7907423%22+OR+%22KIC7907423%22+OR+%22TIC+272942100%22+OR+%22272942100%22+OR+%222078807228323035008%22+OR+%22J19475641%2B4339306%22+OR+%2219475641%2B4339306%22+OR+%222MASS+J19475641%2B4339306%22+OR+%22KOI-899%22+OR+%22KOI+899%22+OR+%22KOI899%22+OR+%22K00899.01%22+OR+%22Kepler-249%22+OR+%22K00899.02%22+OR+%22K00899.03%22&size=25",
+    "requested": "2026-12-14T09:52:19.765230+00:00",
+    "received": "2026-12-14T09:52:33.347525+00:00",
+    "n": 753,
+    "sha256": "f4c0740a5b57f716114f343de527c4fc1fb770d9ce8892380852b9f4d6e54bd1"
+   }
+  },
+  "screen": "665d4561aff95a2e337e734580a72c941ff52041f3659159b97a9e1db25510d9",
+  "sentinel": [
+   "CTOIs 0",
+   "",
+   "Community Planet Candidates 0",
+   ""
+  ],
+  "counts": {
+   "tois": 0,
+   "ctois": 0,
+   "planet_parameters": 11,
+   "stellar_companions": 5,
+   "imaging": 6,
+   "spectroscopy": 2,
+   "time_series": 0,
+   "files": 21
+  },
+  "uploads": [
+   {
+    "ftype": "Light_Curve",
+    "fname": "899Lp-jr20100711.pdf",
+    "fdesc": "Q1-Q4 Lightcurve and Fit; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64619",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "899Lp-jr20110119a.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64619",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "899Lp-jr20110119b.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64619",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "899Lp-jr20110808c.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64619",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "899Lp-jr20110808a.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64619",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "899Lp-jr20110808b.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64619",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "899Lp-jr20110119c.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64619",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-rg140918i.jpg",
+    "fdesc": "HST-WFC3 F775W preview image of inner 3x3\"; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86222",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-rg140918v.fits",
+    "fdesc": "HST-WFC3 F555W drizzle combined direct images 40x40\"; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86222",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-rg140918i.fits",
+    "fdesc": "HST-WFC3 F775W drizzle combined direct images 40x40\"; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86222",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-dc20140206UKJ.fits",
+    "fdesc": "UKIRT J-band Image: 1.0x1.0 arcmin; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69626",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-dc20140206UKJ.src",
+    "fdesc": "Source Detections from UKIRT J-band Survey; 30 arcsec search radius; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69626",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-dc20140206UKJ.jpg",
+    "fdesc": "UKIRT J-band Image preview: 1.0x1.0 arcmin; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69626",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-dc20140203UBV.src",
+    "fdesc": "Source Detections from UBV Survey (Everett, Howell, Kinemuchi 2012); 30 arcsec search radius; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "85856",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-SH20110624v.fits",
+    "fdesc": "WIYN-0.9m V-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "68110",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-SH20110624b.fits",
+    "fdesc": "WIYN-0.9m B-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "68110",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-SH20110624u.fits",
+    "fdesc": "WIYN-0.9m U-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "68110",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "899Ic-as20120727a.fits",
+    "fdesc": "FTN SDSS-r' 10.5' x 10.5'; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64618",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "899Pd-rg140918.txt",
+    "fdesc": "HST-WFC3 F555W,F775W photometry over 40\"x40\"; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86256",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "899Sc-sh121005s.fits",
+    "fdesc": "KPNO 4m RCSpec R=3k spectrum; Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "74505",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "899Sc-sh20100913.fits",
+    "fdesc": "Extracted KOI899 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64620",
+    "fplname": "",
+    "ftoi": ""
+   }
+  ],
+  "periods": [
+   7.11373257,
+   3.306551643,
+   15.36845737,
+   15.368459,
+   3.306539,
+   7.113702
+  ],
+  "new_periods": [],
+  "prior_error": "2026-12-14T09:51:06.838997+00:00 zenodo.json ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=32)\"))\n"
+ },
+ "8890150": {
+  "receipts": {
+   "target.json": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=270520765&json",
+    "requested": "2026-12-14T09:52:02.935331+00:00",
+    "received": "2026-12-14T09:52:06.525714+00:00",
+    "n": 34772,
+    "sha256": "0ccb1f39584e262df8fa515cfa6034beeeb1f41859d2ba5c11a7726086c55fd0"
+   },
+   "target.html": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=270520765",
+    "requested": "2026-12-14T09:52:06.528927+00:00",
+    "received": "2026-12-14T09:52:09.063435+00:00",
+    "n": 104960,
+    "sha256": "30701c2f6722b4da7b51674cfbfd1c5d30bc2389bd6be4172d42897fbf4f78eb"
+   },
+   "toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper+from+toi+where+tid%3D270520765&format=csv",
+    "requested": "2026-12-14T09:52:09.070280+00:00",
+    "received": "2026-12-14T09:52:10.177937+00:00",
+    "n": 18,
+    "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8"
+   },
+   "koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_period+from+cumulative+where+kepid%3D8890150&format=csv",
+    "requested": "2026-12-14T09:52:10.179359+00:00",
+    "received": "2026-12-14T09:52:11.286979+00:00",
+    "n": 130,
+    "sha256": "d27179bd2324953e6c595d3830606d44a58cc39702768e1c7f22f43f215fab89"
+   },
+   "confirmed.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+default_flag%3D1+and+tic_id%3D%27TIC+270520765%27&format=csv",
+    "requested": "2026-12-14T09:52:11.288947+00:00",
+    "received": "2026-12-14T09:52:12.470402+00:00",
+    "n": 116,
+    "sha256": "1f893e00079e2765eadd1096d953dc3d8ca3ba5eacc36be65eb7bceca29c19ae"
+   },
+   "datacite.json": {
+    "url": "https://api.datacite.org/dois?query=%28%22KIC+8890150%22+OR+%22KIC8890150%22+OR+%22TIC+270520765%22+OR+%22270520765%22+OR+%222126465903421535744%22+OR+%22J19340266%2B4508117%22+OR+%2219340266%2B4508117%22+OR+%222MASS+J19340266%2B4508117%22+OR+%22KOI-2650%22+OR+%22KOI+2650%22+OR+%22KOI2650%22+OR+%22K02650.01%22+OR+%22Kepler-395%22+OR+%22K02650.02%22%29&page%5Bsize%5D=50",
+    "requested": "2026-12-14T09:52:12.471751+00:00",
+    "received": "2026-12-14T09:52:14.166017+00:00",
+    "n": 1141719,
+    "sha256": "0a82cc04035be9c1728d1343862dd5812b62caeaea8ca9aa1e0fd747e14e674b"
+   },
+   "zenodo.json": {
+    "url": "https://zenodo.org/api/records?q=%22KIC+8890150%22+OR+%22KIC8890150%22+OR+%22TIC+270520765%22+OR+%22270520765%22+OR+%222126465903421535744%22+OR+%22J19340266%2B4508117%22+OR+%2219340266%2B4508117%22+OR+%222MASS+J19340266%2B4508117%22+OR+%22KOI-2650%22+OR+%22KOI+2650%22+OR+%22KOI2650%22+OR+%22K02650.01%22+OR+%22Kepler-395%22+OR+%22K02650.02%22&size=25",
+    "requested": "2026-12-14T09:54:30.849300+00:00",
+    "received": "2026-12-14T09:54:33.553023+00:00",
+    "n": 737,
+    "sha256": "124ed47c845aecb91b433cbae972d2e4bbc6eb7d8c3a8cc30d8088a0c6b9fad9"
+   }
+  },
+  "screen": "ba99823264811cc356335b32a48ad664f26bf4200b0dd19d69df6c6f88248a60",
+  "sentinel": [
+   "CTOIs 0",
+   "",
+   "Community Planet Candidates 0",
+   ""
+  ],
+  "counts": {
+   "tois": 0,
+   "ctois": 0,
+   "planet_parameters": 6,
+   "stellar_companions": 3,
+   "imaging": 5,
+   "spectroscopy": 1,
+   "time_series": 0,
+   "files": 24
+  },
+  "uploads": [
+   {
+    "ftype": "Image",
+    "fname": "2650Ia-aw20170808a.tbl",
+    "fdesc": "Lick-3m IRCAL-AO KOI-2650 H-band contrast curve table (5-sigma limit); Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92232",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ia-aw20170808a.eps",
+    "fdesc": "Lick-3m IRCAL-AO KOI-2650 H-band contrast curve (5-sigma limit); Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92232",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ia-aw20170808b.tbl",
+    "fdesc": "Lick-3m IRCAL-AO KOI-2650 Ks-band contrast curve table (5-sigma limit); Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92232",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ia-aw20170808b.fits",
+    "fdesc": "Lick-3m IRCAL-AO KOI-2650 Ks-band; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92232",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ia-aw20170808a.fits",
+    "fdesc": "Lick-3m IRCAL-AO KOI-2650 H-band; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92232",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ia-aw20170808b.eps",
+    "fdesc": "Lick-3m IRCAL-AO KOI-2650 Ks-band contrast curve (5-sigma limit); Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "92232",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20140206UKJ.fits",
+    "fdesc": "UKIRT J-band Image: 1.0x1.0 arcmin; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "79258",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20140206UKJ.src",
+    "fdesc": "Source Detections from UKIRT J-band Survey; 30 arcsec search radius; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "79258",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20140206UKJ.jpg",
+    "fdesc": "UKIRT J-band Image preview: 1.0x1.0 arcmin; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "79258",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20140203UBV.src",
+    "fdesc": "Source Detections from UBV Survey (Everett, Howell, Kinemuchi 2012); 30 arcsec search radius; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "84020",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-rg20130816i.jpg",
+    "fdesc": "HST-WFC3 F775W preview image of inner 3x3\"; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "83554",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-rg20130816v.fits",
+    "fdesc": "HST-WFC3 F555W drizzle combined direct images 40x40\"; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "83554",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-rg20130816i.fits",
+    "fdesc": "HST-WFC3 F775W drizzle combined direct images 40x40\"; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "83554",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20130615K.ps",
+    "fdesc": "Keck NIRC2-AO sensitivity plot as a function of radius from the KOI; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "82033",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20130615K.jpg",
+    "fdesc": "Keck NIRC2-AO JPG Preview (approx. 3arcsec x 3arcsec); Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "82033",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20130615K.fits",
+    "fdesc": "Keck NIRC2-AO Image (approx. 3arcsec x 3arcsec); Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "82033",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-dc20130615K.tbl",
+    "fdesc": "Keck NIRC2-AO sensitivity table as a function of radius from the KOI; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "82033",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-SH20110626v.fits",
+    "fdesc": "WIYN-0.9m V-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67062",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-SH20110626b.fits",
+    "fdesc": "WIYN-0.9m B-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67062",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "2650Ic-SH20110626u.fits",
+    "fdesc": "WIYN-0.9m U-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "67062",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "2650Pd-rg130816.txt",
+    "fdesc": "HST-WFC3 F555W,F775W photometry over 40\"x40\"; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86243",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "2650ScH1-hi56166.93639.fits",
+    "fdesc": "HIRES_CCD1_Spectrum; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "73333",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "2650ScH3-hi56166.93639.fits",
+    "fdesc": "HIRES_CCD3_Spectrum; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "73333",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "2650ScH2-hi56166.93639.fits",
+    "fdesc": "HIRES_CCD2_Spectrum; Extracted KOI2650 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "73333",
+    "fplname": "",
+    "ftoi": ""
+   }
+  ],
+  "periods": [
+   34.9897847,
+   7.05429483,
+   7.054346,
+   34.989262
+  ],
+  "new_periods": [],
+  "prior_error": "2026-12-14T09:52:46.557274+00:00 zenodo.json ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=32)\"))\n"
+ },
+ "9710326": {
+  "receipts": {
+   "target.json": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=63068329&json",
+    "requested": "2026-12-14T09:51:06.842218+00:00",
+    "received": "2026-12-14T09:51:10.427883+00:00",
+    "n": 38478,
+    "sha256": "ce9b539005d7833ab9448504774ae94fa3eaa1161e4b672b368da1011aebda36"
+   },
+   "target.html": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=63068329",
+    "requested": "2026-12-14T09:51:10.430076+00:00",
+    "received": "2026-12-14T09:51:12.931039+00:00",
+    "n": 106416,
+    "sha256": "a3fe0b2b3218c5a9780df12208db9b853dba51f809b02e6d66c0e579efbcd67d"
+   },
+   "toi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper+from+toi+where+tid%3D63068329&format=csv",
+    "requested": "2026-12-14T09:51:12.933817+00:00",
+    "received": "2026-12-14T09:51:14.093838+00:00",
+    "n": 18,
+    "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8"
+   },
+   "koi.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_period+from+cumulative+where+kepid%3D9710326&format=csv",
+    "requested": "2026-12-14T09:51:14.094619+00:00",
+    "received": "2026-12-14T09:51:20.105589+00:00",
+    "n": 88,
+    "sha256": "e2ab33e02c45d636952903d15d6671f7253c778e70eb4a52769feaf2a401e96b"
+   },
+   "confirmed.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+default_flag%3D1+and+tic_id%3D%27TIC+63068329%27&format=csv",
+    "requested": "2026-12-14T09:51:20.107166+00:00",
+    "received": "2026-12-14T09:51:21.312709+00:00",
+    "n": 70,
+    "sha256": "893f395baee0f5343b0f53617e5fb581a493370674cef608ebd9842d08a22428"
+   },
+   "datacite.json": {
+    "url": "https://api.datacite.org/dois?query=%28%22KIC+9710326%22+OR+%22KIC9710326%22+OR+%22TIC+63068329%22+OR+%2263068329%22+OR+%222126820324123177472%22+OR+%22J19272708%2B4625453%22+OR+%2219272708%2B4625453%22+OR+%222MASS+J19272708%2B4625453%22+OR+%22KOI-947%22+OR+%22KOI+947%22+OR+%22KOI947%22+OR+%22K00947.01%22+OR+%22Kepler-737%22%29&page%5Bsize%5D=50",
+    "requested": "2026-12-14T09:51:21.313614+00:00",
+    "received": "2026-12-14T09:51:23.188159+00:00",
+    "n": 1141695,
+    "sha256": "345212777ad9df968f18545c3d31f4bbf36283b3ec6a21fae76e44d3b0a3d258"
+   },
+   "zenodo.json": {
+    "url": "https://zenodo.org/api/records?q=%22KIC+9710326%22+OR+%22KIC9710326%22+OR+%22TIC+63068329%22+OR+%2263068329%22+OR+%222126820324123177472%22+OR+%22J19272708%2B4625453%22+OR+%2219272708%2B4625453%22+OR+%222MASS+J19272708%2B4625453%22+OR+%22KOI-947%22+OR+%22KOI+947%22+OR+%22KOI947%22+OR+%22K00947.01%22+OR+%22Kepler-737%22&size=25",
+    "requested": "2026-12-14T09:51:23.193033+00:00",
+    "received": "2026-12-14T09:51:41.787574+00:00",
+    "n": 713,
+    "sha256": "76a76a65844764980368b76c4100162c3c5b2661de54e05930cdaa7254b1eef2"
+   }
+  },
+  "screen": "c1e71b5aa1cbbe014a401b6bb99117119c78115d45bbdcb34e3c6999cf41bb0e",
+  "sentinel": [
+   "CTOIs 0",
+   "",
+   "Community Planet Candidates 0",
+   ""
+  ],
+  "counts": {
+   "tois": 0,
+   "ctois": 0,
+   "planet_parameters": 5,
+   "stellar_companions": 7,
+   "imaging": 8,
+   "spectroscopy": 3,
+   "time_series": 0,
+   "files": 19
+  },
+  "uploads": [
+   {
+    "ftype": "Light_Curve",
+    "fname": "947Lp-jr20100711.pdf",
+    "fdesc": "Q1-Q4 Lightcurve and Fit; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64727",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "947Lp-jr20110808a.pdf",
+    "fdesc": "Q1-Q8 Lightcurve and Fit; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64727",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Light_Curve",
+    "fname": "947Lp-jr20110119a.pdf",
+    "fdesc": "Q1-Q5 Lightcurve and Fit; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64727",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-rg140508i.jpg",
+    "fdesc": "HST-WFC3 F775W preview image of inner 3x3\"; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86223",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-rg140508v.fits",
+    "fdesc": "HST-WFC3 F555W drizzle combined direct images 40x40\"; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86223",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-rg140508i.fits",
+    "fdesc": "HST-WFC3 F775W drizzle combined direct images 40x40\"; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86223",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-dc20140206UKJ.fits",
+    "fdesc": "UKIRT J-band Image: 1.0x1.0 arcmin; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69570",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-dc20140206UKJ.src",
+    "fdesc": "Source Detections from UKIRT J-band Survey; 30 arcsec search radius; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69570",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-dc20140206UKJ.jpg",
+    "fdesc": "UKIRT J-band Image preview: 1.0x1.0 arcmin; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69570",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-dc20140203UBV.src",
+    "fdesc": "Source Detections from UBV Survey (Everett, Howell, Kinemuchi 2012); 30 arcsec search radius; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "85908",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-SH20110626v.fits",
+    "fdesc": "WIYN-0.9m V-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "68159",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-SH20110626b.fits",
+    "fdesc": "WIYN-0.9m B-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "68159",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Image",
+    "fname": "947Ic-SH20110626u.fits",
+    "fdesc": "WIYN-0.9m U-band image; 0.43 arcsec/pixel; up to 40\"x40\" in size; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "68159",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Photometry",
+    "fname": "947Pd-rg140508.txt",
+    "fdesc": "HST-WFC3 F555W,F775W photometry over 40\"x40\"; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "86258",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "947Sc-sh110613s.fits",
+    "fdesc": "KPNO 4m RCSpec R=3k spectrum; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "74462",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "947ScH1-hi56172.87337.fits",
+    "fdesc": "HIRES_CCD1_Spectrum; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69161",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "947ScH2-hi56172.87337.fits",
+    "fdesc": "HIRES_CCD2_Spectrum; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69161",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "947ScH3-hi56172.87337.fits",
+    "fdesc": "HIRES_CCD3_Spectrum; Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "69161",
+    "fplname": "",
+    "ftoi": ""
+   },
+   {
+    "ftype": "Spectrum",
+    "fname": "947Sc-sh20100819.fits",
+    "fdesc": "Extracted KOI947 from ExoFOP-Kepler on 2020-12-09",
+    "ftag": "64728",
+    "fplname": "",
+    "ftoi": ""
+   }
+  ],
+  "periods": [
+   28.59914031,
+   28.59915399
+  ],
+  "new_periods": [],
+  "prior_error": null
+ }
+}
