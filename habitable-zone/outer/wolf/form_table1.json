@@ -1,0 +1,126 @@
+{
+  "fields": [
+    {
+      "field": "recno",
+      "meaning": "recno Record number assigned by the VizieR team. Should Not be used for identification. ( meta.record ) ( RECORD )"
+    },
+    {
+      "field": "VC",
+      "meaning": "VC Show the Radial Velocity curve ( meta.ref.url ) ( DATA_LINK ) timeSerie"
+    },
+    {
+      "field": "Name",
+      "meaning": "Name (char) Star name ( meta.id;meta.main ) ( ID_MAIN )"
+    },
+    {
+      "field": "Simbad",
+      "meaning": "Simbad (char) Simbad identifier ( meta.id ) ( ID_ALTERNATIVE )"
+    },
+    {
+      "field": "RAJ2000",
+      "meaning": "RAJ2000 deg (i) Right Ascension (J2000) ( pos.eq.ra;meta.main ) ( POS_EQ_RA_MAIN )"
+    },
+    {
+      "field": "DEJ2000",
+      "meaning": "DEJ2000 deg (i) Declination (J2000) ( pos.eq.dec;meta.main ) ( POS_EQ_DEC_MAIN )"
+    },
+    {
+      "field": "RV",
+      "meaning": "RV km/s (n) Radial velocity (from catalog) ( phys.veloc;pos.heliocentric ) ( VELOC_HC )"
+    },
+    {
+      "field": "e_RV",
+      "meaning": "e_RV km/s (n) Radial velocity error (from catalog) ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "r_RV",
+      "meaning": "r_RV (char) Source of radial velocity ( meta.ref;pos.frame ) ( REFER_CODE )"
+    },
+    {
+      "field": "Teff",
+      "meaning": "Teff K (n) Effective temperature ( phys.temperature.effective ) ( PHYS_TEMP_EFFEC )"
+    },
+    {
+      "field": "e_Teff",
+      "meaning": "e_Teff K (n) Effective temperature error ( stat.error;phys.temperature.effective ) ( ERROR )"
+    },
+    {
+      "field": "r_Teff",
+      "meaning": "r_Teff (char) Source of effective temperature error ( meta.ref;pos.frame ) ( REFER_CODE )"
+    },
+    {
+      "field": "logg",
+      "meaning": "logg  (n) Surface gravity ( phys.gravity ) ( PHYS_GRAVITY_SURFACE )"
+    },
+    {
+      "field": "e_logg",
+      "meaning": "e_logg [cm/s2] (n) Surface gravity error ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "r_logg",
+      "meaning": "r_logg (char) Source of surface gravity ( meta.ref;pos.frame ) ( REFER_CODE )"
+    },
+    {
+      "field": "[M/H]",
+      "meaning": "  (n) Metallicity ( phys.abund.Z ) ( PHYS_ABUND_Z )"
+    },
+    {
+      "field": "e_[M/H]",
+      "meaning": "e_[M/H] [-] (n) Metallicity error ( stat.error;phys.abund ) ( ERROR )"
+    },
+    {
+      "field": "r_[M/H]",
+      "meaning": "r_ (char) Source of metallicity ( meta.ref;pos.frame ) ( REFER_CODE )"
+    },
+    {
+      "field": "vbroad",
+      "meaning": "vbroad km/s (n) Rotational velocity ( phys.veloc.rotat ) ( VELOC_ROTAT )"
+    },
+    {
+      "field": "e_vbroad",
+      "meaning": "e_vbroad km/s (n) Rotational velocity error ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "r_vbroad",
+      "meaning": "r_vbroad (char) Source of rotational velocity ( meta.ref;pos.frame ) ( REFER_CODE )"
+    },
+    {
+      "field": "Timespan",
+      "meaning": "Timespan d Time coverage of observations per star ( time.interval ) ( TIME_INTERVAL )"
+    },
+    {
+      "field": "o_RV",
+      "meaning": "o_RV velocity measurements per star ( meta.number ) ( NUMBER )"
+    },
+    {
+      "field": "RVCstd",
+      "meaning": "RVCstd Standard deviation of NZP-corrected radial velocities per star ( phys.veloc.dispersion ) ( VELOC_DISP )"
+    },
+    {
+      "field": "e_RVCstd",
+      "meaning": "e_RVCstd Median internal error of NZP-corrected radial velocities per star ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "RHKpMed",
+      "meaning": "RHKpMed (n) Median value of the chromospheric activity index RHKp per star ( spect.index ) ( SPECT_INDEX_MISC )"
+    },
+    {
+      "field": "e_RHKpMed",
+      "meaning": "e_RHKpMed (n) Median value of the RHKp uncertainty (dRHKp) per star ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "SvalueMed",
+      "meaning": "SvalueMed Median value of the Mount Wilson S-index value per star ( spect.index ) ( SPECT_INDEX_MISC )"
+    },
+    {
+      "field": "HalphaMed",
+      "meaning": "HalphaMed Median value of the H-alpha per star ( stat.value;stat.median ) ( STAT_MEDIAN )"
+    }
+  ],
+  "nbytes": 54165,
+  "path": "J/A+A/702/A68/table1",
+  "sha256": "21b62cb544256a5071c59f8d7c8dbcda86719354ea125ef2b2aa9a34b2c581aa",
+  "status": 200,
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FA%2BA%2F702%2FA68%2Ftable1",
+  "utc": "2026-12-14T06:04:32.198453+00:00"
+}

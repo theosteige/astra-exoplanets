@@ -1,0 +1,170 @@
+{
+  "fields": [
+    {
+      "field": "recno",
+      "meaning": "recno Record number assigned by the VizieR team. Should Not be used for identification. ( meta.record ) ( RECORD )"
+    },
+    {
+      "field": "Name",
+      "meaning": "Name (char) Star name ( meta.id;meta.main ) ( ID_MAIN )"
+    },
+    {
+      "field": "Simbad",
+      "meaning": "Simbad (char) Simbad identifier name ( meta.id ) ( ID_ALTERNATIVE )"
+    },
+    {
+      "field": "RAJ2000",
+      "meaning": "RAJ2000 deg (i) Right Ascension (J2000) ( pos.eq.ra;meta.main ) ( POS_EQ_RA_MAIN )"
+    },
+    {
+      "field": "DEJ2000",
+      "meaning": "DEJ2000 deg (i) Declination (J2000) ( pos.eq.dec;meta.main ) ( POS_EQ_DEC_MAIN )"
+    },
+    {
+      "field": "BJD",
+      "meaning": "BJD d (i) Barycentric Julian date ( time.epoch ) ( TIME_DATE )"
+    },
+    {
+      "field": "MJD",
+      "meaning": "MJD d Modified Julian date (from fits header) ( time.epoch ) ( TIME_DATE )"
+    },
+    {
+      "field": "RV",
+      "meaning": "RV km/s Radial velocity (derived) ( phys.veloc;pos.heliocentric ) ( VELOC_HC )"
+    },
+    {
+      "field": "e_RV",
+      "meaning": "e_RV km/s Radial velocity error (derived) ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "RVcor",
+      "meaning": "RVcor km/s NZP corrected radial velocity ( phys.veloc;pos.heliocentric ) ( VELOC_HC )"
+    },
+    {
+      "field": "e_RVcor",
+      "meaning": "e_RVcor km/s NZP corrCaIIected radial velocity error ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "CorV",
+      "meaning": "CorV km/s NZP correction ( arith.factor ) ( VELOC_CORR )"
+    },
+    {
+      "field": "e_CorV",
+      "meaning": "e_CorV km/s NZP correction error ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "Count",
+      "meaning": "Count Median photons per pixel2025 ( phot.count ) ( PHOT_COUNTS_MISC )"
+    },
+    {
+      "field": "ExpTime",
+      "meaning": "ExpTime s Exposure time ( time.duration;obs.exposure ) ( TIME_EXPTIME )"
+    },
+    {
+      "field": "S-value",
+      "meaning": "S-value Chromosperic activity index S-index (Note 1) ( spect.index ) ( SPECT_INDEX_MISC )"
+    },
+    {
+      "field": "H-alpha",
+      "meaning": "H-alpha (n) Chromosperic activity index H-index (Note 2) ( spect.index;em.line.Halpha ) ( SPECT_INDEX_HALPHA )"
+    },
+    {
+      "field": "RHp",
+      "meaning": "RHp (n) Relative chromospheric emission in the CaII H line ( spect.index ) ( SPECT_INDEX_MISC )"
+    },
+    {
+      "field": "e_RHp",
+      "meaning": "e_RHp (n) Relative chromospheric emission in the CaII H line error ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "RKp",
+      "meaning": "RKp (n) Relative chromospheric emission in the CaII K line ( spect.index ) ( SPECT_INDEX_MISC )"
+    },
+    {
+      "field": "e_RKp",
+      "meaning": "e_RKp (n) Relative chromospheric emission in the CaII K line error ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "RHKp",
+      "meaning": "RHKp (n) Relative chromospheric emission in the CaII H&K lines ( spect.index ) ( SPECT_INDEX_MISC )"
+    },
+    {
+      "field": "e_RHKp",
+      "meaning": "e_RHKp (n) Relative chromospheric emission in the CaII H&K lines error ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "vsiniflag",
+      "meaning": "vsiniflag (n) Rotational velocity flag (Note 3) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "metflag",
+      "meaning": "metflag (n) Metallicity flag (Note 4) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "RVflag",
+      "meaning": "RVflag (n) Radial velocity flag (Note 5) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "koaid",
+      "meaning": "koaid (char) The standard file identifier for the Keck archive ( meta.id;meta.file ) ( ID_FILE )"
+    },
+    {
+      "field": "snr-esti",
+      "meaning": "snr-esti (n) Estimated signal-to- noise ratio (from fits header) ( stat.snr ) ( SPECT_S/N )"
+    },
+    {
+      "field": "EXQUAL-H",
+      "meaning": "EXQUAL-H (char) HIRES internal quality flag for spectra that include the CaII H line (Note 6) ( meta.code.qual;spect.line ) ( CODE_QUALITY )"
+    },
+    {
+      "field": "fflux-H",
+      "meaning": "fflux-H (n) Plateau-like flat flux flag for spectra that include the CaII H line (6) (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "nflux-H",
+      "meaning": "nflux-H (n) Fluxes below zero flag for spectra that include the CaII H line (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "nwave-H",
+      "meaning": "nwave-H (n) Folded wavelengths with negative values flag for spectra that include the CaII H line (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "ccfflag-H",
+      "meaning": "ccfflag-H Flag for the difference between the CCF RV we derived and the catalog RV exceeds 3m/s (Cross-correlation function for spectra that include the CaII H line) (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "snrmedH",
+      "meaning": "snrmedH (n) Signal-to-noise ratio per median column for spectra that include the CaII H line (from fits header) ( stat.snr ) ( SPECT_S/N )"
+    },
+    {
+      "field": "EXQUAL-K",
+      "meaning": "EXQUAL-K (char) HIRES internal quality flag for spectra that include the CaII K line (Note 7) ( meta.code.qual ) ( CODE_QUALITY )"
+    },
+    {
+      "field": "fflux-K",
+      "meaning": "fflux-K (n) Plateau-like flat flux flag for spectra that include the CaII K line (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "nflux-K",
+      "meaning": "nflux-K (n) Fluxes below zero flag for spectra that include the CaII K line (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "nwave-K",
+      "meaning": "nwave-K (n) Folded wavelengths with negative values flag for spectra that include the CaII K line (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "ccfflag-K",
+      "meaning": "ccfflag-K (n) Flag for the difference between the CCF RV we derived and the catalog RV exceeds 3m/s (Cross-correlation function for spectra that include the CaII K line) (Note 7) ( meta.code ) ( CODE_MISC )"
+    },
+    {
+      "field": "snrmedK",
+      "meaning": "snrmedK (n) Signal-to-noise ratio per median column for spectra that include the CaII K line (from fits header) ( stat.snr ) ( SPECT_S/N )"
+    }
+  ],
+  "nbytes": 66432,
+  "path": "J/A+A/702/A68/tablea1",
+  "sha256": "4eaa3f382e194e815f573649474106989f56ace0b2a6166a53466ffc924a0b8c",
+  "status": 200,
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FA%2BA%2F702%2FA68%2Ftablea1",
+  "utc": "2026-12-14T06:04:40.327534+00:00"
+}
