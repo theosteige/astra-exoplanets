@@ -16,3 +16,9 @@ python -B src/mixed_pack.py pack 71012641 106
 ```
 
 Omit the sector number to process the whole star. Omit both arguments for the entire set. The original photometry programs require the uncompressed file for an offline replay. Packing never changes a registration, a prediction, or a flux value. A clean installation must first retrieve original data using the matching registered plan.
+
+## Discovery-only cache from the chronological TESS revisit and early FFI passes
+
+The revisit source index retains the public URLs, source hashes, and reduced-array digests. The reproducible exploratory copies for 2,431 stars outside the release were retired after verifying independent restoration on TIC 72882364 and TIC 406344319. Rebuild with `python -B src/revisit_receipts.py restore TIC` from the working root. The reserved-test products and controls are separate.
+
+The early TGLC index in `frontier/training.jsonl.gz` retains the original per-star download receipts for the 13,762 reconstructible cache entries removed after both scans. SHA-256 is `ef52aa2649a5746b7eb830a91f2da23eba25f185b29f6b67da9f902e73890a00`. Every NPZ digest was verified before eviction. Two passes each downloaded and identically rebuilt the first, middle and last indexed entries (Gaia 1504004917501461376, 4558808034644633216 and 3117016306839147520). Rebuild one or several with `python -B src/discovery_tglc_receipts.py restore GAIA_ID [GAIA_ID ...]`. Reconstruction verifies both original FITS and exact NPZ bytes, skips originally unavailable visits and forbids sectors later than 55. The first 820 ranks, controls, refined directions, selected stars and all late TESS cutouts were retained separately. A new archive revision can break exact reconstruction and is an error.
