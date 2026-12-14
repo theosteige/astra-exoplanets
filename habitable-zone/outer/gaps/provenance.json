@@ -1,0 +1,127 @@
+{
+  "aliases": [
+    "2MASSJ220940290438267",
+    "BD055715",
+    "GAIADR22627117287488522240",
+    "GAIADR32627117287488522240",
+    "GAIADR42627117287488522240",
+    "GJ849",
+    "GL849",
+    "GLIESE849",
+    "HIP109388",
+    "IRAS220700452",
+    "J22096046",
+    "LHS517",
+    "TIC248027247",
+    "TYC5227015211",
+    "UCAC4427123515",
+    "WISEJ220941140438268"
+  ],
+  "control": [
+    {
+      "eso_name": "Gl849",
+      "harps21_mjd_min": 59215.0,
+      "holdout_mode": "HARPS21",
+      "main_id": "BD-05  5715",
+      "note": "Known Prot~40d rotation (GP=5.3, ccf_p=0.0011) -> 22 HARPS21",
+      "tier": "negative_rot_control"
+    }
+  ],
+  "prior_match": [],
+  "prior_prediction": "6d196994d3c96fb5be525e73d944c1a744f148baad385fa03d68b2623c825f4b",
+  "roles": [
+    {
+      "prior": {
+        "eso_target": "Gl849",
+        "harps_main_id": "BD-05  5715",
+        "mass_est": 0.43113263121694967,
+        "n_esp_hold": 0,
+        "n_harps21_hold": 22,
+        "n_harps_qi416": 75,
+        "pool": "A2_HARPSpre21_to_HARPSpost21"
+      },
+      "scope": "A",
+      "sha256": "3230f982d14dd267688c797e6d8d791ce35f1c18a583a865706ba42f8edc24e7",
+      "source": "../rv_coord/locks/prongA_pool_lock.json"
+    },
+    {
+      "prior": {
+        "CPS": "hip109388",
+        "SimbadName": "HIP109388",
+        "dec_deg": -4.64074,
+        "ep2_has_apf": false,
+        "ep2_insts": "j",
+        "mass": 0.496,
+        "n_ep1_meta": 60,
+        "n_ep2_meta": 61,
+        "p_hz_in_cons": 40.99588190507532,
+        "p_hz_in_opt": 28.757906982897023,
+        "p_hz_out_cons": 110.46014924203041,
+        "p_hz_out_opt": 119.6582421570489,
+        "ra_deg": 332.4181,
+        "rad": 0.468,
+        "span_ep1_d": 4115.0,
+        "span_ep2_d": 3872.0,
+        "split_bjd": 2454755.5,
+        "teff": 3562.7,
+        "vmag": 10.704
+      },
+      "scope": "F",
+      "sha256": "47669a526b5ff0ab60f42ffdbc4b06a1a0f57e295ba6ed49c4bfa35b9d981749",
+      "source": "../rv_coord/locks/prongF_cls_northern_lock.json"
+    }
+  ],
+  "scans": [
+    {
+      "aggregate": "01e8dc4921bffa03f8d1a9bcf92472f6621d385de3eae3ddddd29539041256fa",
+      "count": 391,
+      "matches": [],
+      "role": "legacy-src"
+    },
+    {
+      "aggregate": "7a5ae2c507d42a1bd0edba2b2277df6ac2c4b9dcd7c97368d69b9a333631d83f",
+      "count": 34,
+      "matches": [],
+      "role": "legacy-reports"
+    },
+    {
+      "aggregate": "c1395dbe51d76ab27270e8aa72c578595afc43bf6f5deaae8c4d27d5fa17e496",
+      "count": 27,
+      "matches": [],
+      "role": "career-A"
+    },
+    {
+      "aggregate": "fc39d7646bda49f610168e46b8cf57c83fad9ab664be8eca7e486d8c1ca10001",
+      "count": 14,
+      "matches": [],
+      "role": "career-B"
+    },
+    {
+      "aggregate": "e6c066a828531db730a9741335132060ebe0d15a13d49f0fa3c4d4057ee3d4ae",
+      "count": 26,
+      "matches": [],
+      "role": "career-C"
+    }
+  ],
+  "static": [
+    {
+      "columns": "target_name target_catname ra_deg dec_deg",
+      "file": "../rv_coord/data/dace_harpn_meta.parquet",
+      "matches": [],
+      "n": 5425,
+      "nearest": 50301.394168718165,
+      "neighbors": 0,
+      "projection": "d40545e69681b80d1f0e2722786f2f4522e5a3c105572694ae9316182aad827d"
+    },
+    {
+      "columns": "Target SName ra dec",
+      "file": "../rv_coord/data/hades_stellar_params.parquet",
+      "matches": [],
+      "n": 56,
+      "nearest": 90680.93644773163,
+      "neighbors": 0,
+      "projection": "bb923e55c72ae5b5e8b40f3378b07117f5c0d3e73aecb9f4fc8324b57bd6ca6e"
+    }
+  ],
+  "time": "2026-12-14T12:20:40.864821+00:00"
+}
