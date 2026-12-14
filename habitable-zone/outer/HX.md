@@ -1,0 +1,36 @@
+# Two transiting hosts in the 2025 public HIRES release
+
+**Neither host yielded a planet candidate that passed the prespecified search.** All 77 potential test records remain closed. The public controls matter here. One star's HIRES series misses a known planet and contains an exceptionally strong annual signal. For the other star, the most interesting period weakened under a correlated noise model and failed the search-wide trial tests.
+
+## Records and independence
+
+The [catalogue census](HX_TIME.md) included the [Teklu et al. HIRES update](https://doi.org/10.1051/0004-6361/202555034), [earlier HIRES edition](https://doi.org/10.1093/mnrasl/sly227), and 2,451 historical discovery-summary associations at 294 stars. The [overlap audit](hires25/audit/counts.csv) was essential. GJ 3470 had 41 additional HIRES nights beyond the old survey after the prior-night exclusion. TOI-260 had just two beyond all archived overlap. No published period claim was ruled out by those counts. Both hosts already had published inner planets.
+
+The [date-only registration](hires25/time_lock.json) was independently checked on private remote commit `70db50ac97d900e09ebd5d69186154e7781ebdb1` by 06:24:41 UTC on 14 December 2026. After the time audit, the [discovery allocation](hires25/allocation.json) was verified at `3f8a5750deaca0bb3e7d0cdfde120aec37a970f0` by 06:35:03 UTC. The [identifier-only clearance](hires25/D/clearance.json) was separately checked at `4eff5606747941bf39073b4133ebdcd476641bc8` by 06:36:11 UTC before the discovery queries. All four remote requests and two local projections matched the [roster](hires25/roster.csv). The search used 122 HIRES records, 68 earlier HARPS records and 44 early ESPRESSO reductions on 22 distinct ESPRESSO exposures. All 212 unique exposures belong to discovery. The older HARPS and ESPRESSO second epochs and every conflicting night remain excluded.
+
+| Star | Retained nights by instrument | Primary period in days | Fitted K in m/s | Corrected 7 d / 30 d block p | Control projection |
+| --- | --- | ---: | ---: | ---: | ---: |
+| GJ 3470 | 61 HARPS, 23 HIRES | 49.6151 | 564.15 | 0.480 / 1.000 | −0.16 |
+| TOI-260 | 6 HARPS, 93 HIRES, 22 ESPRESSO | 66.2231 | 1.816 | 1.000 / 1.000 | +3.50 |
+
+See the [protocol](HX_DESIGN.md), [primary outcomes](hires25/result/gates.csv), [signed controls](hires25/result/controls.csv), [full trial maxima](hires25/result/bootstrap.csv), [sensitivity cases](hires25/result/tests.csv) and [activity checks](hires25/result/indicators.csv). The velocity units in the VizieR form are questionable. The prespecified scale check treated the numeric median uncertainty of 2.924 for GJ 3470 and 1.278 for TOI-260 as m/s. The latter is consistent with the known control. Applying a factor of 1,000 would make the HIRES precision inadequate at both targets.
+
+### GJ 3470
+
+The formal mass-equivalent of this failed fit is astrophysically uninformative. In a [post hoc diagnostic](hires25/diagnostics/annual.csv), a known control template plus a year term fits a semi-amplitude of about 1,728 m/s in the 23 discovery HIRES records. The annual fit reduces the scatter from 1,243 to 19.25 m/s yet the expected inner-planet projection is still consistent with zero. A free projection of Earth's velocity and an approximate topocentric velocity lowers the residual scatter to 13.88 m/s with the known control at only +0.64. The physical origin is unresolved. No such correction has been applied to the discovery result. The independent [instrument audit](hires25/diagnostics/instrument.csv) recovers the inner control at +4.45 with HARPS alone. Its highest HZ-period peak has formal z of 2.63 and an amplitude exceeding the mass criterion. No restricted second epoch or planetary claim follows from this check.
+
+After the locked analysis, a web literature query for earlier annual effects surfaced five example velocities from the [2019 article](https://academic.oup.com/mnrasl/article/484/1/L8/5222653). They were alternate reductions at BJD 2456196.12775, 2456203.09433, 2456290.09917, 2456325.97211 and 2456326.96973. The [supplementary script](hx_post.py) verifies all five are exact dates already used in discovery. The snippet filter missed these entries. Neither those values nor any 2019 velocity series entered any calculation. No new exposure or test record was revealed.
+
+### TOI-260
+
+The 66.223 d peak would imply a nominal circular minimum mass of 8.32 Earth masses. It has free-phase z of 3.83 and alternative peaks near 61.78, 68.65, 82.89 and 65.10 d. Its correlated-noise signed projection falls to 1.82. Fixed-phase projections in the simple instrument splits are just +1.54 for HIRES and +1.40 for ESPRESSO. No proxy reached the corrected activity veto. Contrast, barycentric velocity, FWHM and H-alpha nominal probabilities near 0.015–0.019 reinforce caution. The inner TOI-260 b control is recovered at 1.79 ± 0.51 m/s.
+
+A post hoc [outer-boundary diagnostic](hires25/diagnostics/boundary.csv) examines the separate maxima near 197–199 d. ESPRESSO covers under one such cycle. At 198.5 d its apparent K is 7.86 m/s versus 1.94 m/s for HIRES. The joint fit has z of 1.90. The annual ESPRESSO-only control variant had fewer than eight residual degrees of freedom and is explicitly unscored. In the [signed injections](hires25/result/inject.csv), only three of twelve positive and none of twelve negative 10-Earth-mass injections were recovered at TOI-260. No lower-mass injection and no injection in GJ 3470 passed. These limited sensitivity checks preclude a general occurrence or exclusion claim.
+
+### Timing caveat
+
+For HIRES records with positive listed duration, the published BJD field lies close to the listed MJD plus 2,400,000.5 and half the exposure. The median offsets from that numerical midpoint are −2.76 and −1.60 seconds. If MJD were conventional uncorrected UTC start time, the corresponding barycentric light-time and TDB corrections would produce larger differences. The exact header conventions remain uncertain. This issue is small compared to the [minimum observing-night separations](hires25/distance.csv). No correction to the supplied dates was made. Recheck the raw timing conventions before using these records for sub-minute timing.
+
+## Offline replay
+
+Within this release, run `python -B hx_replay.py` in the project scientific Python environment. The script checks every manifest digest, all discovery and test selectors, 212 exposure identities, eight reconstructed timing and allocation tables, the stellar-geometry JSON, both synthetic period recoveries, nine discovery outputs and three exploratory diagnostic tables. It uses the packaged projections only. No network, sibling project path or unpublished table is needed. The final replay uses one numerical worker and temporary output inside the release. The initial relocated replay encountered a name collision between two verification functions. Before the correction, a local check regenerated the late-guard metadata with byte-identical output and the relocated test stopped when the external paths were absent. The corrected replay explicitly calls only the preflight verifier. All chronological observations absent from this release remain inaccessible to the replay. The [acquisition code](hx_select.py) is included for audit, and is unnecessary for offline replay.
