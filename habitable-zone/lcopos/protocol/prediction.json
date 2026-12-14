@@ -1,0 +1,80 @@
+{
+  "calibration_success_criteria": {
+    "aperture_triplet_pix": [
+      18,
+      20,
+      22
+    ],
+    "direction": "positive_dimming_loss_ppm",
+    "expected_recovery_note": "Recover unambiguous dimming consistent with ~25,500-27,500 ppm (within 3-sigma visit-blocked uncertainty or +/-20% relative depth), while symmetric dim/brighten injections recover injected amplitudes linearly and leave-one-visit-out / leave-one-star-out / audit-star controls remain consistent with zero.",
+    "primary_aperture_pix": 20,
+    "sky_annulus_pix": [
+      25,
+      35
+    ]
+  },
+  "created_utc": "2026-12-14T12:16:03Z",
+  "ephemeris": {
+    "a_over_rs": 4.86,
+    "duration_hr": 1.1592,
+    "epochs_to_control": 5462.0,
+    "inclination_deg": 82.6,
+    "period_days": 0.813475,
+    "period_err_days": 1e-06,
+    "propagated_mid_1sigma_min": 7.87,
+    "rp_over_rs": 0.1594,
+    "t0_err_days": 0.00014,
+    "t0_hjd": 2455528.86774,
+    "ttv_flag": 1
+  },
+  "gaia_dr3_source_id": 3767805209112436736,
+  "nea_catalog_sha256": "badb371a007049722a0e076451c84897ebc1b1a2d800f2e4c7aa84c284d8a394",
+  "predicted_depth": {
+    "ephem_1p5sigma_range_ppm": [
+      26385.9,
+      26477.5
+    ],
+    "ip_ld_mean_5frame_loss_ppm": 27589.3,
+    "ip_ld_u1_range_ppm": [
+      27012.9,
+      28241.1
+    ],
+    "nea_catalog_trandep_err_ppm": 1200.0,
+    "nea_catalog_trandep_ppm": 25500.0,
+    "per_frame_pred_loss_ppm": [
+      {
+        "date_obs": "2023-01-27T13:29:30.716000Z",
+        "dt_min": -0.83,
+        "id": 57715484,
+        "pred_loss_ppm": 27588.5
+      },
+      {
+        "date_obs": "2023-01-27T13:30:01.613000Z",
+        "dt_min": -0.32,
+        "id": 57715529,
+        "pred_loss_ppm": 27593.1
+      },
+      {
+        "date_obs": "2023-01-27T13:30:34.166000Z",
+        "dt_min": 0.23,
+        "id": 57715499,
+        "pred_loss_ppm": 27593.5
+      },
+      {
+        "date_obs": "2023-01-27T13:31:05.331000Z",
+        "dt_min": 0.75,
+        "id": 57715567,
+        "pred_loss_ppm": 27589.6
+      },
+      {
+        "date_obs": "2023-01-27T13:31:35.908000Z",
+        "dt_min": 1.26,
+        "id": 57715551,
+        "pred_loss_ppm": 27581.7
+      }
+    ],
+    "rp_over_rs_sq_ppm": 25408.4
+  },
+  "sep_from_epic211_deg": 37.5848,
+  "target": "WASP-43 b"
+}

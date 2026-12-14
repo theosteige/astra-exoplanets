@@ -1,0 +1,955 @@
+{
+ "external": {
+  "ttv/opal/calendar.csv": "e4e78ce69d8b88a17593123dcc2daa2f4678935a6608ec726f8d55b73df2f1d9",
+  "ttv/eclipse/current.csv": "7ca60ea24d9298cc7b19cb7b9eaa97b64df21befbc06a603100bd8995c7fa219",
+  "ttv/remnant/assignment.py": "e1100532ce21d6732fc6e92f0b472f7c3cef6a593459fa37c0be9a80584c4e29",
+  "refs/kepler/ks.csv.gz": "79cc7255929bdd6c0da38c898adf1079e8c54f3503e6177a3320b5c83e962b37",
+  "refs/kepler/koi.csv.gz": "a43383d103767cd02664b01736d2505c571b0d71baf703ea333b44b388eb8e54",
+  "refs/kepler/ps.csv.gz": "d0c37fa3394d277fe29f09aa2ce467425ce5fc33304223b83aeaaf804da868a1",
+  "refs/kepler/tce.csv.gz": "716508bec3fdc1a70a2a1c63d22a0a1122f2b79f288210e413404d3a8f4ada62",
+  "astra-exoplanets/habitable-zone/kepler/roster.csv.gz": "260129b80d4048bbdba5b13d5d0d52567c3ef6b887b39534fa944b5e3355ab71",
+  "astra-exoplanets/habitable-zone/kepler/published.csv": "55257f41271de30534029f95505a25cbfd2ceac840e408091351961191677b16",
+  "astra-exoplanets/habitable-zone/kepler/training_receipts.jsonl.gz": "b34ce5e373f345b4a8a91ee740fdf66403aa4fe70254b335470598b9bb7d1c7d"
+ },
+ "catalogs": {
+  "objects/004140528.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0041/004140528/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0041%2F004140528%2F",
+   "bytes": 5237,
+   "sha256": "8c47eb326944ded6e2c77b4555e41ad844e724d47a1a8eea551529c8f3d66d0b",
+   "utc": "2026-12-14T12:16:49.272725+00:00"
+  },
+  "objects/004140528_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0041/004140528/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0041%2F004140528%2F",
+   "bytes": 5528,
+   "sha256": "10d49ec69aa652d379c9bd02a5b229b7d188469ad45e59c25d7abb63c32f10e7",
+   "utc": "2026-12-14T12:17:02.750370+00:00"
+  },
+  "objects/004731525.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0047/004731525/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0047%2F004731525%2F",
+   "bytes": 5237,
+   "sha256": "76038bb584870508ea690b74732362ccf982f9d8f2161b01b5124ccbd3f42c2a",
+   "utc": "2026-12-14T12:16:43.047908+00:00"
+  },
+  "objects/004731525_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0047/004731525/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0047%2F004731525%2F",
+   "bytes": 5528,
+   "sha256": "430d53723c914de95c22e73f75796dc8a8da8e542ba5d4c97950f2c135fe01b5",
+   "utc": "2026-12-14T12:16:56.546484+00:00"
+  },
+  "objects/005002836.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0050/005002836/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0050%2F005002836%2F",
+   "bytes": 5237,
+   "sha256": "0f7c30b844affa2de8e9c98af6c1fe84cb2e67de1af923bc676878091f68ee7c",
+   "utc": "2026-12-14T12:16:42.139678+00:00"
+  },
+  "objects/005002836_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0050/005002836/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0050%2F005002836%2F",
+   "bytes": 5530,
+   "sha256": "bc9e7a6fd351f0dedf00a2806d4a46fba1952556c92733a9d6a513425740edfd",
+   "utc": "2026-12-14T12:16:55.524463+00:00"
+  },
+  "objects/005180528.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0051/005180528/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0051%2F005180528%2F",
+   "bytes": 5237,
+   "sha256": "eb803a469a89b4b075fb686e60bbd3ff6e5b27465f641cf3c02744dc11aaff6e",
+   "utc": "2026-12-14T12:16:48.330953+00:00"
+  },
+  "objects/005180528_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0051/005180528/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0051%2F005180528%2F",
+   "bytes": 5528,
+   "sha256": "e53c16d31f93ec6727a554538d385f0547e4be70dd79920f38347bfe127616ba",
+   "utc": "2026-12-14T12:17:01.831517+00:00"
+  },
+  "objects/005298911.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0052/005298911/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0052%2F005298911%2F",
+   "bytes": 5237,
+   "sha256": "8b84edd00a894bb5e462fcb5a81daa054bf01393e905ba16c1cc96e4d5eca18b",
+   "utc": "2026-12-14T12:16:47.676500+00:00"
+  },
+  "objects/005298911_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0052/005298911/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0052%2F005298911%2F",
+   "bytes": 5528,
+   "sha256": "dbbe99ebe25165db153eeab11b7963e0bb27019c5027052cba7438eb16c301d3",
+   "utc": "2026-12-14T12:17:01.214505+00:00"
+  },
+  "objects/005340107.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0053/005340107/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0053%2F005340107%2F",
+   "bytes": 4137,
+   "sha256": "b4e33a86aa667e996eea59f4addc51049ec2da19cfc4c231124c57233b5cf58b",
+   "utc": "2026-12-14T12:16:46.380015+00:00"
+  },
+  "objects/005340107_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0053/005340107/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0053%2F005340107%2F",
+   "bytes": 4365,
+   "sha256": "525afb0e7169e04d38e5a6739f152133db0b07b39dc1ad2be9e5f0f93b9ecd7e",
+   "utc": "2026-12-14T12:16:59.982544+00:00"
+  },
+  "objects/005344350.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0053/005344350/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0053%2F005344350%2F",
+   "bytes": 4137,
+   "sha256": "54c30afafa1b5663229920b97c7955fe8076e6be1dec6c2a91e9314869ef5b83",
+   "utc": "2026-12-14T12:16:50.907428+00:00"
+  },
+  "objects/005344350_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0053/005344350/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0053%2F005344350%2F",
+   "bytes": 4365,
+   "sha256": "881e13c9b283954478436c9b719786144d05b257dee40af5aa400550361e713b",
+   "utc": "2026-12-14T12:17:04.473789+00:00"
+  },
+  "objects/005344559.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0053/005344559/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0053%2F005344559%2F",
+   "bytes": 4137,
+   "sha256": "4c819b93d0f22b9f2ecfe5f3740a8a8e8d343fb901d473313940d460187234e2",
+   "utc": "2026-12-14T12:16:49.888666+00:00"
+  },
+  "objects/005344559_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0053/005344559/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0053%2F005344559%2F",
+   "bytes": 4365,
+   "sha256": "39582a5e2d94a2317ec8d24698dfc971d241a9362ddbdbd17985fd65519e7f50",
+   "utc": "2026-12-14T12:17:03.439411+00:00"
+  },
+  "objects/005442725.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0054/005442725/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0054%2F005442725%2F",
+   "bytes": 5237,
+   "sha256": "7a98747d074f110a336913a736061b7c6c313da829e018ee74335df816ef5c33",
+   "utc": "2026-12-14T12:16:42.427234+00:00"
+  },
+  "objects/005442725_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0054/005442725/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0054%2F005442725%2F",
+   "bytes": 5529,
+   "sha256": "1f22152c2b08b741108067fb65c9a31ccd02c54bd0ef301c2c13804512880272",
+   "utc": "2026-12-14T12:16:55.936498+00:00"
+  },
+  "objects/005514976.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0055/005514976/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0055%2F005514976%2F",
+   "bytes": 4137,
+   "sha256": "a2f37cfd38dde2ce7e196dccbfba449f994f7d9b2a8a17a4e8d3bbb74c1fc917",
+   "utc": "2026-12-14T12:16:46.061604+00:00"
+  },
+  "objects/005514976_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0055/005514976/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0055%2F005514976%2F",
+   "bytes": 4365,
+   "sha256": "4a0f49f99b650a90e5c105b451f6b4297dde738e97486233e3492f5e03d9d98d",
+   "utc": "2026-12-14T12:16:59.577324+00:00"
+  },
+  "objects/005603484.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0056/005603484/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0056%2F005603484%2F",
+   "bytes": 4137,
+   "sha256": "191bf452db7757d1815149824652819620a20359db7d04485f98946edc9d51eb",
+   "utc": "2026-12-14T12:16:46.705977+00:00"
+  },
+  "objects/005603484_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0056/005603484/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0056%2F005603484%2F",
+   "bytes": 4365,
+   "sha256": "2a5954de3453ef805487bf3573a6e8431b1476b6dfcbb73bb4e22419a7e3333c",
+   "utc": "2026-12-14T12:17:00.294302+00:00"
+  },
+  "objects/006444896.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0064/006444896/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0064%2F006444896%2F",
+   "bytes": 3312,
+   "sha256": "d1a53bf01ff2a19d2d1672d72531d7ab0d7a3b2c8f19f784f86844e4fea20e07",
+   "utc": "2026-12-14T12:16:51.945440+00:00"
+  },
+  "objects/006444896_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0064/006444896/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0064%2F006444896%2F",
+   "bytes": 3492,
+   "sha256": "2621f6bccf4abb8ca1b50c5cb853355146c5066fabf310e3a06fa7da3a57c784",
+   "utc": "2026-12-14T12:17:05.386417+00:00"
+  },
+  "objects/006497146.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0064/006497146/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0064%2F006497146%2F",
+   "bytes": 5237,
+   "sha256": "5a82610469cbe30b96674bbfbacfef32007cdd9962c30126884ae75878024108",
+   "utc": "2026-12-14T12:16:52.555344+00:00"
+  },
+  "objects/006497146_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0064/006497146/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0064%2F006497146%2F",
+   "bytes": 5528,
+   "sha256": "f5851b6608d8d86ab5222a1c69378637b2b7b5cfd3bb90364cb87fc2b8de12db",
+   "utc": "2026-12-14T12:17:06.039958+00:00"
+  },
+  "objects/007298281.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0072/007298281/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0072%2F007298281%2F",
+   "bytes": 4962,
+   "sha256": "f948add1cfd043d621396209cfff43d386ff0c25a4ce48ce2ece09b2964d589f",
+   "utc": "2026-12-14T12:16:43.357621+00:00"
+  },
+  "objects/007298281_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0072/007298281/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0072%2F007298281%2F",
+   "bytes": 5238,
+   "sha256": "a81bff67e683e9b3af371c0c5c086d2ce42f2ced18cf53ecd1791136c71b6df9",
+   "utc": "2026-12-14T12:16:56.873965+00:00"
+  },
+  "objects/007341653.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0073/007341653/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0073%2F007341653%2F",
+   "bytes": 4962,
+   "sha256": "fdc69bc57867df3680d09db60cbac77e7a33de8c0724e75b6bf46ce6043cf944",
+   "utc": "2026-12-14T12:16:47.344021+00:00"
+  },
+  "objects/007341653_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0073/007341653/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0073%2F007341653%2F",
+   "bytes": 5249,
+   "sha256": "9a137bef811a5fb0ed1fb45d0bda0ea5684720f3c6678facf202b8ffe0af20d5",
+   "utc": "2026-12-14T12:17:00.904555+00:00"
+  },
+  "objects/007773724.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0077/007773724/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0077%2F007773724%2F",
+   "bytes": 5237,
+   "sha256": "77a1654e023698244ed3d90ff578db819ace9282e73d7c051c19100329fbfda5",
+   "utc": "2026-12-14T12:16:49.573734+00:00"
+  },
+  "objects/007773724_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0077/007773724/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0077%2F007773724%2F",
+   "bytes": 5528,
+   "sha256": "f2be945898db7e5c6fa5bd0bb6e6dc1ec191e1d6c8fe17c80d279eee227f7d59",
+   "utc": "2026-12-14T12:17:03.077669+00:00"
+  },
+  "objects/008093813.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0080/008093813/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0080%2F008093813%2F",
+   "bytes": 5237,
+   "sha256": "32c21aa7f217102c3cd7ea1ae2c9c78c4994bd2c6c59b2fa64bef81d13d9703d",
+   "utc": "2026-12-14T12:16:51.597201+00:00"
+  },
+  "objects/008093813_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0080/008093813/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0080%2F008093813%2F",
+   "bytes": 5528,
+   "sha256": "d3ae9d132fd05cf787551acb97fcc8dec1d89972f4981801fa9be09be42428a7",
+   "utc": "2026-12-14T12:17:05.088094+00:00"
+  },
+  "objects/008120608.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0081/008120608/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0081%2F008120608%2F",
+   "bytes": 12696,
+   "sha256": "f4aa0704d1eccf702de59361b8b6ef525a95821477a641ba94463c72b1781cc3",
+   "utc": "2026-12-14T12:16:52.248527+00:00"
+  },
+  "objects/008120608_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0081/008120608/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0081%2F008120608%2F",
+   "bytes": 13462,
+   "sha256": "eddfa34f5f9473cd65a97e99351ff73aefe725cfc887a64bc59412011352b093",
+   "utc": "2026-12-14T12:17:05.699094+00:00"
+  },
+  "objects/008362005.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0083/008362005/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0083%2F008362005%2F",
+   "bytes": 5237,
+   "sha256": "0691a93046c9d83b0394b74af26f0daf883bb199442b2ab3fa1a2cb8a3989dea",
+   "utc": "2026-12-14T12:16:45.738854+00:00"
+  },
+  "objects/008362005_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0083/008362005/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0083%2F008362005%2F",
+   "bytes": 5528,
+   "sha256": "edca4a816464d3e204460af40dd29fab6c5e5e1a900c17c19fefb2a49bc43cd0",
+   "utc": "2026-12-14T12:16:59.120870+00:00"
+  },
+  "objects/008377909.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0083/008377909/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0083%2F008377909%2F",
+   "bytes": 5237,
+   "sha256": "9cb89a699cc297403877c22b3b4efa062568e4538704616ef2cc92828d1c50b9",
+   "utc": "2026-12-14T12:16:44.685446+00:00"
+  },
+  "objects/008377909_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0083/008377909/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0083%2F008377909%2F",
+   "bytes": 5528,
+   "sha256": "ef2f6da922c1b234662ca3b257f534f0f54cbd33a44630fb925737ff1d187192",
+   "utc": "2026-12-14T12:16:58.125853+00:00"
+  },
+  "objects/008685007.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0086/008685007/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0086%2F008685007%2F",
+   "bytes": 5237,
+   "sha256": "5fc757707916d222ffa66b2854b2c2f0e51c5485e52a10ffcb9bd521939a2127",
+   "utc": "2026-12-14T12:16:43.991988+00:00"
+  },
+  "objects/008685007_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0086/008685007/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0086%2F008685007%2F",
+   "bytes": 5528,
+   "sha256": "c495830508698942b4951e57fdc437f8295be4a47bdd49e3e9aedbbeea6d3ef9",
+   "utc": "2026-12-14T12:16:57.491309+00:00"
+  },
+  "objects/009221091.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0092/009221091/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0092%2F009221091%2F",
+   "bytes": 5237,
+   "sha256": "d99a5f2ecc3870452541fe32ded4345e516bf4f794b26743d433296d1be7bb80",
+   "utc": "2026-12-14T12:16:47.024997+00:00"
+  },
+  "objects/009221091_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0092/009221091/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0092%2F009221091%2F",
+   "bytes": 5528,
+   "sha256": "35e994b69f4a7f8ba9035b43ae950644f624159f64af05527c5b2f4c3ec72b4d",
+   "utc": "2026-12-14T12:17:00.603562+00:00"
+  },
+  "objects/009885985.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0098/009885985/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0098%2F009885985%2F",
+   "bytes": 5237,
+   "sha256": "22583ddcc67d559e2d7c759ae3242e22339b33c69fa84b8c201faebe34981f96",
+   "utc": "2026-12-14T12:16:47.994999+00:00"
+  },
+  "objects/009885985_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0098/009885985/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0098%2F009885985%2F",
+   "bytes": 5528,
+   "sha256": "119414667802f85c11007e1f7cb6daf430c5d741bbba40d6098ce5994603fec3",
+   "utc": "2026-12-14T12:17:01.517086+00:00"
+  },
+  "objects/009991488.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0099/009991488/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0099%2F009991488%2F",
+   "bytes": 5237,
+   "sha256": "71ab629d7a5dcf61989a7ecc457429d454ef4e7b2f5771b66215d16d2a2e0297",
+   "utc": "2026-12-14T12:16:43.672322+00:00"
+  },
+  "objects/009991488_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0099/009991488/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0099%2F009991488%2F",
+   "bytes": 5528,
+   "sha256": "c6078cbd75735312e38d6cebce7f19c4c3dc179975e9ddf2545c9c8233ac58eb",
+   "utc": "2026-12-14T12:16:57.164556+00:00"
+  },
+  "objects/010027247.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0100/010027247/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0100%2F010027247%2F",
+   "bytes": 6350,
+   "sha256": "ea208238e8a2af0b3e6d444d9c9559f22c46e933825d231df9fd468b5cd1ccaf",
+   "utc": "2026-12-14T12:16:52.880672+00:00"
+  },
+  "objects/010027247_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0100/010027247/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0100%2F010027247%2F",
+   "bytes": 6711,
+   "sha256": "e3963251cd6e620237186181cfd1a0191ff6e49bde890de02a05dfdc3978daee",
+   "utc": "2026-12-14T12:17:06.342334+00:00"
+  },
+  "objects/010426116.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0104/010426116/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0104%2F010426116%2F",
+   "bytes": 4412,
+   "sha256": "1108e6b4bcf598359c33ce0f7dc0f1cb097c1e6dcdc863ed35f04721b47bdd10",
+   "utc": "2026-12-14T12:16:51.241784+00:00"
+  },
+  "objects/010426116_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0104/010426116/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0104%2F010426116%2F",
+   "bytes": 4655,
+   "sha256": "f94ce342c3c5873f5297b901da855dc0d6bd5d5576243848d3f05cf1a69ec214",
+   "utc": "2026-12-14T12:17:04.784796+00:00"
+  },
+  "objects/010647081.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0106/010647081/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0106%2F010647081%2F",
+   "bytes": 6345,
+   "sha256": "4dca224ec0402ea872e48af9490050982c05cd2d507302a3d1b1ba489d441f25",
+   "utc": "2026-12-14T12:16:42.736342+00:00"
+  },
+  "objects/010647081_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0106/010647081/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0106%2F010647081%2F",
+   "bytes": 6716,
+   "sha256": "bad5929846f4ae670ab9f15ca1c56604b84293adc6bf6d79659564a86baf2721",
+   "utc": "2026-12-14T12:16:56.234608+00:00"
+  },
+  "objects/011013072.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0110/011013072/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0110%2F011013072%2F",
+   "bytes": 5237,
+   "sha256": "f6797f735eb17c181013f3d84304535e0d4faac9b764fc06361594148af7bf2b",
+   "utc": "2026-12-14T12:16:50.573445+00:00"
+  },
+  "objects/011013072_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0110/011013072/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0110%2F011013072%2F",
+   "bytes": 5528,
+   "sha256": "29844b0aef361731f9b648d38c53dc62161b47b0663a045cab23952508bc42bc",
+   "utc": "2026-12-14T12:17:04.157482+00:00"
+  },
+  "objects/011028123.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0110/011028123/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0110%2F011028123%2F",
+   "bytes": 5237,
+   "sha256": "f3360df073455dad034ac4c05528aca858ce2ff9b26a6fdd7d78493893a8ba8a",
+   "utc": "2026-12-14T12:16:48.945298+00:00"
+  },
+  "objects/011028123_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0110/011028123/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0110%2F011028123%2F",
+   "bytes": 5528,
+   "sha256": "f35e6e2bb9bca17e446578d50ed3d176ba4e725ab98f9c7eb1d52bd8c78803b6",
+   "utc": "2026-12-14T12:17:02.441073+00:00"
+  },
+  "objects/011462594.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0114/011462594/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0114%2F011462594%2F",
+   "bytes": 5237,
+   "sha256": "914094ddaf2ff0252b2d64fee2a44df121217df129e5e8a3433d2475629c0af0",
+   "utc": "2026-12-14T12:16:44.308359+00:00"
+  },
+  "objects/011462594_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0114/011462594/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0114%2F011462594%2F",
+   "bytes": 5528,
+   "sha256": "9ce1f6aa14285727c45006f30b97ba3fb3adb77ae1026a8c8ddea55d1bb43d18",
+   "utc": "2026-12-14T12:16:57.808435+00:00"
+  },
+  "objects/012157134.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0121/012157134/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0121%2F012157134%2F",
+   "bytes": 5237,
+   "sha256": "5b67c4eafc703db9f96b67a6f504df5fe3f5f62f7981fdb18ac5951f5018e675",
+   "utc": "2026-12-14T12:16:48.628769+00:00"
+  },
+  "objects/012157134_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0121/012157134/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0121%2F012157134%2F",
+   "bytes": 5528,
+   "sha256": "5f51e9a7096466f5811cf616938bbd836fd4960e2c1bb73e6059c2ab44a50303",
+   "utc": "2026-12-14T12:17:02.141582+00:00"
+  },
+  "objects/012166644.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0121/012166644/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0121%2F012166644%2F",
+   "bytes": 5237,
+   "sha256": "e6c85eab2a5851122379b85f4f40adc010007e2ed292a713e053885fbf1d0384",
+   "utc": "2026-12-14T12:16:45.413560+00:00"
+  },
+  "objects/012166644_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0121/012166644/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0121%2F012166644%2F",
+   "bytes": 5530,
+   "sha256": "b5fed84cbcf4e6310fcfad61876e25b8cefaa37cfeb10136d57ebf0d23053c17",
+   "utc": "2026-12-14T12:16:58.767364+00:00"
+  },
+  "objects/012252040.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0122/012252040/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0122%2F012252040%2F",
+   "bytes": 5237,
+   "sha256": "ff70fbc61694461e3bcf0331cacec874e6ee87150e87bd8e39f7d59806786412",
+   "utc": "2026-12-14T12:16:50.216726+00:00"
+  },
+  "objects/012252040_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0122/012252040/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0122%2F012252040%2F",
+   "bytes": 5528,
+   "sha256": "b5cb9ab089f7e97671209ee4ce8224d77f7c33f28ade8fa9afe1cbf5ad90ada4",
+   "utc": "2026-12-14T12:17:03.820327+00:00"
+  },
+  "objects/012366450.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/lightcurves/0123/012366450/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Flightcurves%2F0123%2F012366450%2F",
+   "bytes": 5237,
+   "sha256": "b14b81c71b8ae5df9235cf3e2c5c2d38363e033ee855ee98a70b8c192db66559",
+   "utc": "2026-12-14T12:16:45.087223+00:00"
+  },
+  "objects/012366450_tpf.xml": {
+   "url": "https://stpubdata.s3.amazonaws.com/",
+   "params": {
+    "list-type": "2",
+    "prefix": "kepler/public/target_pixel_files/0123/012366450/"
+   },
+   "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler%2Fpublic%2Ftarget_pixel_files%2F0123%2F012366450%2F",
+   "bytes": 5528,
+   "sha256": "62b014dc6b4511bccd14498a8e593f957eddcf57157c8c2055860518fb3876f7",
+   "utc": "2026-12-14T12:16:58.455801+00:00"
+  },
+  "static/corners.txt": {
+   "url": "https://archive.stsci.edu/missions/kepler/ffi_footprints/morc_2_ra_dec_4_seasons.txt",
+   "params": null,
+   "request": "https://archive.stsci.edu/missions/kepler/ffi_footprints/morc_2_ra_dec_4_seasons.txt",
+   "bytes": 95055,
+   "sha256": "a30cde059a037b542c08c41e638d1ff8c5705caec804eccc78794c49b8b80829",
+   "utc": "2026-12-14T06:57:43.860400+00:00"
+  },
+  "static/gavo_field0.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.27325,40.123112,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.27325,40.123112,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.03885,40.662689,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.03885,40.662689,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',282.6889,47.971912,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',282.6889,47.971912,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.57825,43.180359,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.57825,43.180359,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.19388,40.495621,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.19388,40.495621,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.6022,39.88271,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.6022,39.88271,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',296.32117,42.855789,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',296.32117,42.855789,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.32922,48.359772,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.32922,48.359772,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.27325%2C40.123112%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.27325%2C40.123112%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.03885%2C40.662689%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.03885%2C40.662689%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.6889%2C47.971912%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.6889%2C47.971912%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.57825%2C43.180359%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.57825%2C43.180359%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.19388%2C40.495621%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.19388%2C40.495621%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.6022%2C39.88271%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.6022%2C39.88271%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.32117%2C42.855789%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.32117%2C42.855789%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.32922%2C48.359772%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.32922%2C48.359772%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 29002,
+   "sha256": "9a6fdb050ae0cda2998abd84d980ef9557225bc5d5d09d59c51ee18cac7cf3e7",
+   "utc": "2026-12-14T12:12:31.158017+00:00"
+  },
+  "static/gavo_field16.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.3024,50.742783,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.3024,50.742783,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.50943,44.342079,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.50943,44.342079,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.948,40.778111,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.948,40.778111,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.91284,43.446911,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.91284,43.446911,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.25525,40.53706,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.25525,40.53706,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.13605,40.899738,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.13605,40.899738,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.44275,49.047989,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.44275,49.047989,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',280.62283,47.28891,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',280.62283,47.28891,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.3024%2C50.742783%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.3024%2C50.742783%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.50943%2C44.342079%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.50943%2C44.342079%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.948%2C40.778111%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.948%2C40.778111%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.91284%2C43.446911%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.91284%2C43.446911%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.25525%2C40.53706%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.25525%2C40.53706%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.13605%2C40.899738%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.13605%2C40.899738%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.44275%2C49.047989%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.44275%2C49.047989%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C280.62283%2C47.28891%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C280.62283%2C47.28891%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 24226,
+   "sha256": "3eadff002ec179b8b6343d9d1c67a4d9d3e3f5bb133ccfff456ccb86d9ec5686",
+   "utc": "2026-12-14T12:12:41.463597+00:00"
+  },
+  "static/gavo_field24.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.97943,45.665031,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.97943,45.665031,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.74191,46.50964,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.74191,46.50964,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.68015,50.707481,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.68015,50.707481,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.6629,44.444279,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.6629,44.444279,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.76892,42.997478,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.76892,42.997478,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.68976,40.40522,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.68976,40.40522,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.72397,47.5854,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.72397,47.5854,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.80814,41.16618,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.80814,41.16618,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.97943%2C45.665031%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.97943%2C45.665031%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.74191%2C46.50964%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.74191%2C46.50964%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.68015%2C50.707481%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.68015%2C50.707481%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.6629%2C44.444279%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.6629%2C44.444279%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.76892%2C42.997478%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.76892%2C42.997478%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C297.68976%2C40.40522%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C297.68976%2C40.40522%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.72397%2C47.5854%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.72397%2C47.5854%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.80814%2C41.16618%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.80814%2C41.16618%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 29444,
+   "sha256": "25f9d08cb00cd19475b6a19009143cc32857cc544f9ecf8e1b1f1016305c5fba",
+   "utc": "2026-12-14T12:12:53.736022+00:00"
+  },
+  "static/gavo_field32.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.7403,46.769772,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.7403,46.769772,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',294.7023,38.762508,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',294.7023,38.762508,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.87564,40.383072,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.87564,40.383072,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.01724,47.381081,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.01724,47.381081,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.62613,42.100899,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.62613,42.100899,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.79346,48.497791,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.79346,48.497791,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.14911,50.711941,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.14911,50.711941,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',293.28473,45.767841,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',293.28473,45.767841,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.7403%2C46.769772%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.7403%2C46.769772%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.7023%2C38.762508%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.7023%2C38.762508%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.87564%2C40.383072%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.87564%2C40.383072%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.01724%2C47.381081%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.01724%2C47.381081%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.62613%2C42.100899%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.62613%2C42.100899%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.79346%2C48.497791%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.79346%2C48.497791%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.14911%2C50.711941%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.14911%2C50.711941%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C293.28473%2C45.767841%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C293.28473%2C45.767841%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 34508,
+   "sha256": "9fbd9df49945aa4bd2c0bcec0250396cfba31feffc085c5bdae2f77f26d2bca4",
+   "utc": "2026-12-14T12:13:03.669506+00:00"
+  },
+  "static/gavo_field48.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.96622,40.717892,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.96622,40.717892,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.32437,46.825939,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.32437,46.825939,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.86984,42.030479,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.86984,42.030479,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.36853,40.548889,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.36853,40.548889,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.76666,50.983311,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.76666,50.983311,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',281.91684,48.550259,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',281.91684,48.550259,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.25378,40.53577,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.25378,40.53577,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.09509,51.05283,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.09509,51.05283,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.96622%2C40.717892%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.96622%2C40.717892%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.32437%2C46.825939%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.32437%2C46.825939%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.86984%2C42.030479%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.86984%2C42.030479%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.36853%2C40.548889%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.36853%2C40.548889%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.76666%2C50.983311%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.76666%2C50.983311%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.91684%2C48.550259%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.91684%2C48.550259%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.25378%2C40.53577%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.25378%2C40.53577%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.09509%2C51.05283%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.09509%2C51.05283%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 21197,
+   "sha256": "771ac74d28cf84865e8bc714e552387ffa7a1eb16a8937a08d116d48ba3619f5",
+   "utc": "2026-12-14T12:13:29.447403+00:00"
+  },
+  "static/gavo_field56.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.08725,45.764511,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.08725,45.764511,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',298.96622,47.551289,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',298.96622,47.551289,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.45532,43.943401,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.45532,43.943401,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',298.42361,47.3218,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',298.42361,47.3218,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.08725%2C45.764511%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.08725%2C45.764511%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.96622%2C47.551289%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.96622%2C47.551289%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.45532%2C43.943401%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.45532%2C43.943401%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.42361%2C47.3218%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C298.42361%2C47.3218%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 18279,
+   "sha256": "97272b8d767bd438f7bdbe6ebd589721a6b2b5abd875bcfba329d93935caf454",
+   "utc": "2026-12-14T12:13:33.676831+00:00"
+  },
+  "static/gavo_field8.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.0192,44.28231,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.0192,44.28231,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',281.06805,46.974682,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',281.06805,46.974682,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.22501,44.85574,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.22501,44.85574,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.40143,49.399551,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.40143,49.399551,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',296.07773,44.361069,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',296.07773,44.361069,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.89673,49.12476,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.89673,49.12476,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.9841,51.134171,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.9841,51.134171,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.81989,44.633179,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.81989,44.633179,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.0192%2C44.28231%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.0192%2C44.28231%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.06805%2C46.974682%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.06805%2C46.974682%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.22501%2C44.85574%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.22501%2C44.85574%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.40143%2C49.399551%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.40143%2C49.399551%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.07773%2C44.361069%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.07773%2C44.361069%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.89673%2C49.12476%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.89673%2C49.12476%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.9841%2C51.134171%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.9841%2C51.134171%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.81989%2C44.633179%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.81989%2C44.633179%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 27698,
+   "sha256": "493b0e225b195ffae84d4238dc0a0d5c7ed8d49de2e1d5240fa05ea2ca94da7f",
+   "utc": "2026-12-14T12:12:35.982111+00:00"
+  },
+  "static/gavo_sub40_0.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.11566,48.58947,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.11566,48.58947,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.72382,42.807259,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.72382,42.807259,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.36276,39.274158,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.36276,39.274158,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.11566%2C48.58947%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.11566%2C48.58947%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.72382%2C42.807259%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.72382%2C42.807259%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.36276%2C39.274158%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.36276%2C39.274158%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 9908,
+   "sha256": "22533025b803cf67bfc864ef95e03e879b06ba6ae42c13607cbb0c5862860f7f",
+   "utc": "2026-12-14T12:13:07.302975+00:00"
+  },
+  "static/gavo_sub40_3.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.94318,43.46526,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.94318,43.46526,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.18457,49.60075,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.18457,49.60075,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.25699,48.632751,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.25699,48.632751,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C297.94318%2C43.46526%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C297.94318%2C43.46526%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.18457%2C49.60075%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.18457%2C49.60075%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.25699%2C48.632751%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.25699%2C48.632751%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 12370,
+   "sha256": "a54a6271ca46c171bbe2b35cbb41d6fd61ae0e968b68423363ba07d9ca3235bf",
+   "utc": "2026-12-14T12:13:15.109081+00:00"
+  },
+  "static/gavo_sub40_6.csv": {
+   "url": "https://dc.g-vo.org/tap/sync",
+   "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.07822,39.887589,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.07822,39.887589,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.61325,42.210758,0.013)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.61325,42.210758,0.07))))",
+    "MAXREC": "7500"
+   },
+   "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.07822%2C39.887589%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.07822%2C39.887589%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.61325%2C42.210758%2C0.013%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.61325%2C42.210758%2C0.07%29%29%29%29&MAXREC=7500",
+   "bytes": 10975,
+   "sha256": "5df4b2ea38bd0eb685327c48432087bfa4c0924d656bedd7c53893b45ddc271b",
+   "utc": "2026-12-14T12:13:22.277525+00:00"
+  },
+  "static/mast_tic_0.json": {
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "params": {
+    "request": "{\"service\":\"Mast.Catalogs.Filtered.Tic\",\"params\":{\"columns\":\"ID,GAIA,TWOMASS,Teff,rad,mass,lum,plx,Tmag,e_Teff,e_rad,e_mass,e_lum,contratio\",\"filters\":[{\"paramName\":\"ID\",\"values\":[\"121947405\",\"122295332\",\"48189085\",\"159443905\",\"258348671\",\"120902605\",\"272374497\",\"424864607\",\"159578954\",\"123227386\",\"159304012\",\"27457102\",\"272174256\",\"405685002\",\"27686925\",\"63010689\",\"27454768\",\"159441702\",\"120419414\",\"158630073\",\"237159105\",\"120767667\",\"424867024\",\"123129242\",\"240179790\"]}]},\"format\":\"json\",\"pagesize\":75,\"page\":1}"
+   },
+   "request": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Filtered.Tic%22%2C%22params%22%3A%7B%22columns%22%3A%22ID%2CGAIA%2CTWOMASS%2CTeff%2Crad%2Cmass%2Clum%2Cplx%2CTmag%2Ce_Teff%2Ce_rad%2Ce_mass%2Ce_lum%2Ccontratio%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22ID%22%2C%22values%22%3A%5B%22121947405%22%2C%22122295332%22%2C%2248189085%22%2C%22159443905%22%2C%22258348671%22%2C%22120902605%22%2C%22272374497%22%2C%22424864607%22%2C%22159578954%22%2C%22123227386%22%2C%22159304012%22%2C%2227457102%22%2C%22272174256%22%2C%22405685002%22%2C%2227686925%22%2C%2263010689%22%2C%2227454768%22%2C%22159441702%22%2C%22120419414%22%2C%22158630073%22%2C%22237159105%22%2C%22120767667%22%2C%22424867024%22%2C%22123129242%22%2C%22240179790%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A75%2C%22page%22%3A1%7D",
+   "bytes": 59438,
+   "sha256": "721acfb34ea3742c2d30029d1e424f74b565ce8fab5359b5716bded694d5c40c",
+   "utc": "2026-12-14T12:13:35.648556+00:00"
+  },
+  "static/mast_tic_25.json": {
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "params": {
+    "request": "{\"service\":\"Mast.Catalogs.Filtered.Tic\",\"params\":{\"columns\":\"ID,GAIA,TWOMASS,Teff,rad,mass,lum,plx,Tmag,e_Teff,e_rad,e_mass,e_lum,contratio\",\"filters\":[{\"paramName\":\"ID\",\"values\":[\"279911412\",\"26488284\",\"159107313\",\"164644375\",\"169814869\",\"164557090\",\"121791907\",\"159171791\",\"378084142\",\"122138712\",\"159226354\",\"63370253\",\"26538273\",\"267746513\",\"275574935\",\"350811482\",\"158795482\",\"120822382\",\"273574915\",\"399914240\",\"267545351\",\"138971650\",\"158793450\",\"120419347\",\"158414325\"]}]},\"format\":\"json\",\"pagesize\":75,\"page\":1}"
+   },
+   "request": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Filtered.Tic%22%2C%22params%22%3A%7B%22columns%22%3A%22ID%2CGAIA%2CTWOMASS%2CTeff%2Crad%2Cmass%2Clum%2Cplx%2CTmag%2Ce_Teff%2Ce_rad%2Ce_mass%2Ce_lum%2Ccontratio%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22ID%22%2C%22values%22%3A%5B%22279911412%22%2C%2226488284%22%2C%22159107313%22%2C%22164644375%22%2C%22169814869%22%2C%22164557090%22%2C%22121791907%22%2C%22159171791%22%2C%22378084142%22%2C%22122138712%22%2C%22159226354%22%2C%2263370253%22%2C%2226538273%22%2C%22267746513%22%2C%22275574935%22%2C%22350811482%22%2C%22158795482%22%2C%22120822382%22%2C%22273574915%22%2C%22399914240%22%2C%22267545351%22%2C%22138971650%22%2C%22158793450%22%2C%22120419347%22%2C%22158414325%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A75%2C%22page%22%3A1%7D",
+   "bytes": 59619,
+   "sha256": "fb7d3e2a94ec6fb233be80576e1d107f7b8be0abbb3a56d0d20b2d56b8bf1284",
+   "utc": "2026-12-14T12:13:36.477885+00:00"
+  },
+  "static/mast_tic_50.json": {
+   "url": "https://mast.stsci.edu/api/v0/invoke",
+   "params": {
+    "request": "{\"service\":\"Mast.Catalogs.Filtered.Tic\",\"params\":{\"columns\":\"ID,GAIA,TWOMASS,Teff,rad,mass,lum,plx,Tmag,e_Teff,e_rad,e_mass,e_lum,contratio\",\"filters\":[{\"paramName\":\"ID\",\"values\":[\"164646524\",\"120497179\",\"298787114\",\"48031679\",\"399821046\",\"27398614\",\"271426590\",\"268384686\",\"159442449\",\"273876059\"]}]},\"format\":\"json\",\"pagesize\":75,\"page\":1}"
+   },
+   "request": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Filtered.Tic%22%2C%22params%22%3A%7B%22columns%22%3A%22ID%2CGAIA%2CTWOMASS%2CTeff%2Crad%2Cmass%2Clum%2Cplx%2CTmag%2Ce_Teff%2Ce_rad%2Ce_mass%2Ce_lum%2Ccontratio%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22ID%22%2C%22values%22%3A%5B%22164646524%22%2C%22120497179%22%2C%22298787114%22%2C%2248031679%22%2C%22399821046%22%2C%2227398614%22%2C%22271426590%22%2C%22268384686%22%2C%22159442449%22%2C%22273876059%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A75%2C%22page%22%3A1%7D",
+   "bytes": 26502,
+   "sha256": "7a0f3319235ce99c322bd36713dd91deae3930f5582bec424d398d413f6d4c5c",
+   "utc": "2026-12-14T12:13:37.074358+00:00"
+  },
+  "static/vzc_0_1.tsv": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+   "params": {
+    "-source": "J/A+A/696/A243/tablea1",
+    "-out": "KIC,GaiaDR3,TIC,2MASS,plxc,e_plxc,Gmag,BP-RP,G0MAG,BP-RP0,e_G0MAG,e_BP-RP0,ExtA0,FlagCMD,ProbCMD,FlQualcuts,RUWE,FlRUWE,FlRVvar,FlNSS,FlEBKepler,FlEBGaia,FlGaiaVarBin,FlWDS,FlBinUnion,FlPhotVar,PhotVClass,_RA,_DE",
+    "-out.max": 250,
+    "KIC": "5002836,5442725,10647081,7523710,5252367,4731525,7298281,10921076,8297629,9991488,8685007,11462594,8377909,11339795,12366450,8560092,12166644,8362005,5514976,7742951,5340107,5603484,11298135,10185748,9221091,9758864,12159633,8425062,7341653,5298911,10388259,5867094,9885985,3658619,5180528,10269616,6694166,10975568,12157134,9284403,11028123,7272373,4140528,7773724,11602629,11070966,4758956,6767424,5515000,9942242,6584500,5344559,12252040,11013072,5344350,12314163,9289250,10426116,8093813,10293445"
+   },
+   "request": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F696%2FA243%2Ftablea1&-out=KIC%2CGaiaDR3%2CTIC%2C2MASS%2Cplxc%2Ce_plxc%2CGmag%2CBP-RP%2CG0MAG%2CBP-RP0%2Ce_G0MAG%2Ce_BP-RP0%2CExtA0%2CFlagCMD%2CProbCMD%2CFlQualcuts%2CRUWE%2CFlRUWE%2CFlRVvar%2CFlNSS%2CFlEBKepler%2CFlEBGaia%2CFlGaiaVarBin%2CFlWDS%2CFlBinUnion%2CFlPhotVar%2CPhotVClass%2C_RA%2C_DE&-out.max=250&KIC=5002836%2C5442725%2C10647081%2C7523710%2C5252367%2C4731525%2C7298281%2C10921076%2C8297629%2C9991488%2C8685007%2C11462594%2C8377909%2C11339795%2C12366450%2C8560092%2C12166644%2C8362005%2C5514976%2C7742951%2C5340107%2C5603484%2C11298135%2C10185748%2C9221091%2C9758864%2C12159633%2C8425062%2C7341653%2C5298911%2C10388259%2C5867094%2C9885985%2C3658619%2C5180528%2C10269616%2C6694166%2C10975568%2C12157134%2C9284403%2C11028123%2C7272373%2C4140528%2C7773724%2C11602629%2C11070966%2C4758956%2C6767424%2C5515000%2C9942242%2C6584500%2C5344559%2C12252040%2C11013072%2C5344350%2C12314163%2C9289250%2C10426116%2C8093813%2C10293445",
+   "bytes": 33641,
+   "sha256": "30ce2c3235c9f57ab41b69a9de67632811774b9071044dda3ccf7e1128bc013a",
+   "utc": "2026-12-14T12:12:15.876273+00:00"
+  }
+ }
+}

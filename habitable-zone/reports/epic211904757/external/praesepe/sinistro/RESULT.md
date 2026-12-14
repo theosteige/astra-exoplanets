@@ -27,3 +27,8 @@ python3 -B src/epic211_lco_test.py replay "$proof"
 
 The offline replay passed for all 37 images. The independent stellar diagnostic is separate from this replay.
 
+
+## Positive control in another field
+
+A separate [control experiment](../../../../../lcopos/REPORT.md) recovered a known deep planetary transit of WASP-43 b with a five-frame burst and reference observations on six other nights. The visit-blocked depth was 29,601 ± 6,079 ppm against a prediction of 27,589 ppm. Its five matched check stars averaged +5,973 ± 4,303 ppm. This tests bright, deep transits on the same telescope and filter. Camera fa19, the brighter star, a different reduction and a change of focus and binning limit transfer to fl12. The preliminary WASP-52 field saturated and was abandoned at training. A separate offline run verified all 17 stamps and the control outputs.
+

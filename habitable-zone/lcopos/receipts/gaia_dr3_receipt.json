@@ -1,0 +1,10 @@
+{
+  "adql": "SELECT source_id, ra, dec, pmra, pmdec, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_bp_rp_excess_factor, ruwe, astrometric_excess_noise FROM gaia.dr3lite WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 154.9081869, -9.8064431, 0.36)) AND phot_g_mean_mag < 20.5",
+  "bytes": 212216,
+  "end_utc": "2026-12-14T12:15:51Z",
+  "service": "https://dc.g-vo.org/tap/sync",
+  "sha256": "04a5372f49d3bc9d4df8b8ee1abb2af2ed40791deff52518adc1a32bd5f30d76",
+  "start_utc": "2026-12-14T12:15:48Z",
+  "status": 200,
+  "table": "gaia.dr3lite"
+}
