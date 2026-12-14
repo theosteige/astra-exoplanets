@@ -1,0 +1,9 @@
+{
+  "nbytes": 962,
+  "sha256": "335134b9c5373247b46dde82db241e4cff9064fe6613b572e6614ff85629e48f",
+  "sql": "SELECT instrument_name,obs_collection,target_name,count(*) as n,count(distinct floor(t_min-0.5)) as nights,max(t_min)-min(t_min) as span,avg(s_ra) as ra,avg(s_dec) as dec FROM ivoa.ObsCore WHERE dataproduct_type='spectrum' AND calib_level>=2 AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' AND 1=CONTAINS(POINT('ICRS',s_ra,s_dec),CIRCLE('ICRS',199.598,-18.315,0.032)) GROUP BY instrument_name,obs_collection,target_name",
+  "status": 200,
+  "summary": "201b4c3bc3c6ee4d13ffb9a6b92420a10f2a5e99febc2dd756557b16e2d0a132",
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+instrument_name%2Cobs_collection%2Ctarget_name%2Ccount%28%2A%29+as+n%2Ccount%28distinct+floor%28t_min-0.5%29%29+as+nights%2Cmax%28t_min%29-min%28t_min%29+as+span%2Cavg%28s_ra%29+as+ra%2Cavg%28s_dec%29+as+dec+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27spectrum%27+AND+calib_level%3E%3D2+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C199.598%2C-18.315%2C0.032%29%29+GROUP+BY+instrument_name%2Cobs_collection%2Ctarget_name&MAXREC=300",
+  "utc": "2026-12-14T13:49:03.347153+00:00"
+}
