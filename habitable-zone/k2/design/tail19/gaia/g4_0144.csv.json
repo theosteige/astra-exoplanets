@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-14T04:36:14.454466+00:00",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 25000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,pmra_error,pmdec_error,phot_g_mean_mag,phot_rp_mean_mag,bp_rp,ruwe,ipd_frac_multi_peak,teff FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',353.0453727,-4.0226096,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',344.8067421,-1.7937702,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',348.1676195,-6.3431979,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',355.0727733,-3.2600771,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',348.7371062,-7.3953382,0.0183333333))"
+  },
+  "sha256": "b3772fa14db57cab63ced32f6fca696435db2262e73f1b1f70fbc4b15bc7814e",
+  "bytes": 3261,
+  "requested": 5,
+  "received": 17,
+  "with_match": 5
+}
