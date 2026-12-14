@@ -1,0 +1,12 @@
+# Search for weak, repeating signals in the original TESS sample
+
+The original SPOC discovery sectors already contributed to several searches. In this analysis, a new grid search may use them again for exploration. Every reserved sector retains its original assignment, including observations by other pipelines. All attempts at this step are exploratory. Earlier detections, trials and failed follow-ups remain part of the record.
+
+The selection script checks the original split, prior archive enrollments, other search directions and extra FFI reservations. We require isolation beyond 315 arcsec from a potentially exposed neighbor in the audited lists. Prior enrollment in either of two separate velocity campaigns is also excluded by sky position or exact identifier. The sky check is deliberate. For instance, the GJ 3618 identifier in the southern radial velocity table differs from the exact Gaia DR3 number in the TESS roster by 256, despite matching on the sky. The previous project's nearby-star index is a static match list. Its discovery cohorts, processing manifests and surviving measurement records are checked separately. Reserve availability will be re-audited per target before any new measurement.
+
+Each row in the split count table gives stars, original discovery visits, original reserved visits and additional reserved FFI sectors. The seven reference systems are known controls. Their recovery is a sensitivity check only. The cached sample goes first. The other eligible members may follow using the exact signed training files. Positional checks, including against any new reservations made meanwhile, will be repeated as necessary.
+
+Only the original discovery cache is permitted. Rebuilding must recover both the public FITS hashes and the reduced file hash. No new data on reserved visits are permitted by this registration. A separate commit with fixed predictive distributions, signal and mirror tests, eligibility and scoring rules must precede any request for corresponding reserved measurements.
+
+Initial tests will search only the discovery half using a common treatment of dips and brightenings. A full grid over trial periods and phases can recover weak events that never enter a list of strong individual peaks. Results must withstand exact timing and depth fits, data gaps, noise and stellar rotation, the opposite sign, and public priority checks before a spend of the limited independent data. No grid statistic here is a detection significance or validation probability.
+
