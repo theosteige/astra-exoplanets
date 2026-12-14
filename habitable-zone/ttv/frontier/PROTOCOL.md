@@ -1,0 +1,31 @@
+# Prospective Kepler photometry checks
+
+The allocation was independently verified before retrieving any discovery data. Its SHA-256 is d76b9552d6dc9d6d8214b9ad8e3010ba5de95382ae1186a3c7b1def014324389. The corresponding private commit is 6a847fef299b9f3b6730e4581b9831d49dc6750e. Verification was received by 02:42:07 UTC on 14 December 2026. The first discovery request was at 02:42:35 UTC. All 2442 signed training files were checked and archived as SHA-256 receipts. No reserve key is listed in those receipts. Every test requires an additional independent timestamp and separate release.
+
+## Scope and hypotheses
+
+These observations test one weak discovery timing hypothesis per named star. The initial tests are KIC 3545104 with a nominal 22.40455885-day period and KIC 9666798 with a nominal 92.09369510-day period. Each signed file names exactly one target and its quarters. An authorization for one cannot open the other. Never inspect reserve times, pixels or alternate photometry before an independent seal and clearance. Do not change periods, event positions, score definitions or target roles after retrieval. A missing file remains missing. A failure does not permit another test of the same observations. At most six targets from this whole allocation may be opened under the protocol. The phase tail fractions are diagnostics. They are neither formal catalog-wide p-values nor astrophysical false-positive probabilities.
+
+Both trials arose in a large discovery search with comparable or stronger brightening artifacts. Their simulated controls and discovery-only calibrations cannot be counted as independent recoveries. Candidate status would still require independent pixel localization, stellar and dilution checks, binary exclusions and stronger evidence. The public screening found no clear prior report of either signal in the queried records. Direct SciX full-text counts were unavailable at registration. Absence from the indexed web results is inconclusive. The 3545104 field overlaps earlier TESS search directions. No previous 22.4-day dimming there was reported internally. No TESS releases are requested.
+
+## Forecast
+
+Time is BJD TDB minus 2454833. Flux depths are positive for dimmings in parts per million. The stored discovery grid covers one local mode, with 25 period, 21 central-time and nine log-duration values. It spans ±1.05 trial durations of end-to-end drift and ±0.50 durations at the reference epoch. Each discovery segment uses the same observations and weights for all trial shapes. Fit a local quadratic over ±3.7 nominal durations and project out its coefficients. The trial profile is a curved trapezoid averaged over 29.42-minute integrations. The depth prior is positive and locally flat. The profile likelihood includes the positive-depth integral, with weights tempered by 1.35 to reduce sensitivity to a sharply selected optimum. Equal-weight systematic quadrature at 513 fixed quantiles represents the joint clock and duration distribution. Reported moments and uncertainty estimates are conditional on this discovery basin and approximate noise model. They do not marginalize alternative periods, host uncertainty, or unrelated astrophysical explanations.
+
+For every event, average the 513 predicted shapes before fitting the test depth. This rule keeps the joint timing uncertainty in the primary template without fitting the test clock. The nominal discovery period, phase and duration supply a mandatory separate fixed-template sensitivity check. events.csv lists discovery-derived predictions only. A listed time does not imply actual observational coverage.
+
+## Measurements and score
+
+Only the signed long-cadence keys may be requested. Verify size, identity, time scale, archive release and FITS checksums before using the numerical arrays. Keep quality-zero measurements with finite timestamps, SAP and PDCSAP flux. Use the untouched target time values. Normalize each quarter by the median, comparing PDCSAP with SAP scaled by the archive crowding factor. Limit isolated single-cadence excursions of either sign at 6.5 differenced-noise scales. Reject a quarter with insufficient valid data. The exact rules are in verify_score.py.
+
+In each trial window project out local quadratic terms over ±3.15 nominal durations and fit the integrated shape. Require observations on both sides and coverage of more than 52% of the expected template area. Empirically estimate per-quarter matched-filter scale from the off-phase windows and inflate uncertainties for excess local residuals. Sum the projected numerators and information across the valid events to obtain the fitted depth and its signed score. Evaluate 4096 uniformly spaced phase shifts, discarding offsets within 5.5 nominal durations of the center. Keep the secondary half-period check separate. Use plus-one tail fractions for equal or larger dimmings and opposite-sign excursions. All phase controls keep the fixed period and the discovery-predicted uncertainty templates.
+
+The primary test requires at least three usable events in two distinct quarters and 1200 valid off-phase trials. Otherwise report insufficient coverage. All of the following must hold for the status **recovered for follow-up**.
+
+* Integrated primary score at least 4.0, with dimming phase tail fraction at most 0.003 and opposite-sign fraction at most 0.01.
+* SAP integrated score at least 2.5, point template at least 3.0 and wider ±4.0-duration baseline at least 2.5. All three variants must meet the coverage rule.
+* Depth within three combined discovery and test standard errors. At least half the events individually dim.
+* Score at least 1.8 after omitting any one event and at least 1.0 after omitting any whole quarter.
+* Absolute odd/even score below 3.5 if each class has at least two events. Absolute secondary score below 3.5 if the secondary has at least three events.
+
+Missing parity or secondary coverage leaves a validation limitation even if the recovery screen passes. A covered trial failing any criterion is **not recovered**. Positive-control calibrations concern only discovery exposures. The synthetic fixtures use artificial uniform time series and injected signs. A missing result or unsuccessful check cannot be reported as evidence of a planet.
