@@ -1,0 +1,47 @@
+Verified 133 files with test still locked for network access
+Verified 36 C5/C18 PDC receipts and both target FCOR/SFF pairs
+   source  extra  n    depth     err      z  drop
+     FCOR  False  4 1465.528 203.565  7.199 5.861
+     FCOR   True  1 1501.563 514.904  2.916   NaN
+      PDC  False  4  869.118 308.498  2.817 1.228
+      PDC   True  1  182.175 680.880  0.268   NaN
+      SFF  False  4 1557.513 269.007  5.790 4.010
+      SFF   True  1 -522.579 731.884 -0.714   NaN
+raw_tight  False  4 1531.264 259.847  5.893 4.437
+raw_tight   True  1 1358.833 639.252  2.126   NaN
+ raw_wide  False  4 1494.356 262.626  5.690 4.115
+ raw_wide   True  1 1286.877 637.389  2.019   NaN
+source model   mask        ess        parameter        lo95        lo68      median        hi68        hi95
+  FCOR  line common 842.744516       epoch_bkjd 2327.801778 2327.808436 2327.814474 2327.821318 2327.828886
+  FCOR  line common 842.744516         period_d   43.876903   43.877346   43.877733   43.878063   43.878412
+  FCOR  line common 842.744516       duration_d    0.069745    0.080832    0.094385    0.112340    0.132917
+  FCOR  line common 842.744516 ingress_fraction    0.040120    0.077060    0.169786    0.276938    0.335472
+  FCOR  line common 842.744516        depth_ppm  988.620770 1185.846992 1395.741114 1622.886830 1844.017840
+ half_index  campaign     class_  nominal_bkjd  timing_sigma_min        lo95        lo68      median        hi68        hi95
+         43        16 short_only   3271.188849          7.700479 3271.174518 3271.180723 3271.185792 3271.190610 3271.195812
+         44        16     shared   3293.127874          7.859095 3293.113190 3293.119549 3293.124708 3293.129511 3293.134858
+         45        16 short_only   3315.066898          8.023949 3315.051770 3315.058242 3315.063556 3315.068453 3315.073930
+         46        16     shared   3337.005923          8.194666 3336.990276 3336.996929 3337.002400 3337.007434 3337.013043
+   source model   mask usable  blackout  ln_short_over_long  ln_reverse
+     FCOR  line common     51       0.1            4.559680   -2.301025
+      SFF  line common     51       0.1           -1.061677   -0.651020
+      PDC  line common     51       0.1           -0.835256   -1.786565
+ raw_wide  line common     51       0.1            2.446841   -2.278062
+raw_tight  line common     51       0.1            2.605963   -2.280666
+ offset  sign truth                 outcome  long_dip  short_dip  standard_ratio
+  -1.77     0  flat                    miss     0.515      0.250          -4.326
+  -1.77     1  long recovery at full period     5.238      3.456          -4.534
+  -1.77    -1  long                    miss    -4.170     -2.914          -4.489
+  -1.77     1 short recovery at half period     5.206      6.610          12.226
+  -1.77    -1 short                    miss    -4.163     -6.058          -4.605
+   0.30     0  flat                coverage     1.166      1.788          -0.101
+   0.30     1  long                coverage     5.233      4.209          -1.384
+   0.30    -1  long                coverage    -2.869     -0.621          -1.316
+   0.30     1 short                coverage     5.197      7.697          25.114
+   0.30    -1 short                coverage    -2.868     -4.104          -4.605
+   2.18     0  flat                coverage     0.009     -0.077           0.000
+   2.18     1  long                coverage     3.036      1.849           0.000
+   2.18    -1  long                coverage    -3.005     -2.010           0.000
+   2.18     1 short                coverage     3.018      4.163           0.000
+   2.18    -1 short                coverage    -2.971     -4.318           0.000
+Verified 133 files with test still locked for network access
