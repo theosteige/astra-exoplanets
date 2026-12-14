@@ -1,0 +1,16 @@
+Checked 8 systems and 8 prior discovery pairs.
+Audited 211331236 4
+Audited 211579112 2
+Audited 211836339 1
+Audited 211840719 1
+Audited 211916756 2
+Audited 212464711 3
+Audited 212662489 2
+Traceback (most recent call last):
+  File "neighbor_aliases.py", line 213, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "neighbor_aliases.py", line 208, in main
+    assert len(DATA['aliases'])==15*11 and len(DATA['alternating'])==3*(3*4*2+95)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
