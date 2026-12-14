@@ -1,0 +1,40 @@
+{
+  "probes": {
+    "simbad_cfa_tap": {
+      "ok": true,
+      "status": 200,
+      "bytes": 188,
+      "error": null,
+      "snippet": "{\"metadata\":[{\"name\":\"main_id\",\"description\":\"Main identifier for an object\",\"datatype\":\"CHAR\",\"arraysize\":\"*\",\"ucd\":\"meta.id;meta.main\",\"utype\":\"mango:MangoObject.identifier\"}],\"data\":[]}"
+    },
+    "vizier_cfa_asu": {
+      "ok": true,
+      "status": 200,
+      "bytes": 2235,
+      "error": null,
+      "snippet": "# #   VizieR Astronomical Server vizier.cfa.harvard.edu #    Date: 2026-12-14T11:13:52 [V7.6.1] #   In case of problem, please report to:\tcds-question@unistra.fr # # #Coosys\tJ2000:\teq_FK5 J2000 #INFO\tservice_protocol=ASU\t  IVOID of the prot"
+    },
+    "vizier_cds_tap": {
+      "ok": false,
+      "status": null,
+      "bytes": 0,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='tapvizier.cds.unistra.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+table_name+FROM+TAP_SCHEMA.tables+WHERE+table_name+%3D+%27I%2F355%2Fgaiadr3%27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='tapvizier.cds.unistra.fr', port=443) at 0x10b1cdd00>, 'Connection to tapvizier.cds.unistra.fr timed out. (connect timeout=45)'))",
+      "snippet": ""
+    },
+    "zenodo_api": {
+      "ok": true,
+      "status": 200,
+      "bytes": 445,
+      "error": null,
+      "snippet": "{\"hits\": {\"hits\": [], \"total\": 0}, \"aggregations\": {\"publication_date\": {\"buckets\": [], \"label\": \"Publication date\"}, \"access_status\": {\"buckets\": [], \"label\": \"Access status\"}, \"resource_type\": {\"buckets\": [], \"label\": \"Resource types\"}, \""
+    },
+    "crossref_api": {
+      "ok": true,
+      "status": 200,
+      "bytes": 197,
+      "error": null,
+      "snippet": "{\"status\":\"ok\",\"message-type\":\"work-list\",\"message-version\":\"1.0.0\",\"message\":{\"facets\":{},\"total-results\":0,\"items\":[],\"items-per-page\":1,\"query\":{\"start-index\":0,\"search-terms\":\"\\\"211401870\\\"\"}}}"
+    }
+  },
+  "forbidden_host_guard_ok": true
+}

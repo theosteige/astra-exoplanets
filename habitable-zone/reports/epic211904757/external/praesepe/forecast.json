@@ -1,0 +1,105 @@
+{
+  "utc": "2026-12-14T11:40:45.485696+00:00",
+  "inputs": {
+    "src/epic211_praesepe.py": "59486e954337d050b3c5e3fb6d8dff35364dbd4aa3a9612eea8d12dff96f0c22",
+    "reports/epic211904757/external/praesepe/PLAN.md": "9889f3cfd286a29fa6bbad5666b15829fb74c7ddd4316c285ffca734921875d6",
+    "src/epic211_archive.py": "b563c396de9991ca1f1dfdf7e73ef1b2271e15bc4fb6d0f1eb0ee29bdb5251a3",
+    "src/epic211_infrared_window.py": "718679c3b1508a4b58a5ddf7969516754759ee0be35804eb26e1188c5ab354e8",
+    "k2/findings/secondary/211904757/joint/posterior.csv": "b4c8ec5194a9bb85ae1f125e4702a7531958e3eedd1ba1340b9cba57c000a0d8",
+    "k2/findings/secondary/211904757/old_dip/three/stress_posterior.csv": "9145b5ebadfd2b9d71a76621fbb5595bd59131d86f2752874b73593f0695be33",
+    "praesepe211/REPORT.md": "178406257d698dc7f79d7ae583aa7bf8a0e28a89ab6a8eefb25859dde78c47c7"
+  },
+  "posterior": {
+    "candidate": {
+      "median": [
+        2308.504583251346,
+        26.671524360371727,
+        0.062357633673640125,
+        0.20647624518203023,
+        998.9300234980353
+      ],
+      "sd": [
+        0.0036614651819818337,
+        0.00010491920476574882,
+        0.009727974103540099,
+        0.11167313094706448,
+        105.5491003627457
+      ],
+      "shape": [
+        4096,
+        5
+      ],
+      "samples": "71e3170a249e594d2d64a8933d20c6a2819034ca862ec18114805d79da511715"
+    },
+    "comparison": {
+      "median": [
+        2318.311408205841,
+        75.66519986263631,
+        0.15021824654325247,
+        0.1430975883945184,
+        1220.5987614567225
+      ],
+      "sd": [
+        0.004763676707618038,
+        0.0004541732173398106,
+        0.015681193225963157,
+        0.07494058483904227,
+        108.16972094397168
+      ],
+      "shape": [
+        4096,
+        5
+      ],
+      "samples": "09e292f2a6796002b511cfa2195d3346e0f85ecc2272ecfb5f3092f751986c3a"
+    },
+    "K2-101 b": {
+      "median": [
+        2319.68498732031,
+        14.676243072324128,
+        0.13899999999999998,
+        0.15,
+        749.0
+      ],
+      "sd": [
+        0.0011292787981118282,
+        2.025349581738173e-05,
+        7.438494264988549e-15,
+        1.1574075031717257e-14,
+        0.0
+      ],
+      "shape": [
+        4096,
+        5
+      ],
+      "samples": "40ee5d5d772da00d2dfcb7797c6f559923ad49739cd81464ac9fad20523a96a4"
+    }
+  },
+  "query": [
+    130.146463,
+    18.796941
+  ],
+  "direction": [
+    130.14671082072243,
+    18.796492301973693
+  ],
+  "precision": {
+    "LCO": 1000.0,
+    "PTF": 5000.0
+  },
+  "control": {
+    "name": "K2-101 b",
+    "ra": 130.3439097,
+    "dec": 18.9338205,
+    "period": 14.6762429,
+    "period_err": 2.01e-05,
+    "epoch": 2457152.6849877,
+    "epoch_err": 0.0011205,
+    "t14_hr": 3.336,
+    "depth_ppm": 749.0,
+    "ingress_fraction": 0.15,
+    "random_seed": 101,
+    "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20pscomppars&format=csv",
+    "source_sha": "badb371a007049722a0e076451c84897ebc1b1a2d800f2e4c7aa84c284d8a394"
+  },
+  "scope": "Metadata only"
+}

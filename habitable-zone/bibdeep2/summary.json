@@ -1,0 +1,386 @@
+{
+  "scope": "Static metadata ONLY; C5+C18 ONLY; strictly blind to C16, TESS exposures/periods/TCEs, images, flux series, transit times, spectra, velocities. No confirmation/validation conclusions.",
+  "compliance": {
+    "total_http_requests": 312,
+    "hosts_contacted": {
+      "simbad.cfa.harvard.edu": 9,
+      "vizier.cfa.harvard.edu": 248,
+      "tapvizier.cds.unistra.fr": 1,
+      "zenodo.org": 14,
+      "api.crossref.org": 13,
+      "api.datacite.org": 7,
+      "talk.zooniverse.org": 19,
+      "www.zooniverse.org": 1
+    },
+    "forbidden_host_requests": 0,
+    "c16_campaign_url_queries": 0,
+    "min_interval_per_host_sec": {
+      "simbad.cfa.harvard.edu": 1.152,
+      "vizier.cfa.harvard.edu": 1.15,
+      "tapvizier.cds.unistra.fr": null,
+      "zenodo.org": 1.153,
+      "api.crossref.org": 1.154,
+      "api.datacite.org": 1.156,
+      "talk.zooniverse.org": 1.15,
+      "www.zooniverse.org": null
+    },
+    "rate_limit_ok_le_1ps": true,
+    "total_network_bytes": 2297708,
+    "total_network_mb": 2.298,
+    "network_budget_ok_lt_300mb": true,
+    "disk_free_gib": 12.071,
+    "disk_free_ok_gt_12gib": true,
+    "n_http_failures_logged": 19,
+    "retained_bytes": 515026,
+    "retained_mb": 0.515,
+    "retained_budget_ok_lt_15mb": true
+  },
+  "targets": {
+    "A": {
+      "epic": "211401870",
+      "tid": "396847411",
+      "gaia_dr3": "604768508089852672",
+      "twomass": "2MASS J08562430+1140080",
+      "exploratory_period_d": 19.91412856,
+      "in_simbad_cfa": false,
+      "gaia_static": {
+        "Plx_mas": "8.5031",
+        "e_Plx_mas": "0.0536",
+        "pmRA_masyr": "-2.322",
+        "pmDE_masyr": "82.437",
+        "Gmag": "16.234705",
+        "BP_RP": "2.730670",
+        "M_G": 10.883,
+        "dist_pc": 117.6,
+        "RUWE": "1.004",
+        "epsi": "0.000",
+        "IPDfmp": "0",
+        "NSS": "0",
+        "VarFlag": "NOT_AVAILABLE"
+      },
+      "tic82_Rcont": "0.0597",
+      "gaia_100as_counts": {
+        "total_100as_excl_self": 12,
+        "within_4as": 0,
+        "within_10as": 0,
+        "within_20as": 1,
+        "within_40as": 2,
+        "within_60as": 5
+      },
+      "nearest_gaia_neighbor": {
+        "Source": "604768503794369280",
+        "sep_2016_as": 12.784,
+        "Gmag": "18.426044",
+        "dG": 2.191,
+        "dRP": 2.719,
+        "max_blend_depth_RP": 0.075557
+      },
+      "multiplicity_hits_100as": {
+        "WDS": 0,
+        "Gaia_NSS": 0,
+        "ElBadry2021": 0,
+        "Kervella2022_a3": 0,
+        "comoving_300as": 0
+      },
+      "var_rot_cluster_hits": {
+        "VSX_100as": 0,
+        "Gaia_VEB_100as": 0,
+        "Gaia_VRM_100as": 0,
+        "ZTF_100as": 0,
+        "ATLAS_100as": 0,
+        "CRTS_100as": 0,
+        "Reinhold2020_C5": 0,
+        "Reinhold2020_C18": 0,
+        "OpenClusterMembers_5cats": 0
+      },
+      "kinematic_vs_clusters": {
+        "NGC_2682": {
+          "ang_sep_deg": 1.234,
+          "cluster_rt_deg": 0.59596776,
+          "dPlx_mas": 7.353,
+          "dPM_masyr": 85.78,
+          "cluster_Plx": 1.15008072,
+          "cluster_pmRA": -10.96518353,
+          "cluster_pmDE": -2.90571303
+        },
+        "NGC_2632": {
+          "ang_sep_deg": 8.88,
+          "cluster_rt_deg": 3.27219655,
+          "dPlx_mas": 3.099,
+          "dPM_masyr": 101.09,
+          "cluster_Plx": 5.40414334,
+          "cluster_pmRA": -35.94345088,
+          "cluster_pmDE": -12.90300685
+        }
+      },
+      "k2_c5_c18_prior_art": {
+        "Zink2020_C5_searched_in_table1": true,
+        "Zink2020_C5_table1_Np": "0",
+        "Zink2020_C5_candidates_table3": 0,
+        "HardegreeUllman2020_C5_match": false,
+        "HardegreeUllman2020_C18_match": false,
+        "HardegreeUllman2020_Np": null,
+        "Kruse2019_C5": 0,
+        "Petigura2018_C5": 0,
+        "Barros2016_PC_EB": 0,
+        "Dressing2017": 0,
+        "Mayo2018": 0,
+        "Livingston2018": 0,
+        "Zooniverse_EE_C5_C18": 0,
+        "Zenodo_exact_IDs": 0,
+        "DataCite_exact_IDs": 0,
+        "Crossref_astro_hits": 0
+      },
+      "static_alias_audit": {
+        "P_d": 19.91412856,
+        "harmonics_d": {
+          "P_over_3": 6.638043,
+          "P_over_2": 9.957064,
+          "2P": 39.828257,
+          "3P": 59.742386
+        },
+        "k2_thruster_ratio_P_over_0.2453d": 81.1827,
+        "nearest_thruster_integer_offset": 0.1827,
+        "approx_c5_c18_gap_cycles_N": 55.74,
+        "approx_c5_c18_adjacent_alias_dP_d": 0.35727,
+        "approx_c5_cycles_75d": 3.76,
+        "approx_c18_cycles_51d": 2.55
+      }
+    },
+    "B": {
+      "epic": "212005981",
+      "tid": "197215399",
+      "gaia_dr3": "660867343686543232",
+      "twomass": "2MASS J08524398+2021140",
+      "exploratory_period_d": 19.2083972,
+      "in_simbad_cfa": false,
+      "gaia_static": {
+        "Plx_mas": "8.7207",
+        "e_Plx_mas": "0.0444",
+        "pmRA_masyr": "-60.035",
+        "pmDE_masyr": "-100.163",
+        "Gmag": "15.653233",
+        "BP_RP": "2.649504",
+        "M_G": 10.356,
+        "dist_pc": 114.67,
+        "RUWE": "0.980",
+        "epsi": "0.000",
+        "IPDfmp": "0",
+        "NSS": "0",
+        "VarFlag": "NOT_AVAILABLE"
+      },
+      "tic82_Rcont": "0.0036",
+      "gaia_100as_counts": {
+        "total_100as_excl_self": 12,
+        "within_4as": 0,
+        "within_10as": 0,
+        "within_20as": 0,
+        "within_40as": 2,
+        "within_60as": 4
+      },
+      "nearest_gaia_neighbor": {
+        "Source": "660867378046281344",
+        "sep_2016_as": 30.837,
+        "Gmag": "20.986803",
+        "dG": 5.334,
+        "dRP": 3.941,
+        "max_blend_depth_RP": 0.025837
+      },
+      "multiplicity_hits_100as": {
+        "WDS": 0,
+        "Gaia_NSS": 0,
+        "ElBadry2021": 0,
+        "Kervella2022_a3": 0,
+        "comoving_300as": 0
+      },
+      "var_rot_cluster_hits": {
+        "VSX_100as": 0,
+        "Gaia_VEB_100as": 0,
+        "Gaia_VRM_100as": 0,
+        "ZTF_100as": 0,
+        "ATLAS_100as": 0,
+        "CRTS_100as": 0,
+        "Reinhold2020_C5": 0,
+        "Reinhold2020_C18": 0,
+        "OpenClusterMembers_5cats": 0
+      },
+      "kinematic_vs_clusters": {
+        "NGC_2682": {
+          "ang_sep_deg": 8.542,
+          "cluster_rt_deg": 0.59596776,
+          "dPlx_mas": 7.571,
+          "dPM_masyr": 108.93,
+          "cluster_Plx": 1.15008072,
+          "cluster_pmRA": -10.96518353,
+          "cluster_pmDE": -2.90571303
+        },
+        "NGC_2632": {
+          "ang_sep_deg": 2.989,
+          "cluster_rt_deg": 3.27219655,
+          "dPlx_mas": 3.317,
+          "dPM_masyr": 90.52,
+          "cluster_Plx": 5.40414334,
+          "cluster_pmRA": -35.94345088,
+          "cluster_pmDE": -12.90300685
+        }
+      },
+      "k2_c5_c18_prior_art": {
+        "Zink2020_C5_searched_in_table1": true,
+        "Zink2020_C5_table1_Np": "0",
+        "Zink2020_C5_candidates_table3": 0,
+        "HardegreeUllman2020_C5_match": true,
+        "HardegreeUllman2020_C18_match": true,
+        "HardegreeUllman2020_Np": "0",
+        "Kruse2019_C5": 0,
+        "Petigura2018_C5": 0,
+        "Barros2016_PC_EB": 0,
+        "Dressing2017": 0,
+        "Mayo2018": 0,
+        "Livingston2018": 0,
+        "Zooniverse_EE_C5_C18": 0,
+        "Zenodo_exact_IDs": 0,
+        "DataCite_exact_IDs": 0,
+        "Crossref_astro_hits": 0
+      },
+      "static_alias_audit": {
+        "P_d": 19.2083972,
+        "harmonics_d": {
+          "P_over_3": 6.402799,
+          "P_over_2": 9.604199,
+          "2P": 38.416794,
+          "3P": 57.625192
+        },
+        "k2_thruster_ratio_P_over_0.2453d": 78.3057,
+        "nearest_thruster_integer_offset": 0.3057,
+        "approx_c5_c18_gap_cycles_N": 57.79,
+        "approx_c5_c18_adjacent_alias_dP_d": 0.3324,
+        "approx_c5_cycles_75d": 3.89,
+        "approx_c18_cycles_51d": 2.64
+      }
+    }
+  },
+  "files_relative": {
+    "report": "report.md",
+    "targets_static": "targets_static.json",
+    "gaia_100as_A": "tables/gaia_dr3_100as_A.csv",
+    "gaia_100as_B": "tables/gaia_dr3_100as_B.csv",
+    "urls_log": "urls.jsonl",
+    "sha256_manifest": "SHA256SUMS.txt"
+  },
+  "failures": [
+    {
+      "purpose": "probe:vizier_cds_tap",
+      "host": "tapvizier.cds.unistra.fr",
+      "status": null,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='tapvizier.cds.unistra.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+1+table_name+FROM+TAP_SCHEMA.tables+WHERE+table_name+%3D+%27I%2F355%2Fgaiadr3%27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='tapvizier.cds.unistra.fr', port=443) at 0x10b1cdd00>, 'Connection to tapvizier.cds.unistra.fr timed out. (connect timeout=45)'))"
+    },
+    {
+      "purpose": "readme:J/MNRAS/506/2269",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/A+A/657/A7",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "simbad_ident_like:A",
+      "host": "simbad.cfa.harvard.edu",
+      "status": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='simbad.cfa.harvard.edu', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "purpose": "simbad_ident_like:B",
+      "host": "simbad.cfa.harvard.edu",
+      "status": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='simbad.cfa.harvard.edu', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "purpose": "readme:J/ApJS/224/2",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/ApJS/249/18",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/AJ/156/241",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/ApJS/213/9",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/A+A/635/A43",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/ApJ/842/83",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/ApJ/839/92",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/A+A/673/A114",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/A+A/686/A42",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/A+A/640/A1",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/A+A/628/A66",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "readme:J/ApJ/869/9",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "test_nph_cat",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "purpose": "test_nph_cat",
+      "host": "vizier.cfa.harvard.edu",
+      "status": 404,
+      "error": "HTTP 404"
+    }
+  ]
+}

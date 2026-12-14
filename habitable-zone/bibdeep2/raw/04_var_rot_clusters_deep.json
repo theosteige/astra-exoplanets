@@ -1,0 +1,202 @@
+{
+  "targets": {
+    "A": {
+      "ps1_15as": [],
+      "elbadry2021_100as": [],
+      "kervella2022_a3_100as": [],
+      "vsx_100as": [],
+      "gaia_vclassre_100as": [
+        {
+          "_r": "99.002",
+          "Source": "604768091477499776",
+          "Classifier": "nTransits:5+",
+          "Class": "AGN",
+          "ClassSc": "8.8312507e-01"
+        }
+      ],
+      "gaia_veb_100as": [],
+      "gaia_vrm_100as": [],
+      "gaia_vpltrans_100as": [],
+      "ztf_table2_100as": [],
+      "ztf_table3_100as": [],
+      "atlas_100as": [],
+      "crts_100as": [],
+      "reinhold2020_C5_100as": [],
+      "reinhold2020_C18_100as": [],
+      "reinhold2020_epic_C5": [],
+      "reinhold2020_epic_C18": [],
+      "douglas2017_C5_100as": [],
+      "rebull2017_C5_100as": [],
+      "hunt2023_members_100as": [],
+      "hunt2024_members_100as": [],
+      "cg2020_members_100as": [],
+      "lodieu2019_praesepe_100as": [],
+      "gao2018_m67_100as": [],
+      "kinematic_vs_clusters": {
+        "NGC_2682": {
+          "ang_sep_deg": 1.234,
+          "cluster_rt_deg": 0.59596776,
+          "dPlx_mas": 7.353,
+          "dPM_masyr": 85.78,
+          "cluster_Plx": 1.15008072,
+          "cluster_pmRA": -10.96518353,
+          "cluster_pmDE": -2.90571303
+        },
+        "NGC_2632": {
+          "ang_sep_deg": 8.88,
+          "cluster_rt_deg": 3.27219655,
+          "dPlx_mas": 3.099,
+          "dPM_masyr": 101.09,
+          "cluster_Plx": 5.40414334,
+          "cluster_pmRA": -35.94345088,
+          "cluster_pmDE": -12.90300685
+        }
+      }
+    },
+    "B": {
+      "ps1_15as": [],
+      "elbadry2021_100as": [],
+      "kervella2022_a3_100as": [],
+      "vsx_100as": [],
+      "gaia_vclassre_100as": [],
+      "gaia_veb_100as": [],
+      "gaia_vrm_100as": [],
+      "gaia_vpltrans_100as": [],
+      "ztf_table2_100as": [],
+      "ztf_table3_100as": [],
+      "atlas_100as": [],
+      "crts_100as": [],
+      "reinhold2020_C5_100as": [],
+      "reinhold2020_C18_100as": [],
+      "reinhold2020_epic_C5": [],
+      "reinhold2020_epic_C18": [],
+      "douglas2017_C5_100as": [],
+      "rebull2017_C5_100as": [],
+      "hunt2023_members_100as": [],
+      "hunt2024_members_100as": [],
+      "cg2020_members_100as": [],
+      "lodieu2019_praesepe_100as": [],
+      "gao2018_m67_100as": [],
+      "kinematic_vs_clusters": {
+        "NGC_2682": {
+          "ang_sep_deg": 8.542,
+          "cluster_rt_deg": 0.59596776,
+          "dPlx_mas": 7.571,
+          "dPM_masyr": 108.93,
+          "cluster_Plx": 1.15008072,
+          "cluster_pmRA": -10.96518353,
+          "cluster_pmDE": -2.90571303
+        },
+        "NGC_2632": {
+          "ang_sep_deg": 2.989,
+          "cluster_rt_deg": 3.27219655,
+          "dPlx_mas": 3.317,
+          "dPM_masyr": 90.52,
+          "cluster_Plx": 5.40414334,
+          "cluster_pmRA": -35.94345088,
+          "cluster_pmDE": -12.90300685
+        }
+      }
+    }
+  },
+  "cluster_benchmarks": {
+    "NGC_2682": [
+      {
+        "Name": "NGC_2682",
+        "AllNames": "Collinder_204,MWSC_1585,Melotte_94,NGC_2682,OCL_549",
+        "Type": "o",
+        "N": "1844",
+        "RA_ICRS": "132.84984192000",
+        "DE_ICRS": "+11.81745461000",
+        "r50": "0.16999293",
+        "rt": "0.59596776",
+        "pmRA": "-10.96518353",
+        "s_pmRA": "0.18536773",
+        "pmDE": "-2.90571303",
+        "s_pmDE": "0.18722325",
+        "Plx": "1.15008072",
+        "s_Plx": "0.04579123"
+      }
+    ],
+    "NGC_2632": [
+      {
+        "Name": "NGC_2632",
+        "AllNames": "Collinder_189,MWSC_1527,M_44,Melotte_88,NGC_2632,OCL_507,Praesepe",
+        "Type": "o",
+        "N": "1314",
+        "RA_ICRS": "130.08810396000",
+        "DE_ICRS": "+19.66587324000",
+        "r50": "1.01292297",
+        "rt": "3.27219655",
+        "pmRA": "-35.94345088",
+        "s_pmRA": "1.01674879",
+        "pmDE": "-12.90300685",
+        "s_pmDE": "0.86739580",
+        "Plx": "5.40414334",
+        "s_Plx": "0.11169414"
+      }
+    ]
+  },
+  "positive_controls": {
+    "vsx_Algol": {
+      "ok": true,
+      "n_rows": 1,
+      "rows": [
+        {
+          "_r": "0.25",
+          "Name": "bet Per",
+          "Type": "EA/SD",
+          "Period": "2.867343000000"
+        }
+      ]
+    },
+    "rh2020_C5_praesepe": {
+      "ok": true,
+      "n_rows": 4,
+      "rows": [
+        {
+          "_r": "541.21",
+          "EPIC": "211953849",
+          "Campaign": "5",
+          "Prot": "14.73"
+        },
+        {
+          "_r": "514.32",
+          "EPIC": "211954033",
+          "Campaign": "5",
+          "Prot": "3.84"
+        },
+        {
+          "_r": "456.44",
+          "EPIC": "211956059",
+          "Campaign": "5",
+          "Prot": "8.14"
+        }
+      ]
+    },
+    "hunt2023_M67": {
+      "ok": true,
+      "n_rows": 5,
+      "rows": [
+        {
+          "_r": "22.751",
+          "Name": "NGC_2682",
+          "GaiaDR3": "604917732434325248",
+          "Prob": "0.841834512943824498"
+        },
+        {
+          "_r": "16.786",
+          "Name": "NGC_2682",
+          "GaiaDR3": "604917732434252032",
+          "Prob": "1.000000000000000000"
+        },
+        {
+          "_r": "59.842",
+          "Name": "NGC_2682",
+          "GaiaDR3": "604917728138508160",
+          "Prob": "0.946156804675021723"
+        }
+      ]
+    }
+  }
+}

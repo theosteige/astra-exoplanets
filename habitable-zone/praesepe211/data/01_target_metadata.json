@@ -1,0 +1,62 @@
+{
+  "derived_position": {
+    "angular_sep_from_praesepe_center_arcmin": 52.27,
+    "angular_sep_from_praesepe_center_deg": 0.8712,
+    "dDec_deg": -0.8701,
+    "dRA_cosDec_deg": 0.0438,
+    "dec_j2000_deg": 18.79694071468,
+    "praesepe_center_dec_deg": 19.667,
+    "praesepe_center_ra_deg": 130.1,
+    "ra_j2000_deg": 130.14646296539
+  },
+  "generated_utc": "2026-12-14T11:07:42.896458+00:00",
+  "network_bytes_this_script": 7866,
+  "queries": {
+    "sesame_epic": {
+      "status": 200,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame/-oxp/NSV?EPIC+211904757",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Sesame xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n xsi:noNamespaceSchemaLocation=\"https://vizier.cds.unistra.fr/xml/sesame_4x.xsd\">\n<Target option=\"NSV\">\n  <name>EPIC 211904757</name>\n  <!-- Q2037947 #1 -->\n  <INFO> *** NNNothing found *** </INFO>\n</Target>\n</Sesame>\n<!--- ====Done (2026-Dec-14,11:07:55z)==== -->\n"
+    },
+    "vizier_epic": {
+      "rows": [],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F34%2Fepic&-out=ID%2CRAJ2000%2CDEJ2000%2C2MASS%2CUCAC4%2CSDSS%2CObjtype&-out.max=10&ID=211904757"
+    },
+    "vizier_gaia_dr3": {
+      "rows": [
+        {
+          "DEJ2000": "18.79694071468",
+          "DE_ICRS": "+18.79653072647",
+          "Plx": "12.6494",
+          "RAJ2000": "130.14646296539",
+          "RA_ICRS": "130.14668956606",
+          "Source": "660995883467817472",
+          "pmDE": "-92.249",
+          "pmRA": "48.267"
+        }
+      ],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-out=Source%2CRA_ICRS%2CDE_ICRS%2CRAJ2000%2CDEJ2000%2CPlx%2CpmRA%2CpmDE&-out.max=10&Source=660995883467817472"
+    },
+    "vizier_tic82": {
+      "rows": [
+        {
+          "2MASS": "08403514+1847490",
+          "DEJ2000": "+18.79694060201",
+          "GAIA": "660995883467817472",
+          "KIC": "",
+          "RAJ2000": "130.14646388708",
+          "TIC": "175264879",
+          "UCAC4": "544-046594",
+          "WISEA": "J084035.18+184748.0"
+        }
+      ],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-out=TIC%2CRAJ2000%2CDEJ2000%2CGAIA%2C2MASS%2CUCAC4%2CSDSS%2CALLWISE%2CKIC&-out.max=10&TIC=175264879"
+    }
+  },
+  "target_given": {
+    "2MASS": "J08403514+1847490",
+    "EPIC": "211904757",
+    "Gaia_DR3": "660995883467817472",
+    "TIC": "175264879",
+    "approx_G": 14.9
+  }
+}

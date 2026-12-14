@@ -1,0 +1,513 @@
+{
+  "crts_metadata": {
+    "faq": {
+      "excerpt": "The Catalina Surveys Data Release 1 Catalina Surveys Data Release 1 (CS-DR1) --> The Catalina Surveys Data Release 1 (CSDR1) FAQ of the Data Release 1) Why does the object I entered not have Catalina Surveys data? 2) How was the photometry performed? 3) How is the photometry calibrated? 4) How was the photometric uncertainty determined? 5) Why do objects within the same region have different numbers of points? 6) What is the photometry blending flag? 7) How can the photometric accuracy be improved? 8) What is an appropriate reference for Catalina data? 9) How should I acknowledge the use of Catalina data? Why does the object I entered not have Catalina Surveys data? 1) If an object is within 10-15 degrees of the Galactic plane it will not have Catalina Surveys photometry. This is because the fields are too crowded for our survey. 2) If an object is below Dec~-30 degrees or above Dec~65 degress, the area is not covered by the data release. 3) If the object is brighter than V = 12, the object will not have good data as such bright objects saturate in the images we take. This is the case for many, if not most, variable star archetypes (eg. RR Lyr, Beta Lyrae, R Cor Bor, etc.). How was the photometry performed? All Catalina photometry given here was measured using the SExtractor package. As the photometry is apperture-based it allows for both point and extended sources. SExtractor performs well in fields with low source density. In crowded fields, where many sources blended, aperture photometry is inaccurate. For this reason Catalina avoids dense fields near the Galactic plane. How is the photometry calibrated? The Catalina Sky Survey is an NEO survey. Asteroid magnitudes reported by NEO surveys have historically been poor. Survey observations dominate the dataset of observed magnitudes, creating corresponding uncertainties in our understanding of NEO populations as function of H-value. Desiring to address this problem, and mindful that more precise magnitudes could increase the usefulness of our observations for other purposes, we have resolved to improve our photometry. Obtaining good photometry of asteroids is difficult because of the lack of suitable standard stars in any given survey field. Occasionally, images will include a Landolt or Stetson standard field, but often these stars are too bright to use as comparisons. Our unfiltered data further complicates the analysis by introducing color-dependent sources of uncertainty. We assembled a large number of well-distributed comparison stars by constructing a catalog of G0-G8 dwarfs from the large, all-sky 2MASS Point Source Catalog( 1 ). Most asteroids are rather neutral in color, reflecting the light of the Sun with a roughly constant distribution. This fact, combined with the use of solar analogs as comparison stars, can be used to substantially reduce the uncertaintiesof unfiltered photometry. Applying the transformation equations described by Cutri et. al to relate the 2MASS JHK colors to the \"homogenized system\" of Bessel and Brett ( 2 ) provides the transformation to obtain V magnitudes from J, H and K. This allows selection of comparisons from the 2MASS catalog stars that are well matched to the range of colors of asteroids that are likely to dominate our sample. The 2MASS catalog was vetted to select only those objects for which the corrected photometric uncertainty in all bands was ~0.05 magnitudes. This yields a catalog for which most survey images contain between 10 to 100 sui",
+      "status": 200,
+      "url": "http://nesssi.cacr.caltech.edu/DataRelease/FAQ.html"
+    },
+    "img_coverage_form": {
+      "excerpt": "Positional Cone Search The Catalina Surveys CSDR3 Search Service Coordinates: examples Radius: (arcmin Display: DSS None SDSS Database: Photcat Orphancat Advanced parameters Output: HTML ASCII VOTable Format: short long Plot: lightcurves/locations (limit 25) hide Details of the data and service usage .",
+      "status": 200,
+      "url": "http://nunuku.caltech.edu/cgi-bin/getcssconedb_release_imgN.cgi"
+    }
+  },
+  "eso_fors_wfcam_pointings": {
+    "fors1": "dp_id,instrument,prog_id,object,date_obs,exposure,filter_path,ra,dec\nFORS.2000-02-09T02:39:00.816,FORS1,64.S-0201(A),VARIABLE-TARGETS,2000-02-09T02:39:00.815,599.968,R_BESS,130.0875,18.71667\nFORS.2000-02-09T03:01:03.751,FORS1,64.S-0201(A),VARIABLE-TARGETS,2000-02-09T03:01:03.750,599.967,R_BESS,130.0875,18.71667\nFORS.2000-02-09T02:50:02.928,FORS1,64.S-0201(A),VARIABLE-TARGETS,2000-02-09T02:50:02.928,599.977,R_BESS,130.0875,18.71667\n",
+    "wfcam_epochs": "HTTP 400: <?xml version=\"1.0\"?>\r\n<VOTABLE version=\"1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" >\r\n<RESOURCE type='results'>\r\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">1 unresolved identifiers: obs_name [l.1 c.60 - l.1 c.68]!\n  - Unknown column &quot;obs_name&quot; !</INFO></RESOURCE>\r\n</VOTABLE>\r\n"
+  },
+  "generated_utc": "2026-12-14T11:25:53.478911+00:00",
+  "lcogt_paginated": {
+    "groups_by_rlevel_prop_obj": {
+      "RL0|auto_focus|auto_focus|0m4a|rp|10.0": {
+        "count": 1,
+        "instruments": [
+          "sq32"
+        ],
+        "max_date": "2026-03-30T21:17:38.079000Z",
+        "min_date": "2026-03-30T21:17:38.079000Z",
+        "n_nights": 1,
+        "sites": [
+          "tfn"
+        ]
+      },
+      "RL0|auto_focus|auto_focus|0m4b|rp|10.0": {
+        "count": 1,
+        "instruments": [
+          "sq30"
+        ],
+        "max_date": "2025-12-26T12:46:52.577000Z",
+        "min_date": "2025-12-26T12:46:52.577000Z",
+        "n_nights": 1,
+        "sites": [
+          "ogg"
+        ]
+      },
+      "RL91|KEY2017AB-003c|K2-101|1m0a|ip|150.0": {
+        "count": 97,
+        "instruments": [
+          "fl03",
+          "fl05",
+          "fl06",
+          "fl12",
+          "fl15",
+          "fl16"
+        ],
+        "max_date": "2018-02-13T03:30:25.023000Z",
+        "min_date": "2018-02-03T12:08:50.513000Z",
+        "n_nights": 11,
+        "sites": [
+          "coj",
+          "cpt",
+          "elp",
+          "lsc"
+        ]
+      },
+      "RL91|auto_focus|auto_focus|0m4a|rp|10.0": {
+        "count": 1,
+        "instruments": [
+          "sq32"
+        ],
+        "max_date": "2026-03-30T21:17:38.079000Z",
+        "min_date": "2026-03-30T21:17:38.079000Z",
+        "n_nights": 1,
+        "sites": [
+          "tfn"
+        ]
+      }
+    },
+    "pages_fetched": 1,
+    "rlevel91_science_by_ut_date": [
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-03T12:08:50.513000Z",
+        "last_obs": "2018-02-03T12:18:30.793000Z",
+        "n_frames": 4,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "coj"
+        ],
+        "ut_date": "2018-02-03"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-04T03:22:16.971000Z",
+        "last_obs": "2018-02-04T12:33:27.872000Z",
+        "n_frames": 10,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "coj",
+          "lsc"
+        ],
+        "ut_date": "2018-02-04"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-05T12:22:07.195000Z",
+        "last_obs": "2018-02-05T20:53:33.796000Z",
+        "n_frames": 10,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "coj",
+          "cpt"
+        ],
+        "ut_date": "2018-02-05"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-06T12:34:17.935000Z",
+        "last_obs": "2018-02-06T12:47:12.191000Z",
+        "n_frames": 5,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "coj"
+        ],
+        "ut_date": "2018-02-06"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-07T03:47:57.397000Z",
+        "last_obs": "2018-02-07T20:43:16.692000Z",
+        "n_frames": 10,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "cpt",
+          "elp"
+        ],
+        "ut_date": "2018-02-07"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-08T02:19:58.586000Z",
+        "last_obs": "2018-02-08T20:43:40.033000Z",
+        "n_frames": 15,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "coj",
+          "cpt",
+          "lsc"
+        ],
+        "ut_date": "2018-02-08"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-09T02:23:43.934000Z",
+        "last_obs": "2018-02-09T20:35:44.805000Z",
+        "n_frames": 10,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "cpt",
+          "lsc"
+        ],
+        "ut_date": "2018-02-09"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-10T03:36:05.976000Z",
+        "last_obs": "2018-02-10T20:33:06.101000Z",
+        "n_frames": 12,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "coj",
+          "cpt",
+          "lsc"
+        ],
+        "ut_date": "2018-02-10"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-11T02:09:13.642000Z",
+        "last_obs": "2018-02-11T12:23:34.749000Z",
+        "n_frames": 11,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "coj",
+          "elp",
+          "lsc"
+        ],
+        "ut_date": "2018-02-11"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-12T03:46:32Z",
+        "last_obs": "2018-02-12T03:59:25.854000Z",
+        "n_frames": 5,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "lsc"
+        ],
+        "ut_date": "2018-02-12"
+      },
+      {
+        "exptimes": [
+          150.0
+        ],
+        "filters": [
+          "ip"
+        ],
+        "first_obs": "2018-02-13T03:17:32.672000Z",
+        "last_obs": "2018-02-13T03:30:25.023000Z",
+        "n_frames": 5,
+        "objects": [
+          "K2-101"
+        ],
+        "propids": [
+          "KEY2017AB-003c"
+        ],
+        "sites": [
+          "elp"
+        ],
+        "ut_date": "2018-02-13"
+      }
+    ],
+    "total_frames_all_rlevels": 100,
+    "total_rlevel91_science_frames": 97,
+    "truncated": false
+  },
+  "mearth_metadata": {
+    "cfa_DR10/": {
+      "excerpt": "Index of /MEarth/DR10 Index of /MEarth/DR10 Name Last modified Size Description Parent Directory &nbsp; - &nbsp; north2011-2020/ 30-Aug-2021 09:07 - &nbsp; south2014-2020/ 30-Aug-2021 09:07 - &nbsp;",
+      "status": 200
+    },
+    "cfa_DR10/mearth2011-2020/": {
+      "excerpt": "404: File Not Found Skip to main content area CfA Home HCO Home SAO Home Donate Configure Configure block Edit skin Enter your keywords View the results at Google , or enable JavaScript to view them here. About Welcome to CfA CfA History SAO History Contact Us Prizes and Awards Research Our Solar System Stars, Planets and Origins Galaxies Cosmology Laboratory Astrophysics Extreme Astrophysics Education &amp; Outreach Facilities Staff Locations Ground-Based Telescopes Space-Based Telescopes Centers Engineering, IT, Library Opportunities SAO Employment Visiting Scientists Postdoctoral Fellowship",
+      "status": 404
+    },
+    "cfa_DR7/": {
+      "excerpt": "Index of /MEarth/DR7 Index of /MEarth/DR7 Name Last modified Size Description Parent Directory &nbsp; - &nbsp; north2011-2017/ 18-Jul-2018 10:08 - &nbsp; processing/ 18-Jul-2018 10:07 - &nbsp; south2014-2017/ 18-Jul-2018 10:06 - &nbsp;",
+      "status": 200
+    },
+    "cfa_DR8/": {
+      "excerpt": "Index of /MEarth/DR8 Index of /MEarth/DR8 Name Last modified Size Description Parent Directory &nbsp; - &nbsp; north2011-2018/ 02-Jul-2019 11:33 - &nbsp; south2014-2018/ 02-Jul-2019 11:33 - &nbsp;",
+      "status": 200
+    },
+    "cfa_DR9/": {
+      "excerpt": "Index of /MEarth/DR9 Index of /MEarth/DR9 Name Last modified Size Description Parent Directory &nbsp; - &nbsp; north2011-2019/ 08-Jul-2020 09:12 - &nbsp; south2014-2019/ 16-Jul-2020 17:00 - &nbsp;",
+      "status": 200
+    },
+    "dataverse_datasets": [
+      {
+        "description": "The 2020 Census Redistricting Data (P.L. 94-171) Noisy Measurement File (NMF) is an intermediate output of the 2020 Census Disclosure Avoidance System (DAS) TopDown Algorithm (TDA) (as described in Abowd, J. et al [2022] https://doi.org/10.1162/99608f92.529e3cb9, and implemented in https://github.com/uscensusbureau/DAS_2020_Redistricting_Production_Code). The 2020 Redistricting NMF was an intermed",
+        "global_id": "doi:10.7910/DVN/5LAVKV",
+        "name": "2020 Census Redistricting Data (P.L. 94-171) Noisy Measurement File",
+        "published_at": "2023-09-15T14:20:37Z",
+        "url": "https://doi.org/10.7910/DVN/5LAVKV"
+      },
+      {
+        "description": "The 2010 Census Production Settings Redistricting Data (P.L. 94-171) Demonstration NoisyMeasurement File (2023-04-03) is an intermediate output of the 2020 Census Disclosure Avoidance System (DAS) TopDown Algorithm (TDA) (as described in Abowd, J. et al [2022] https://doi.org/10.1162/99608f92.529e3cb9 , and implemented in https://github.com/uscensusbureau/DAS_2020_Redistricting_Production_Code). T",
+        "global_id": "doi:10.7910/DVN/1OR2A6",
+        "name": "2010 Census Production Settings Redistricting Data (P.L. 94-171) Demonstration Noisy Measurement File (2023-04-03)",
+        "published_at": "2023-11-10T15:09:12Z",
+        "url": "https://doi.org/10.7910/DVN/1OR2A6"
+      },
+      {
+        "description": "README for the MASSES Full Data Release",
+        "global_id": "doi:10.7910/DVN/N5ISPG",
+        "name": "Top Level README - MASSES Full Data Release",
+        "published_at": "2019-11-19T20:33:52Z",
+        "url": "https://doi.org/10.7910/DVN/N5ISPG"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for B1-bN (B1bN)",
+        "global_id": "doi:10.7910/DVN/4H9LQJ",
+        "name": "B1-bN, uv data",
+        "published_at": "2019-11-19T16:51:34Z",
+        "url": "https://doi.org/10.7910/DVN/4H9LQJ"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for SVS 13C (SVS13C).",
+        "global_id": "doi:10.7910/DVN/8VIG6F",
+        "name": "SVS 13C, uv data",
+        "published_at": "2019-11-11T04:36:44Z",
+        "url": "https://doi.org/10.7910/DVN/8VIG6F"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for L1448IRS2E (L1448-IRS2E, L1448IRS2E)",
+        "global_id": "doi:10.7910/DVN/DD8CAU",
+        "name": "L1448 IRS2E, uv data",
+        "published_at": "2019-11-19T16:49:20Z",
+        "url": "https://doi.org/10.7910/DVN/DD8CAU"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for L1451-MMS (L1451MMS, L1451 MMS, L1451-mm)",
+        "global_id": "doi:10.7910/DVN/KOVJO3",
+        "name": "L1451-MMS, uv data",
+        "published_at": "2019-11-19T16:47:41Z",
+        "url": "https://doi.org/10.7910/DVN/KOVJO3"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-57",
+        "global_id": "doi:10.7910/DVN/WGPGM7",
+        "name": "Per-emb-57, uv data",
+        "published_at": "2019-11-19T17:12:47Z",
+        "url": "https://doi.org/10.7910/DVN/WGPGM7"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-17 (Per17)",
+        "global_id": "doi:10.7910/DVN/CDK0FR",
+        "name": "Per-emb-17, uv data",
+        "published_at": "2019-11-19T19:44:57Z",
+        "url": "https://doi.org/10.7910/DVN/CDK0FR"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-30 (Per30)",
+        "global_id": "doi:10.7910/DVN/HUA2B9",
+        "name": "Per-emb-30, uv data",
+        "published_at": "2019-11-19T19:21:49Z",
+        "url": "https://doi.org/10.7910/DVN/HUA2B9"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-39 (Per39)",
+        "global_id": "doi:10.7910/DVN/LTUB0A",
+        "name": "Per-emb-39, uv data",
+        "published_at": "2019-11-19T18:49:39Z",
+        "url": "https://doi.org/10.7910/DVN/LTUB0A"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-6 (Per6)",
+        "global_id": "doi:10.7910/DVN/R5TKZE",
+        "name": "Per-emb-6, uv data",
+        "published_at": "2019-11-19T20:16:00Z",
+        "url": "https://doi.org/10.7910/DVN/R5TKZE"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-64 (Per64)",
+        "global_id": "doi:10.7910/DVN/AIX1U1",
+        "name": "Per-emb-64, uv data",
+        "published_at": "2019-11-19T16:58:28Z",
+        "url": "https://doi.org/10.7910/DVN/AIX1U1"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-60 (Per6)",
+        "global_id": "doi:10.7910/DVN/5G0SDF",
+        "name": "Per-emb-60, uv data",
+        "published_at": "2019-11-19T17:05:47Z",
+        "url": "https://doi.org/10.7910/DVN/5G0SDF"
+      },
+      {
+        "description": "uv (visibility) continuum and spectral line data for Per-emb-45 (Per45)",
+        "global_id": "doi:10.7910/DVN/U2OZ8O",
+        "name": "Per-emb-45, uv data",
+        "published_at": "2019-11-19T17:35:44Z",
+        "url": "https://doi.org/10.7910/DVN/U2OZ8O"
+      }
+    ]
+  },
+  "nea_etss": {
+    "bulk_download": {
+      "excerpt": "Bulk Data Download Home About Us Overview &nbsp; Holdings &nbsp; Exoplanet Counts &nbsp; User Panel &nbsp; FAQ &nbsp; Acknowledgements &nbsp; Privacy Notice Data Planetary Systems &nbsp; Planetary Systems &nbsp; Planetary Systems Composite Data &nbsp; Stellar Hosts &nbsp; Atmospheric Spectroscopy &nbsp; NExoList &nbsp; Microlensing Planets &nbsp; Direct Imaging Planets &nbsp; Transiting Planets &nbsp; Gaia Confirmed Planets Table Kepler &nbsp; KOI (Cumulative List) &nbsp; KOI (All Lists) 0.3\"> &nbsp; Positional Probabilities &nbsp; False Positive Probabilities &nbsp; Certified False Positives &nbsp; Threshold-Crossing Events &nbsp; Completeness and Reliability &nbsp; Simulated Data &nbsp; Kepler Stellar &nbsp; Kepler Confirmed Names Transit Surveys &nbsp; TESS Confirmed Planets &nbsp; TESS Project Candidates &nbsp; K2 Targets &nbsp; K2 Planets and Candidates &nbsp; K2 Confirmed Names &nbsp; CoRot Astero-Seismology &nbsp; CoRoT Exoplanet &nbsp; SuperWASP Light Curves &nbsp; KELT Light Curves &nbsp; KELT Praesepe &nbsp; XO &nbsp; HATNet &nbsp; Cluster &nbsp; TrES Other &nbsp; UKIRT Microlensing Survey &nbsp; MOA Microlensing Survey &nbsp; ROME/REA Microlensing Survey &nbsp; Gliese-Jahreiss Stars &nbsp; HWO ExEP Precursor Science Stars &nbsp; Mission Stars &nbsp; Mission Stars+ExoCat &nbsp; Frontier Development Lab Datasets &nbsp; CUTE Mission &nbsp; ASTERIA Mission &nbsp; Gaia Mission &nbsp; Contributed Data Sets &nbsp; Interactive Tables Search and File Upload &nbsp; &nbsp;&nbsp; Full table display &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; Database search Tools &nbsp; Explore the Archive &nbsp; Interactive Table Search and File Upload &nbsp; Transit and Ephemeris Service &nbsp; Predicted Observables for Exoplanets (POE) &nbsp; Periodogram &nbsp; Confirmed Planets Plotting Tool &nbsp; EXOFAST: Transit and RV Fitting &nbsp; AstroFetch AI &nbsp; Table Access Protocol (TAP) Interface &nbsp; Application Programming Interface (API) &nbsp; Bulk Data Download &nbsp; ExoFOP &nbsp; Pre-generated Plots &nbsp; Published Data Upload Support &nbsp; Documentation Index &nbsp; Kepler Documentation &nbsp; Social Media and Newsletter &nbsp; Contact Us - Downloading Data in Bulk The NASA Exoplanet Archive serves a variety of spectra, time series and other exoplanet-related data, and has generated a set of wget scripts to enable users to download these data in bulk. To use these scripts, you must have wget installed and included in your environment path before executing the scripts. For more information about installing and using wget, please read the wget help page . If you are looking for specific data sets for UKIRT, MOA, or SuperWASP, see their respective bulk data download pages: UKIRT MOA SuperWASP For best performance, do not run more than 4 wget scripts in parallel. Running additional parallel scripts will not decrease the total download duration. Kepler Pipeline Scripts These reports were generated by the Kepler Team during the evaluation of TCEs and KOIs. The Data Validation (DV) reports and the Planet Detection Metrics were produced by the Kepler Pipeline. DV reports are multi-page reports produced for each KIC source with one or more TCEs. DV Summaries are one-page summaries produced for each TCE in each data release. The TCERT reports were used by the Threshold Crossing Event Review Team to vet the pipeline-produced TCEs. Data Set Description Download File wget File Creation Date DV Summaries The Exoplanet Archive serves 34031 Data Validation (DV) Summary Reports for the Q1-Q17 DR25 data release. These are PDF digests containing the most valuable diagnostics for evaluating TCEs and dispositioning them into planet candidates and false positives. (95 GB) wget_DV_SUM.bat 2026-12-11 DV Reports The Exoplanet Archive serves 17229 detailed DV Reports for the Q1-Q17 DR25 data release. These provide the background for the information in the DV Summary Reports and additional analyses. (207 GB) wget_DV_REP.bat 2026-12-11 KOI DV Summaries The Exoplanet Archive serves 9218 Data Validation Summary Reports of TCEs which Kepler Host star have associated Kepler Objects of Interest (KOI). The number of summary reports may not match the total KOI count because not all KOIs have corresponding TCEs. The reports here come from the data release as indicated in the TCE Delivery column listed in the Cumulative KOI Data. (27 GB) wget_KOI_DV_SUM.bat 2026-12-11 KOI DV Reports The Exoplanet Archive serves 8063 detailed DV Reports of TCEs which Kepler ",
+      "length": 13399,
+      "status": 200,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/bulk_data_download/"
+    },
+    "cluster_doc": {
+      "excerpt": "404 Not Found Not Found The requested URL was not found on this server.",
+      "length": 71,
+      "status": 404,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/Cluster.html"
+    },
+    "etss_overview": {
+      "excerpt": "404 Not Found Not Found The requested URL was not found on this server.",
+      "length": 71,
+      "status": 404,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/ETSS_overview.html"
+    },
+    "hatnet_etss_doc": {
+      "excerpt": "404 Not Found Not Found The requested URL was not found on this server.",
+      "length": 71,
+      "status": 404,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/HATNet.html"
+    },
+    "hatnet_index": {
+      "excerpt": "NASA Exoplanet Archive: Exoplanet Transit Survey Service Home About Us Overview &nbsp; Holdings &nbsp; Exoplanet Counts &nbsp; User Panel &nbsp; FAQ &nbsp; Acknowledgements &nbsp; Privacy Notice Data Planetary Systems &nbsp; Planetary Systems &nbsp; Planetary Systems Composite Data &nbsp; Stellar Hosts &nbsp; Atmospheric Spectroscopy &nbsp; NExoList &nbsp; Microlensing Planets &nbsp; Direct Imaging Planets &nbsp; Transiting Planets &nbsp; Gaia Confirmed Planets Table Kepler &nbsp; KOI (Cumulative List) &nbsp; KOI (All Lists) 0.3\"> &nbsp; Positional Probabilities &nbsp; False Positive Probabilities &nbsp; Certified False Positives &nbsp; Threshold-Crossing Events &nbsp; Completeness and Reliability &nbsp; Simulated Data &nbsp; Kepler Stellar &nbsp; Kepler Confirmed Names Transit Surveys &nbsp; TESS Confirmed Planets &nbsp; TESS Project Candidates &nbsp; K2 Targets &nbsp; K2 Planets and Candidates &nbsp; K2 Confirmed Names &nbsp; CoRot Astero-Seismology &nbsp; CoRoT Exoplanet &nbsp; SuperWASP Light Curves &nbsp; KELT Light Curves &nbsp; KELT Praesepe &nbsp; XO &nbsp; HATNet &nbsp; Cluster &nbsp; TrES Other &nbsp; UKIRT Microlensing Survey &nbsp; MOA Microlensing Survey &nbsp; ROME/REA Microlensing Survey &nbsp; Gliese-Jahreiss Stars &nbsp; HWO ExEP Precursor Science Stars &nbsp; Mission Stars &nbsp; Mission Stars+ExoCat &nbsp; Frontier Development Lab Datasets &nbsp; CUTE Mission &nbsp; ASTERIA Mission &nbsp; Gaia Mission &nbsp; Contributed Data Sets &nbsp; Interactive Tables Search and File Upload &nbsp; &nbsp;&nbsp; Full table display &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; Database search Tools &nbsp; Explore the Archive &nbsp; Interactive Table Search and File Upload &nbsp; Transit and Ephemeris Service &nbsp; Predicted Observables for Exoplanets (POE) &nbsp; Periodogram &nbsp; Confirmed Planets Plotting Tool &nbsp; EXOFAST: Transit and RV Fitting &nbsp; AstroFetch AI &nbsp; Table Access Protocol (TAP) Interface &nbsp; Application Programming Interface (API) &nbsp; Bulk Data Download &nbsp; ExoFOP &nbsp; Pre-generated Plots &nbsp; Published Data Upload Support &nbsp; Documentation Index &nbsp; Kepler Documentation &nbsp; Social Media and Newsletter &nbsp; Contact Us - NASA Exoplanet Archive: Exoplanet Transit Survey HATNet Search The NASA Exoplanet Archive provides access to high precision time series photometry from stars observed by various transit survey programs. The data have been donated by astronomers who have sought to search for extra-solar planets via photometric transits of the planets around the host stars. The photometric surveys are typically of specific regions of the sky (e.g., field stars, open clusters, etc). Each survey in the archive has different characteristics (e.g., field location, field size, filters in which time-series photometry was performed, magnitude ranges, etc.). For detailed information about the HATNet dataset, please see the specific holdings page . We recommend the Firefox, Safari or Chrome browsers.&nbsp;&nbsp;IE users may see intermittent query failures, which can be resolved by resubmitting the query. Retrieve Star Light Curve by ID The star IDs for the HATNet dataset(s) are formatted as a seven digit integer prefixed by 'HAT-' and a 3 digit field number: HAT-field-starid. Example: HAT-138-0001727 The ID search is case sensitive. Clear text field Star ID --> Search for Star Light Curves by Constraint Light Curve Filter Constraints Select all &nbsp;&nbsp;&nbsp;&nbsp; Select none Filters I_c Filter R_c Filter Light Curve Photometry Method Select all &nbsp;&nbsp;&nbsp;&nbsp; Select none Photometry Method Aperture Image Subtraction Light Curve Detrending Method Select all &nbsp;&nbsp;&nbsp;&nbsp; Select none Detrending Method EPD Only EPD+TFA Positional Constraints Select all &nbsp;&nbsp;&nbsp;&nbsp; Select none &nbsp;&nbsp;&nbsp;&nbsp; Clear text fields Column Description Min Value Max Value Equinox Output Include Stars with No Value Right Ascension (decimal degrees or sexagesimal) J2000 Declination (decimal degrees or sexagesimal) J2000 Spatial Constraint (Cone and Box Search ) Select all &nbsp;&nbsp;&nbsp;&nbsp; Select none &nbsp;&nbsp;&nbsp;&nbsp; Clear text fields &nbsp;&nbsp;&nbsp;&nbsp; Object Name/Coordinate Search Size (min. 10 arcsec) Unit Mode Add Constraint deg arcmin arcsec Cone Box --> Photometric Constraints Select all &nbsp;&nbsp;&nbsp;&nbsp; Select none &nbsp;&nbsp;&nbsp;&nbsp; Clear text fields Column Description Min Value Max Value Unit Output Include Stars",
+      "length": 5731,
+      "status": 200,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/applications/ETSS/HATNet_index.html"
+    },
+    "keltp_doc": {
+      "excerpt": "404 Not Found Not Found The requested URL was not found on this server.",
+      "length": 71,
+      "status": 404,
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/KELT_Praesepe.html"
+    }
+  },
+  "network_bytes_this_script": 396512,
+  "target_j2000": {
+    "dec_deg": 18.796941,
+    "ra_deg": 130.146463
+  },
+  "vizier_ps1_counts": {
+    "data_lines": [],
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F349%2Fps1&-c=130.146463+%2B18.796941&-c.rs=10&-out=_r%2CobjID%2CRAJ2000%2CDEJ2000%2CEpoch%2CNs%2CNd%2CgN%2CrN%2CiN%2CzN%2CyN&-out.max=5"
+  },
+  "vizier_ukidss_gcs_meta": {
+    "II/319/gcs9": {
+      "data_lines": [],
+      "status": 200
+    },
+    "II/319/las9": {
+      "data_lines": [],
+      "status": 200
+    }
+  }
+}

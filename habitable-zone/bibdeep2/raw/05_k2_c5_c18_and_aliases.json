@@ -1,0 +1,670 @@
+{
+  "extra_schemas": {
+    "V/154/sdss16": {
+      "ok": true,
+      "title": "Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)",
+      "blind_hit": null,
+      "tables": {
+        "V/154/sdss16": [
+          "objID",
+          "RA_ICRS",
+          "DE_ICRS",
+          "fieldID",
+          "mode",
+          "class",
+          "clean",
+          "flags",
+          "upmag",
+          "gpmag",
+          "rpmag",
+          "ipmag",
+          "zpmag",
+          "e_upmag",
+          "e_gpmag",
+          "e_rpmag",
+          "e_ipmag",
+          "e_zpmag",
+          "uPmag",
+          "gPmag"
+        ]
+      }
+    },
+    "II/328/allwise": {
+      "ok": true,
+      "title": "AllWISE Data Release (Cutri+ 2013)",
+      "blind_hit": null,
+      "tables": {
+        "II/328/allwise": [
+          "AllWISE",
+          "RAJ2000",
+          "DEJ2000",
+          "eeMaj",
+          "eeMin",
+          "eePA",
+          "Im",
+          "W1mag",
+          "e_W1mag",
+          "W2mag",
+          "e_W2mag",
+          "W3mag",
+          "e_W3mag",
+          "W4mag",
+          "e_W4mag",
+          "Jmag",
+          "e_Jmag",
+          "Hmag",
+          "e_Hmag",
+          "Kmag"
+        ]
+      }
+    },
+    "J/AJ/154/224": {
+      "ok": true,
+      "title": "Transiting planets in young clusters from K2 (Rizzuto+, 2017)",
+      "blind_hit": null,
+      "tables": {
+        "J/AJ/154/224/table2": [
+          "ID",
+          "EPIC",
+          "RAJ2000",
+          "DEJ2000",
+          "Gmag",
+          "Ksmag",
+          "pmRA",
+          "e_pmRA",
+          "pmDE",
+          "e_pmDE",
+          "plx",
+          "e_plx",
+          "f_plx",
+          "pmRAc",
+          "pmDEc",
+          "Pmemb",
+          "l_Prot",
+          "Prot",
+          "Ref",
+          "Simbad"
+        ],
+        "J/AJ/154/224/Transit": [
+          "Pipeline",
+          "EPIC",
+          "ID",
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "T0",
+          "Depth",
+          "Prot",
+          "Com",
+          "n_Com"
+        ]
+      }
+    },
+    "J/AJ/153/64": {
+      "ok": true,
+      "title": null,
+      "blind_hit": null,
+      "tables": {}
+    },
+    "J/MNRAS/463/1831": {
+      "ok": true,
+      "title": "M67 Kepler/K2 variable stars (Nardiello+, 2016)",
+      "blind_hit": null,
+      "tables": {
+        "J/MNRAS/463/1831/m67-ch13": [
+          "RAJ2000",
+          "DEJ2000",
+          "Kpmag",
+          "Bmag",
+          "Vmag",
+          "Rmag",
+          "Imag",
+          "J2mag",
+          "H2mag",
+          "K2mag",
+          "ID",
+          "pmRA",
+          "pmDEc",
+          "Pmemb"
+        ],
+        "J/MNRAS/463/1831/m67-ch14": [
+          "RAJ2000",
+          "DEJ2000",
+          "Kpmag",
+          "Bmag",
+          "Vmag",
+          "Rmag",
+          "Imag",
+          "J2mag",
+          "H2mag",
+          "K2mag",
+          "ID",
+          "pmRA",
+          "pmDEc",
+          "Pmemb"
+        ],
+        "J/MNRAS/463/1831/var-ch13": [
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "Kpmag",
+          "Bmag",
+          "Vmag",
+          "Rmag",
+          "Imag",
+          "J2mag",
+          "H2mag",
+          "K2mag",
+          "ID",
+          "pmRA",
+          "pmDE",
+          "Pmemb",
+          "ClasK2"
+        ],
+        "J/MNRAS/463/1831/var-ch14": [
+          "RAJ2000",
+          "DEJ2000",
+          "Per",
+          "Kpmag",
+          "Bmag",
+          "Vmag",
+          "Rmag",
+          "Imag",
+          "J2mag",
+          "H2mag",
+          "K2mag",
+          "ID",
+          "pmRA",
+          "pmDE",
+          "Pmemb",
+          "ClasK2"
+        ]
+      }
+    },
+    "J/MNRAS/459/1060": {
+      "ok": true,
+      "title": "M67 variable stars from Kepler/K2-Campaign-5 (Gonzalez, 2016)",
+      "blind_hit": null,
+      "tables": {
+        "J/MNRAS/459/1060/table2": [
+          "EPIC",
+          "IDX",
+          "Class",
+          "Cat",
+          "Period",
+          "FVI",
+          "Std",
+          "Stdc",
+          "RAJ2000",
+          "DEJ2000",
+          "N16",
+          "H16",
+          "SimbadName"
+        ]
+      }
+    }
+  },
+  "targets": {
+    "A": {
+      "sdss16_15as": [
+        {
+          "_r": "12.697",
+          "objID": "1237670673324900474",
+          "RA_ICRS": "134.104892",
+          "DE_ICRS": "+11.668705",
+          "class": "6",
+          "umag": "20.891",
+          "gmag": "19.181",
+          "rmag": "18.337",
+          "imag": "18.017",
+          "zmag": "17.889",
+          "Q": "3"
+        },
+        {
+          "_r": "0.567",
+          "objID": "1237670673324900475",
+          "RA_ICRS": "134.101292",
+          "DE_ICRS": "+11.669064",
+          "class": "6",
+          "umag": "20.684",
+          "gmag": "18.296",
+          "rmag": "16.923",
+          "imag": "15.509",
+          "zmag": "14.768",
+          "Q": "3"
+        },
+        {
+          "_r": "0.567",
+          "objID": "1237670673324900476",
+          "RA_ICRS": "134.101292",
+          "DE_ICRS": "+11.669064",
+          "class": "6",
+          "umag": "20.686",
+          "gmag": "18.296",
+          "rmag": "16.923",
+          "imag": "15.509",
+          "zmag": "14.768",
+          "Q": "3"
+        },
+        {
+          "_r": "12.656",
+          "objID": "1237670673324900477",
+          "RA_ICRS": "134.104880",
+          "DE_ICRS": "+11.668708",
+          "class": "6",
+          "umag": "21.273",
+          "gmag": "19.194",
+          "rmag": "18.359",
+          "imag": "18.041",
+          "zmag": "17.945",
+          "Q": "3"
+        },
+        {
+          "_r": "0.524",
+          "objID": "1237670963772129505",
+          "RA_ICRS": "134.101318",
+          "DE_ICRS": "+11.669051",
+          "class": "6",
+          "umag": "20.807",
+          "gmag": "18.306",
+          "rmag": "16.917",
+          "imag": "15.523",
+          "zmag": "14.761",
+          "Q": "3"
+        },
+        {
+          "_r": "0.502",
+          "objID": "1237670963772129506",
+          "RA_ICRS": "134.101308",
+          "DE_ICRS": "+11.669046",
+          "class": "6",
+          "umag": "20.926",
+          "gmag": "18.307",
+          "rmag": "16.920",
+          "imag": "15.524",
+          "zmag": "14.764",
+          "Q": "3"
+        },
+        {
+          "_r": "12.743",
+          "objID": "1237670963772129511",
+          "RA_ICRS": "134.104905",
+          "DE_ICRS": "+11.668702",
+          "class": "6",
+          "umag": "21.244",
+          "gmag": "19.216",
+          "rmag": "18.373",
+          "imag": "18.075",
+          "zmag": "17.871",
+          "Q": "3"
+        },
+        {
+          "_r": "12.709",
+          "objID": "1237670963772129512",
+          "RA_ICRS": "134.104895",
+          "DE_ICRS": "+11.668697",
+          "class": "6",
+          "umag": "21.347",
+          "gmag": "19.216",
+          "rmag": "18.376",
+          "imag": "18.078",
+          "zmag": "17.889",
+          "Q": "3"
+        },
+        {
+          "_r": "12.735",
+          "objID": "1237671261735944199",
+          "RA_ICRS": "134.104901",
+          "DE_ICRS": "+11.668684",
+          "class": "3",
+          "umag": "21.246",
+          "gmag": "19.244",
+          "rmag": "18.372",
+          "imag": "18.074",
+          "zmag": "17.842",
+          "Q": "3"
+        },
+        {
+          "_r": "0.492",
+          "objID": "1237671261735944201",
+          "RA_ICRS": "134.101297",
+          "DE_ICRS": "+11.669044",
+          "class": "6",
+          "umag": "20.646",
+          "gmag": "18.354",
+          "rmag": "16.922",
+          "imag": "15.523",
+          "zmag": "14.736",
+          "Q": "3"
+        },
+        {
+          "_r": "12.685",
+          "objID": "1237671261735944203",
+          "RA_ICRS": "134.104887",
+          "DE_ICRS": "+11.668683",
+          "class": "6",
+          "umag": "21.450",
+          "gmag": "19.262",
+          "rmag": "18.381",
+          "imag": "18.097",
+          "zmag": "17.876",
+          "Q": "3"
+        },
+        {
+          "_r": "8.872",
+          "objID": "1237671261735944205",
+          "RA_ICRS": "134.103340",
+          "DE_ICRS": "+11.667469",
+          "class": "1",
+          "umag": "24.529",
+          "gmag": "25.594",
+          "rmag": "22.525",
+          "imag": "23.799",
+          "zmag": "23.047",
+          "Q": "3"
+        }
+      ],
+      "allwise_15as": [
+        {
+          "_r": "0.827",
+          "AllWISE": "J085624.31+114008.8",
+          "RAJ2000": "134.1012957",
+          "DEJ2000": "+11.6691367",
+          "W1mag": "12.511",
+          "W2mag": "12.290",
+          "W3mag": "11.814",
+          "W4mag": "8.777",
+          "ccf": "d000",
+          "ex": "0",
+          "qph": "AABU"
+        }
+      ],
+      "barros2016_pc_100as": [],
+      "barros2016_eb_100as": [],
+      "dressing2017_fpp_100as": [],
+      "petigura2018_C5_100as": [],
+      "mayo2018_100as": [],
+      "kruse2019_stars_100as": [],
+      "kruse2019_C5_300as": [],
+      "livingston2018_100as": [],
+      "hardegree_ullman2020_epic_C5": [],
+      "hardegree_ullman2020_epic_C18": [],
+      "nardiello2016_m67_C5_100as": [],
+      "vsx_300as": [
+        {
+          "_r": "217.86",
+          "OID": "4870",
+          "Name": "AM Cnc",
+          "Type": "RRAB/BL",
+          "max": "13.820",
+          "min": "14.770",
+          "Period": "0.558001500000"
+        }
+      ],
+      "gaia_veb_300as": [],
+      "period_alias_hits_300as": []
+    },
+    "B": {
+      "sdss16_15as": [
+        {
+          "_r": "0.575",
+          "objID": "1237667141253202071",
+          "RA_ICRS": "133.183191",
+          "DE_ICRS": "+20.353752",
+          "class": "6",
+          "umag": "20.376",
+          "gmag": "17.681",
+          "rmag": "16.279",
+          "imag": "14.960",
+          "zmag": "14.245",
+          "Q": "3"
+        },
+        {
+          "_r": "0.610",
+          "objID": "1237667141253202072",
+          "RA_ICRS": "133.183190",
+          "DE_ICRS": "+20.353741",
+          "class": "6",
+          "umag": "20.384",
+          "gmag": "17.683",
+          "rmag": "16.281",
+          "imag": "14.961",
+          "zmag": "14.248",
+          "Q": "3"
+        },
+        {
+          "_r": "0.610",
+          "objID": "1237667141253202073",
+          "RA_ICRS": "133.183190",
+          "DE_ICRS": "+20.353741",
+          "class": "6",
+          "umag": "20.384",
+          "gmag": "17.683",
+          "rmag": "16.281",
+          "imag": "14.961",
+          "zmag": "14.248",
+          "Q": "3"
+        },
+        {
+          "_r": "11.275",
+          "objID": "1237667141253202074",
+          "RA_ICRS": "133.182415",
+          "DE_ICRS": "+20.350864",
+          "class": "3",
+          "umag": "24.186",
+          "gmag": "22.452",
+          "rmag": "21.282",
+          "imag": "20.959",
+          "zmag": "20.434",
+          "Q": "3"
+        },
+        {
+          "_r": "0.606",
+          "objID": "1237667255068786900",
+          "RA_ICRS": "133.183194",
+          "DE_ICRS": "+20.353740",
+          "class": "6",
+          "umag": "20.249",
+          "gmag": "17.689",
+          "rmag": "16.279",
+          "imag": "14.944",
+          "zmag": "14.256",
+          "Q": "3"
+        },
+        {
+          "_r": "0.625",
+          "objID": "1237667255068786901",
+          "RA_ICRS": "133.183189",
+          "DE_ICRS": "+20.353737",
+          "class": "6",
+          "umag": "20.249",
+          "gmag": "17.690",
+          "rmag": "16.280",
+          "imag": "14.944",
+          "zmag": "14.257",
+          "Q": "3"
+        },
+        {
+          "_r": "11.223",
+          "objID": "1237667255068787273",
+          "RA_ICRS": "133.182373",
+          "DE_ICRS": "+20.350890",
+          "class": "3",
+          "umag": "25.522",
+          "gmag": "22.106",
+          "rmag": "21.068",
+          "imag": "20.681",
+          "zmag": "20.503",
+          "Q": "3"
+        },
+        {
+          "_r": "10.023",
+          "objID": "1237667255068787717",
+          "RA_ICRS": "133.185989",
+          "DE_ICRS": "+20.352757",
+          "class": "6",
+          "umag": "23.240",
+          "gmag": "24.145",
+          "rmag": "23.415",
+          "imag": "22.297",
+          "zmag": "22.880",
+          "Q": "3"
+        }
+      ],
+      "allwise_15as": [
+        {
+          "_r": "1.213",
+          "AllWISE": "J085243.94+202112.9",
+          "RAJ2000": "133.1830866",
+          "DEJ2000": "+20.3536038",
+          "W1mag": "11.930",
+          "W2mag": "11.748",
+          "W3mag": "11.591",
+          "W4mag": "8.598",
+          "ccf": "0000",
+          "ex": "0",
+          "qph": "AABU"
+        }
+      ],
+      "barros2016_pc_100as": [],
+      "barros2016_eb_100as": [],
+      "dressing2017_fpp_100as": [],
+      "petigura2018_C5_100as": [],
+      "mayo2018_100as": [],
+      "kruse2019_stars_100as": [],
+      "kruse2019_C5_300as": [],
+      "livingston2018_100as": [],
+      "hardegree_ullman2020_epic_C5": [
+        {
+          "Np": "0",
+          "EPIC": "212005981",
+          "Camp": "5",
+          "Gaia": "660867343686543232",
+          "Kpmag": "15.772",
+          "Dist": "114.78"
+        }
+      ],
+      "hardegree_ullman2020_epic_C18": [
+        {
+          "Np": "0",
+          "EPIC": "212005981",
+          "Camp": "18",
+          "Gaia": "660867343686543232",
+          "Kpmag": "15.772",
+          "Dist": "114.78"
+        }
+      ],
+      "nardiello2016_m67_C5_100as": [],
+      "vsx_300as": [
+        {
+          "_r": "257.25",
+          "OID": "3918561",
+          "Name": "Gaia DR3 661618825524139008",
+          "Type": "ROT",
+          "max": "16.040",
+          "min": "16.070",
+          "Period": ""
+        },
+        {
+          "_r": "232.05",
+          "OID": "3918956",
+          "Name": "Gaia DR3 661618791164409088",
+          "Type": "DSCT|GDOR|SXPHE",
+          "max": "11.290",
+          "min": "11.330",
+          "Period": ""
+        }
+      ],
+      "gaia_veb_300as": [],
+      "period_alias_hits_300as": []
+    }
+  },
+  "static_alias_audit": {
+    "A": {
+      "P_d": 19.91412856,
+      "harmonics_d": {
+        "P_over_3": 6.638043,
+        "P_over_2": 9.957064,
+        "2P": 39.828257,
+        "3P": 59.742386
+      },
+      "k2_thruster_ratio_P_over_0.2453d": 81.1827,
+      "nearest_thruster_integer_offset": 0.1827,
+      "approx_c5_c18_gap_cycles_N": 55.74,
+      "approx_c5_c18_adjacent_alias_dP_d": 0.35727,
+      "approx_c5_cycles_75d": 3.76,
+      "approx_c18_cycles_51d": 2.55
+    },
+    "B": {
+      "P_d": 19.2083972,
+      "harmonics_d": {
+        "P_over_3": 6.402799,
+        "P_over_2": 9.604199,
+        "2P": 38.416794,
+        "3P": 57.625192
+      },
+      "k2_thruster_ratio_P_over_0.2453d": 78.3057,
+      "nearest_thruster_integer_offset": 0.3057,
+      "approx_c5_c18_gap_cycles_N": 57.79,
+      "approx_c5_c18_adjacent_alias_dP_d": 0.3324,
+      "approx_c5_cycles_75d": 3.89,
+      "approx_c18_cycles_51d": 2.64
+    }
+  },
+  "positive_controls": {
+    "kruse2019_C5": {
+      "ok": true,
+      "n_rows": 5,
+      "rows": [
+        {
+          "EPIC": "211315836",
+          "C": "5",
+          "Per": "1.38524600",
+          "Rp": "5.010"
+        },
+        {
+          "EPIC": "211319617",
+          "C": "5",
+          "Per": "8.86638000",
+          "Rp": "2.510"
+        },
+        {
+          "EPIC": "211327855",
+          "C": "5",
+          "Per": "1.72397000",
+          "Rp": "1.330"
+        }
+      ]
+    },
+    "petigura2018_C5": {
+      "ok": true,
+      "n_rows": 0,
+      "rows": []
+    },
+    "ps1_60as_diag": {
+      "ok": true,
+      "n_rows": 0,
+      "rows": []
+    },
+    "sdss16_A_diag": {
+      "ok": true,
+      "n_rows": 5,
+      "rows": [
+        {
+          "_r": "12.697",
+          "objID": "1237670673324900474",
+          "class": "6",
+          "gmag": "19.181",
+          "rmag": "18.337"
+        },
+        {
+          "_r": "0.567",
+          "objID": "1237670673324900475",
+          "class": "6",
+          "gmag": "18.296",
+          "rmag": "16.923"
+        }
+      ]
+    }
+  }
+}
