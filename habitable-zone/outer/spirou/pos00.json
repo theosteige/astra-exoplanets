@@ -1,0 +1,8 @@
+{
+  "nbytes": 577,
+  "output": "95936eafbb289054db47f175f31cbd2df757f0697032dc04877c0c6642629c45",
+  "sha256": "724bfedaf21f438023d636ce7d44a3d3a8f874a1a902aff042bd4a5cba4969a8",
+  "status": 200,
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+o.target_name%2C+AVG%28COORD1%28CENTROID%28p.position_bounds%29%29%29+AS+ra_deg%2C+AVG%28COORD2%28CENTROID%28p.position_bounds%29%29%29+AS+dec_deg%2C+COUNT%28DISTINCT+o.obsID%29+AS+n_obs_chk+FROM+caom2.Observation+AS+o+JOIN+caom2.Plane+AS+p+ON+o.obsID+%3D+p.obsID+WHERE+o.collection+%3D+%27CFHT%27+AND+o.instrument_name+%3D+%27SPIRou%27+AND+p.productID+LIKE+%27%25v%27+AND+p.dataRelease+%3C%3D+%272026-12-13%27+AND+o.target_name+IN+%28%27HD++15082%27%2C%27HD+189733%27%2C%2755CncB%27%2C%27TOI-1695%27%2C%27TOI1696%27%2C%27TOI-727%27%2C%27HD+195689%27%2C%27GJ1154%27%2C%27TOI4479%27%2C%27Gl581%27%2C%27K2-33%27%29+GROUP+BY+o.target_name",
+  "utc": "2026-12-14T04:48:19.089993+00:00"
+}
