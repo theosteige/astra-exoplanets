@@ -1,0 +1,7 @@
+# Prospective XP audit
+
+The input and software lock was cb2109122ad221882f81a17df7a6664f666d2e8c5ed3369f308dff6d4726f0f5. Each of the ten checks in audit_gates.json passed on 87/87 usable reference stars. The RP shape map flagged one of each sign. The fixed-direction positive and negative fractions were 0.493% and 0.438%. The trajectory fractions were 0.862% and 0.575%. Repeated directions on a star share the same exposures.
+
+Of 27 external pairs, 23 yielded usable scores. The RP shape detector recovered 14 at the published directed positions, with zero negative detections in those same directions. At 180 degrees from those positions 1 positive and 11 negative peaks passed. Full maps had 16 positive and 11 negative detections. A spectral shift naturally has lobes of opposite sign. This calibration includes the two disputed pairs and covers several colors, bright blends and small separations with imperfect recovery. The negative-control gates in the software are also printed for the known binary sample. A high peak fraction among binaries is expected. Do not use the threshold or these results as a hard contrast curve.
+
+The frozen standalone training code had an erroneous target-ID constant. The real ID 660995883467817472 was excluded by the original input separation. The wrapper verifies the real source is absent from both groups and all decoded learning and audit data. The target was closed throughout this comparison.
