@@ -1,0 +1,1174 @@
+{
+  "fields": [
+    "TIME",
+    "PDCSAP_FLUX",
+    "PDCSAP_FLUX_ERR",
+    "SAP_FLUX",
+    "SAP_FLUX_ERR",
+    "SAP_BKG",
+    "MOM_CENTR1",
+    "MOM_CENTR2",
+    "QUALITY"
+  ],
+  "files": {
+    "IH_PLAN.md": "33c0b2eb1bfae21d01be014a723d90299ded1ea31a59491120ecbcab7e74f626",
+    "XG_PLAN.md": "12122e809503817b511ccfc6fa814c65d652586e50fbf3130ea0f9c5a3c67f64",
+    "cache_review.csv.gz": "413576d54f22976986454bfffd652a3141b59020fba619801ae5bdf75836e159",
+    "co_candidate_counts.py": "6656f61c8bf0c2a9ea444d23d593043c7d6ede18a854baeb3c3bb56b14844895",
+    "co_claims.py": "15a02048b43e18d4269dd838a45c927b7c847c2290fb8372c5b924e64abd7814",
+    "co_counts.py": "530916aea356d45ae3c55eb52e9385be1d43b94181f8fd97f31001b780a9a602",
+    "co_geometry.py": "10128235647575088b80f07bce3d7c19e39861537bad9679a77f604191603371",
+    "co_guard.py": "218cffee600db935bd71a00d95c79841fa7b55784049f10a44e7750eb820fcd6",
+    "co_join.py": "99e9a55952651ae6e0354aae6317846316504414ef6c970fd3367c644b3af4f4",
+    "co_known.py": "82959bb6de7559a89669440ee39720fbeb0a7fb48d74a0c85e126d5042350035",
+    "co_match.py": "46d1c138b25951f16fb5d5f336d2209ec83afa9e5d38b892d6832914bcbefd61",
+    "co_overlap.py": "f37c3b494f80a8e3c538b8aadaf74fae6ecf64f0457f1cb2ade86775c156b16f",
+    "co_query.py": "0dd0c59e462a9f9b2dbe502268a42f895137a612e86442e23e28be240be119cc",
+    "co_safety.py": "ee9836f776b38ac08e067202fc6852105361349a014f2bb8b57e5c00ab28fc3c",
+    "co_time.py": "f8fad4ea11646f2a80a046eab19e0ca9329c52fc06c7d4ebbd346afe7a59c401",
+    "control_corrected_summary.csv": "d057d19b5e3ef34b35dee4649c27c480cd9f4da323e74948542662050f56c3d3",
+    "gx_gcns.py": "904c7ead195bb94f885807d98da6d4bd6228fcab035d7bd09ee04a5d20433d66",
+    "gx_guard.py": "5b9a5a483cb8303497b23ea72008f6fcb7ed4b3574c6cf86f37c1c73aa3ef0b3",
+    "gx_schema.py": "bc37d1cb3d5ed7105b64eb0a67d6619799021af5c86d8f0963d6efa2738d6e9a",
+    "hx_audit.py": "25e3f60ff0e471b8c32881fb53ba57c23f6c574f38bcfdc34595bfcba2806682",
+    "hx_forms.py": "d3aca91b674079a1f977b74c7efa59cf8c611da9511c1090340a802bb1bf5c9e",
+    "hx_guard.py": "a07b479b3a0f0de744406cd702e0ee31fd7dbf930d693f74ff6106658ae9984a",
+    "hx_match.py": "05aa5728a9773ba8711423a1d5523f628268f4fcd2af4f975ed5d30713a7273e",
+    "hx_nights.py": "0d5c1825621bb44b8c287040014b7e1b52588781da09aef9788045111c0f43b4",
+    "hx_power.py": "623899d6a34ad49ee9ab53f4936273d96902b404545791d1b142636837cc2b84",
+    "hx_time.py": "9c0b40ec2729317a0575657cdafe2f2e39040500a13452055fed65ba1694058a",
+    "ifx_geometry.py": "3aa32ba8333478abf441742553bed970321f1e680bdda805ca45e0956fd90dd4",
+    "ifx_guard.py": "df8271f2c6250a0e96f2236ca996ada86c6468f20e6d5637b266d4533ea3e376",
+    "ifx_power.py": "5be8e858c86006ae06b15dc7266e7e7fff1b3e8bf0f265c7ef689900cc110980",
+    "ih_apply.py": "c1c532df01bd5311df5f27261478ec3902aa7c9e9d029e648e3f83d45b2b8bc5",
+    "ih_catalog.py": "906d56a17f9ca55d555bedc154bd5b527b94aa390db0531a59b7ded03152ea1a",
+    "ih_check.py": "c404f59c43024946d51b8e65595756de75f6d14433897ad967ad815d0a56b797",
+    "ih_fetch.py": "f04d0bbdbcabbe0990dd16abb7e4649dba2f7a7f88db308e3afa02e72f834a92",
+    "ih_metadata.py": "bd9815ec6681326b502238490859b1da75a3ec339bc83b99440ecfa43e7deb18",
+    "ih_prior.py": "da89e165317f1875d7d386e597ddfcb0019ab141e560d6a01623a94edbbcb023",
+    "ih_scan.py": "a7e42a2b389f6ce9249b0df1a7fc757a0ec2db15974311e39c2aec0348333e8e",
+    "innerhosts/allocation.json": "23e414b869ac16aaeecceeeaa6e2ecdaad4919e5eb7db1f9bc22863a06f41946",
+    "innerhosts/hosts.csv.gz": "053ec3703268f68db1150fb0f11bcfd3398f334408a084383735f682addaf4c1",
+    "innerhosts/inputs.csv": "474768eded6c0ae72852895669f8ac21d22fe809f2f2fa8c67c9a971ccf84c10",
+    "innerhosts/screen/summary.json": "181f83458ac4c4b47af228ca984250f887d5fafef3e15111c1acbbe3fea5de12",
+    "kp_guard.py": "0c0ab2c5d6b128f854cd617d6fabe2455a508de78cb0b45d8bf5eee4a5fa8891",
+    "kp_schema.py": "153bb0934fabe7ec8e97025ad507016236471cf3ba13259a0aa30592b32bf52c",
+    "latecool/public.json": "b6dd1fbde7a8a24e36daea71e2af8b449805c68e1804be7b62cfc7c51cc96543",
+    "ll_fetch.py": "d992aa56117d4f2d530de7e0eb95b69587d1ec3243d79342c9c3e9bb7620d8f8",
+    "ll_scan.py": "f8d59d501da000eb85e8f40f3939a6660c053776331be004e482d0b7ac118bdb",
+    "nr_counts.py": "b03dc028bbe0aca6792d039f80b707cdc9903015b3e118dd1f64d4bc7831684d",
+    "nr_gcns.py": "d86ccbbad6baebc1b567a35b67980ae2b8213fa22082e898519c4c909254f8c9",
+    "nr_group.py": "4f5aa0b5c29a4a18d46554abae8361b2d2cbf9e3cedd58905e3b954a88180e7b",
+    "nr_guard.py": "66eeea8249b51c983cb0f87911897bc0c4099a083a4119263d9ad5b50b126983",
+    "nv_base.py": "8b7b8d9dfd6ddb8dd81f776de59c356b3cc8b05f3d836e13868012d5af4963ba",
+    "nv_disjoint.py": "80cc2a91a73e69a7c4ea443e8d3eca9f875c6aced629fe308ae1c029091f67f5",
+    "nv_guard.py": "b25fe0109ba30f94f970e4889b12b9684fe57afc4e52d4c691f4af1b90babe0f",
+    "nv_meta.py": "2fe4edac6e18f150eab021d063a83f1de140457f0ca1cde5e50bd91750f77114",
+    "nv_roster.py": "e264003bdbb9819812d885021a3233921f6a41af67f332926675c1f4e9159fee",
+    "nv_schema.py": "2050996a7ca33f89716b657e0f5baae1b576e4b5e2d2f4c3173c66dd55eae2fa",
+    "nv_viz.py": "53f8705d2af8fc3f486c1f49ec6f9f748b917955673316dccde3768f35d53d5b",
+    "observations/332657786/008.json": "9d289c6eb4100cef1dadc56dec63f7f388878e1b617b5bd05c4d2964c148e183",
+    "observations/332657786/035.json": "ca40b41facf88b7cf4f9502fdc219b9fe76b69b4332c3764f5ababe095e555fa",
+    "observations/332657786/062.json": "a80101dcc53bb0f5c31c2a510e6b017f5703feaf185e18671b8fd75b3cc763af",
+    "observations/332657786/099.json": "86435f74c669dbe991b39bd1f5213e2c84667969ca85ab3b713002d0de640ffb",
+    "observations/332657786/100.json": "0d730aba1680e90c808afca488754de8adafe5f158cafb018e11c51c96f4c8a6",
+    "observations/443823169/007.json": "7d77c8f9119d87da00048d4011449eb60443ba18e1abb01d4ad8873a18395589",
+    "observations/443823169/034.json": "42526a9dc200219fe39219ddc1046edc48484b0716fbfaaac6238e5b24bd4d16",
+    "observations/443823169/044.json": "80ddee3c4196d9219236d763f702c44c592feedcd65ca680f2296ea778e1db3e",
+    "observations/443823169/045.json": "47e3b943236ce5793ec41135e86e5991596005b5ab25952c9a98a61e7a3ea140",
+    "observations/443823169/046.json": "3cd5766d1ca2646e799e787a462bb743af43c713bf47d24ccb6979f22cfd0a67",
+    "observations/443823169/061.json": "12fd2b4609e52a3cff9abfea3dbf412a2b5c254c282dc6231eaf1fe98a6683f9",
+    "observations/443823169/071.json": "fdc0ecb123511c05d50098f5dac2b32b2f3a49dfc0f3bb4efae5eb81a02c81d2",
+    "observations/443823169/072.json": "1bce3f17bc76e0dc9e308cd71bc37ccc53d3c3040b0c611584cca75186b40099",
+    "observations/443823169/088.json": "f46746daca4dd73d17f9564181f0dc1c4336e4821038b13923f8fa1d5f87ad50",
+    "observations/92226327/003.json": "1708666b5df5fee6d97997599387446e78d93720137bdc7f3d23ab8ab1e317d0",
+    "observations/92226327/030.json": "f7a93de213f67021aaa592e670d8b2fe7b378c51f109d391da62fc0806596b83",
+    "observations/92226327/107.json": "13a416b127531adaa45da82f8f18f343041ce8c6a2b5b1a17e39308c500fdcac",
+    "outerrv/audit/historic.json": "1fc8e1bb5801d7280b3f7f4b2a7d426e06f116ad2c37847242694c90d385eff3",
+    "outerrv/audit/k2.json": "8ee1a6941cd8b3297d5d45d8e58953e8ddb851037f552585d27f84ec6f520bfe",
+    "outerrv/audit/nearby.json": "50454858fd15b5e724a7fdedb6cdfab77a3b581be80bd7cd9260ab2e6d2b3276",
+    "outerrv/audit/rv6_118608254.json": "58c398fc61352995e3edccd3ee57342f1a6d70bcf3a01679aedee7da7f21bfdf",
+    "outerrv/audit/rv6_124279525.json": "92e2a2197cf5aeb02dc19a1f4ff1b8d9d487ca6bb974d3d997882f2c8ce37267",
+    "outerrv/audit/rv6_147670988.json": "456967edcf3621db75b94b656a0a4a15450a58605b9f9e40f1d4233572bc0595",
+    "outerrv/audit/rv6_200385493.json": "e497597ec5069706d9cf6767970fdd4b1d5cfb4d0ba1e3ebb83df289f061efe8",
+    "outerrv/audit/rv6_233193964.json": "54b20b78ddfeb852a84d0828446f217ec2318c31b635119ebf69d7a08e2968e0",
+    "outerrv/audit/rv6_352617553.json": "e49a659082e8517d26119be76059275cd77eecd2f9a385d6cfc5bc5ddbcdae7e",
+    "outerrv/claims.json": "e77418ca906bf5a47f354caf99e4bae8d7c7212a86b25c7305755a53e3db17d6",
+    "outerrv/comparison.csv.gz": "e81bdf72adac105bb246218d0ef4e42090e597c9e12ee992ab7487a268088595",
+    "outerrv/contrast.csv": "0aeefc6e468cf0693dd53e276ae1d0115e1a366766cf1d2b1d0902b17ef06e9a",
+    "outerrv/hosts.csv": "0c84d8c280a4a92bc9db383edb7d23cf2107178c2735ce0874959fb479030365",
+    "outerrv/identity.csv": "ad653f84240975a79fc5a14e156ec16989bdf58d6a6ea97563ee47f7570e3423",
+    "outerrv/intersections.csv.gz": "616d6e416e7c339b847b398733cc8c6863b1c114c95c75339b2291cdb52b3245",
+    "outerrv/limits.csv": "499c3997d9f5bc12387fdc5ff9b9c19cf40d91016ee80d881e471e1bd77cfb31",
+    "outerrv/local.csv": "64a32c345da26f5da01bcb08e9ae31b82735be33c54eea4e305d8aa770a5ff3e",
+    "outerrv/metadata/118608254_neighbors.json": "f0764475c64b36ccb5d0531a6dfa067ca587c47d7b71858f948c08cf719940e2",
+    "outerrv/metadata/118608254_sectors.json": "48400189fad89b0a921b19cf40871c950cef8cf5fe35bbe9de84f9609d17aac2",
+    "outerrv/metadata/124279525_neighbors.json": "19d93c2aad6c3767240b122d6a138c00739dfce2599dc5d7f7e74003a089662a",
+    "outerrv/metadata/124279525_sectors.json": "4dd8ff1371c9912896663e777e7db46ea5ea0c919b3bb3442176a53614c358dc",
+    "outerrv/metadata/147670988_neighbors.json": "051fa466b91ab9273e8785839ae0a3a6a8669aafbcf5268e790b861346e54d17",
+    "outerrv/metadata/147670988_sectors.json": "4e6150107a0f99aeff823588a3f834a9d3c1ee66135ba9dfcbd8f262c47e0769",
+    "outerrv/metadata/200385493_neighbors.json": "080cd755ff2797ed0febf9356e9aeed8562e13b8d87f8f19e7db179eea095297",
+    "outerrv/metadata/200385493_sectors.json": "6ba7422cce5ce560bfdd6d2a1459a1091fb1739c32c48b68bc6456176fd8064e",
+    "outerrv/metadata/233193964_neighbors.json": "c0d80b017009a8de06f61e9884ddbab1f1a28391c28b31507386821550bfa2e6",
+    "outerrv/metadata/233193964_sectors.json": "d0a2178f1def0965c0b044fcccfbfa883a4cd541d2b52834da0bc3d7ff92d247",
+    "outerrv/metadata/352617553_neighbors.json": "ac3e4e0315c14d913bd955b76fa6fa99e4324b07b52d0d213e4c1ccaa5c6197a",
+    "outerrv/metadata/352617553_sectors.json": "ebec42b3bc8b1ff5cf0230c4704d56c8c979ddbe661c78ea952f382faddc17a8",
+    "outerrv/metadata/kapteyn_additional.json": "2b49d2cf7dab527e21a9cabb17a2ffa66ebcc479305f24907e361cc727155aaa",
+    "outerrv/motion.json": "3e5fbc6b7617166a8384176d48816971c585329578dbcea7c1af50471c0c6c86",
+    "outerrv/neighbors.csv.gz": "48e3547ab601968374aed52e0ee90a8a34449ca8ca1cb9b080dced5a32af2430",
+    "outerrv/neighbors.json": "e84e1380213aa9f31bac321637fdfec6358bc7cd902d90e1ad96b8d3c34b2a4e",
+    "outerrv/orbits.csv": "0a6139bbb64bd4b1909ed5db8bf47ce265e0f771378ca3d06328ac85538a0faf",
+    "outerrv/power.csv": "98b6c476ae2b718851ad925af220c1784cd881d9eb042b34effe9ddb14691996",
+    "outerrv/prior.csv": "02c865485e0faec4f901db4aab310d6ad63b98c63efa4a0324b185778982bd5b",
+    "outerrv/ps.csv.gz": "9f1bd8b32488954749dd33645fc4c14f2c47ed57c1385783a50280083c690105",
+    "outerrv/ps.json": "b5614fd4e9bb8c9c005456884c7daff0fd83ed5e2f6f81e43bcaddcbedfa610b",
+    "outerrv/pscomppars.csv.gz": "674d51ab7c15dfef4b74e8c0d2586222eba78773d985c4a2f321a13ffb9c5f09",
+    "outerrv/pscomppars.json": "de5bfaec65e176a4e22bbc26f3f235bde6cc4b13a3cd395b7e423bc2865966b9",
+    "outerrv/public.json": "124e0e37140eb613484c628b634bd0f7d7fcfe28539c8705034df7355a345ded",
+    "outerrv/public/118608254/exofop.json": "0ebec686d68dc9802f0688cbd312fbe04cdfef85e306ab7a23cefe24a776d63b",
+    "outerrv/public/118608254/exofop.json.origin": "2eb2b5a06d48d7a29085e91fb44534d34b2966178ad1e5592efe9bdf4f2c8e1c",
+    "outerrv/public/118608254/metadata.json": "490e40706e69ed0237be81fe7e20359fd9718f5d6f0caa5d70901a4df4b4095f",
+    "outerrv/public/124279525/exofop.json": "113a2440ec801dff2f07dd6cad4435e45a433246ca7ce2a7a9b7499976635589",
+    "outerrv/public/124279525/exofop.json.origin": "16ccab5d39aa55868fd24a72167aec5c34a787ba9a7d51d10368d56f6fec96ee",
+    "outerrv/public/124279525/metadata.json": "90d7e1894b0d0b94c4df93f19b0a7f9a710244f920e00b3b5153c464d31bfe6c",
+    "outerrv/public/147670988/exofop.json": "55d90292bcc03adf3fecff91d2cd79ba30a25551e6b96cfa7064d7f68d2d043a",
+    "outerrv/public/147670988/exofop.json.origin": "e161ee52fe0c4545dbd20d15f0eb711e8e6126e5e4914eb3a25ef882c1652ff6",
+    "outerrv/public/147670988/metadata.json": "20f128aa81a385e31c6cbe1ac329a7b2abf7b6e3de2143c7e145661a17c972e5",
+    "outerrv/public/200385493/exofop.json": "c0af458153c85e4f2a79d014e87efcaba3d55c0ae3113195396f08b466b99914",
+    "outerrv/public/200385493/exofop.json.origin": "9db1fd5203aa9acb4b01d8cdb446a71899cb9009676f47333e601f5f2a0d2ad2",
+    "outerrv/public/200385493/metadata.json": "0cb5f13d88807b51f2da4efffed234854141fa0779772e4292bf5649682a3bbb",
+    "outerrv/public/233193964/exofop.json": "c4195a04f6bf99a30de8b0c7ddf6fd7819ee19d39cd5d3529ea63977c2868389",
+    "outerrv/public/233193964/exofop.json.origin": "cd355c8723aa08a30f14107a688ea74cc5410b0410593d5350d5963eb864ce7a",
+    "outerrv/public/233193964/metadata.json": "244aadf2d64c1f77f2a058c3156b0b1729c80508ccad310f4233303647690ab8",
+    "outerrv/public/352617553/exofop.json": "5268fb1988c5058b0062e095313335f2bdf0eafd8566d6f3c742c71e48cd2b20",
+    "outerrv/public/352617553/exofop.json.origin": "a546c53e0d272193227e0783756d274652d92dbe54b5fbc472a573b7177347b5",
+    "outerrv/public/352617553/metadata.json": "67d30741b6d09e984aa0e70ccbb44ed7841dc68cb15b5e6d18659359353052b7",
+    "outerrv/public_tces.csv": "ba4eeba797e2b018431d9477d90d559d594c936f7ba6d19f8f9f767979f23db0",
+    "outerrv/roles.csv": "ddc1f6b7bbd2e6325e8e322da3d0fd7691fbc5956b0ffcd6124b0c624a7f1c26",
+    "outerrv/sectors.csv.gz": "43fa7bd339b0ea8669a1a6dec2d3c760e0801b6d8931a7fe790d85482a1f9b4d",
+    "outerrv/source.json": "253342a2d58c27dddb03d42cbfe3b3029a68e709530cd5de2250f31a6b6795ef",
+    "outerrv/sources.csv": "27bf6d59318d77fae0768a61032fe14caac89a1b18130beaa7938b5a0e711c46",
+    "prior_art.py": "af70bce1994b4b26ff95f1cff46357fede2b02586233b011290cb31f7c64a93b",
+    "qr_nasa.py": "cc9c5f7d2a4d3f0f0204431485fc417cf1a3d6636a750c30f766d748e428c6f8",
+    "qr_prior.py": "df30011c826537fd0096bd5e7dc06f93b2d238a85cacd10f7469b27d2318f1a2",
+    "qr_viz.py": "19de2da4a14830d159679c19c8fd0e7ccdf45bab5df49a52302a73b5817e0baf",
+    "sp_claims.py": "7c8166ab4ad6c0cbd81fd76980d58b31060c7cae5d892dc7b0e545ca52655cba",
+    "sp_guard.py": "cc8c19a3be9ae795f8de093a1b1168d783ba7f154b38338b4d05c312e30b313e",
+    "sp_meta.py": "14e3ae70c27ff811e001be18b0a68fdda35cb3300926c570b01412de4c888af4",
+    "sp_names.py": "8373f3da554ecf3874dda7f1c70c5c2c992f42f133b0425af224a25414448491",
+    "sp_positions.py": "256f37a1338feca29d68556b49ee084e79dcdd50550cc9c21266a66d846873c1",
+    "sp_time.py": "dcf9b8627ae234f0a1a86522e87de49007cd899ef83cd08a7b54379f01618cbf",
+    "sparsehosts/comparison.csv.gz": "bccc98a9747d4985aae4ce9fd336526a4e8e53a8097e24a143e715d043c96a7f",
+    "sparsehosts/geometry.csv": "19d39461e5d4ba0422eb729c9ada42c6d81e8981abb227f99a05ee446699e829",
+    "sparsehosts/geometry/252470070.json": "763fa717e5aa8b494749fd8d4642f2c3e8c4b1a1896272d67f270cd7540dad4b",
+    "sparsehosts/geometry/325554331.json": "971032242a7fa41c0b9bb86545cd1262d89a64d31cf2ff6c30b2545ac98d51be",
+    "sparsehosts/geometry/328513434.json": "5a95ce1ecb5d624e3beadd6f170f70b64a52ef8c888bc63ad367ae106b091ea7",
+    "sparsehosts/geometry/387518186.json": "a772efba3c3b3fa60ff8c3345244e56d00c26a522ba1b8ed1a909f6bfba0f387",
+    "sparsehosts/geometry/399119319.json": "29eaa9f37b1db1e13d8a278667c5b884ab5b3a3cb01ad1b417f9feaaaadde340",
+    "sparsehosts/geometry/404456775.json": "a4ee5a0af358917141e85d4ab9c207bac15016fbfbd6eee6565f094d5815cf00",
+    "sparsehosts/geometry/459323923.json": "0304a9d460438a582eef691c8b9ef025829daf01b325eb4a1f1b929ffff99864",
+    "sparsehosts/geometry/67512645.json": "75551091dd7412d338f017f32f5c7b1c5e1e18342fd72b81d12ebcff6f62bce8",
+    "sparsehosts/geometry/87942223.json": "8f09d4d062bdfa1f892fec9f68309d5d9875b3388bbfa6bb82fab6aac35b6492",
+    "sparsehosts/geometry/97488127.json": "5a8e8a81e7050626a7b6c232c7c2ff0b4331be43a6cb7ee1f86fdef612fcc6fc",
+    "sparsehosts/intersections.csv.gz": "7cfdda79ecb2ed7546cc629d6bf6f2769014aa24a22567ffe931ec0ab53679da",
+    "sparsehosts/power.csv": "fca3ddb0961326b7158bcc63ff4e5ee13b02948817f349141b59bb8b0dcf0ed2",
+    "sparsehosts/sources.csv": "3a8bb392ebdc8bfdee3e354ef56c624d1a121de45b1f213ac3eafac239c81d0d",
+    "split.csv": "299d55a95114e932b3cd2be75dd95fbc76cce0dafbc942ceefaf86641a52b856",
+    "target_list.csv": "ccc695808dcfdd3b3b78bcd2e33555a6bbec62b694c53dff8f2b1327c240e401",
+    "tt_public.py": "6017f6257e4d02f723a93adbfe4490681cd9c0c778f7aae384a3b508e1ddd348",
+    "tt_rank.py": "240490c6765bfcc99fb8c25fb5deec7a6bcfe569d958e87e645dd972a2ff1f2d",
+    "tt_reports.py": "3de5582b2d7acc94874d7855f484c71951febe219df6de7f34440221043213eb",
+    "tt_roster.py": "e01d98eccb4d9ed571828451f7df230938a5e487e1424ddb2ff8cf03a7f0df80",
+    "uf_catalog.py": "712415fcc679395ad4e5d737b6840a88df82029d2709f1c288c63e41a382f7a3",
+    "uf_events.py": "889c7b641a21d0457f4f153900774d3568ea345f675f7386f42e0910a20026ee",
+    "uf_fetch.py": "9a3c0d6d50a985cf1311096cd022456d8a532e9eae49a9933e9e9587e9cf915f",
+    "uf_noise.py": "1a8f7de8f1809622ec12a85c24f575c11c9727f1798293aa7a60a28d53c6e732",
+    "uf_prior.py": "4fdb480b7f207b3e3adaa00489373e743bfb2c1081c268d6db0cd89a0ff5cb9e",
+    "uf_search.py": "698e827a80a051372fe80f32b000f7dbf7184caf7db2875994ca687f4275f796",
+    "ultrafaint/allocation.json": "14606bb6e5d5ed74108b673a33a63f9829b739312efa6fc2ad39d4e170fea913",
+    "ultrafaint/calibration.csv.gz": "b83e020f64def3bf1a1ca33b132a0a702c71460df223e36473ed0f3419c564c4",
+    "uv_guard.py": "82941e6b02d796d761be27d5a80ab2d9d0418bd4ad3cdab0ddb097a9d4804daf",
+    "uv_history.py": "a4372d69bdf719ac00a53ac59490dc8c0c302992fd48c52cac54e3f6bf1bf005",
+    "uv_meta.py": "aef6fd9178ae1a2325d97499dcab24ec4f7b9e0915a73652cc17a79af3603e3c",
+    "uv_names.py": "e44ab52581f7c1b0d53627c1e1c6a5d00c302e0a3b5acba233330a8f6c173a8d",
+    "uv_positions.py": "c73a8a7e1e1b85dba7ed1b3869033599f461c5bf313edb7d56b834a86b5816c1",
+    "uv_roster.py": "a5154dc50cedd18d1a7d514cc4d96c11778a12de2b268b5ac1e2deacaefa854f",
+    "uv_safety.py": "312b5320416c8a45b557ded9b3d78ee52943fa1cd8808d870f4fb49d36879f3f",
+    "wx_meta.py": "ce0348dc64f9ea6a91c0ae03cba4ea2a1ec440d81592adf053fc8b708bd0d8e2",
+    "xg_apply.py": "f311e923cb4fc7847384d42b01e4f1f2d9fb4e604b49f9fba6e9cfebbd35cefa",
+    "xg_aux.py": "692e222c5ccd317d7af33a87cdf7f4a64a6ff3e67f6d12298f271a903979296d",
+    "xg_fetch.py": "60090232396ab6ad831e9b69630712cc0391cdb291e37cf4f30c86faa688157d",
+    "xg_guard.py": "d2fde41b3a860be4418522cfe777c7971d20cfde90ce6ec9a1becac0962292b5",
+    "xg_inventory.py": "612b7721b8d1176b341003bc3ad76b28f5e4caf8765ed15250b3f94899b1fa22",
+    "xg_lock.py": "5e1a0ab1d0ba59fc09fb278aa3ddd9a7c51d4124f507f4e68afbe4a93c24c678",
+    "xg_meta.py": "2c377c7a6fb6567a97f2ea6d3eea7721f9beeb97562378a849a09eddb0a2a04c",
+    "xg_model.py": "8c962bac4c76ceed481125b117c9dd9a4bca5a2c5de033efdb9d425f4d79f5a7",
+    "xg_receipts.py": "63742bd6090ea5b26089c318fb216a19fa0e3fd99371fe99a7855c2258ede370",
+    "xg_stress.py": "6e86347294954f5927c98d5cf928cd17d8ef48d1a450771372c68b5ef1cc5b40",
+    "xg_synth.py": "f3e554e9d143810f68a0616de3df02755727b487b9dafca5980865deb75088fa"
+  },
+  "reports": [
+    {
+      "fid": "45467",
+      "file": "TIC147670988I-cl20200115summary.pdf",
+      "tic": 147670988,
+      "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=45467"
+    },
+    {
+      "fid": "38421",
+      "file": "TIC147670988I-cl20200115contrastcurve.txt",
+      "tic": 147670988,
+      "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=38421"
+    },
+    {
+      "fid": "48174",
+      "file": "TIC352617553I-cl20200115summary.pdf",
+      "tic": 352617553,
+      "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=48174"
+    },
+    {
+      "fid": "42947",
+      "file": "TIC352617553I-cl20200115contrastcurve.txt",
+      "tic": 352617553,
+      "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=42947"
+    }
+  ],
+  "requests": [
+    {
+      "camera": 1,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0003/0000/0000/9222/6327/tess[0-9]{13}\\-s0003\\-0000000092226327\\-0123\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0003/0000/0000/9222/6327/",
+      "role": "control",
+      "sector": 3,
+      "sha256": "c1bd33475e6e64e8243b58789078d80a8e4912320977b127ae4616f6cc83936f",
+      "tic": 92226327,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0003/0000/0000/9222/6327/tess2018263035959-s0003-0000000092226327-0123-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0030/0000/0000/9222/6327/tess[0-9]{13}\\-s0030\\-0000000092226327\\-0195\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0030/0000/0000/9222/6327/",
+      "role": "control",
+      "sector": 30,
+      "sha256": "292f0fb232a833c5db20d24af70843f3d47fd588f8609dcae9e183a8af877f68",
+      "tic": 92226327,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0030/0000/0000/9222/6327/tess2020266004630-s0030-0000000092226327-0195-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0107/0000/0000/9222/6327/tess[0-9]{13}\\-s0107\\-0000000092226327\\-0309\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0107/0000/0000/9222/6327/",
+      "role": "control",
+      "sector": 107,
+      "sha256": "83e696ce898ffa0983865f0bea131d029f6829594b04468ff8174af21aca72ae",
+      "tic": 92226327,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0107/0000/0000/9222/6327/tess2026221103959-s0107-0000000092226327-0309-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0008/0000/0003/3265/7786/tess[0-9]{13}\\-s0008\\-0000000332657786\\-0136\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0008/0000/0003/3265/7786/",
+      "role": "control",
+      "sector": 8,
+      "sha256": "5bb59ca9113c9be2edc79d4969a3e87ebc8f6e04dda0a1bb547a11217f88ade1",
+      "tic": 332657786,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0008/0000/0003/3265/7786/tess2019032160000-s0008-0000000332657786-0136-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0035/0000/0003/3265/7786/tess[0-9]{13}\\-s0035\\-0000000332657786\\-0205\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0035/0000/0003/3265/7786/",
+      "role": "control",
+      "sector": 35,
+      "sha256": "083eefc7e60cea195c5d4d79eb7cf67d895fd4d21c36174104d75cf6e196de52",
+      "tic": 332657786,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0035/0000/0003/3265/7786/tess2021039152502-s0035-0000000332657786-0205-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0062/0000/0003/3265/7786/tess[0-9]{13}\\-s0062\\-0000000332657786\\-0254\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0062/0000/0003/3265/7786/",
+      "role": "control",
+      "sector": 62,
+      "sha256": "7cde00ca28862e6043177a2e28bf3e6ae3ed16df4de29123731412710b07c17b",
+      "tic": 332657786,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0062/0000/0003/3265/7786/tess2023043185947-s0062-0000000332657786-0254-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0099/0000/0003/3265/7786/tess[0-9]{13}\\-s0099\\-0000000332657786\\-0300\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0099/0000/0003/3265/7786/",
+      "role": "control",
+      "sector": 99,
+      "sha256": "c52a250f5b83b77bd65ad4b125d2e2a9d3e99a6f59c010b1350c720a7eb16cc1",
+      "tic": 332657786,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0099/0000/0003/3265/7786/tess2026005125623-s0099-0000000332657786-0300-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0100/0000/0003/3265/7786/tess[0-9]{13}\\-s0100\\-0000000332657786\\-0302\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0100/0000/0003/3265/7786/",
+      "role": "control",
+      "sector": 100,
+      "sha256": "58dd451db6f0c9d2144323f93782460254f35e327cd6338dc5a1d89ea2d1f265",
+      "tic": 332657786,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0100/0000/0003/3265/7786/tess2026033082000-s0100-0000000332657786-0302-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0007/0000/0004/4382/3169/tess[0-9]{13}\\-s0007\\-0000000443823169\\-0131\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0007/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 7,
+      "sha256": "ef7119e7f5b700c6fdd0f32d3ef4e90986712c29c73166c13f2f2cb874c7b2eb",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0004/4382/3169/tess2019006130736-s0007-0000000443823169-0131-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0034/0000/0004/4382/3169/tess[0-9]{13}\\-s0034\\-0000000443823169\\-0204\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0034/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 34,
+      "sha256": "5774003898fb0bbd99f818a4818f03a5a58911389f5c499a87185868bbd95135",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0004/4382/3169/tess2021014023720-s0034-0000000443823169-0204-s_lc.fits"
+    },
+    {
+      "camera": 4,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0044/0000/0004/4382/3169/tess[0-9]{13}\\-s0044\\-0000000443823169\\-0215\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0044/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 44,
+      "sha256": "155e25e709bfebd0d481cc05ca560d8be88021201c94c02a4d32b17d32ee3246",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0044/0000/0004/4382/3169/tess2021284114741-s0044-0000000443823169-0215-s_lc.fits"
+    },
+    {
+      "camera": 2,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0045/0000/0004/4382/3169/tess[0-9]{13}\\-s0045\\-0000000443823169\\-0216\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0045/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 45,
+      "sha256": "79d4f6693e9759dc88fa5bb4be3c6726bd683148d1019fa1d09920ab7381bf47",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0004/4382/3169/tess2021310001228-s0045-0000000443823169-0216-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0046/0000/0004/4382/3169/tess[0-9]{13}\\-s0046\\-0000000443823169\\-0217\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0046/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 46,
+      "sha256": "09eff3ca448221cbb945a13d5cd6fec16bcbe76c85b333dea76944a59c2bb86f",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0046/0000/0004/4382/3169/tess2021336043614-s0046-0000000443823169-0217-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0061/0000/0004/4382/3169/tess[0-9]{13}\\-s0061\\-0000000443823169\\-0250\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0061/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 61,
+      "sha256": "287dddfa8594e29e912fc28d1b9be30e3bbdb7591ce0ba124ea1c36a73afdcdd",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0061/0000/0004/4382/3169/tess2023018032328-s0061-0000000443823169-0250-s_lc.fits"
+    },
+    {
+      "camera": 4,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0071/0000/0004/4382/3169/tess[0-9]{13}\\-s0071\\-0000000443823169\\-0266\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0071/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 71,
+      "sha256": "45f7c8bde8fadcef63e1993aa36d30742a77825daeb8df8d0e5676f2b2c14dbc",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0071/0000/0004/4382/3169/tess2023289093419-s0071-0000000443823169-0266-s_lc.fits"
+    },
+    {
+      "camera": 2,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0072/0000/0004/4382/3169/tess[0-9]{13}\\-s0072\\-0000000443823169\\-0267\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0072/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 72,
+      "sha256": "fc7a8c3b9c9188030feecd7dc30dc1d4ea6bbfbe7156ac481cdde4d39fbe45f6",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0072/0000/0004/4382/3169/tess2023315124025-s0072-0000000443823169-0267-s_lc.fits"
+    },
+    {
+      "camera": 1,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0088/0000/0004/4382/3169/tess[0-9]{13}\\-s0088\\-0000000443823169\\-0285\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0088/0000/0004/4382/3169/",
+      "role": "control",
+      "sector": 88,
+      "sha256": "de972e964dc3d0b2232d731fcf2f0b9aa548090d478334d728adba0d28acf447",
+      "tic": 443823169,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0088/0000/0004/4382/3169/tess2025014115807-s0088-0000000443823169-0285-s_lc.fits"
+    },
+    {
+      "camera": 2,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0008/0000/0001/1860/8254/tess[0-9]{13}\\-s0008\\-0000000118608254\\-0136\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0008/0000/0001/1860/8254/",
+      "role": "D",
+      "sector": 8,
+      "sha256": "",
+      "tic": 118608254,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0034/0000/0001/1860/8254/tess[0-9]{13}\\-s0034\\-0000000118608254\\-0204\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0034/0000/0001/1860/8254/",
+      "role": "D",
+      "sector": 34,
+      "sha256": "",
+      "tic": 118608254,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0035/0000/0001/1860/8254/tess[0-9]{13}\\-s0035\\-0000000118608254\\-0205\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0035/0000/0001/1860/8254/",
+      "role": "D",
+      "sector": 35,
+      "sha256": "",
+      "tic": 118608254,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0061/0000/0001/1860/8254/tess[0-9]{13}\\-s0061\\-0000000118608254\\-0250\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0061/0000/0001/1860/8254/",
+      "role": "D",
+      "sector": 61,
+      "sha256": "",
+      "tic": 118608254,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0006/0000/0001/2427/9525/tess[0-9]{13}\\-s0006\\-0000000124279525\\-0126\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0006/0000/0001/2427/9525/",
+      "role": "D",
+      "sector": 6,
+      "sha256": "",
+      "tic": 124279525,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0033/0000/0001/2427/9525/tess[0-9]{13}\\-s0033\\-0000000124279525\\-0203\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0033/0000/0001/2427/9525/",
+      "role": "D",
+      "sector": 33,
+      "sha256": "",
+      "tic": 124279525,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0087/0000/0001/2427/9525/tess[0-9]{13}\\-s0087\\-0000000124279525\\-0284\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0087/0000/0001/2427/9525/",
+      "role": "D",
+      "sector": 87,
+      "sha256": "",
+      "tic": 124279525,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0014/0000/0001/4767/0988/tess[0-9]{13}\\-s0014\\-0000000147670988\\-0150\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0014/0000/0001/4767/0988/",
+      "role": "D",
+      "sector": 14,
+      "sha256": "",
+      "tic": 147670988,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0015/0000/0001/4767/0988/tess[0-9]{13}\\-s0015\\-0000000147670988\\-0151\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0015/0000/0001/4767/0988/",
+      "role": "D",
+      "sector": 15,
+      "sha256": "",
+      "tic": 147670988,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0021/0000/0001/4767/0988/tess[0-9]{13}\\-s0021\\-0000000147670988\\-0167\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0021/0000/0001/4767/0988/",
+      "role": "D",
+      "sector": 21,
+      "sha256": "",
+      "tic": 147670988,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0022/0000/0001/4767/0988/tess[0-9]{13}\\-s0022\\-0000000147670988\\-0174\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0022/0000/0001/4767/0988/",
+      "role": "D",
+      "sector": 22,
+      "sha256": "",
+      "tic": 147670988,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0041/0000/0001/4767/0988/tess[0-9]{13}\\-s0041\\-0000000147670988\\-0212\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0041/0000/0001/4767/0988/",
+      "role": "D",
+      "sector": 41,
+      "sha256": "",
+      "tic": 147670988,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0004/0000/0002/0038/5493/tess[0-9]{13}\\-s0004\\-0000000200385493\\-0124\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0004/0000/0002/0038/5493/",
+      "role": "D",
+      "sector": 4,
+      "sha256": "",
+      "tic": 200385493,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0005/0000/0002/0038/5493/tess[0-9]{13}\\-s0005\\-0000000200385493\\-0125\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0005/0000/0002/0038/5493/",
+      "role": "D",
+      "sector": 5,
+      "sha256": "",
+      "tic": 200385493,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0006/0000/0002/0038/5493/tess[0-9]{13}\\-s0006\\-0000000200385493\\-0126\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0006/0000/0002/0038/5493/",
+      "role": "D",
+      "sector": 6,
+      "sha256": "",
+      "tic": 200385493,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0031/0000/0002/0038/5493/tess[0-9]{13}\\-s0031\\-0000000200385493\\-0198\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0031/0000/0002/0038/5493/",
+      "role": "D",
+      "sector": 31,
+      "sha256": "",
+      "tic": 200385493,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0014/0000/0002/3319/3964/tess[0-9]{13}\\-s0014\\-0000000233193964\\-0150\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0014/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 14,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0015/0000/0002/3319/3964/tess[0-9]{13}\\-s0015\\-0000000233193964\\-0151\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0015/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 15,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0016/0000/0002/3319/3964/tess[0-9]{13}\\-s0016\\-0000000233193964\\-0152\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0016/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 16,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0017/0000/0002/3319/3964/tess[0-9]{13}\\-s0017\\-0000000233193964\\-0161\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0017/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 17,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0019/0000/0002/3319/3964/tess[0-9]{13}\\-s0019\\-0000000233193964\\-0164\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0019/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 19,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0020/0000/0002/3319/3964/tess[0-9]{13}\\-s0020\\-0000000233193964\\-0165\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0020/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 20,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0022/0000/0002/3319/3964/tess[0-9]{13}\\-s0022\\-0000000233193964\\-0174\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0022/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 22,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0023/0000/0002/3319/3964/tess[0-9]{13}\\-s0023\\-0000000233193964\\-0177\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0023/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 23,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0024/0000/0002/3319/3964/tess[0-9]{13}\\-s0024\\-0000000233193964\\-0180\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0024/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 24,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0025/0000/0002/3319/3964/tess[0-9]{13}\\-s0025\\-0000000233193964\\-0182\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0025/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 25,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0026/0000/0002/3319/3964/tess[0-9]{13}\\-s0026\\-0000000233193964\\-0188\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0026/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 26,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0040/0000/0002/3319/3964/tess[0-9]{13}\\-s0040\\-0000000233193964\\-0211\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0040/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 40,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0047/0000/0002/3319/3964/tess[0-9]{13}\\-s0047\\-0000000233193964\\-0218\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0047/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 47,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0049/0000/0002/3319/3964/tess[0-9]{13}\\-s0049\\-0000000233193964\\-0221\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0049/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 49,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0050/0000/0002/3319/3964/tess[0-9]{13}\\-s0050\\-0000000233193964\\-0222\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0050/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 50,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0052/0000/0002/3319/3964/tess[0-9]{13}\\-s0052\\-0000000233193964\\-0224\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0052/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 52,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0053/0000/0002/3319/3964/tess[0-9]{13}\\-s0053\\-0000000233193964\\-0226\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0053/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 53,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0054/0000/0002/3319/3964/tess[0-9]{13}\\-s0054\\-0000000233193964\\-0227\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0054/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 54,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0056/0000/0002/3319/3964/tess[0-9]{13}\\-s0056\\-0000000233193964\\-0243\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0056/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 56,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0058/0000/0002/3319/3964/tess[0-9]{13}\\-s0058\\-0000000233193964\\-0247\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0058/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 58,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0059/0000/0002/3319/3964/tess[0-9]{13}\\-s0059\\-0000000233193964\\-0248\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0059/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 59,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 4,
+      "ccd": 2,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0060/0000/0002/3319/3964/tess[0-9]{13}\\-s0060\\-0000000233193964\\-0249\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0060/0000/0002/3319/3964/",
+      "role": "D",
+      "sector": 60,
+      "sha256": "",
+      "tic": 233193964,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0015/0000/0003/5261/7553/tess[0-9]{13}\\-s0015\\-0000000352617553\\-0151\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0015/0000/0003/5261/7553/",
+      "role": "D",
+      "sector": 15,
+      "sha256": "",
+      "tic": 352617553,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 3,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0016/0000/0003/5261/7553/tess[0-9]{13}\\-s0016\\-0000000352617553\\-0152\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0016/0000/0003/5261/7553/",
+      "role": "D",
+      "sector": 16,
+      "sha256": "",
+      "tic": 352617553,
+      "url": ""
+    },
+    {
+      "camera": 3,
+      "ccd": 4,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0017/0000/0003/5261/7553/tess[0-9]{13}\\-s0017\\-0000000352617553\\-0161\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0017/0000/0003/5261/7553/",
+      "role": "D",
+      "sector": 17,
+      "sha256": "",
+      "tic": 352617553,
+      "url": ""
+    },
+    {
+      "camera": 2,
+      "ccd": 1,
+      "pattern": "https://stpubdata\\.s3\\.amazonaws\\.com/tess/public/tid/s0041/0000/0003/5261/7553/tess[0-9]{13}\\-s0041\\-0000000352617553\\-0212\\-s_lc\\.fits",
+      "prefix": "tess/public/tid/s0041/0000/0003/5261/7553/",
+      "role": "D",
+      "sector": 41,
+      "sha256": "",
+      "tic": 352617553,
+      "url": ""
+    }
+  ],
+  "reserve": [
+    {
+      "role": "other-sealed",
+      "sector": 18,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 21,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 41,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 48,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 51,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 55,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 57,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 73,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 74,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 76,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 77,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 78,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 79,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 80,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 81,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 82,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 83,
+      "tic": 233193964
+    },
+    {
+      "role": "other-sealed",
+      "sector": 84,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 85,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 86,
+      "tic": 233193964
+    },
+    {
+      "role": "T",
+      "sector": 88,
+      "tic": 118608254
+    },
+    {
+      "role": "other-sealed",
+      "sector": 99,
+      "tic": 118608254
+    },
+    {
+      "role": "T",
+      "sector": 109,
+      "tic": 118608254
+    },
+    {
+      "role": "other-sealed",
+      "sector": 110,
+      "tic": 118608254
+    },
+    {
+      "role": "other-sealed",
+      "sector": 111,
+      "tic": 118608254
+    },
+    {
+      "role": "T",
+      "sector": 32,
+      "tic": 200385493
+    },
+    {
+      "role": "T",
+      "sector": 33,
+      "tic": 200385493
+    },
+    {
+      "role": "T",
+      "sector": 98,
+      "tic": 200385493
+    },
+    {
+      "role": "other-sealed",
+      "sector": 107,
+      "tic": 124279525
+    },
+    {
+      "role": "T",
+      "sector": 108,
+      "tic": 124279525
+    },
+    {
+      "role": "T",
+      "sector": 109,
+      "tic": 124279525
+    },
+    {
+      "role": "other-sealed",
+      "sector": 110,
+      "tic": 124279525
+    },
+    {
+      "role": "T",
+      "sector": 48,
+      "tic": 147670988
+    },
+    {
+      "role": "T",
+      "sector": 75,
+      "tic": 147670988
+    },
+    {
+      "role": "T",
+      "sector": 55,
+      "tic": 352617553
+    },
+    {
+      "role": "T",
+      "sector": 56,
+      "tic": 352617553
+    },
+    {
+      "role": "T",
+      "sector": 57,
+      "tic": 352617553
+    },
+    {
+      "role": "other-sealed",
+      "sector": 75,
+      "tic": 352617553
+    },
+    {
+      "role": "other-sealed",
+      "sector": 76,
+      "tic": 352617553
+    },
+    {
+      "role": "other-sealed",
+      "sector": 77,
+      "tic": 352617553
+    },
+    {
+      "role": "other-sealed",
+      "sector": 82,
+      "tic": 352617553
+    },
+    {
+      "role": "other-sealed",
+      "sector": 83,
+      "tic": 352617553
+    },
+    {
+      "role": "other-sealed",
+      "sector": 84,
+      "tic": 352617553
+    }
+  ],
+  "scope": "42 early TESS SPOC products, 17 spent controls with exact prior SHA and four public Robo-AO reports only",
+  "synthetic": {
+    "c": 3.411,
+    "h": 0.057499999999999996,
+    "mirror": true,
+    "nuisance_mirror": [
+      32.35052293681046,
+      32.35052293681046
+    ],
+    "p": 14.3719,
+    "radius": 1.6,
+    "top": {
+      "bank_fail": "",
+      "channel_z": 0.2856307252844576,
+      "depth_err": 368.66913504632197,
+      "depth_ppm": 4178.034899413373,
+      "drop": 9.739400114017156,
+      "hours": 1.38,
+      "hours_fraction": 0.8620817540913877,
+      "joint_z": 10.52280352474032,
+      "local_drop": 9.24355865723349,
+      "local_err_ppm": 391.98707152063326,
+      "local_fail": "",
+      "local_max_aux": 0.7374653640409328,
+      "local_maxevent": 5.067173787417354,
+      "local_n": 6,
+      "local_odd_even": -0.15994002237187221,
+      "local_positive": 6,
+      "local_ppm": 4124.802937849956,
+      "local_radius": 1.534175067570253,
+      "local_sap_z": 9.821013683444624,
+      "local_secondary": -0.7012421617805585,
+      "local_sector_support": 3,
+      "local_z": 10.52280352474032,
+      "maxevent": 5.910952627350717,
+      "n": 6,
+      "odd_even": 0.47578160366759964,
+      "pair": 1009,
+      "period": 14.37222916666456,
+      "positive": 6,
+      "radius": 1.5440428540539268,
+      "sap_err": 386.7534051932497,
+      "sap_ppm": 4025.417421259836,
+      "sap_z": 10.408227483474771,
+      "secondary": -0.06341963804821137,
+      "sector_support": 3,
+      "sign": 1,
+      "t0": 46.524444444445926,
+      "ticket": 3,
+      "wmax": 0.18357990441531646,
+      "z": 11.33274934688638
+    },
+    "volume": [
+      {
+        "bound": 645802752,
+        "examined": 3151,
+        "hours": 1.38,
+        "sign": 1,
+        "valid_centers": 10296
+      },
+      {
+        "bound": 645802752,
+        "examined": 3130,
+        "hours": 1.38,
+        "sign": -1,
+        "valid_centers": 10296
+      }
+    ]
+  },
+  "utc": "2026-12-14T08:10:40.184674+00:00"
+}
