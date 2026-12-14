@@ -1,0 +1,8 @@
+{
+  "nbytes": 1417,
+  "sha256": "a098fc606dbc6e850e15f20c8a821a2a6d2bcdbdb0a2a2add13630f847848e14",
+  "status": 500,
+  "summary": "Could not access the jobs table. This probably means there is a stale lock on it. Please notify the service operators.",
+  "url": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+14000+ivoid%2Cres_title%2Ctable_name%2Ctable_description%2Cnrows+FROM+rr.res_table+NATURAL+JOIN+rr.resource+WHERE+ivoid+LIKE+%27ivo%3A%2F%2Fcds.vizier%2Fj%2F%25%27+AND+%281%3Divo_nocasematch%28res_title%2C%27%25GJ+%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Gliese+%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Barnard%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Teegarden%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Kapteyn%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Lalande%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Proxima%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Ross+%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Wolf+%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25LHS+%25%27%29%29",
+  "utc": "2026-12-14T11:11:45.749082+00:00"
+}
