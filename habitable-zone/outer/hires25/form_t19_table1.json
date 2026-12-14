@@ -1,0 +1,54 @@
+{
+  "fields": [
+    {
+      "field": "recno",
+      "meaning": "recno Record number assigned by the VizieR team. Should Not be used for identification. ( meta.record ) ( RECORD )"
+    },
+    {
+      "field": "Name",
+      "meaning": "Name (char) Target identifier ( meta.id;meta.main ) ( ID_MAIN )"
+    },
+    {
+      "field": "BJD",
+      "meaning": "BJD d Barycentric Julian Date ( time.epoch ) ( TIME_DATE )"
+    },
+    {
+      "field": "RVcor",
+      "meaning": "RVcor m/s  Corrected radial velocity ( phys.veloc;pos.heliocentric ) ( VELOC_HC )"
+    },
+    {
+      "field": "e_RVcor",
+      "meaning": "e_RVcor m/s [0.01/374] 1{sigma} uncertainty in RVel ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "S",
+      "meaning": "S  Chromosperic activity S-index (Note 1) ( phot.flux;arith.ratio ) ( SPECT_FLUX_RATIO )"
+    },
+    {
+      "field": "H",
+      "meaning": "H (n)  Chromosperic activity H-index (Note 2) ( phot.flux;arith.ratio ) ( SPECT_FLUX_RATIO )"
+    },
+    {
+      "field": "Count",
+      "meaning": "Count  Median photons per pixel ( phot.count;em.X-ray ) ( PHOT_COUNTS_X )"
+    },
+    {
+      "field": "ExpTime",
+      "meaning": "ExpTime s  Exposure time ( time.duration;obs.exposure ) ( TIME_EXPTIME )"
+    },
+    {
+      "field": "CorV",
+      "meaning": "CorV m/s  Radial velocity correction value ( phys.veloc;arith.diff ) ( VELOC_CORR )"
+    },
+    {
+      "field": "e_CorV",
+      "meaning": "e_CorV m/s [0.01/253] 1{sigma} uncertainty in CorV ( stat.error ) ( ERROR )"
+    }
+  ],
+  "nbytes": 34284,
+  "path": "J/MNRAS/484/L8/table1",
+  "sha256": "44b1482c148d57ae2638518b53144d9c088bc95292792b8679f798ff47925788",
+  "status": 200,
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FMNRAS%2F484%2FL8%2Ftable1",
+  "utc": "2026-12-14T06:20:19.196961+00:00"
+}
