@@ -1,0 +1,10 @@
+{
+  "count": 4,
+  "nbytes": 1690,
+  "output": "af077d84a07c14bdb9dc4fe6ac37b5f67709d8d48752f34e5a02e148362a4a07",
+  "query": "SELECT TOP 40 i.id,b.oid,b.main_id,b.otype,b.sp_type,b.nbref,a.ids FROM ident AS i JOIN basic AS b ON b.oid=i.oidref JOIN ids AS a ON a.oidref=b.oid WHERE i.id IN ('Gaia DR3 1129149723913123456','2MASS J11474143+7841283','Gaia DR3 513299860904522752','2MASS J01340099+6530537')",
+  "sha256": "9a7a7e50dc4c9bc374d4f2a875069815ffd95616ebd7a4c762fdfa6f693b8719",
+  "status": 200,
+  "url": "https://simbad.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+40+i.id%2Cb.oid%2Cb.main_id%2Cb.otype%2Cb.sp_type%2Cb.nbref%2Ca.ids+FROM+ident+AS+i+JOIN+basic+AS+b+ON+b.oid%3Di.oidref+JOIN+ids+AS+a+ON+a.oidref%3Db.oid+WHERE+i.id+IN+%28%27Gaia+DR3+1129149723913123456%27%2C%272MASS+J11474143%2B7841283%27%2C%27Gaia+DR3+513299860904522752%27%2C%272MASS+J01340099%2B6530537%27%29",
+  "utc": "2026-12-14T11:38:44.451693+00:00"
+}

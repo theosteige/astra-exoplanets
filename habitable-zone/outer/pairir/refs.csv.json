@@ -1,0 +1,10 @@
+{
+  "count": 230,
+  "nbytes": 34723,
+  "output": "f275554da4dcd15424efb373d243322e9020b03d26c9be82a3e6dfc67d6e238c",
+  "query": "SELECT TOP 15000 b.oid,b.main_id,r.bibcode,r.doi,r.title FROM basic AS b JOIN has_ref AS h ON b.oid=h.oidref JOIN ref AS r ON h.oidbibref=r.oidbib WHERE b.oid IN (204993,391571)",
+  "sha256": "461dc40e90ece8d9d8785b854dc6b8dc8a68c455f753b0a347f3decbd4c8e8b4",
+  "status": 200,
+  "url": "https://simbad.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+15000+b.oid%2Cb.main_id%2Cr.bibcode%2Cr.doi%2Cr.title+FROM+basic+AS+b+JOIN+has_ref+AS+h+ON+b.oid%3Dh.oidref+JOIN+ref+AS+r+ON+h.oidbibref%3Dr.oidbib+WHERE+b.oid+IN+%28204993%2C391571%29",
+  "utc": "2026-12-14T11:38:47.388786+00:00"
+}

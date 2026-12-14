@@ -1,0 +1,10 @@
+{
+  "count": 2,
+  "nbytes": 296,
+  "output": "bd4bb1bfb0617b4dad0841a51f8caf73f228a966046b848b3d9a320841432139",
+  "query": "SELECT o.target_name, COUNT(DISTINCT o.obsID) AS n_obs,MIN(COORD1(CENTROID(p.position_bounds))) AS c1min, AVG(COORD1(CENTROID(p.position_bounds))) AS c1avg, MAX(COORD1(CENTROID(p.position_bounds))) AS c1max, MIN(COORD2(CENTROID(p.position_bounds))) AS c2min, AVG(COORD2(CENTROID(p.position_bounds))) AS c2avg, MAX(COORD2(CENTROID(p.position_bounds))) AS c2max FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID = p.obsID WHERE o.collection = 'CFHT' AND o.instrument_name = 'SPIRou' AND p.productID LIKE '%v' AND p.dataRelease <= '2026-12-13' AND o.target_name IN ('Gl445','TOI2120') GROUP BY o.target_name",
+  "sha256": "5f6b6bbbb1de693a26c550bf7aa43d677e6757421c128a35d78283713927f9b1",
+  "status": 200,
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+o.target_name%2C+COUNT%28DISTINCT+o.obsID%29+AS+n_obs%2CMIN%28COORD1%28CENTROID%28p.position_bounds%29%29%29+AS+c1min%2C+AVG%28COORD1%28CENTROID%28p.position_bounds%29%29%29+AS+c1avg%2C+MAX%28COORD1%28CENTROID%28p.position_bounds%29%29%29+AS+c1max%2C+MIN%28COORD2%28CENTROID%28p.position_bounds%29%29%29+AS+c2min%2C+AVG%28COORD2%28CENTROID%28p.position_bounds%29%29%29+AS+c2avg%2C+MAX%28COORD2%28CENTROID%28p.position_bounds%29%29%29+AS+c2max+FROM+caom2.Observation+AS+o+JOIN+caom2.Plane+AS+p+ON+o.obsID+%3D+p.obsID+WHERE+o.collection+%3D+%27CFHT%27+AND+o.instrument_name+%3D+%27SPIRou%27+AND+p.productID+LIKE+%27%25v%27+AND+p.dataRelease+%3C%3D+%272026-12-13%27+AND+o.target_name+IN+%28%27Gl445%27%2C%27TOI2120%27%29+GROUP+BY+o.target_name",
+  "utc": "2026-12-14T11:40:35.579632+00:00"
+}
