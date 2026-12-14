@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "$FALLBACK/phase_uncertainty.py", line 105, in <module>
+    if __name__=='__main__':run(Path(sys.argv[1])if len(sys.argv)>1 else BASE)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$FALLBACK/phase_uncertainty.py", line 96, in run
+    post,desc,ev,res=uncertainty(d,u,key,pow2=15 if target['gate']=='True'else 13)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$FALLBACK/phase_uncertainty.py", line 27, in uncertainty
+    seed=int(hashlib.sha256(key.encode()).hexdigest()[:8]);rng=np.random.default_rng(seed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '4d54d720'
