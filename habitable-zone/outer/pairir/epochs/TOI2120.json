@@ -1,0 +1,10 @@
+{
+  "lock": "3f7489a4217eede716a2756cbc73f4b48ec5b95597c80670ea1f6c9ca7498c63",
+  "n": 327,
+  "nbytes": 58514,
+  "output": "7e86a04235108fb8b9c8942232e02a99f8b3180b7558a179a81b50677f6a80ce",
+  "sha256": "f56130deec8e088d18f194ab406eefa2116b47a0f19286549dbb44a46a653850",
+  "status": 200,
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+o.target_name%2Co.obsID+AS+obs_id%2Cp.productID+AS+product_id%2Ca.uri%2Cp.time_bounds_lower+AS+mjd_start%2Cp.time_bounds_upper+AS+mjd_end%2Cp.time_exposure+AS+exposure%2CCOORD1%28CENTROID%28p.position_bounds%29%29+AS+ra%2CCOORD2%28CENTROID%28p.position_bounds%29%29+AS+dec%2Cp.dataRelease+AS+public_date+FROM+caom2.Observation+AS+o+JOIN+caom2.Plane+AS+p+ON+o.obsID+%3D+p.obsID+JOIN+caom2.Artifact+AS+a+ON+p.planeID+%3D+a.planeID+WHERE+o.collection+%3D+%27CFHT%27+AND+o.instrument_name+%3D+%27SPIRou%27+AND+p.productID+LIKE+%27%25v%27+AND+p.dataRelease+%3C%3D+%272026-12-13%27+AND+a.uri+LIKE+%27%25v.fits%27+AND+o.target_name+%3D+%27TOI2120%27+ORDER+BY+p.time_bounds_lower+ASC&MAXREC=328",
+  "utc": "2026-12-14T11:47:34.476796+00:00"
+}
