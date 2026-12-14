@@ -1,0 +1,68 @@
+{
+  "design_choices": {
+    "centroid_engine": "Weighted Gauss-Newton 2D ePSF (5x oversampled cubic spline with exact quotient-rule normalization derivatives, r_fit=4.5 pix, r_bkg=4.0-7.2 pix, fq<=6.0)",
+    "detrending_model": "M3_phase2_sip1 (per-detector DC + 2-harmonic pixel phase fx,fy + linear SIP xn,yn), strictly Leave-One-Star-Out",
+    "neighbor_15p27_model": "joint_2src_fixedsed (frozen K4V SED at known Gaia position; reduces +6.90 mas pull to +0.17 mas, 0.47 mas RMS)",
+    "non_double_counting": "Zero SED stacking; astrometric likelihoods never stacked with correlated catalogs; retain LR_SPHEREx_pos = 1.00 when infeasible",
+    "parallax_model": "Exact barycentric Earth parallax propagation via astropy get_body_barycentric (correcting +/-12.6 mas omission in spxl2 linear propagation)",
+    "pass_combination": "Balanced 0.5*(Pass0 + Pass1) exploiting 180-deg sun-synchronous roll flip to cancel detector-fixed offsets"
+  },
+  "feasibility_gate": {
+    "gate_A_standalone_p3s_min_in_dK_ge_3p5": 0.5,
+    "gate_B_min_wise_sigma_improvement_frac": 0.25,
+    "gate_C_cross_channel_p3s_min_in_dK_ge_3p0": 0.25,
+    "policy_on_fail": "STOP_PRE_UNBLINDING_KEEP_TARGET_BLINDED",
+    "target_regime": {
+      "delta_G_mag": [
+        5.0,
+        8.0
+      ],
+      "delta_K_mag": [
+        3.0,
+        5.0
+      ],
+      "physical_masses_5gyr_msun": [
+        0.074,
+        0.075,
+        0.076,
+        0.078,
+        0.08,
+        0.085,
+        0.09
+      ],
+      "rho_arcsec": [
+        0.1,
+        0.6
+      ]
+    }
+  },
+  "frozen_control_outputs_sha256": {
+    "results/campaign_blind_split_summary.csv": "e05ab9c7783c4a36d54282506cfd26abd54bd28665ace4df4148ff8787772718",
+    "results/control_calibration_bundle.json": "75a170b4a121d480625cee721cbe1c9baeb1218d408b847fd099efdeba1ed954",
+    "results/detector_crlb_vs_empirical.csv": "e2ee21a9efa8de60664bfd0377a2f453fb03775146f0cf3943c69774a9e10f86",
+    "results/neighbor_and_signed_injections.csv": "948865ec9f1e7472c9fd058e3fb1d50a6618f6b53b8d39d678189939b8d882de",
+    "results/power_ceiling_vs_wise.csv": "9e93e01c2ead7f0ebca2590404160c425c2c60d996813e8eab6505decafa2b20",
+    "run_spxpos211_feasibility.py": "a28ac209fb54fe50e5489aa9c0475cebdb21c58d49741b0b63dacb0693ee9a77"
+  },
+  "gate_result": {
+    "gate_A_max_p3s_abs_dK_ge_3p5": 0.0268,
+    "gate_A_pass": false,
+    "gate_A_threshold": 0.5,
+    "gate_B_joint_snr_gain_0p080_0p60": 0.0624,
+    "gate_B_pass": false,
+    "gate_B_threshold": 0.25,
+    "gate_B_wise_sigma_imp_dec": 0.0588,
+    "gate_B_wise_sigma_imp_ra": 0.0195,
+    "gate_C_max_p3s_chrom_dK_ge_3p0": 0.0124,
+    "gate_C_pass": false,
+    "gate_C_threshold": 0.25,
+    "overall_feasible": false,
+    "recommended_downstream_lr": 1.0,
+    "unblinding_decision": "STOP_INFEASIBLE_KEEP_TARGET_BLINDED"
+  },
+  "lock_utc": "2026-12-14T11:09:13Z",
+  "study": "spxpos211_spherex_dr1_l2_astrometry_feasibility",
+  "target": "EPIC 211904757 / Gaia 660995883467817472",
+  "target_blinding_preserved": true,
+  "target_cutouts_opened": false
+}

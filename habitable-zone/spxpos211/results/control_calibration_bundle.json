@@ -1,0 +1,141 @@
+{
+  "campaign_floor_summary_mas": {
+    "all20_abs_sd_ra_dec": [
+      14.31,
+      15.14
+    ],
+    "binimm_pdiff_sd_ra_dec": [
+      13.33,
+      9.02
+    ],
+    "crlb_2pass_all6_1d": 2.09,
+    "mdwarfs7_abs_sd_ra_dec": [
+      20.02,
+      20.06
+    ],
+    "red_d456_sd_ra_dec": [
+      24.01,
+      25.53
+    ],
+    "red_minus_blue_sd_ra_dec": [
+      30.14,
+      22.11
+    ]
+  },
+  "centroid_source": "cached_parquet",
+  "cov_6x6_binimm_diag_sd_mas": [
+    19.41,
+    18.33,
+    26.09,
+    20.3,
+    29.96,
+    79.47
+  ],
+  "cov_6x6_crlb_diag_sd_mas": [
+    4.9,
+    3.64,
+    3.76,
+    5.46,
+    13.43,
+    23.62
+  ],
+  "cov_6x6_emp_diag_sd_mas": [
+    19.9,
+    24.68,
+    28.15,
+    28.59,
+    36.87,
+    60.75
+  ],
+  "cov_6x6_emp_matrix_mas2": [
+    [
+      396.11,
+      114.83,
+      6.05,
+      167.79,
+      20.32,
+      -119.32
+    ],
+    [
+      114.83,
+      608.97,
+      223.23,
+      78.41,
+      45.37,
+      -141.72
+    ],
+    [
+      6.05,
+      223.23,
+      792.5,
+      163.31,
+      132.08,
+      -161.74
+    ],
+    [
+      167.79,
+      78.41,
+      163.31,
+      817.17,
+      370.1,
+      -158.6
+    ],
+    [
+      20.32,
+      45.37,
+      132.08,
+      370.1,
+      1359.11,
+      739.85
+    ],
+    [
+      -119.32,
+      -141.72,
+      -161.74,
+      -158.6,
+      739.85,
+      3690.88
+    ]
+  ],
+  "created_utc": "2026-12-14T11:09:13Z",
+  "feasibility_gate_evaluation": {
+    "gate_A_max_p3s_abs_dK_ge_3p5": 0.0268,
+    "gate_A_pass": false,
+    "gate_A_threshold": 0.5,
+    "gate_B_joint_snr_gain_0p080_0p60": 0.0624,
+    "gate_B_pass": false,
+    "gate_B_threshold": 0.25,
+    "gate_B_wise_sigma_imp_dec": 0.0588,
+    "gate_B_wise_sigma_imp_ra": 0.0195,
+    "gate_C_max_p3s_chrom_dK_ge_3p0": 0.0124,
+    "gate_C_pass": false,
+    "gate_C_threshold": 0.25,
+    "overall_feasible": false,
+    "recommended_downstream_lr": 1.0,
+    "unblinding_decision": "STOP_INFEASIBLE_KEEP_TARGET_BLINDED"
+  },
+  "saturation_core3_audit": {
+    "cohort_a": {
+      "core3_nonlin": 0,
+      "core3_overflow": 18,
+      "core3_sur_error": 141,
+      "core3_transient": 179,
+      "n_stamps": 4336
+    },
+    "cohort_b": {
+      "core3_nonlin": 0,
+      "core3_overflow": 3,
+      "core3_sur_error": 36,
+      "core3_transient": 52,
+      "n_stamps": 1248
+    }
+  },
+  "synthetic_fitter_max_err_mas": {
+    "D1": 0.0,
+    "D3": 0.0,
+    "D4": 0.0,
+    "D6": 0.0
+  },
+  "target_blinding_preserved": true,
+  "target_cutouts_opened": false
+}
