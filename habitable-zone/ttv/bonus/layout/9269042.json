@@ -1,0 +1,152 @@
+{
+ "allocation": "bc67200c5660d0e5c407e4258cffb286690a4a2565dbf73673e599ec1c3c74c3",
+ "release": "dd84442d9cee3083d65019d98a27c6d5bad8b547",
+ "src": {
+  "KIC": "9269042",
+  "source_id": "2106498767960692480",
+  "quarter": "1",
+  "role": "train",
+  "key": "9269042",
+  "expected": "11419200",
+  "etag": "\"ae3e40-5f866114a7c00\"",
+  "url": "https://archive.stsci.edu/hlsps/kbonus-bkg/lcs/0092/009269042/hlsp_kbonus-bkg_kepler_kepler_kic-009269042_kepler_v1.0_lc.fits"
+ },
+ "summary": [
+  {
+   "EXTNAME": "PRIMARY",
+   "OBJECT": "KIC 9269042",
+   "KEPLERID": 9269042,
+   "GAIAID": "Gaia DR3 2106498767960692480",
+   "TIMESYS": "TDB",
+   "columns": [],
+   "recognized_q": null,
+   "header": 0,
+   "data": 5760,
+   "end": 5760
+  },
+  {
+   "XTENSION": "BINTABLE",
+   "EXTNAME": "LIGHTCURVE_STITCHED",
+   "NAXIS1": 76,
+   "NAXIS2": 64805,
+   "columns": [
+    "TIME",
+    "CADENCENO",
+    "QUARTER",
+    "FLUX",
+    "FLUX_ERR",
+    "SAP_FLUX",
+    "SAP_FLUX_ERR",
+    "PSF_FLAT_FLUX",
+    "PSF_FLAT_FLUX_ERR",
+    "SAP_QUALITY",
+    "FLATTEN_MASK"
+   ],
+   "recognized_q": null,
+   "header": 5760,
+   "data": 11520,
+   "end": 4939200
+  },
+  {
+   "XTENSION": "BINTABLE",
+   "EXTNAME": "LIGHTCURVE_Q1",
+   "QUARTER": 1,
+   "CHANNEL": 17,
+   "NAXIS1": 96,
+   "NAXIS2": 1624,
+   "columns": [
+    "CADENCENO",
+    "TIME",
+    "FLUX",
+    "FLUX_ERR",
+    "SAP_FLUX",
+    "SAP_FLUX_ERR",
+    "CENTROID_COLUMN",
+    "CENTROID_ROW",
+    "SAP_QUALITY",
+    "SAP_BKG",
+    "RED_CHI2",
+    "PSF_FLUX_NOVA",
+    "PSF_FLUX_ERR_NOVA"
+   ],
+   "recognized_q": 1,
+   "header": 4939200,
+   "data": 4944960,
+   "end": 5103360
+  }
+ ],
+ "requests": [
+  {
+   "key": "9269042",
+   "kind": "Header",
+   "q": null,
+   "lo": 0,
+   "hi": 2879,
+   "status": 206,
+   "requested": "2026-12-14T03:36:40.405765+00:00",
+   "received": "2026-12-14T03:36:40.839170+00:00",
+   "sha256": "93787ab0fb861f1ed07a2d5ec53c985d7929907f728349beff934113054a29ec",
+   "retry": []
+  },
+  {
+   "key": "9269042",
+   "kind": "Header",
+   "q": null,
+   "lo": 2880,
+   "hi": 5759,
+   "status": 206,
+   "requested": "2026-12-14T03:36:40.839219+00:00",
+   "received": "2026-12-14T03:36:41.228849+00:00",
+   "sha256": "aec8a3200ff588e14c337bab2a375e0985740f748b4d45a7c711737dfd17e92e",
+   "retry": []
+  },
+  {
+   "key": "9269042",
+   "kind": "Header",
+   "q": null,
+   "lo": 5760,
+   "hi": 8639,
+   "status": 206,
+   "requested": "2026-12-14T03:36:41.229277+00:00",
+   "received": "2026-12-14T03:36:41.443715+00:00",
+   "sha256": "95d4a7da72f3aad762efa9ffb04282db3646ee045a1d83134154795fc653f846",
+   "retry": []
+  },
+  {
+   "key": "9269042",
+   "kind": "Header",
+   "q": null,
+   "lo": 8640,
+   "hi": 11519,
+   "status": 206,
+   "requested": "2026-12-14T03:36:41.443757+00:00",
+   "received": "2026-12-14T03:36:41.548968+00:00",
+   "sha256": "c8df6ed4d23591bead29b32f9b5baed79db87c4025b851a05428b0c78df043da",
+   "retry": []
+  },
+  {
+   "key": "9269042",
+   "kind": "Header",
+   "q": null,
+   "lo": 4939200,
+   "hi": 4942079,
+   "status": 206,
+   "requested": "2026-12-14T03:36:41.549669+00:00",
+   "received": "2026-12-14T03:36:41.642122+00:00",
+   "sha256": "65ae94aa024fca0dae4f679197d06bf092e9a7dea081b6b4d2e968a27ff99265",
+   "retry": []
+  },
+  {
+   "key": "9269042",
+   "kind": "Header",
+   "q": null,
+   "lo": 4942080,
+   "hi": 4944959,
+   "status": 206,
+   "requested": "2026-12-14T03:36:41.642171+00:00",
+   "received": "2026-12-14T03:36:41.734876+00:00",
+   "sha256": "44720f52e2aa2ad594d7273d8f2bf77a129ef4cd6929f5c762b3875384099754",
+   "retry": []
+  }
+ ]
+}

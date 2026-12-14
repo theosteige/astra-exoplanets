@@ -1,0 +1,93 @@
+{
+  "audit_date_utc": "2026-12-14",
+  "policy": {
+    "c16_blind": true,
+    "metadata_only": true,
+    "no_arxiv": true,
+    "no_mast_exofop": true,
+    "no_time_series_pixels_spectra_rv_epochs": true,
+    "single_threaded": true,
+    "no_bytecode": true,
+    "no_science_claim": true
+  },
+  "overall_verdict": "NO_DIRECT_PRIORITY_CONFLICT_ON_ANY_TARGET; MAJOR_ROTATION_AND_BINARY_RISK_FLAGS_ON_T2_AND_T3",
+  "targets": {
+    "T1_211423671": {
+      "priority": "primary",
+      "epic": "211423671",
+      "tic": "337608147",
+      "gaia": "602129783262924544",
+      "twomass": "J08405682+1159436",
+      "key_aliases": ["LP 485-40", "NLTT 20029", "LSPM J0840+1159", "PM I08409+1159", "AllWISE J084056.97+115942.6", "UCAC4 510-047913"],
+      "period_d": 35.58886,
+      "t0_bkjd": 2346.61293,
+      "dur_d": 0.05941,
+      "direct_priority_conflict": false,
+      "explicit_k2_null_receipts": ["Zink+2020 C5 Np=0 (CDPP10=394 ppm)", "Hardegree-Ullman+2020 C5 & C18 Np=0"],
+      "risk_level": "LOW",
+      "key_flags": [
+        "Field M3.0 dwarf (G=14.95, d=107.7 pc, RUWE=1.087 DR3 / 1.053 DR4, Rcont=0.0006)",
+        "Reinhold & Hekker (2020) weak rotation Prot=31.30+-8.15 d (C5, Rvar=0.77%) and 22.08+-2.63 d (C18, Rvar=0.50%); Gaia DR4 vari_rotation_modulation 9.765 d (1/4 segments)",
+        "ZTF Arevalo+2026 (0.67\") low-confidence CV/Nova (0.433, Std=0.038 mag), likely M-dwarf flare or high-PM drift"
+      ]
+    },
+    "T2_211908826": {
+      "priority": "primary",
+      "epic": "211908826",
+      "tic": "175231884",
+      "gaia": "659698219229186688",
+      "twomass": "J08385694+1851293",
+      "key_aliases": ["Cl* NGC 2632 JS 260", "HSHJ 239", "AllWISE J083856.90+185129.1", "UCAC4 545-046820"],
+      "period_d": 49.26837,
+      "t0_bkjd": 2331.63178,
+      "dur_d": 0.06747,
+      "direct_priority_conflict": false,
+      "explicit_k2_null_receipts": ["Zink+2020 C5 Np=0", "Hardegree-Ullman+2020 C5 & C18 Np=0", "Hardegree-Ullman+2025 (J/AJ/170/183) C5 & C18 Np=0"],
+      "risk_level": "HIGH_ASTROPHYSICAL_ALIAS_AND_BINARY",
+      "key_flags": [
+        "100% Praesepe (NGC 2632 / M44) Er* M3.5-M4V member (G=15.86, d=180 pc, Rcont=0.0012)",
+        "CRITICAL ROTATIONAL HARMONIC: P/2 = 24.634 d matches published Prot = 24.8265 d (Rebull+17, within 0.78%, DD=yes, Shch=yes), 23.67 d (Douglas+17/19, SE?=Y), 24.20 d (Rampalli+21, Evol=1); half-period 13.37-13.63 d in Reinhold+20 (Rvar=3.17%) & Long+23",
+        "PHOTOMETRIC BINARY: Douglas+19 dCMD=-0.643 mag, Godoy-Rivera+21 Delta=0.778 (bright), Pancino+26 (J/A+A/711/A67) StarSample=binMS"
+      ]
+    },
+    "T3_211934092": {
+      "priority": "primary",
+      "epic": "211934092",
+      "tic": "184914188",
+      "gaia": "661068932271565696",
+      "twomass": "J08452663+1914127",
+      "key_aliases": ["AD 3413", "AllWISE J084526.61+1914126", "PS1 131081313608994744"],
+      "period_d": 35.50834,
+      "t0_bkjd": 2342.49542,
+      "dur_d": 0.12956,
+      "direct_priority_conflict": false,
+      "explicit_k2_null_receipts": ["Zink+2020 C5 Np=0 (CDPP10=2351 ppm)", "Hardegree-Ullman+2020 C5 & C18 Np=0"],
+      "risk_level": "HIGH_PUBLISHED_BINARY_AND_TESS_FP",
+      "key_flags": [
+        "Confirmed Praesepe (NGC 2632 / M44) Er* M4.5V member (G=17.09, Kp=17.20, d=186 pc, Rcont=0.1105)",
+        "MODULATION RESOLVED: suspicious 1.033-1.034 d modulation is published Praesepe rotation period (Rebull+17 1.0330 d, Douglas+17/19 1.03 d, Rampalli+21 1.03 d, Long+23 1.034+-0.178 d)",
+        "PUBLISHED YOUNG BINARY M DWARF: Stauffer+2018 (J/AJ/156/275) lists two rotation periods P1=1.0330 d and P2=0.6037 d (Rebull+17 S/M=multi, Close=yes); elevated ~0.63-0.78 mag above CMD (Douglas+19 dCMD=-0.781, Godoy-Rivera+21 Delta=0.630, Pancino+26 binMS)",
+        "TESS SPOC FP TCEs (DISJOINT PERIODS): ExoMiner++ (J/AJ/170/287) lists 184914188-1-S46 (13.587 d, FP, EScore=3.12e-3) and 184914188-1-S42-46 (44.485 d, FP, EScore=3.86e-5)"
+      ]
+    },
+    "T4_211642289": {
+      "priority": "optional_lower",
+      "epic": "211642289",
+      "tic": "21336595",
+      "gaia": "657573550446835712",
+      "twomass": "J08400489+1507452",
+      "key_aliases": ["PM I08400+1507", "AllWISE J084004.88+150743.9"],
+      "period_d": 27.17295,
+      "p_half_d": 13.586475,
+      "t0_bkjd": 2346.81365,
+      "dur_d": null,
+      "direct_priority_conflict": false,
+      "explicit_k2_null_receipts": ["Zink+2020 C5 Np=0 (CDPP10=781 ppm)", "Hardegree-Ullman+2020 C5 & C18 Np=0"],
+      "risk_level": "LOW",
+      "key_flags": [
+        "Field M3 dwarf (G=16.06, d=121.6 pc, RUWE=1.109 DR3 / 1.079 DR4, Rcont=0.0652)",
+        "0 SIMBAD entries, 0 rotation/EB/TESS TCE hits; ZTF Arevalo+2026 nonvar-star (prob=0.957)"
+      ]
+    }
+  }
+}
