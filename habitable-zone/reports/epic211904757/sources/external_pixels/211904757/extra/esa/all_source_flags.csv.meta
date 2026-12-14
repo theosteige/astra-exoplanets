@@ -1,0 +1,20 @@
+{
+  "start": "2026-12-14T00:23:12.311034+00:00",
+  "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+  "request": [
+    "https://gea.esac.esa.int/tap-server/tap/sync",
+    {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 400 * FROM gaiadr4.all_source_flags WHERE source_id=660995883467817472"
+    },
+    false
+  ],
+  "status": 200,
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.all_source_flags+WHERE+source_id%3D660995883467817472",
+  "bytes": 780,
+  "records": 1,
+  "end": "2026-12-14T00:23:21.891800+00:00",
+  "sha256": "3369305e45970df78a9e042ad4b31a216610ec664031bc6682ad3b8e437b9769"
+}

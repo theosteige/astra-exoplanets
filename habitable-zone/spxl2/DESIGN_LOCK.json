@@ -1,0 +1,189 @@
+{
+  "bands_and_incrementality": {
+    "active_channel_selection": "Frozen strictly on controls before unblinding: wave >= 0.90 um, finite coverage >= 90% of controls, excluding blank dichroic channels (50, 51) and any airglow/edge channels failing control scatter cuts.",
+    "broadband_projection": "Subtract SPHEREx-internal synthetic broadband PCHIP log-continuum anchored strictly to J(1.235), H(1.662), Ks(2.159), W1(3.3526), W2(4.6028) um so zero 2MASS/WISE broadband or visible/SED constraints are double-counted.",
+    "detectors": [
+      "SPHEREx-D1",
+      "SPHEREx-D2",
+      "SPHEREx-D3",
+      "SPHEREx-D4",
+      "SPHEREx-D5",
+      "SPHEREx-D6"
+    ],
+    "nominal_wavelength_range_um": [
+      0.75,
+      5.0
+    ],
+    "optical_exclusion_reason": "Exclude <0.90 um already covered at R=1800 S/N=230 by LAMOST DR12 in sed211/ultra211.",
+    "optical_exclusion_um_lt": 0.9,
+    "standard_channels": 102
+  },
+  "blinding_state": "PRE_RETRIEVAL_LOCKED_ZERO_NEW_CUTOUTS",
+  "control_calibration_and_blinded_raw_pixel_injection_recovery": {
+    "ePSF_and_noise_validation": [
+      "Empirical fit_quality (Explanatory Supplement Eq. 20) and sub-pixel centroid accuracy on Cohort A+B controls",
+      "Local background vs ZODI subtraction invariance test on Cohort A cutouts",
+      "Per-exposure repeatability scatter and wavelength-averaged channel scatter across K-M and M2-M3 controls",
+      "2MASS (J,H,Ks) and AllWISE (W1,W2) broadband flux ratio cross-check",
+      "Direct apples-to-apples scatter comparison vs spherex211 DR1 All-Sky Cube on identical Cohort B stars"
+    ],
+    "raw_pixel_injection_recovery": {
+      "lr_calibration_guard": "Out-of-sample empirical LOO-CV calibration strictly bounds incremental LR_inc (Student-t heavy-tailed likelihood + empirical variance inflation + floor calibrated so empirical null false-exclusion rate at LR<0.10 is <=5% and LOO-CV unit-variance Z_sd is ~1.0).",
+      "method": "Inject static companion fluxes (0.060-0.140 M_sun at ages 1, 5, 8 Gyr + empirical M4.5/M6 templates) AND the 15.17\" K4V neighbor (+/-15% SED jitter) directly into real control 15x15 native L2 pixel cutouts using the detector-zone ePSF, then execute the full forced-photometry -> wavelength-averaging -> broadband-projection -> likelihood pipeline under leave-one-out CV.",
+      "signed_tests": "Evaluate both positive (+1x companion brightening/absorption) and opposite-sign (-1x dimming/anti-template) injections, plus null controls (0x) to calibrate empirical false-positive and false-exclusion rates out-of-sample."
+    }
+  },
+  "data_sources": {
+    "instrument_calibrations": {
+      "epsf": "Embedded DR1 v7.0.5 EPSF binary table (441/451 zones, 5x oversampled 33x33 ePSF per detector D1-D6, verified against dr1/epsf/cal-epsf-v1/v2-2026-191)",
+      "pixel_solid_angle": "Exact local WCS+SIP Jacobian solid angle verified against dr1/solid_angle_pixel_map/cal-sapm-v3-2026-191",
+      "spectral_wcs": "Embedded DR1 WCS-WAVE lookup table + dr1/spectral_channels/cal-sch-v2-2026-229/spectral_channels_spx_cal-sch-v2-2026-229.fits"
+    },
+    "irsa_cutout_service": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/...?center=RA,DECdeg&size=SIZEpix (Cohort A simultaneous field patch + direct bit-for-bit verification cutouts on controls and post-freeze target)",
+    "irsa_tap_metadata": "https://irsa.ipac.caltech.edu/TAP/sync (spherex.artifact JOIN spherex.plane)",
+    "nasa_irsa_s3_archive": "https://nasa-irsa-spherex.s3.us-east-1.amazonaws.com/dr1/level2/... (HTTP byte-range 15x15 native pixel mini-cutouts for Cohort B matched controls and post-freeze target)",
+    "read_only_local_inputs": [
+      "spherex211/data/target_and_neighbor_static.json",
+      "spherex211/data/control_catalog.csv",
+      "spherex211/data/btsettl_extra.npz",
+      "ultra211/data/spectra/btsettl_grid.npz",
+      "ultra211/results/ucd_contrasts_mass_age.csv",
+      "sed211/results/empirical_model.npz",
+      "sed211/data/gaia_lamost_2mass_wise.csv.gz"
+    ],
+    "spherex_l2_collection": "spherex_dr1 (Year 1 DR1 calibrated Level 2 spectral image MEFs, pipeline v7.0.5, exact underlying exposure set of the already-used DR1 All-Sky Cube)"
+  },
+  "locked_utc": "2026-12-14T05:24:08Z",
+  "neighbor_16as_joint_psf_handling": {
+    "candidate_joint_psf_methods": [
+      "joint_2src_free (simultaneous target + 15.2\" neighbor ePSF amplitudes + local sky B weighted by 1/VARIANCE)",
+      "joint_2src_sedprior (simultaneous target + neighbor ePSF with +/-15% Gaussian prior on neighbor K4V SED + local sky B)",
+      "joint_2src_fixedsed (subtract static K4V neighbor ePSF model, fit target ePSF + local sky B)"
+    ],
+    "neighbor_dec_2016_deg": 18.79238181242748,
+    "neighbor_gaia_source_id": 660995879171405952,
+    "neighbor_pmdec_mas_yr": -4.005244440399835,
+    "neighbor_pmra_mas_yr": -1.9997390765877932,
+    "neighbor_ra_2016_deg": 130.14855776794357,
+    "neighbor_static_sed_model": "BT-Settl AGSS 4500 K logg=4.5 [M/H]=-0.5 anchored to Gaia/PS1/2MASS/UKIRT/CatWISE static photometry (uncertainty +/-15%)",
+    "other_field_sources_within_60as_masked": [
+      660995673013644416,
+      660995707372714624,
+      660995917827555584
+    ],
+    "pa_at_dr1_deg": 157.4,
+    "primary_selection_rule": "Primary joint-PSF estimator chosen strictly from blinded raw-pixel 15.17\" neighbor injection/recovery on real control 15x15 cutouts before unblinding; all three variants evaluated as mandatory robustness checks.",
+    "sep_at_dr1_2026p08_arcsec": 15.17,
+    "sep_at_dr1_native_pix": 2.47
+  },
+  "permitted_non_target_controls": {
+    "catalog_path": "spxl2/data/permitted_controls_static.csv",
+    "catalog_sha256": "b2d88d857cd25f048efc513478e29291f4b789042c9e24441bf0f771666d6855",
+    "cohort_a_same_field_patch": {
+      "breakdown": {
+        "same_field_cool_m45": 1,
+        "same_field_km_cal": 13,
+        "same_field_m2m3": 6
+      },
+      "center_dec_deg": 19.35,
+      "center_ra_deg": 129.566,
+      "min_sep_from_target_deg": 0.47,
+      "n_stars": 20,
+      "size_pix": 360,
+      "source_ids": [
+        662779634925899904,
+        661263408392412928,
+        659772195745778688,
+        659777280987006336,
+        659758108253044224,
+        661257154920147072,
+        661279042073291776,
+        659750892708009088,
+        661263305313199360,
+        659772986019772288,
+        661283199601699328,
+        664281018054115968,
+        661282031370596608,
+        659770340319909760,
+        661277186647511936,
+        661259250864178432,
+        661258872906952320,
+        664283526315590656,
+        661262515039216000,
+        659755630055476992
+      ]
+    },
+    "cohort_b_matched_s211": {
+      "breakdown": {
+        "cool_empirical_m6": 1,
+        "matched_twin_m2m3": 4
+      },
+      "n_stars": 5,
+      "source_ids": [
+        659131386625404160,
+        3800578940612830464,
+        635215909208448256,
+        34081669301200512,
+        3816101811413834496
+      ]
+    },
+    "n_total": 25,
+    "target_exclusion_verified": true
+  },
+  "pre_registered_power_and_failure_criteria": {
+    "companion_exclusion": "Out-of-sample empirically calibrated conservative LR_inc < 0.10 AND blinded raw-pixel LOO-CV injection-recovery power (TPR at FPR=0.05) >= 0.80 AND target PSF fit_quality/residual diagnostics within control distribution.",
+    "failure_or_non_constraining": "Any hypothesis failing power >= 0.80, or failing out-of-sample control LR calibration, or failing target PSF/residual quality gates is classified NON_CONSTRAINING / INSUFFICIENT_POWER (no fictitious exclusion or detection).",
+    "positive_detection": "Signed matched-filter Z >= 3.5 AND out-of-sample empirical control p < 0.01 AND consistent across joint_2src_free, joint_2src_sedprior, joint_2src_fixedsed AND exceeding 3x propagated neighbor-modeling uncertainty AND positive signed template match (not opposite-sign dimming/brightening artifact)."
+  },
+  "pre_unblinding_freeze_requirement": "Before retrieving ANY EPIC 211904757 cutout or measuring target flux, freeze code, cuts, PSF, noise model, and blinded control/injection comparison results into spxl2/FREEZE_MANIFEST.json + .sha256.",
+  "prior_result_retained_explicitly": {
+    "policy": "Prior low-power negative result is retained explicitly; no mission completion or planet validation claim is made.",
+    "prior_verdict": "NON_CONSTRAINING (DR1 All-Sky Cube nearest-neighbor 12.88\" binning; 7-8% per-channel scatter; LOO-CV SNR 0.26-0.84 sigma; TPR 13-39% at FPR=5%; LR_SPHEREx_inc = 1.00).",
+    "source_report": "spherex211/REPORT.md"
+  },
+  "resource_and_archive_politeness_caps": {
+    "hard_network_abort_gb": 2.05,
+    "max_aggregate_req_per_sec": 1.3,
+    "max_concurrent_streams": 2,
+    "max_network_gb": 2.2,
+    "max_peak_rss_gib": 0.85,
+    "max_retained_disk_mib": 100.0,
+    "min_free_disk_gib": 12.4,
+    "pythondontwritebytecode": true,
+    "single_numerical_worker": true,
+    "workspace_root": "./spxl2"
+  },
+  "schema_version": "spxl2-design-1.0",
+  "scientific_objective": "Test whether native-pixel SPHEREx DR1 Level 2 forced ePSF spectrophotometry (re-characterizing the exact DR1 exposure set underlying the uninformative spherex211 DR1 All-Sky Cube coadd) adds independently calibrated, strictly incremental static companion constraints (0.060-0.140 M_sun, ages 1/5/8 Gyr) for EPIC 211904757 independent of 2MASS/WISE broadband and visible/SED anchors.",
+  "static_only_and_prohibitions": {
+    "aggregation_rule": "Aggregate per-exposure native L2 forced fluxes strictly by wavelength channel (102 standard SPHEREx channels) using robust static estimators; handle exposure-to-exposure variability conservatively in the empirical variance floor.",
+    "static_spectrophotometry_only": true,
+    "strictly_forbidden": [
+      "time-domain search",
+      "orbital phases",
+      "transit or timing lists",
+      "light curves or epoch-by-epoch inference",
+      "TESS/K2/NGTS/RV/Gaia-epoch data",
+      "ADS/arxiv.org",
+      "other project observations or prior scratch outside read-only spherex211/ultra211/sed211",
+      "git commands or subagents"
+    ]
+  },
+  "target_position_and_proper_motion": {
+    "astrometric_propagation": "Propagate Gaia 2016.0 ICRS coordinates linearly using (pmra, pmdec) to each exposure's static MJD-AVG strictly for sub-pixel ePSF forced-photometry centering.",
+    "dec_2016_deg": 18.796530726467214,
+    "distance_pc": 79.43,
+    "ecliptic_lat_deg": 0.45,
+    "epic": "EPIC 211904757",
+    "feh_dex": -0.21,
+    "gaia_source_id": 660995883467817472,
+    "m1_msun": 0.323,
+    "parallax_dr4_mas": 12.5903,
+    "pmdec_mas_yr": -92.24858387771673,
+    "pmra_mas_yr": 48.26656203090195,
+    "ra_2016_deg": 130.14668956605556,
+    "teff_k": 3480.0,
+    "tic": "TIC 175264879",
+    "twomass": "J08403514+1847490"
+  }
+}

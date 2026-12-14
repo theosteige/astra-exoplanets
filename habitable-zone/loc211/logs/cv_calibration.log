@@ -1,0 +1,32 @@
+=== TOP SINGLE-EVENT AUDIT WINDOWS (UNFLAGGED FLARES & ROLL ANOMALIES) ===
+
+  [Audit -1000ppm BRIGHTENING]
+    C5 tc=2351.821: depth0= -1977.7±289.4 ppm | max_dchi2_1"= 22.80 | reset=True imp=False
+    C5 tc=2319.341: depth0= -1358.9±256.1 ppm | max_dchi2_1"=  8.90 | reset=False imp=False
+    C5 tc=2376.781: depth0=  -765.7±263.6 ppm | max_dchi2_1"=  6.78 | reset=True imp=False
+    C16 tc=3286.078: depth0= -1484.9±366.5 ppm | max_dchi2_1"= 23.69 | reset=False imp=False
+    C16 tc=3309.598: depth0= -1134.7±360.8 ppm | max_dchi2_1"= 21.92 | reset=True imp=False
+    C16 tc=3270.078: depth0= -1044.0±312.9 ppm | max_dchi2_1"= 16.30 | reset=True imp=False
+    C18 tc=3457.676: depth0= -3449.7±283.3 ppm | max_dchi2_1"= 49.40 | reset=True imp=False
+    C18 tc=3426.156: depth0= -1076.1±276.5 ppm | max_dchi2_1"= 27.73 | reset=False imp=False
+    C18 tc=3458.156: depth0= -1165.5±266.9 ppm | max_dchi2_1"= 21.24 | reset=False imp=False
+
+  [Audit +1000ppm DIMMING]
+    C5 tc=2376.781: depth0= +1226.7±263.6 ppm | max_dchi2_1"= 14.85 | reset=True imp=False
+    C5 tc=2344.781: depth0= +2122.2±341.7 ppm | max_dchi2_1"=  9.51 | reset=True imp=False
+    C5 tc=2345.741: depth0= +1837.9±286.4 ppm | max_dchi2_1"=  5.46 | reset=True imp=False
+    C16 tc=3309.598: depth0=  +920.0±360.8 ppm | max_dchi2_1"= 29.94 | reset=True imp=False
+    C16 tc=3270.078: depth0=  +988.9±312.9 ppm | max_dchi2_1"= 11.14 | reset=True imp=False
+    C16 tc=3286.078: depth0=  +547.1±366.5 ppm | max_dchi2_1"=  8.97 | reset=False imp=False
+    C18 tc=3458.156: depth0=  +849.4±266.9 ppm | max_dchi2_1"= 15.03 | reset=False imp=False
+    C18 tc=3439.276: depth0= +1424.7±304.6 ppm | max_dchi2_1"= 11.60 | reset=True imp=False
+    C18 tc=3426.156: depth0=  +920.6±276.5 ppm | max_dchi2_1"= 11.10 | reset=False imp=False
+
+=== SYMMETRIC 2-FOLD OUT-OF-SAMPLE CROSS-VALIDATION (M0 vs M4 vs M5) ===
+  M0_PRF_WHITE_BASE     : Tr r68/95=0.751/1.579" | Au r68/95=0.908/1.523" | Comb(45 disj) r68/95=0.801/1.599" | 2-fold CV cov68=68.4% cov95=97.5% (k_t=2.45, nu=10.0, k_g=2.81)
+  M3_HYBRID_WHITE       : Tr r68/95=0.748/1.423" | Au r68/95=0.847/1.470" | Comb(45 disj) r68/95=0.824/1.462" | 2-fold CV cov68=67.8% cov95=96.2% (k_t=2.18, nu=10.0, k_g=2.69)
+  M4_JOINT_ST_PRF       : Tr r68/95=0.739/1.394" | Au r68/95=0.757/1.516" | Comb(45 disj) r68/95=0.760/1.395" | 2-fold CV cov68=70.4% cov95=95.6% (k_t=2.20, nu=10.0, k_g=2.47)
+  M5_JOINT_ST_HYBRID    : Tr r68/95=0.699/1.055" | Au r68/95=0.752/1.450" | Comb(45 disj) r68/95=0.738/1.268" | 2-fold CV cov68=69.8% cov95=95.6% (k_t=1.94, nu=10.0, k_g=2.37)
+  M6_JOINT_ST_ROLLGUARD : Tr r68/95=0.786/1.513" | Au r68/95=0.741/1.710" | Comb(45 disj) r68/95=0.853/1.564" | 2-fold CV cov68=73.5% cov95=96.2% (k_t=1.61, nu=10.0, k_g=2.05)
+
+Saved 2-fold CV calibration summary to loc211/outputs/cv_calibration_summary.json

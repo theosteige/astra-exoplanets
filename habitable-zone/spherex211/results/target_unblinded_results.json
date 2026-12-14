@@ -1,0 +1,167 @@
+{
+  "verified_test_design_sha256": "542cf7a0d91dcaeb90ddffefcc23aae7112943f777aaedd5ee4552f24d21b07d",
+  "target_tile": {
+    "ipix": 1174,
+    "url": "https://nasa-irsa-spherex.s3.amazonaws.com/dr1/hips5_cube/hips_20261026/Norder5/Dir0/Npix1174_cube.fits",
+    "version": "7.2.0",
+    "date_beg": "2025-10-24T06:06:55.700",
+    "date_end": "2026-05-08T17:04:47.056",
+    "mjd_beg": 60972.255,
+    "mjd_end": 61168.712,
+    "epoch_midpoint": 2026.081,
+    "pixscale_arcsec": 12.8831,
+    "target_tile_xy": [
+      234.238,
+      507.748
+    ],
+    "se_neighbor_sep_arcsec_at_epoch": 15.519,
+    "se_neighbor_sep_pix_at_epoch": 1.205,
+    "center_nhits_min_med_max": [
+      4,
+      9.0,
+      17
+    ],
+    "center_flags_counts": {
+      "2097152": 100
+    },
+    "core_3x3_nan_planes": 0
+  },
+  "broadband_cross_calibration": {
+    "J": {
+      "cat_mjy": 24.394,
+      "spherex_sub15_mjy": 22.617,
+      "spherex_sub20_mjy": 22.798,
+      "ratio_sub15": 0.9271,
+      "ratio_sub20": 0.9346
+    },
+    "H": {
+      "cat_mjy": 26.934,
+      "spherex_sub15_mjy": 24.99,
+      "spherex_sub20_mjy": 25.245,
+      "ratio_sub15": 0.9278,
+      "ratio_sub20": 0.9373
+    },
+    "Ks": {
+      "cat_mjy": 21.102,
+      "spherex_sub15_mjy": 21.959,
+      "spherex_sub20_mjy": 22.274,
+      "ratio_sub15": 1.0406,
+      "ratio_sub20": 1.0555
+    },
+    "W1": {
+      "cat_mjy": 11.291,
+      "spherex_sub15_mjy": 11.578,
+      "spherex_sub20_mjy": 11.862,
+      "ratio_sub15": 1.0255,
+      "ratio_sub20": 1.0506
+    },
+    "W2": {
+      "cat_mjy": 7.188,
+      "spherex_sub15_mjy": 7.108,
+      "spherex_sub20_mjy": 7.288,
+      "ratio_sub15": 0.9889,
+      "ratio_sub20": 1.0139
+    }
+  },
+  "goodness_of_fit": {
+    "sub_ap1p50_primary": {
+      "n_finite": 82,
+      "chi2_con": 94.578,
+      "red_chi2_con": 1.1534,
+      "ctrl_chi2_median": 43.998,
+      "target_chi2_ctrl_percentile": 93.5,
+      "rms_resid_pct": 9.568,
+      "mad_resid_pct": 7.729
+    },
+    "raw_ap1p50_unsub": {
+      "n_finite": 82,
+      "chi2_con": 92.074,
+      "red_chi2_con": 1.1229,
+      "ctrl_chi2_median": 43.998,
+      "target_chi2_ctrl_percentile": 93.5,
+      "rms_resid_pct": 9.437,
+      "mad_resid_pct": 7.658
+    },
+    "sub_ap2p00": {
+      "n_finite": 82,
+      "chi2_con": 95.789,
+      "red_chi2_con": 1.1682,
+      "ctrl_chi2_median": 43.998,
+      "target_chi2_ctrl_percentile": 93.5,
+      "rms_resid_pct": 9.606,
+      "mad_resid_pct": 7.154
+    },
+    "psf2_prior": {
+      "n_finite": 82,
+      "chi2_con": 165.766,
+      "red_chi2_con": 2.0215,
+      "ctrl_chi2_median": 43.998,
+      "target_chi2_ctrl_percentile": 100.0,
+      "rms_resid_pct": 13.459,
+      "mad_resid_pct": 11.373
+    }
+  },
+  "molecular_windows": {
+    "H2O_1p4": {
+      "n_ch": 4,
+      "target_sub15_pct": 17.143,
+      "target_sub20_pct": 17.155,
+      "ctrl_mad_pct": 2.729,
+      "ctrl_std_pct": 3.397,
+      "z_score": 5.046,
+      "ctrl_percentile": 100.0
+    },
+    "H2O_1p9": {
+      "n_ch": 5,
+      "target_sub15_pct": 2.861,
+      "target_sub20_pct": 2.809,
+      "ctrl_mad_pct": 4.829,
+      "ctrl_std_pct": 5.507,
+      "z_score": 0.52,
+      "ctrl_percentile": 71.0
+    },
+    "CO_2p3": {
+      "n_ch": 2,
+      "target_sub15_pct": 1.088,
+      "target_sub20_pct": 0.812,
+      "ctrl_mad_pct": 7.992,
+      "ctrl_std_pct": 11.639,
+      "z_score": 0.094,
+      "ctrl_percentile": 67.7
+    },
+    "H2O_2p7": {
+      "n_ch": 6,
+      "target_sub15_pct": -6.159,
+      "target_sub20_pct": -6.048,
+      "ctrl_mad_pct": 3.52,
+      "ctrl_std_pct": 4.385,
+      "z_score": -1.405,
+      "ctrl_percentile": 3.2
+    },
+    "CH4_3p3": {
+      "n_ch": 4,
+      "target_sub15_pct": -0.562,
+      "target_sub20_pct": -0.551,
+      "ctrl_mad_pct": 1.311,
+      "ctrl_std_pct": 1.202,
+      "z_score": -0.468,
+      "ctrl_percentile": 48.4
+    },
+    "CO_4p7": {
+      "n_ch": 9,
+      "target_sub15_pct": -0.432,
+      "target_sub20_pct": -0.285,
+      "ctrl_mad_pct": 2.118,
+      "ctrl_std_pct": 1.792,
+      "z_score": -0.241,
+      "ctrl_percentile": 19.4
+    }
+  },
+  "max_abs_Z_primary_across_grid": 1.536,
+  "min_LR_con_primary_across_grid": 0.2441,
+  "max_LR_con_primary_across_grid": 0.9715,
+  "any_detection_claimed": false,
+  "any_exclusion_claimed": false,
+  "network_mb_target": 6.81,
+  "peak_rss_mb": 172.8
+}

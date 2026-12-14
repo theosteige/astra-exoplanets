@@ -1,0 +1,164 @@
+{
+  "mission_policy_compliance": {
+    "candidate_only_no_completion_claim": true,
+    "strictly_inside_spherex211": true,
+    "no_git_operations": true,
+    "no_subagents_or_external_messages": true,
+    "no_arxiv_network_calls": true,
+    "zero_individual_level2_exposures_fetched": true,
+    "zero_time_series_rv_lightcurve_gaia_epoch_data": true,
+    "pre_unblinding_test_design_checksummed": true,
+    "test_design_sha256_record": "542cf7a0d91dcaeb90ddffefcc23aae7112943f777aaedd5ee4552f24d21b07d  test_design.json",
+    "python_dont_write_bytecode": "1",
+    "single_numerical_thread": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "data_sources": {
+    "spherex_dr1_allsky_cube_doi": "10.26131/IRSA679",
+    "spherex_dr1_allsky_cube_s3_root": "https://nasa-irsa-spherex.s3.amazonaws.com/dr1/hips5_cube/hips_20261026",
+    "spherex_expsupp_url": "https://irsa.ipac.caltech.edu/data/SPHEREx/docs/SPHEREx_Expsupp.pdf",
+    "target_tile_url": "https://nasa-irsa-spherex.s3.amazonaws.com/dr1/hips5_cube/hips_20261026/Norder5/Dir0/Npix1174_cube.fits",
+    "gaia_dr3_tap": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "irsa_tap_static_catalogs": "https://irsa.ipac.caltech.edu/TAP/sync (fp_psc, catwise_2020)",
+    "mast_ps1_dr2_mean": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv",
+    "svo_btsettl": "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php"
+  },
+  "resource_accounting": {
+    "spherex211_storage_mb": 4.28,
+    "storage_limit_mb": 70.0,
+    "disk_free_gib": 13.34,
+    "disk_free_min_gib": 12.1,
+    "estimated_total_network_mb": 435.5,
+    "network_limit_mb": 1500.0,
+    "peak_rss_mb_max_across_steps": 214.5,
+    "rss_limit_mb": 1024.0
+  },
+  "read_only_inputs_sha256": {
+    "sed211/data/gaia_lamost_2mass_wise.csv.gz": "0959d0aecc8f500952d80693a130c40a50b37f0e441448d590e9938110de1933",
+    "sed211/data/target_static_vizier.json": "2434651408a80f31e56899ba0ca7a5ff117e7c4e82bfbb8f3e308ed161c5a868",
+    "sed211/results/empirical_model.npz": "37853919f03210e789364e3216e63895f28a1ea97e42eb8eb22f905904c69f6d",
+    "ultra211/data/spectra/btsettl_grid.npz": "decb501ebd9668cd5f8eff1da7da8f6976be798316169bb9cd4c97acdde74340",
+    "ultra211/data/spectra/btsettl_grid_meta.csv": "521721f053aff26a3aad617856291d8002a0f2a5343d5b22ed46ee8f1878f483",
+    "ultra211/data/catalogs/ucs_main.csv": "854cac70b3fc766ef2c33ee943177391d7a6c2c2dc4f39889baae3ec03741f31",
+    "ultra211/data/catalogs/target_ps1_dr2_mean.csv": "efbbd8525e95f935492170ddeebe519304bcab19bd63e6a085a6cbb2d777395e",
+    "ultra211/results/ucd_contrasts_mass_age.csv": "21602a4bb7b7b6c3e644334ddb6affc17ce251afa3bb1411db01e36331fec515",
+    "image211/outputs/gaia_metadata_analysis.json": "1b238e9cce71b7b31b16eebad1cd286dd88f1d7fac892edb994ec425e14d9b9d"
+  },
+  "spherex211_artifacts": {
+    "spherex211/00_fetch_extra_models_and_static_meta.py": {
+      "bytes": 10372,
+      "sha256": "7be47c0c7d439c0952fc4dc9b410d869eae20b98e25a912739e9f4976bf129e0"
+    },
+    "spherex211/01_select_and_fetch_controls.py": {
+      "bytes": 14756,
+      "sha256": "762195e297c9323138c3b1ac4efdc2095eaa1550ef9e2ce73604e4ab50f305b1"
+    },
+    "spherex211/02_characterize_controls_and_psf.py": {
+      "bytes": 28938,
+      "sha256": "58a7cb8ab40bcf68c6e1fc220bfb8d609ade52f518b5728c3c6e89ddfc08c70b"
+    },
+    "spherex211/03_injection_recovery_and_freeze.py": {
+      "bytes": 30117,
+      "sha256": "1cf6ea3d6342f9fde3fb238eca411b3af7b3ba0466f45d0b9277b2db44c88953"
+    },
+    "spherex211/04_unblind_target_and_test.py": {
+      "bytes": 18482,
+      "sha256": "20d9a118f5dd53b5ec0b894ea81c12bbdbfd481fc7c640c729c2ce1746c46bf2"
+    },
+    "spherex211/05_make_figures_and_provenance.py": {
+      "bytes": 20570,
+      "sha256": "8382304b58f56456a4ddb042ed41a159a2fecf2a34e46655528fd87981c4a878"
+    },
+    "spherex211/REPORT.md": {
+      "bytes": 18430,
+      "sha256": "651032e87d90a30cde8db70dbd6ad46b88ff9f1ffc4fcbce2d9803aa8b3a455b"
+    },
+    "spherex211/expsupp_excerpts.txt": {
+      "bytes": 74707,
+      "sha256": "13996ed284ab6ce1728f9fdcd2da91bff16dad47612d5fc078dfe732995ab8d4"
+    },
+    "spherex211/spherex_cube_io.py": {
+      "bytes": 13095,
+      "sha256": "9947702408fefe88cebf9058236d26454ec4f3a958eb6422363f8b03815477bf"
+    },
+    "spherex211/test_design.json": {
+      "bytes": 8083,
+      "sha256": "542cf7a0d91dcaeb90ddffefcc23aae7112943f777aaedd5ee4552f24d21b07d"
+    },
+    "spherex211/test_design.sha256": {
+      "bytes": 83,
+      "sha256": "8d5e40fe860f5385a30abc2e8f926384a3d7c8a31c0a8adbd866da9647fb72e1"
+    },
+    "spherex211/results/control_spectra_and_psf.npz": {
+      "bytes": 372182,
+      "sha256": "bc83d8031c5aee9fe3adbe3074877df2d5bcf7edfc2149799e28e77849357720"
+    },
+    "spherex211/results/frozen_test_model.npz": {
+      "bytes": 209966,
+      "sha256": "9e714c53e42dc18335b771ecbf850190c8f1c8356c1da39468e72965268967a8"
+    },
+    "spherex211/results/injection_recovery_power.csv": {
+      "bytes": 5245,
+      "sha256": "25bb0f07c997aa4ea719e4424dcdf63289b99b1adee9b6fe19bf57a8d4adbcd5"
+    },
+    "spherex211/results/step2_control_characterization.json": {
+      "bytes": 43188,
+      "sha256": "078bc3a6f5cf9eec040b309108415db5d2b018d29ae97d2c05e3448c63215f60"
+    },
+    "spherex211/results/target_lr_and_z_grid.csv": {
+      "bytes": 3798,
+      "sha256": "28a3a5dcedb89b16aa9f324c86a8a6651e5fefd9b8172110d74c3b0b75dfb258"
+    },
+    "spherex211/results/target_spectrum_table.csv": {
+      "bytes": 8687,
+      "sha256": "fea324d6077a80a256b9015e1bd5d1d5c96466716482c6e3952821f2c3bdd8df"
+    },
+    "spherex211/results/target_unblinded_results.json": {
+      "bytes": 4294,
+      "sha256": "58d04095030e513040f8161177f159e3357adc3f39b866bab7ba4044fcdbee2e"
+    },
+    "spherex211/figures/fig1_target_and_controls_spectrum.png": {
+      "bytes": 410495,
+      "sha256": "c99eb766ab35d5e9f2c77b71f3ce9466629fd75917a1d066ab523ae1f2c160bb"
+    },
+    "spherex211/figures/fig2_empirical_scatter_and_neighbor_psf.png": {
+      "bytes": 253487,
+      "sha256": "1c9fcba5f6ee5ecb628167025ebd01104ccb285606a3685b4c9f1eb7f8268312"
+    },
+    "spherex211/figures/fig3_injection_recovery_and_power.png": {
+      "bytes": 217755,
+      "sha256": "0eb20e243159a7744c444366c6e27c0cfe95a2caec11dc6cd268d35c32485f9b"
+    },
+    "spherex211/data/btsettl_extra.npz": {
+      "bytes": 86370,
+      "sha256": "648f475e4551de6cbf5227cd23a5e9e27e01afb0fc0722b75bf6236011cd0fba"
+    },
+    "spherex211/data/btsettl_extra_meta.json": {
+      "bytes": 1128,
+      "sha256": "f1664a212d71281311659ed931d7d0e2f0c238ca491b75f177040d5d49fc272d"
+    },
+    "spherex211/data/control_catalog.csv": {
+      "bytes": 26299,
+      "sha256": "7accbc8ab94c6e45d7b2f90ed6770774834d56a64be24c1e317410e8886cebdc"
+    },
+    "spherex211/data/control_subcubes.npz": {
+      "bytes": 2525423,
+      "sha256": "59374ee631cf98c398ba52104ad4f1ac4dd42f483b1470fa6e50ef7f2083ca7d"
+    },
+    "spherex211/data/fetch_controls_log.json": {
+      "bytes": 332,
+      "sha256": "1ed99aacea07d29aebaf3ccfa5813862658874c496990be1918f3be61234a1d3"
+    },
+    "spherex211/data/target_and_neighbor_static.json": {
+      "bytes": 2837,
+      "sha256": "2f72fea99e32697651ec65a1b77b521fad236ea27106894bd8c44594829eed6e"
+    },
+    "spherex211/data/target_subcube.npz": {
+      "bytes": 75456,
+      "sha256": "614d6eacb7c1ed0e2d60518d7ff84ed6907d2e3e04064365b0cb8609d5fa2edd"
+    }
+  }
+}

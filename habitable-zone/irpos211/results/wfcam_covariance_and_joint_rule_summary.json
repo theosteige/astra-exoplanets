@@ -1,0 +1,53 @@
+{
+  "protocol_sha256": "327ede87beba9014947bca8ad95a0339933780687326b89042882036b50224fc",
+  "control_covariance_summary": {
+    "max_abs_r_par_q2": 0.0429915577051322,
+    "sep_at_max_abs_r_par_q2": 0.25,
+    "min_perm_p_q2": 0.1456,
+    "max_abs_r_par_c3": 0.02307176807426918,
+    "min_perm_p_c3": 0.5352,
+    "inner_0p25_0p60_mean_r_par_q2": 0.009095298071935277,
+    "outer_0p75_2p00_mean_r_par_q2": 0.013594873768263382
+  },
+  "photon_noise_coupling": {
+    "0.25": {
+      "r_photon_only": 0.12327503893047306,
+      "p_photon_only": 0.17979118581272344,
+      "sig_ast_phot_mas": 0.287949510468125,
+      "effective_total_r_bound": 0.0070731579714205855
+    },
+    "0.40": {
+      "r_photon_only": 0.11203574218867825,
+      "p_photon_only": 0.22311614760395346,
+      "sig_ast_phot_mas": 0.287949510468125,
+      "effective_total_r_bound": 0.0064282802895143255
+    },
+    "0.60": {
+      "r_photon_only": 0.09942717627444145,
+      "p_photon_only": 0.27994197725425585,
+      "sig_ast_phot_mas": 0.287949510468125,
+      "effective_total_r_bound": 0.005704837982959755
+    },
+    "1.00": {
+      "r_photon_only": 0.09285914711029053,
+      "p_photon_only": 0.31309198212804185,
+      "sig_ast_phot_mas": 0.287949510468125,
+      "effective_total_r_bound": 0.005327983850590441
+    }
+  },
+  "empirical_fp_validation_22_controls": {
+    "t2_hotelling3s_q2": 19.205037730331078,
+    "t2_bonf3s_q2": 22.61376479371914,
+    "t2_bonf3s_c3": 27.896862379674847,
+    "fp_irpos_q2_3s": 0,
+    "fp_irpos_q2_bonf3s": 0,
+    "fp_irpos_c3_bonf3s": 0,
+    "fp_wfcam_tau_cons_all8": 0
+  },
+  "recommended_non_double_counted_rule": {
+    "primary_rule": "Rule A (Strict Regime Substitution \u2014 zero image double-counting)",
+    "inner_regime_irpos_only": "rho in [0.15, 0.70] arcsec (especially 0.20-0.70 arcsec, dK = 2.0-3.5 where wfcam211 PSF subtraction has 0%-40% completeness)",
+    "outer_regime_wfcam_only": "rho >= 0.75 arcsec (where wfcam211 achieves dK_90% = 2.52-4.03 mag while irpos211 centroid pull rolls off)",
+    "likelihood_combination_warning": "NEVER multiply irpos211 and wfcam211 likelihood ratios at the same (rho, PA, dK). Either substitute a single pre-selected detector per separation regime (Rule A) or apply the arbitrary-correlation-safe Bonferroni FPF split (Rule B) / conservative envelope LR_joint >= max(LR_irpos, LR_wfcam) when evaluating exclusion."
+  }
+}

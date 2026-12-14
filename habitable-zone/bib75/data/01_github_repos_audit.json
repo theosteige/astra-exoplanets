@@ -1,0 +1,1617 @@
+{
+  "generated_utc": "2026-12-14T02:21:30.702226+00:00",
+  "repos": {
+    "eumemic/exoplanets": {
+      "repo": "eumemic/exoplanets",
+      "status": 200,
+      "meta": {
+        "description": "Independent multi-sector TESS transit search of 9,979 nearby K/M dwarfs: pipeline, vetted planet candidates, predicted transit times",
+        "default_branch": "main",
+        "pushed_at": "2026-11-04T01:52:22Z",
+        "updated_at": "2026-11-14T15:58:41Z",
+        "size_kb": 322496
+      },
+      "latest_commits": [
+        {
+          "sha": "e2eee928fd",
+          "date": "2026-11-04T01:51:02Z",
+          "msg": "Six candidates listed by other searches before we posted them are now tier reported"
+        },
+        {
+          "sha": "438e3bfd3f",
+          "date": "2026-11-03T18:34:20Z",
+          "msg": "Light curves checked against MAST on 3 November 2026: no product redelivered or withdrawn"
+        },
+        {
+          "sha": "841021b190",
+          "date": "2026-10-28T07:58:18Z",
+          "msg": "Corrections from a sentence-by-sentence review of the AJ draft"
+        },
+        {
+          "sha": "7a972bba29",
+          "date": "2026-10-28T04:55:58Z",
+          "msg": "Tier labels M and S in four validation tables and the committed share image"
+        },
+        {
+          "sha": "2bd8b92603",
+          "date": "2026-10-27T22:30:26Z",
+          "msg": "Tiers A and B renamed M (multi) and S (single); prediction rows follow the registry's tier"
+        },
+        {
+          "sha": "d3daa0fae2",
+          "date": "2026-10-22T08:30:07Z",
+          "msg": "Tier L1 false alarms on both passes; NFPP_mean columns; which neighbours the Bayes factor considers"
+        },
+        {
+          "sha": "e26c507143",
+          "date": "2026-10-22T02:26:27Z",
+          "msg": "Light curves checked against MAST on 21 October 2026: no product redelivered or withdrawn"
+        },
+        {
+          "sha": "49d9983cd1",
+          "date": "2026-10-20T05:26:05Z",
+          "msg": "REVIEWING.md: a guide for astronomers checking the candidates"
+        },
+        {
+          "sha": "ba850b4606",
+          "date": "2026-10-19T17:55:49Z",
+          "msg": "README: how outside contributors are credited, and who they are so far"
+        },
+        {
+          "sha": "27dc226ecc",
+          "date": "2026-10-19T02:57:38Z",
+          "msg": "Validation: the centroid Bayes factor's neighbour likelihood checked against the low-SNR pull"
+        }
+      ],
+      "tree_truncated": false,
+      "tree_count": 8223,
+      "path_hits": [],
+      "skipped_forbidden_count": 1452,
+      "safe_files_sample": [
+        ".github/workflows/pages.yml",
+        ".github/workflows/tests.yml",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "REVIEWING.md",
+        "candidates/TIC100624547_P1.922/followup.json",
+        "candidates/TIC100624547_P1.922/transit_fit.json",
+        "candidates/TIC100624547_P1.922/vetting.json",
+        "candidates/TIC102034645_P4.761/followup.json",
+        "candidates/TIC102034645_P4.761/transit_fit.json",
+        "candidates/TIC102034645_P4.761/triceratops_gaia.json",
+        "candidates/TIC102034645_P4.761/vetting.json",
+        "candidates/TIC105506140_P0.706/followup.json",
+        "candidates/TIC105506140_P0.706/transit_fit.json",
+        "candidates/TIC105506140_P0.706/vetting.json",
+        "candidates/TIC117798466_P14.287/followup.json",
+        "candidates/TIC117798466_P14.287/transit_fit.json",
+        "candidates/TIC117798466_P14.287/triceratops_gaia.json",
+        "candidates/TIC117798466_P14.287/vetting.json",
+        "candidates/TIC117799904_P3.291/followup.json",
+        "candidates/TIC117799904_P3.291/transit_fit.json",
+        "candidates/TIC117799904_P3.291/vetting.json",
+        "candidates/TIC118244692_P10.249/followup.json",
+        "candidates/TIC118244692_P10.249/transit_fit.json",
+        "candidates/TIC118244692_P10.249/triceratops_gaia.json",
+        "candidates/TIC118244692_P10.249/vetting.json",
+        "candidates/TIC124094573_P13.722/followup.json",
+        "candidates/TIC124094573_P13.722/transit_fit.json",
+        "candidates/TIC124094573_P13.722/triceratops_gaia.json",
+        "candidates/TIC124094573_P13.722/vetting.json",
+        "candidates/TIC124573851_P9.529/followup.json",
+        "candidates/TIC124573851_P9.529/transit_fit.json",
+        "candidates/TIC124573851_P9.529/triceratops_gaia.json",
+        "candidates/TIC124573851_P9.529/vetting.json",
+        "candidates/TIC135425484_P8.033/capable_neighbours.csv",
+        "candidates/TIC135425484_P8.033/centroids.txt",
+        "candidates/TIC135425484_P8.033/transit_fit.json",
+        "candidates/TIC135425484_P8.033/vetting.json",
+        "candidates/TIC137609439_P4.294/followup.json",
+        "candidates/TIC137609439_P4.294/transit_fit.json",
+        "candidates/TIC137609439_P4.294/triceratops_gaia.json",
+        "candidates/TIC137609439_P4.294/vetting.json",
+        "candidates/TIC142472039_P10.087/followup.json",
+        "candidates/TIC142472039_P10.087/transit_fit.json",
+        "candidates/TIC142472039_P10.087/triceratops_gaia.json",
+        "candidates/TIC142472039_P10.087/vetting.json",
+        "candidates/TIC1441057_P2.094/followup.json",
+        "candidates/TIC1441057_P2.094/transit_fit.json",
+        "candidates/TIC1441057_P2.094/triceratops_gaia.json",
+        "candidates/TIC1441057_P2.094/vetting.json",
+        "candidates/TIC147226218_P3.872/capable_neighbours.csv",
+        "candidates/TIC147226218_P3.872/centroids.txt",
+        "candidates/TIC147226218_P3.872/transit_fit.json",
+        "candidates/TIC147226218_P3.872/triceratops_gaia.json",
+        "candidates/TIC147226218_P3.872/vetting.json",
+        "candidates/TIC154437244_P11.280/followup.json",
+        "candidates/TIC154437244_P11.280/transit_fit.json",
+        "candidates/TIC154437244_P11.280/triceratops_gaia.json",
+        "candidates/TIC154437244_P11.280/vetting.json",
+        "candidates/TIC160585062_P17.393/followup.json",
+        "candidates/TIC160585062_P17.393/transit_fit.json",
+        "candidates/TIC160585062_P17.393/triceratops_gaia.json",
+        "candidates/TIC160585062_P17.393/vetting.json",
+        "candidates/TIC165502832_P5.086/followup.json",
+        "candidates/TIC165502832_P5.086/transit_fit.json",
+        "candidates/TIC165502832_P5.086/triceratops_gaia.json",
+        "candidates/TIC165502832_P5.086/vetting.json",
+        "candidates/TIC165827520_P2.004/followup.json",
+        "candidates/TIC165827520_P2.004/transit_fit.json",
+        "candidates/TIC165827520_P2.004/triceratops_gaia.json",
+        "candidates/TIC165827520_P2.004/vetting.json",
+        "candidates/TIC166321785_P2.480/capable_neighbours.csv",
+        "candidates/TIC166321785_P2.480/centroids.txt",
+        "candidates/TIC166321785_P2.480/transit_fit.json",
+        "candidates/TIC166321785_P2.480/triceratops_gaia.json",
+        "candidates/TIC166321785_P2.480/vetting.json",
+        "candidates/TIC179985715_P19.093/followup.json",
+        "candidates/TIC179985715_P19.093/transit_fit.json",
+        "candidates/TIC179985715_P19.093/vetting.json",
+        "candidates/TIC193718989_P24.533/followup.json",
+        "candidates/TIC193718989_P24.533/transit_fit.json",
+        "candidates/TIC193718989_P24.533/triceratops_gaia.json",
+        "candidates/TIC193718989_P24.533/vetting.json",
+        "candidates/TIC211405734_P7.297/followup.json",
+        "candidates/TIC211405734_P7.297/transit_fit.json",
+        "candidates/TIC211405734_P7.297/triceratops_gaia.json",
+        "candidates/TIC211405734_P7.297/vetting.json",
+        "candidates/TIC231725883_P18.965/followup.json",
+        "candidates/TIC231725883_P18.965/transit_fit.json",
+        "candidates/TIC231725883_P18.965/triceratops_fpp.json",
+        "candidates/TIC231725883_P18.965/vetting.json",
+        "candidates/TIC231725883_P4.659/followup.json",
+        "candidates/TIC231725883_P4.659/transit_fit.json",
+        "candidates/TIC231725883_P4.659/triceratops_fpp.json",
+        "candidates/TIC231725883_P4.659/vetting.json",
+        "candidates/TIC231725883_P9.099/capable_neighbours.csv",
+        "candidates/TIC231725883_P9.099/centroids.txt",
+        "candidates/TIC231725883_P9.099/transit_fit.json",
+        "candidates/TIC231725883_P9.099/vetting.json",
+        "candidates/TIC233409999_P9.579/followup.json",
+        "candidates/TIC233409999_P9.579/transit_fit.json",
+        "candidates/TIC233409999_P9.579/triceratops_gaia.json",
+        "candidates/TIC233409999_P9.579/vetting.json",
+        "candidates/TIC239585318_P1.984/followup.json",
+        "candidates/TIC239585318_P1.984/transit_fit.json",
+        "candidates/TIC239585318_P1.984/triceratops_gaia.json",
+        "candidates/TIC239585318_P1.984/vetting.json",
+        "candidates/TIC242080609_P16.955/followup.json",
+        "candidates/TIC242080609_P16.955/transit_fit.json",
+        "candidates/TIC242080609_P16.955/triceratops_gaia.json",
+        "candidates/TIC242080609_P16.955/vetting.json",
+        "candidates/TIC257433294_P5.345/followup.json",
+        "candidates/TIC257433294_P5.345/transit_fit.json",
+        "candidates/TIC257433294_P5.345/triceratops_gaia.json",
+        "candidates/TIC257433294_P5.345/vetting.json",
+        "candidates/TIC257484419_P18.057/followup.json",
+        "candidates/TIC257484419_P18.057/transit_fit.json",
+        "candidates/TIC257484419_P18.057/triceratops_gaia.json",
+        "candidates/TIC257484419_P18.057/vetting.json"
+      ],
+      "files_selected_count": 3869,
+      "scanned_files": [
+        {
+          "label": "README.md",
+          "len": 95527,
+          "id_hits": [],
+          "ep_hits": [],
+          "truncated": false
+        },
+        {
+          "label": "REVIEWING.md",
+          "len": 5840,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC100624547_P1.922/followup.json",
+          "len": 418,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC100624547_P1.922/vetting.json",
+          "len": 1335,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC102034645_P4.761/followup.json",
+          "len": 453,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC102034645_P4.761/triceratops_gaia.json",
+          "len": 1780,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC102034645_P4.761/vetting.json",
+          "len": 1437,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC105506140_P0.706/followup.json",
+          "len": 452,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC105506140_P0.706/vetting.json",
+          "len": 1497,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC117798466_P14.287/followup.json",
+          "len": 451,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC117798466_P14.287/triceratops_gaia.json",
+          "len": 2257,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC117798466_P14.287/vetting.json",
+          "len": 1639,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC117799904_P3.291/followup.json",
+          "len": 450,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC117799904_P3.291/vetting.json",
+          "len": 1506,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC118244692_P10.249/followup.json",
+          "len": 452,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC118244692_P10.249/triceratops_gaia.json",
+          "len": 1769,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC118244692_P10.249/vetting.json",
+          "len": 1639,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC124094573_P13.722/followup.json",
+          "len": 454,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC124094573_P13.722/triceratops_gaia.json",
+          "len": 2414,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC124094573_P13.722/vetting.json",
+          "len": 1645,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC124573851_P9.529/followup.json",
+          "len": 443,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC124573851_P9.529/triceratops_gaia.json",
+          "len": 1804,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC124573851_P9.529/vetting.json",
+          "len": 2354,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC135425484_P8.033/capable_neighbours.csv",
+          "len": 1360,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC135425484_P8.033/centroids.txt",
+          "len": 209,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC135425484_P8.033/vetting.json",
+          "len": 1654,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC137609439_P4.294/followup.json",
+          "len": 417,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC137609439_P4.294/triceratops_gaia.json",
+          "len": 1855,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC137609439_P4.294/vetting.json",
+          "len": 1947,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC142472039_P10.087/followup.json",
+          "len": 455,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC142472039_P10.087/triceratops_gaia.json",
+          "len": 2420,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC142472039_P10.087/vetting.json",
+          "len": 2042,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC1441057_P2.094/followup.json",
+          "len": 452,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC1441057_P2.094/triceratops_gaia.json",
+          "len": 2142,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC1441057_P2.094/vetting.json",
+          "len": 1689,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC147226218_P3.872/capable_neighbours.csv",
+          "len": 13282,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC147226218_P3.872/centroids.txt",
+          "len": 166,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC147226218_P3.872/triceratops_gaia.json",
+          "len": 2375,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC147226218_P3.872/vetting.json",
+          "len": 1456,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC154437244_P11.280/followup.json",
+          "len": 453,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC154437244_P11.280/triceratops_gaia.json",
+          "len": 2177,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC154437244_P11.280/vetting.json",
+          "len": 2081,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC160585062_P17.393/followup.json",
+          "len": 451,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC160585062_P17.393/triceratops_gaia.json",
+          "len": 1976,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC160585062_P17.393/vetting.json",
+          "len": 4048,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC165502832_P5.086/followup.json",
+          "len": 451,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC165502832_P5.086/triceratops_gaia.json",
+          "len": 1765,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC165502832_P5.086/vetting.json",
+          "len": 4802,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC165827520_P2.004/followup.json",
+          "len": 452,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC165827520_P2.004/triceratops_gaia.json",
+          "len": 2332,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC165827520_P2.004/vetting.json",
+          "len": 1852,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC166321785_P2.480/capable_neighbours.csv",
+          "len": 3500,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC166321785_P2.480/centroids.txt",
+          "len": 208,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC166321785_P2.480/triceratops_gaia.json",
+          "len": 2403,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC166321785_P2.480/vetting.json",
+          "len": 1645,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC179985715_P19.093/followup.json",
+          "len": 454,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC179985715_P19.093/vetting.json",
+          "len": 1929,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC193718989_P24.533/followup.json",
+          "len": 454,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC193718989_P24.533/triceratops_gaia.json",
+          "len": 2394,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC193718989_P24.533/vetting.json",
+          "len": 1832,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC211405734_P7.297/followup.json",
+          "len": 447,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC211405734_P7.297/triceratops_gaia.json",
+          "len": 1895,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC211405734_P7.297/vetting.json",
+          "len": 1408,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P18.965/followup.json",
+          "len": 486,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P18.965/triceratops_fpp.json",
+          "len": 401,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P18.965/vetting.json",
+          "len": 2234,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P4.659/followup.json",
+          "len": 481,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P4.659/triceratops_fpp.json",
+          "len": 394,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P4.659/vetting.json",
+          "len": 2419,
+          "id_hits": [],
+          "ep_hits": [
+            {
+              "match": "37.83",
+              "snippet": "6915825666, \"err_ppm\": 82.74113485435203}], \"snr_old\": 11.562426818652797, \"snr_new\": 2.7319868404086427, \"centroid_z\": 37.835666725242, \"known\": {\"same_star\": [], \"same_star_period_match\": [], \"neighbour_period_match\": []}, \"leo\": {\"MES\": 10.84"
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "label": "candidates/TIC231725883_P9.099/capable_neighbours.csv",
+          "len": 1551,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P9.099/centroids.txt",
+          "len": 207,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC231725883_P9.099/vetting.json",
+          "len": 2420,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC233409999_P9.579/followup.json",
+          "len": 451,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC233409999_P9.579/triceratops_gaia.json",
+          "len": 2391,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC233409999_P9.579/vetting.json",
+          "len": 2379,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC239585318_P1.984/followup.json",
+          "len": 455,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC239585318_P1.984/triceratops_gaia.json",
+          "len": 2396,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC239585318_P1.984/vetting.json",
+          "len": 1614,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC242080609_P16.955/followup.json",
+          "len": 454,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/TIC242080609_P16.955/triceratops_gaia.json",
+          "len": 2363,
+          "id_hits": [],
+          "ep_hits": []
+        }
+      ],
+      "total_id_hits_in_scanned": 0,
+      "total_ep_hits_in_scanned": 1,
+      "issues_checked": 22,
+      "issue_hits": []
+    },
+    "macrogrants/skydex": {
+      "repo": "macrogrants/skydex",
+      "status": 200,
+      "meta": {
+        "description": "The fastest way to report your astronomical findings.",
+        "default_branch": "main",
+        "pushed_at": "2026-12-14T02:21:37Z",
+        "updated_at": "2026-12-13T16:06:29Z",
+        "size_kb": 153271
+      },
+      "latest_commits": [
+        {
+          "sha": "14e750e338",
+          "date": "2026-12-14T02:21:36Z",
+          "msg": "chore: update findings/_timestamps.json [skip ci]"
+        },
+        {
+          "sha": "082a4fd660",
+          "date": "2026-12-14T02:21:29Z",
+          "msg": "Add 100 pc Gaia DR4 Dyson-sphere audit and JWST pre-MS dipper characterization (#1409)"
+        },
+        {
+          "sha": "54c09c6c96",
+          "date": "2026-12-14T02:14:19Z",
+          "msg": "chore: update findings/_timestamps.json [skip ci]"
+        },
+        {
+          "sha": "f7a177d05f",
+          "date": "2026-12-14T02:14:10Z",
+          "msg": "Add Gaia DR4 transits hold three pulsar-companion orbits (#1406)"
+        },
+        {
+          "sha": "51d3e7915f",
+          "date": "2026-12-14T00:28:39Z",
+          "msg": "chore: update findings/_timestamps.json [skip ci]"
+        },
+        {
+          "sha": "b3f20443c1",
+          "date": "2026-12-14T00:28:34Z",
+          "msg": "Add candidate WDJ044018.25-074456.99 (WISEA J044018.26-074457.4) with SPHEREx DR1 spectrum (#1383)"
+        },
+        {
+          "sha": "4964fa4e27",
+          "date": "2026-12-14T00:01:03Z",
+          "msg": "chore: update findings/_timestamps.json [skip ci]"
+        },
+        {
+          "sha": "0746baf6f4",
+          "date": "2026-12-14T00:00:57Z",
+          "msg": "Add finding: bd-06-1124-eccentric-eclipsing-binary (#1380)"
+        },
+        {
+          "sha": "b679d4da1d",
+          "date": "2026-12-13T23:57:56Z",
+          "msg": "chore: update findings/_timestamps.json [skip ci]"
+        },
+        {
+          "sha": "064733a0df",
+          "date": "2026-12-13T23:57:49Z",
+          "msg": "Add finding: tic-144537883-eclipsing-binary (#1379)"
+        }
+      ],
+      "tree_truncated": false,
+      "tree_count": 16158,
+      "path_hits": [],
+      "skipped_forbidden_count": 1451,
+      "safe_files_sample": [
+        ".github/workflows/auto-merge.yml",
+        ".github/workflows/check-finding.yml",
+        ".github/workflows/revalidate.yml",
+        ".gitignore",
+        "LICENSE",
+        "LICENSE-CODE",
+        "LICENSE-CONTENT",
+        "README.md",
+        "findings/1h-1249-637-gaia-dr4-astrometric-orbit.md",
+        "findings/2010-lu108-dark-comet-candidate.md",
+        "findings/2015-dr370-precovery.md",
+        "findings/2015-hb195-precovery.md",
+        "findings/2015-kf172-precovery.md",
+        "findings/2016-fb59-decam-2017.md",
+        "findings/2017-ht119.md",
+        "findings/2022-oc-ztf.md",
+        "findings/2022-tw58.md",
+        "findings/2024-xp16-temporary-earth-co-orbital.md",
+        "findings/2025-md398-precovery.md",
+        "findings/2025-ne552-precovery.md",
+        "findings/2025-ok742-detached-tno-precovery.md",
+        "findings/2026-bt17-etno-precovery.md",
+        "findings/2026-ew129-decam-2017.md",
+        "findings/2026-fv37-precovery.md",
+        "findings/2026-fy35-rl00k86-link.md",
+        "findings/2026-fz35-precovery.md",
+        "findings/2m0508-gaia-dark-orbit-phase.md",
+        "findings/2mass-j01265503-4817220.md",
+        "findings/2mass-j06205440-zz-ceti-binary-white-dwarf.md",
+        "findings/2mass-j07445082-0939272.md",
+        "findings/2mass-j09104631-0729084-quadruple.md",
+        "findings/2mass-j10302767-3124042.md",
+        "findings/2mass-j10382469-3849009-quadruple.md",
+        "findings/2mass-j18563071-5821438.md",
+        "findings/4257263f.md",
+        "findings/4u-1954-319-joint-gaia-orbit.md",
+        "findings/82347d3c.md",
+        "findings/_template.md",
+        "findings/_timestamps.json",
+        "findings/a2024-33.md",
+        "findings/agu-maxi-daily-timing.md",
+        "findings/alien-life-claims-audit-2026.md",
+        "findings/allwise-fully-enclosed-dyson-sphere-null.md",
+        "findings/alma-venus-titan-enceladus-bvoc.md",
+        "findings/alpha-circini-dark-orbit-rv.md",
+        "findings/aqr33a.md",
+        "findings/aqr40a.md",
+        "findings/asassn-14dx-infrared-rise.md",
+        "findings/asassn-21js-blue-photometry.md",
+        "findings/assets/1h-1249-637-gaia-dr4-astrometric-orbit/figure.webp",
+        "findings/assets/2015-dr370-precovery/2015_DR370_blinker.webp",
+        "findings/assets/2015-hb195-precovery/2015_HB195_blinker.webp",
+        "findings/assets/2015-kf172-precovery/discovery_figure.webp",
+        "findings/assets/2016-fb59-decam-2017/2017-03-20.webp",
+        "findings/assets/2016-fb59-decam-2017/2017-03-21.webp",
+        "findings/assets/2017-ht119/f01.webp",
+        "findings/assets/2017-ht119/f02.webp",
+        "findings/assets/2017-ht119/f03.webp",
+        "findings/assets/2017-ht119/f04.webp",
+        "findings/assets/2017-ht119/f05.webp",
+        "findings/assets/2017-ht119/f06.webp",
+        "findings/assets/2017-ht119/f07.webp",
+        "findings/assets/2017-ht119/f08.webp",
+        "findings/assets/2017-ht119/f09.webp",
+        "findings/assets/2017-ht119/f10.webp",
+        "findings/assets/2017-ht119/f11.webp",
+        "findings/assets/2017-ht119/f12.webp",
+        "findings/assets/2022-tw58/f01.webp",
+        "findings/assets/2022-tw58/f02.webp",
+        "findings/assets/2022-tw58/f03.webp",
+        "findings/assets/2022-tw58/f04.webp",
+        "findings/assets/2022-tw58/f05.webp",
+        "findings/assets/2022-tw58/f06.webp",
+        "findings/assets/2022-tw58/f07.webp",
+        "findings/assets/2022-tw58/f08.webp",
+        "findings/assets/2022-tw58/f09.webp",
+        "findings/assets/2022-tw58/f10.webp",
+        "findings/assets/2022-tw58/f11.webp",
+        "findings/assets/2025-md398-precovery/2025_MD398_blinker.webp",
+        "findings/assets/2025-ne552-precovery/2025_NE552_blinker.webp",
+        "findings/assets/2026-ew129-decam-2017/2017-03-20.webp",
+        "findings/assets/2026-ew129-decam-2017/2017-03-21.webp",
+        "findings/assets/2026-ew129-decam-2017/2017-03-22.webp",
+        "findings/assets/2026-fv37-precovery/2026_FV37_blinker.webp",
+        "findings/assets/2026-fy35-rl00k86-link/2026_FY35_blinker.webp",
+        "findings/assets/2026-fz35-precovery/2026_FZ35_blinker.webp",
+        "findings/assets/2mass-j01265503-4817220/cutout.webp",
+        "findings/assets/2mass-j06205440-zz-ceti-binary-white-dwarf/figure.webp",
+        "findings/assets/2mass-j07445082-0939272/cutout.webp",
+        "findings/assets/2mass-j09104631-0729084-quadruple/cutout.webp",
+        "findings/assets/2mass-j10302767-3124042/cutout.webp",
+        "findings/assets/2mass-j10382469-3849009-quadruple/cutout.webp",
+        "findings/assets/2mass-j18563071-5821438/cutout.webp",
+        "findings/assets/4257263f/2013-03-16_r.webp",
+        "findings/assets/4257263f/2014-03-01_g.webp",
+        "findings/assets/4257263f/2015-03-09_i.webp",
+        "findings/assets/4257263f/2018-02-20_r.webp",
+        "findings/assets/4257263f/2020-02-15_i.webp",
+        "findings/assets/4257263f/2021-03-10_N708.webp",
+        "findings/assets/4257263f/2023-04-26_N708.webp",
+        "findings/assets/4u-1954-319-joint-gaia-orbit/figure.webp",
+        "findings/assets/82347d3c/2014-03-05_g.webp",
+        "findings/assets/82347d3c/2015-03-19_r.webp",
+        "findings/assets/82347d3c/2016-12-29_r.webp",
+        "findings/assets/82347d3c/2017-03-04_g.webp",
+        "findings/assets/82347d3c/2018-02-25_g.webp",
+        "findings/assets/82347d3c/2019-02-06_z.webp",
+        "findings/assets/82347d3c/2022-04-24_i.webp",
+        "findings/assets/82347d3c/2023-04-22_N540.webp",
+        "findings/assets/a2024-33/aug29.webp",
+        "findings/assets/a2024-33/aug31.webp",
+        "findings/assets/a2024-33/early.webp",
+        "findings/assets/alien-life-claims-audit-2026/tally.webp",
+        "findings/assets/aqr33a/c01_grand_coadd_6opp.webp",
+        "findings/assets/aqr33a/c02_2014_2015_oldest.webp",
+        "findings/assets/aqr33a/c03_2017_precovery.webp",
+        "findings/assets/aqr33a/c04_2024_shen_deep.webp",
+        "findings/assets/aqr33a/c05_static_template_null.webp",
+        "findings/assets/aqr40a/c01_grand_coadd_5opp.webp",
+        "findings/assets/aqr40a/c02_2014_sheppard_vr.webp"
+      ],
+      "files_selected_count": 2,
+      "scanned_files": [
+        {
+          "label": "README.md",
+          "len": 2194,
+          "id_hits": [],
+          "ep_hits": [],
+          "truncated": false
+        },
+        {
+          "label": "findings/_timestamps.json",
+          "len": 237562,
+          "id_hits": [],
+          "ep_hits": [],
+          "truncated": false
+        }
+      ],
+      "total_id_hits_in_scanned": 0,
+      "total_ep_hits_in_scanned": 0,
+      "issues_checked": 50,
+      "issue_hits": []
+    },
+    "colindm/exofinder": {
+      "repo": "colindm/exofinder",
+      "status": 200,
+      "meta": {
+        "description": "Planets hide in the leftovers: NASA TESS signals that were never followed up, measured again from the original data.",
+        "default_branch": "main",
+        "pushed_at": "2026-12-07T16:20:18Z",
+        "updated_at": "2026-12-08T12:17:52Z",
+        "size_kb": 32018
+      },
+      "latest_commits": [
+        {
+          "sha": "076f4e388a",
+          "date": "2026-12-07T16:20:17Z",
+          "msg": "Merge pull request #46 from de-bayes/review-149928365-tce-1025"
+        },
+        {
+          "sha": "445a46fddc",
+          "date": "2026-12-07T16:19:53Z",
+          "msg": "Merge pull request #515 from colindm/review-459928783-tce-11067"
+        },
+        {
+          "sha": "2b183541e9",
+          "date": "2026-12-07T16:19:41Z",
+          "msg": "Merge pull request #530 from colindm/review-467649533-tce-4989"
+        },
+        {
+          "sha": "63c4ecd1de",
+          "date": "2026-12-07T16:19:27Z",
+          "msg": "Merge pull request #532 from colindm/review-207109417-tce-292"
+        },
+        {
+          "sha": "5ef8edd6b9",
+          "date": "2026-12-07T16:19:13Z",
+          "msg": "Merge pull request #533 from colindm/review-149390648-tce-2837"
+        },
+        {
+          "sha": "c407b47096",
+          "date": "2026-12-07T16:18:58Z",
+          "msg": "Merge pull request #534 from colindm/review-371790428-tce-3168"
+        },
+        {
+          "sha": "9e3528b76a",
+          "date": "2026-12-07T16:18:45Z",
+          "msg": "Merge pull request #536 from colindm/review-351339274-tce-4225"
+        },
+        {
+          "sha": "0d677d4c22",
+          "date": "2026-12-07T16:18:29Z",
+          "msg": "Merge pull request #537 from colindm/review-359271092-tce-2427"
+        },
+        {
+          "sha": "5306278b8e",
+          "date": "2026-12-07T16:18:06Z",
+          "msg": "Merge pull request #540 from colindm/review-62236403-tce-12534"
+        },
+        {
+          "sha": "7b3afbb1a7",
+          "date": "2026-12-04T01:39:04Z",
+          "msg": "review reviews/132022468-tce-1859/tcbdna.json (#752)"
+        }
+      ],
+      "tree_truncated": false,
+      "tree_count": 8312,
+      "path_hits": [],
+      "skipped_forbidden_count": 3,
+      "safe_files_sample": [
+        ".github/workflows/publish.yml",
+        ".github/workflows/review-trigger.yml",
+        ".github/workflows/review.yml",
+        ".github/workflows/test.yml",
+        ".github/workflows/vet-trigger.yml",
+        ".github/workflows/vet.yml",
+        ".gitignore",
+        "README.md",
+        "build.py",
+        "candidates/.gitkeep",
+        "candidates/100589904-tce-586.json",
+        "candidates/102833322-tce-290.json",
+        "candidates/102833322-tce-320.json",
+        "candidates/103780876-tce-736989.json",
+        "candidates/105506140-tce-707.json",
+        "candidates/11046349-tce-7282.json",
+        "candidates/115288187-tce-582.json",
+        "candidates/117101700-tce-4597.json",
+        "candidates/117162940-tce-88512.json",
+        "candidates/1190423-tce-15169.json",
+        "candidates/120258315-tce-2912.json",
+        "candidates/120395137-tce-360.json",
+        "candidates/1205449441-tce-2425.json",
+        "candidates/121311155-tce-429.json",
+        "candidates/121784061-tce-40383.json",
+        "candidates/123357864-tce-541136.json",
+        "candidates/12339621-tce-242.json",
+        "candidates/124573851-tce-9529.json",
+        "candidates/125049227-tce-568.json",
+        "candidates/125736426-tce-236.json",
+        "candidates/125736791-tce-24900.json",
+        "candidates/126218915-tce-659.json",
+        "candidates/126769473-tce-955.json",
+        "candidates/127719220-tce-1265.json",
+        "candidates/12777551-tce-5579.json",
+        "candidates/129220506-tce-7359.json",
+        "candidates/130639648-tce-252.json",
+        "candidates/132022468-tce-1859.json",
+        "candidates/133427311-tce-250.json",
+        "candidates/138046781-tce-174126.json",
+        "candidates/138106400-tce-204.json",
+        "candidates/138477284-tce-908.json",
+        "candidates/138634813-tce-1250.json",
+        "candidates/139694163-tce-692.json",
+        "candidates/140320948-tce-6189.json",
+        "candidates/140938580-tce-2374.json",
+        "candidates/141030825-tce-1081.json",
+        "candidates/141190209-tce-395.json",
+        "candidates/141278888-tce-204582.json",
+        "candidates/141428309-tce-54525.json",
+        "candidates/141872393-tce-697.json",
+        "candidates/141944488-tce-234550.json",
+        "candidates/142082548-tce-886.json",
+        "candidates/142308561-tce-2000.json",
+        "candidates/143543413-tce-9575.json",
+        "candidates/144336075-tce-142407.json",
+        "candidates/144720670-tce-403.json",
+        "candidates/145240385-tce-3436.json",
+        "candidates/146579202-tce-364908.json",
+        "candidates/147574370-tce-264.json",
+        "candidates/147679672-tce-2321.json",
+        "candidates/148427888-tce-340.json",
+        "candidates/149253686-tce-945.json",
+        "candidates/149390648-tce-2837.json",
+        "candidates/149539058-tce-105671.json",
+        "candidates/149574542-tce-12031.json",
+        "candidates/149928365-tce-1025.json",
+        "candidates/149992221-tce-106051.json",
+        "candidates/150104808-tce-236098.json",
+        "candidates/150145456-tce-645.json",
+        "candidates/150166711-tce-486.json",
+        "candidates/150185722-tce-96175.json",
+        "candidates/150248922-tce-171840.json",
+        "candidates/150392377-tce-304911.json",
+        "candidates/150431712-tce-453.json",
+        "candidates/151769040-tce-544.json",
+        "candidates/152563846-tce-33437.json",
+        "candidates/1551749198-tce-647.json",
+        "candidates/155316194-tce-1411.json",
+        "candidates/156942509-tce-334.json",
+        "candidates/158634388-tce-580.json",
+        "candidates/158722276-tce-302.json",
+        "candidates/158915932-tce-340.json",
+        "candidates/159414989-tce-801.json",
+        "candidates/159502465-tce-1891.json",
+        "candidates/159629419-tce-3130.json",
+        "candidates/160037874-tce-931.json",
+        "candidates/160533144-tce-1882.json",
+        "candidates/160536538-tce-1059.json",
+        "candidates/160586189-tce-183532.json",
+        "candidates/160599964-tce-2531.json",
+        "candidates/161269310-tce-3862.json",
+        "candidates/164720895-tce-293.json",
+        "candidates/165555541-tce-82694.json",
+        "candidates/16621585-tce-437.json",
+        "candidates/167342439-tce-28988.json",
+        "candidates/167524928-tce-32814.json",
+        "candidates/167602025-tce-272381.json",
+        "candidates/169019499-tce-794.json",
+        "candidates/169265855-tce-309.json",
+        "candidates/172107518-tce-38097.json",
+        "candidates/17233245-tce-590.json",
+        "candidates/172937970-tce-4439.json",
+        "candidates/173648590-tce-479.json",
+        "candidates/174042805-tce-7853.json",
+        "candidates/175239414-tce-813.json",
+        "candidates/175262081-tce-29799.json",
+        "candidates/176218374-tce-6640.json",
+        "candidates/176220787-tce-15196.json",
+        "candidates/176874136-tce-1456.json",
+        "candidates/177075997-tce-2779.json",
+        "candidates/177312861-tce-752.json",
+        "candidates/177792984-tce-7411.json",
+        "candidates/177906792-tce-326.json",
+        "candidates/178959057-tce-5444.json",
+        "candidates/179308923-tce-25037.json",
+        "candidates/179309196-tce-504.json",
+        "candidates/179566059-tce-547.json",
+        "candidates/18018496-tce-6250.json",
+        "candidates/181855987-tce-14656.json"
+      ],
+      "files_selected_count": 7653,
+      "scanned_files": [
+        {
+          "label": "README.md",
+          "len": 1741,
+          "id_hits": [],
+          "ep_hits": [],
+          "truncated": false
+        },
+        {
+          "label": "candidates/100589904-tce-586.json",
+          "len": 14906,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/102833322-tce-290.json",
+          "len": 14784,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/102833322-tce-320.json",
+          "len": 15523,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/103780876-tce-736989.json",
+          "len": 7015,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/105506140-tce-707.json",
+          "len": 15542,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/11046349-tce-7282.json",
+          "len": 15817,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/115288187-tce-582.json",
+          "len": 15777,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/117101700-tce-4597.json",
+          "len": 15532,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/117162940-tce-88512.json",
+          "len": 13945,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/1190423-tce-15169.json",
+          "len": 15201,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/120258315-tce-2912.json",
+          "len": 13491,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/120395137-tce-360.json",
+          "len": 14790,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/1205449441-tce-2425.json",
+          "len": 14985,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/121311155-tce-429.json",
+          "len": 15626,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/121784061-tce-40383.json",
+          "len": 15138,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/123357864-tce-541136.json",
+          "len": 9314,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/12339621-tce-242.json",
+          "len": 15130,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/124573851-tce-9529.json",
+          "len": 15182,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/125049227-tce-568.json",
+          "len": 15460,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/125736426-tce-236.json",
+          "len": 14730,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/125736791-tce-24900.json",
+          "len": 14877,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/126218915-tce-659.json",
+          "len": 14778,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/126769473-tce-955.json",
+          "len": 15004,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/127719220-tce-1265.json",
+          "len": 14341,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/12777551-tce-5579.json",
+          "len": 15096,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/129220506-tce-7359.json",
+          "len": 15765,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/130639648-tce-252.json",
+          "len": 15273,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/132022468-tce-1859.json",
+          "len": 13428,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/133427311-tce-250.json",
+          "len": 15837,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/138046781-tce-174126.json",
+          "len": 8940,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/138106400-tce-204.json",
+          "len": 15182,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/138477284-tce-908.json",
+          "len": 15703,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/138634813-tce-1250.json",
+          "len": 15524,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/139694163-tce-692.json",
+          "len": 15612,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/140320948-tce-6189.json",
+          "len": 14922,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/140938580-tce-2374.json",
+          "len": 15156,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/141030825-tce-1081.json",
+          "len": 15614,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/141190209-tce-395.json",
+          "len": 15327,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/141278888-tce-204582.json",
+          "len": 14230,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/141428309-tce-54525.json",
+          "len": 13726,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/141872393-tce-697.json",
+          "len": 15549,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/141944488-tce-234550.json",
+          "len": 14892,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/142082548-tce-886.json",
+          "len": 15576,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/142308561-tce-2000.json",
+          "len": 15526,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/143543413-tce-9575.json",
+          "len": 15043,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/144336075-tce-142407.json",
+          "len": 10739,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/144720670-tce-403.json",
+          "len": 15387,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/145240385-tce-3436.json",
+          "len": 15375,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/146579202-tce-364908.json",
+          "len": 7660,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/147574370-tce-264.json",
+          "len": 15402,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/147679672-tce-2321.json",
+          "len": 15479,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/148427888-tce-340.json",
+          "len": 15081,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/149253686-tce-945.json",
+          "len": 15801,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/149390648-tce-2837.json",
+          "len": 15946,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/149539058-tce-105671.json",
+          "len": 15028,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/149574542-tce-12031.json",
+          "len": 15668,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/149928365-tce-1025.json",
+          "len": 15319,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/149992221-tce-106051.json",
+          "len": 14859,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/150104808-tce-236098.json",
+          "len": 15167,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/150145456-tce-645.json",
+          "len": 15895,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/150166711-tce-486.json",
+          "len": 14331,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/150185722-tce-96175.json",
+          "len": 14871,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/150248922-tce-171840.json",
+          "len": 15064,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/150392377-tce-304911.json",
+          "len": 14833,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/150431712-tce-453.json",
+          "len": 15867,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/151769040-tce-544.json",
+          "len": 15799,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/152563846-tce-33437.json",
+          "len": 15212,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/1551749198-tce-647.json",
+          "len": 15567,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/155316194-tce-1411.json",
+          "len": 14856,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/156942509-tce-334.json",
+          "len": 15454,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/158634388-tce-580.json",
+          "len": 15901,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/158722276-tce-302.json",
+          "len": 15429,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/158915932-tce-340.json",
+          "len": 15695,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/159414989-tce-801.json",
+          "len": 15296,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/159502465-tce-1891.json",
+          "len": 15565,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/159629419-tce-3130.json",
+          "len": 15552,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/160037874-tce-931.json",
+          "len": 15305,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/160533144-tce-1882.json",
+          "len": 15577,
+          "id_hits": [],
+          "ep_hits": []
+        },
+        {
+          "label": "candidates/160536538-tce-1059.json",
+          "len": 15614,
+          "id_hits": [],
+          "ep_hits": []
+        }
+      ],
+      "total_id_hits_in_scanned": 0,
+      "total_ep_hits_in_scanned": 0,
+      "issues_checked": 50,
+      "issue_hits": []
+    }
+  },
+  "global_searches": {
+    "issues:\"211904757\"": {
+      "total_count": 0,
+      "items": []
+    },
+    "issues:\"175264879\"": {
+      "total_count": 0,
+      "items": []
+    },
+    "issues:\"660995883467817472\"": {
+      "total_count": 0,
+      "items": []
+    },
+    "issues:\"GO16015\"": {
+      "total_count": 0,
+      "items": []
+    },
+    "issues:\"GO18027\"": {
+      "total_count": 0,
+      "items": []
+    },
+    "repositories:211904757": {
+      "total_count": 0,
+      "items": []
+    },
+    "repositories:175264879": {
+      "total_count": 0,
+      "items": []
+    },
+    "repositories:K2 C5 C16 C18 exoplanet": {
+      "total_count": 0,
+      "items": []
+    },
+    "repositories:K2 single transit candidate": {
+      "total_count": 0,
+      "items": []
+    },
+    "repositories:K2 planet candidates catalog": {
+      "total_count": 0,
+      "items": []
+    }
+  }
+}

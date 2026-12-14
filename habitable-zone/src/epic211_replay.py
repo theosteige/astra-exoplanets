@@ -10,7 +10,7 @@ import argparse,tempfile,shutil,os,subprocess
 import epic211_pull as pull
 from importlib.metadata import version
 NEED=['asassn/gaia.json','asassn/gaia_phot.json','asassn/lc.json','irsa/ztf.csv',
-      'esa/all_source_rvs.csv','esa/ap_xp.csv','lamost/cone.vot','sed/apass.vot','sed/sdss_r.vot']
+      'esa/all_source_rvs.csv','esa/all_source_flags.csv','esa/ap_rvs.csv','esa/ap_xp.csv','lamost/cone.vot','sed/apass.vot','sed/sdss_r.vot']
 NEED.extend(f'lamost/{oid}.fits'for oid in [627806052,714406052,980002189,995602189])
 def receipts(cache,fetch):
     q=check()

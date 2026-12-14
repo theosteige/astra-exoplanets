@@ -1,0 +1,79 @@
+=== LOADING CAMPAIGNS UNDER HARD BLINDING GUARD (allow_unblind=False) ===
+Campaign empirical calibrations (learned strictly from Train blocks ONLY):
+  C5: sx=0.907 sy=0.920 | mm 10.54%->2.09% | roll_grad cos 0.9830->0.9885 (rat 0.777->0.989) | ell_roll=0.0261d (brk=0.05), ell_xroll=0.0178d
+  C16: sx=0.931 sy=0.948 | mm 11.16%->5.98% | roll_grad cos 0.9721->0.9942 (rat 0.877->1.047) | ell_roll=0.0412d (brk=0.52), ell_xroll=0.0289d
+  C18: sx=0.951 sy=0.964 | mm 4.92%->4.00% | roll_grad cos 0.9847->0.9930 (rat 0.844->1.004) | ell_roll=0.0360d (brk=0.05), ell_xroll=0.0264d
+
+Window pools (non-overlapping, >=0.80d from target & FORMER):
+  C5: Train=72 windows, Audit=65 windows
+  C16: Train=74 windows, Audit=73 windows
+  C18: Train=48 windows, Audit=44 windows
+8-event cohorts: Train=80 (base non-overlapping=24), Audit=80 (base non-overlapping=21)
+
+=== STEP 1: HYPERPARAMETER TUNING (STRICTLY ON TRAIN ONLY) ===
+  wh=0.16 sh=0.10 rg=3.0 scf=0.00 -> M0 r95=1.520" | M5 r68=0.758" r95=1.342" | M6 r68=0.875" r95=1.641"
+  wh=0.18 sh=0.10 rg=3.0 scf=0.00 -> M0 r95=1.587" | M5 r68=0.769" r95=1.269" | M6 r68=0.857" r95=1.667"
+  wh=0.18 sh=0.10 rg=3.0 scf=0.25 -> M0 r95=1.587" | M5 r68=0.766" r95=1.248" | M6 r68=0.854" r95=1.547"
+  wh=0.18 sh=0.10 rg=3.0 scf=0.50 -> M0 r95=1.587" | M5 r68=0.761" r95=1.099" | M6 r68=0.854" r95=1.492"
+  wh=0.22 sh=0.10 rg=3.0 scf=0.25 -> M0 r95=1.660" | M5 r68=0.730" r95=1.179" | M6 r68=0.837" r95=1.558"
+  wh=0.18 sh=0.18 rg=3.0 scf=0.25 -> M0 r95=1.587" | M5 r68=0.760" r95=1.249" | M6 r68=0.826" r95=1.639"
+  wh=0.18 sh=0.10 rg=6.0 scf=0.25 -> M0 r95=1.587" | M5 r68=0.766" r95=1.248" | M6 r68=0.905" r95=1.648"
+Frozen Train-tuned hyperparameters: win_half_d=0.18, cov_shrink=0.1, seg_const_frac=0.5, roll_guard_mult=3.0
+
+=== STEP 2: TRAIN CALIBRATION (r=0 +/-1000 ppm & signed offsets 0.25-2.0") ===
+Frozen coverage calibration parameters (fitted on Train ONLY):
+  M0_PRF_WHITE_BASE       : Train r0 r68=0.803" r95=1.501" | Q68=5.67 Q95=14.35 | kappa_cal=2.471 | Student-t (k=2.448, nu=200.0)
+  M1_DIAG_COV_FAIL        : Train r0 r68=1.440" r95=2.224" | Q68=85.46 Q95=275.21 | kappa_cal=45.933 | Student-t (k=35.417, nu=12.0)
+  M2_EMP2D_GRAD_FAIL      : Train r0 r68=0.657" r95=1.062" | Q68=4.64 Q95=12.16 | kappa_cal=2.030 | Student-t (k=2.024, nu=200.0)
+  M3_HYBRID_WHITE         : Train r0 r68=0.771" r95=1.363" | Q68=5.06 Q95=14.10 | kappa_cal=2.353 | Student-t (k=2.318, nu=200.0)
+  M4_JOINT_ST_PRF         : Train r0 r68=0.720" r95=1.361" | Q68=5.20 Q95=11.21 | kappa_cal=2.267 | Student-t (k=2.111, nu=200.0)
+  M5_JOINT_ST_HYBRID      : Train r0 r68=0.690" r95=1.127" | Q68=4.74 Q95=9.96 | kappa_cal=2.063 | Student-t (k=1.959, nu=200.0)
+  M6_JOINT_ST_ROLLGUARD   : Train r0 r68=0.779" r95=1.418" | Q68=3.85 Q95=10.73 | kappa_cal=1.791 | Student-t (k=1.643, nu=35.2)
+
+=== STEP 3A: DISJOINT AUDIT — SUITE A (r=0.00", +/-1000 ppm) ===
+  M0_PRF_WHITE_BASE       : r68=0.967" r95=1.951" (dim=1.523", bri=4.682", disj=1.755") | sdE=0.733" sdN=0.551" | raw95=58.1% -> cal95=86.2% / t95=86.9% | eta=0.989/0.971
+  M1_DIAG_COV_FAIL        : r68=1.537" r95=2.863" (dim=2.547", bri=4.713", disj=3.283") | sdE=0.822" sdN=1.042" | raw95= 7.5% -> cal95=95.6% / t95=95.6% | eta=0.934/0.946
+  M2_EMP2D_GRAD_FAIL      : r68=0.765" r95=1.298" (dim=1.345", bri=1.143", disj=1.135") | sdE=0.493" sdN=0.436" | raw95=66.2% -> cal95=85.0% / t95=85.0% | eta=1.011/0.988
+  M3_HYBRID_WHITE         : r68=0.909" r95=2.061" (dim=1.470", bri=4.689", disj=2.002") | sdE=0.675" sdN=0.569" | raw95=62.5% -> cal95=88.1% / t95=88.1% | eta=1.017/1.005
+  M4_JOINT_ST_PRF         : r68=0.853" r95=2.044" (dim=1.516", bri=4.680", disj=1.537") | sdE=0.583" sdN=0.554" | raw95=64.4% -> cal95=83.1% / t95=81.9% | eta=1.003/0.949
+  M5_JOINT_ST_HYBRID      : r68=0.845" r95=2.361" (dim=1.450", bri=4.617", disj=1.441") | sdE=0.545" sdN=0.534" | raw95=68.1% -> cal95=83.8% / t95=83.1% | eta=1.043/0.976
+  M6_JOINT_ST_ROLLGUARD   : r68=0.957" r95=3.012" (dim=1.710", bri=4.761", disj=2.041") | sdE=0.658" sdN=0.596" | raw95=70.6% -> cal95=83.8% / t95=83.8% | eta=1.030/0.989
+
+=== STEP 3B: DISJOINT AUDIT — SUITE B (Signed comoving offsets 0.25-2.00", +/-1000 ppm) ===
+  M0_PRF_WHITE_BASE       : slope=0.872 | cov95(off)=87.2% (t:87.2%) | 95% rej(0,0) power: 0.5"=18.8% 1.0"=41.7% 1.5"=66.7% 2.0"=87.5%
+  M1_DIAG_COV_FAIL        : slope=0.852 | cov95(off)=95.8% (t:95.8%) | 95% rej(0,0) power: 0.5"= 8.3% 1.0"=14.6% 1.5"=14.6% 2.0"=18.8%
+  M2_EMP2D_GRAD_FAIL      : slope=0.801 | cov95(off)=83.3% (t:83.3%) | 95% rej(0,0) power: 0.5"=27.1% 1.0"=29.2% 1.5"=62.5% 2.0"=75.0%
+  M3_HYBRID_WHITE         : slope=0.898 | cov95(off)=88.5% (t:88.5%) | 95% rej(0,0) power: 0.5"=16.7% 1.0"=37.5% 1.5"=68.8% 2.0"=87.5%
+  M4_JOINT_ST_PRF         : slope=0.879 | cov95(off)=85.8% (t:84.0%) | 95% rej(0,0) power: 0.5"=25.0% 1.0"=43.8% 1.5"=70.8% 2.0"=91.7%
+  M5_JOINT_ST_HYBRID      : slope=0.911 | cov95(off)=87.8% (t:86.8%) | 95% rej(0,0) power: 0.5"=25.0% 1.0"=50.0% 1.5"=77.1% 2.0"=93.8%
+  M6_JOINT_ST_ROLLGUARD   : slope=0.915 | cov95(off)=86.1% (t:86.1%) | 95% rej(0,0) power: 0.5"=22.9% 1.0"=39.6% 1.5"=77.1% 2.0"=91.7%
+
+=== STEP 3C: DISJOINT AUDIT — SUITE C (Complete Fixed-ICRS Background Paths) ===
+  BG_at_Gaia2017.5_target    | M0: r95=1.65" cov95=  94% rejT=   0% | M5: r95=1.23" cov95=  94% rejT=   6%
+  BG_at_UKIRT2016.06_target  | M0: r95=1.29" cov95=  88% rejT=  19% | M5: r95=0.98" cov95=  88% rejT=  19%
+  BG_at_CFHT2007.86_target   | M0: r95=1.74" cov95=  88% rejT=  56% | M5: r95=1.83" cov95=  81% rejT=  50%
+  BG_2017.5_0.50E            | M0: r95=1.22" cov95= 100% rejT=   6% | M5: r95=1.30" cov95=  88% rejT=  19%
+  BG_2017.5_1.00N            | M0: r95=1.07" cov95=  94% rejT=  50% | M5: r95=1.16" cov95=  94% rejT=  50%
+  BG_2017.5_1.00W            | M0: r95=1.12" cov95= 100% rejT=  25% | M5: r95=1.02" cov95= 100% rejT=  31%
+  BG_2017.5_1.50S            | M0: r95=0.96" cov95= 100% rejT=  81% | M5: r95=0.88" cov95= 100% rejT=  88%
+
+=== STEP 3D: PSF-MISMATCH STRESS TEST ON AUDIT (inject unbroadened pure 2011 PRF) ===
+  M0_PRF_WHITE_BASE       : pure-PRF inj r=0 -> r95=1.189" cov95=92.5% | r=1.0"E -> medE=0.885" cov95=97.5%
+  M1_DIAG_COV_FAIL        : pure-PRF inj r=0 -> r95=3.255" cov95=97.5% | r=1.0"E -> medE=0.798" cov95=100.0%
+  M2_EMP2D_GRAD_FAIL      : pure-PRF inj r=0 -> r95=1.314" cov95=82.5% | r=1.0"E -> medE=0.756" cov95=80.0%
+  M3_HYBRID_WHITE         : pure-PRF inj r=0 -> r95=1.319" cov95=97.5% | r=1.0"E -> medE=0.907" cov95=100.0%
+  M4_JOINT_ST_PRF         : pure-PRF inj r=0 -> r95=1.275" cov95=90.0% | r=1.0"E -> medE=0.904" cov95=90.0%
+  M5_JOINT_ST_HYBRID      : pure-PRF inj r=0 -> r95=1.182" cov95=90.0% | r=1.0"E -> medE=0.995" cov95=90.0%
+  M6_JOINT_ST_ROLLGUARD   : pure-PRF inj r=0 -> r95=1.252" cov95=95.0% | r=1.0"E -> medE=0.946" cov95=92.5%
+
+=== STEP 4: BLINDED SELECTION GATES & AUDIT VERDICT ===
+  M0_PRF_WHITE_BASE       : r95=1.951" (disj=1.755") | cov95 r0/off/bg=86.2/87.2/94.6% | slope=0.872 | pwr@1"/1.5"=41.7/66.7% | GATE=FAIL
+  M1_DIAG_COV_FAIL        : r95=2.863" (disj=3.283") | cov95 r0/off/bg=95.6/95.8/97.3% | slope=0.852 | pwr@1"/1.5"=14.6/14.6% | GATE=FAIL
+  M2_EMP2D_GRAD_FAIL      : r95=1.298" (disj=1.135") | cov95 r0/off/bg=85.0/83.3/87.5% | slope=0.801 | pwr@1"/1.5"=29.2/62.5% | GATE=FAIL
+  M3_HYBRID_WHITE         : r95=2.061" (disj=2.002") | cov95 r0/off/bg=88.1/88.5/96.4% | slope=0.898 | pwr@1"/1.5"=37.5/68.8% | GATE=FAIL
+  M4_JOINT_ST_PRF         : r95=2.044" (disj=1.537") | cov95 r0/off/bg=83.1/85.8/92.9% | slope=0.879 | pwr@1"/1.5"=43.8/70.8% | GATE=FAIL
+  M5_JOINT_ST_HYBRID      : r95=2.361" (disj=1.441") | cov95 r0/off/bg=83.8/87.8/92.0% | slope=0.911 | pwr@1"/1.5"=50.0/77.1% | GATE=FAIL
+  M6_JOINT_ST_ROLLGUARD   : r95=3.012" (disj=2.041") | cov95 r0/off/bg=83.8/86.1/91.1% | slope=0.915 | pwr@1"/1.5"=39.6/77.1% | GATE=FAIL
+
+>>> BLINDED WINNER: M0_PRF_WHITE_BASE (Audit r95=1.951" vs M0 baseline 1.951", improvement=+0.0%)
+Saved blinded benchmark outputs in 440.2s

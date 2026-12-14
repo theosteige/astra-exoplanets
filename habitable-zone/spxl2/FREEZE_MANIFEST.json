@@ -1,0 +1,125 @@
+{
+  "blinding_state": "PRE_UNBLINDING_FROZEN_ZERO_TARGET_CUTOUTS_OR_FLUXES",
+  "design_lock_sha256": "bf6bf3a04229263be87f47db60eb876d8f1aff81b41a43dbfad4967ce7f1a724",
+  "frozen_files": {
+    "spxl2/00_lock_design.py": {
+      "bytes": 21739,
+      "sha256": "7496592cfdb623f576493531c3385f28c1c5db759ff364b1d7f4d5be822703db"
+    },
+    "spxl2/01_fetch_calibrations_and_controls.py": {
+      "bytes": 27623,
+      "sha256": "5380033f57072a5b92e3d07276e280f89755ffd8b8d6e51217f1e8283d60db51"
+    },
+    "spxl2/02_calibrate_controls_and_injections.py": {
+      "bytes": 56078,
+      "sha256": "8b604dfe9f958864e35f5b88acc3968224be1b58704865013a8690579e91afd8"
+    },
+    "spxl2/03_freeze_before_unblinding.py": {
+      "bytes": 4383,
+      "sha256": "68ef0f1567fc5a6157dc609531c1d587cf829f34e15bc28dbe698cd9de0843f8"
+    },
+    "spxl2/04_unblind_target_and_test.py": {
+      "bytes": 31761,
+      "sha256": "0a664f5ff5caaca89d7c13665e258a1f4fada14896bc7195d99e1f49261abda8"
+    },
+    "spxl2/DESIGN_LOCK.json": {
+      "bytes": 10810,
+      "sha256": "bf6bf3a04229263be87f47db60eb876d8f1aff81b41a43dbfad4967ce7f1a724"
+    },
+    "spxl2/DESIGN_LOCK.sha256": {
+      "bytes": 83,
+      "sha256": "7a08485a4bc9dad3c0a5da65563c52ea97115cb3a169d29013c043ebc19ad2a8"
+    },
+    "spxl2/data/cohort_a_cutouts.npz": {
+      "bytes": 9638175,
+      "sha256": "9340f7cc21d36fcba483a89e7137f61c647a19146519b2cb394b28c15108eedd"
+    },
+    "spxl2/data/cohort_b_cutouts.npz": {
+      "bytes": 2054019,
+      "sha256": "9ad9b04c6d375101b37b5d758f3bfa12fff8453f2a12311fec9182412a11835d"
+    },
+    "spxl2/data/dr1_calibrations.npz": {
+      "bytes": 10747029,
+      "sha256": "7708b74bb868411fdaafa72f8b271c84c6fc8df822fbdb9f7a48a2039ef7a894"
+    },
+    "spxl2/data/permitted_controls_static.csv": {
+      "bytes": 5483,
+      "sha256": "b2d88d857cd25f048efc513478e29291f4b789042c9e24441bf0f771666d6855"
+    },
+    "spxl2/data/phase_a_manifest.json": {
+      "bytes": 1210,
+      "sha256": "9180bd6591535a354b2062ccd1d937f943f4e7cba9ac28746fb99bcb9c7fd197"
+    },
+    "spxl2/data/phase_b_manifest.json": {
+      "bytes": 1192,
+      "sha256": "ca8ddcca76ff962d07aeb0e2ed6ced8c4fa1631f196aee128c77b4c4e8068c5b"
+    },
+    "spxl2/results/control_calibration_summary.json": {
+      "bytes": 15846,
+      "sha256": "868aef3ee68e44748b89606258efc4feb45af24e82c0bfc264b08f09e2e9d3a8"
+    },
+    "spxl2/results/control_spectra_l2.npz": {
+      "bytes": 137922,
+      "sha256": "05f21a94e13ac42fd49bb6e4f5eb3bb73910e5faafef5f16a18b1d28e319a8cc"
+    },
+    "spxl2/results/frozen_l2_model.npz": {
+      "bytes": 134469,
+      "sha256": "34a5911eea66fc453e7e1183d78becafe3102e1cc6499963d69879a02d7701c0"
+    },
+    "spxl2/results/raw_pixel_injection_recovery.csv": {
+      "bytes": 4356,
+      "sha256": "f7882149109b4281918b2de4860e7bc76414c41ef92a12daf39c994c89a8b781"
+    },
+    "spxl2/spherex_epsf_phot.py": {
+      "bytes": 17132,
+      "sha256": "740863ee952a1ebe45e20588013922268b211a2891c48b47160ba08cad1beafe"
+    },
+    "spxl2/spherex_l2_io.py": {
+      "bytes": 16251,
+      "sha256": "d8ef4c1172177a6dbcc163116bae7dffbba95a7c88a0bc124a0d95237c1dce31"
+    }
+  },
+  "frozen_summary_key_parameters": {
+    "active_wave_range_um": [
+      1.113,
+      4.988
+    ],
+    "covariance_model": {
+      "baseline_interpolation": "Linear BP-RP single-star M2-M3 locus evaluated at BP-RP=2.390 (fitted strictly on 10 M2-M3 controls)",
+      "calspec_floor_frac": 0.01,
+      "inflate_loo_calibrated": 6.0,
+      "loo_null_max_fer_0p10": 0.0,
+      "loo_null_z_sd_median": 1.0413,
+      "shrink_alpha": 0.65,
+      "structured_corr_prior": "Intra-band exponential rho0=0.45, L_um=0.25 um (matching observed lag-1/2=+0.25)",
+      "student_t_nu": 8.0
+    },
+    "cuts_frozen": {
+      "blank_planes_excluded": [
+        50,
+        51
+      ],
+      "exp_floor_frac": 0.03,
+      "finast_eq": 0,
+      "fq_max": 6.0,
+      "he_airglow_excluded_um": [
+        1.06,
+        1.11
+      ],
+      "min_psf_cov": 0.7,
+      "wave_min_um": 0.9
+    },
+    "n_active_channels": 81,
+    "n_empirical_cool": 2,
+    "n_m2m3_controls": 10,
+    "n_same_field_km_cal": 13,
+    "primary_joint_psf_method": "joint_2src_fixedsed",
+    "robustness_joint_psf_methods": [
+      "joint_2src_free",
+      "joint_2src_sedprior",
+      "joint_2src_fixedsed"
+    ]
+  },
+  "frozen_utc": "2026-12-14T07:10:37Z",
+  "schema_version": "spxl2-freeze-1.0"
+}

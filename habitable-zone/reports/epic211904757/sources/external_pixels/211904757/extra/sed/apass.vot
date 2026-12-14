@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.cfa.harvard.edu
+    Date: 2026-12-14T00:33:22 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-12-14T00:33:22">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.cfa.harvard.edu/viz-bin/votable?-source=II%2F336%2Fapass9%2CII%2F336%2Fapass9pos%2CII%2F349%2Fps1%2CII%2F363%2Funwise&amp;-c=130.14671082072243+18.796492301973693&amp;-c.rs=4&amp;-out.max=5&amp;-out.all=">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+<INFO name="CatalogsExamined" value="3">
+  3 catalogues with potential matches were examined.
+</INFO>
+
+<!--
+Execution Reports
+ -->
+<INFO ID="Target" name="-c" value="130.146711+18.796492,rs=4.">
+Constraint -out.all=</INFO>
+
+<RESOURCE ID="yCat_2336" name="II/336" type="results">
+  <DESCRIPTION>AAVSO Photometric All Sky Survey (APASS) DR9 (Henden+, 2016)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/ii/336">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/ii/336">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Henden A.A.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2015AAS...22533616H">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="AAS">    Journal name  </INFO>
+  <INFO name="original_date" value="2015">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/II/336">    Dataset landing page  </INFO>
+  <INFO name="publication_date" value="2024-10-24">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="II_336_apass9" name="II/336/apass9">
+    <DESCRIPTION>The APASS catalog, output (on a total of 62 million sources)</DESCRIPTION>
+<!-- The APASS catalog -->
+
+    <!-- RowName: -c=${$poseq}&-c.rs=0.004 -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: II/336/apass9 -->
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination in decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_RAJ2000" ucd="stat.error;pos.eq.ra" datatype="float" width="6" precision="3" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/2.4] RA uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_DEJ2000" ucd="stat.error;pos.eq.dec" datatype="float" width="6" precision="3" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/2.4] DEC uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Field" ucd="obs.field" datatype="long" width="10"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>[20110001/9999988888] Field name</DESCRIPTION>
+    </FIELD>
+    <FIELD name="nobs" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[2/387] Number of observed nights</DESCRIPTION>
+    </FIELD>
+    <FIELD name="mobs" ucd="meta.number" datatype="short" width="4"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[2/3476] Number of images for this field, usually nobs*5</DESCRIPTION>
+    </FIELD>
+    <FIELD name="B-V" ucd="phot.color;em.opt.B;em.opt.V" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_B-V" -->
+      <DESCRIPTION>[-7.5/13]? B-V color index</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_B-V" ucd="stat.error;phot.color;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/10.1]? B-V uncertainty</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Vmag" ucd="phot.mag;em.opt.V" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_V" -->
+      <DESCRIPTION>[5.5/27.4]? Johnson V-band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Vmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/7]? Vmag uncertainty</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Bmag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_JHN_B" -->
+      <DESCRIPTION>[5.4/27.3]? Johnson B-band magnitude</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Bmag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/10]? Bmag uncertainty</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="g'mag" ucd="phot.mag;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>[5.9/24.2]? g'-band AB magnitude, Sloan filter</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_g'mag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/9.7]? g'mag uncertainty</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="r'mag" ucd="phot.mag;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>[5.1/23.9]? r'-band AB magnitude, Sloan filter</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_r'mag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/6.5]? r'mag uncertainty</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="i'mag" ucd="phot.mag;em.opt.I" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>[4.2/29.1]? i'-band AB magnitude, Sloan filter</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_i'mag" ucd="stat.error;phot.mag" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/9.6]? i'mag uncertainty</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+<DATA><TABLEDATA>
+<TR><TD>130.146695</TD><TD>+18.796518</TD><TD>0.198</TD><TD>0.429</TD><TD>20150847</TD><TD>2</TD><TD>6</TD><TD></TD><TD></TD><TD></TD><TD></TD><TD></TD><TD></TD><TD>16.503</TD><TD>0.078</TD><TD>15.006</TD><TD>0.029</TD><TD>13.906</TD><TD>0.093</TD></TR>
+</TABLEDATA></DATA>
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+</RESOURCE>
+
+<RESOURCE ID="yCat_2349" name="II/349" type="results">
+  <DESCRIPTION>The Pan-STARRS release 1 (PS1) Survey - DR1 (Chambers+, 2016)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/ii/349">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/ii/349">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Chambers K.C. et al.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2016arXiv161205560C">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="arXi">    Journal name  </INFO>
+  <INFO name="original_date" value="2016">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/II/349">    Dataset landing page  </INFO>
+  <INFO name="publication_date" value="2024-06-25">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <TIMESYS ID="time_1" refposition="UNKNOWN" timeorigin="2400000.500000" timescale="UNKNOWN"/>
+  <TABLE ID="II_349_ps1" name="II/349/ps1">
+    <DESCRIPTION>Pan-STARRS DR1 catalogue, output (on a total of 1,919,106,885 sources)</DESCRIPTION>
+<!-- Pan-STARRS DR1 catalogue (\originalcolumnnames) -->
+
+    <!-- RowName: -c=${$poseq}&-c.rs=0.004 -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: II/349/ps1 -->
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="13" precision="9" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (J2000) (weighted mean) at epoch "Epoch" (raMean) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="13" precision="9" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) (weighted mean) at epoch "Epoch" (decMean) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="objID" ucd="meta.id;meta.main" datatype="long" width="18"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Unique object identifier (objID)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="f_objID" ucd="meta.code" datatype="long" width="10"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Information flag bitmask indicating details of the photometry (objInfoFlag) (2)</DESCRIPTION>
+<!-- Information flag bitmask indicating details of the photometry (objInfoFlag) (2) \pFile{_640x550}{II/349/flags.htx}{(Binary flag explanations)} -->
+
+
+<!-- No link in: \showFlag{${$cat}/flags}{${}} -->
+    </FIELD>
+    <FIELD name="Qual" ucd="meta.code.qual" datatype="short" width="3"><!-- ucd="CODE_QUALITY" -->
+      <DESCRIPTION>Subset of objInfoFlag denoting whether this object is real or a likely false positive (qualityFlag) (3)</DESCRIPTION>
+<!-- Subset of objInfoFlag denoting whether this object is real or a likely false positive (qualityFlag) (3) \pFile{_640x550}{II/349/qflags.htx}{(Binary flag explanations)} -->
+
+
+<!-- No link in: \showFlag{${$cat}/qflags}{${}} -->
+    </FIELD>
+    <FIELD name="e_RAJ2000" ucd="stat.error;pos.eq.ra" datatype="double" width="12" precision="4" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Right ascension standard deviation from single epoch detections (raMeanErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_DEJ2000" ucd="stat.error;pos.eq.dec" datatype="double" width="12" precision="4" unit="arcsec"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Declination standard deviation from single epoch detections (decMeanErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Epoch" ucd="time.epoch" ref="J2000" datatype="double" width="15" precision="9" unit="d"><!-- ucd="TIME_EPOCH" -->
+      <DESCRIPTION>? Modified Julian Date (MJD) of the mean epoch (epochMean)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Ns" ucd="meta.number" datatype="short" width="2"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[0/50] Number of stack detections (nStackDetections)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Nd" ucd="meta.number" datatype="short" width="3"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>[3/369] Number of single epoch detections in all filters (nDetections)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="gmag" ucd="phot.mag;em.opt.B" datatype="double" width="8" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>[-33/33]? Mean PSF AB magnitude from g filter (4866{AA}) detections (gMeanPSFMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_gmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.5]? Error in gmag (gMeanPSFMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="gKmag" ucd="phot.mag;em.opt.B" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_G" -->
+      <DESCRIPTION>? Mean Kron (1980) AB magnitude from g filter detections (gMeanKronMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_gKmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in gKmag (gMeanKronMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="gFlags" ucd="meta.code" datatype="int" width="8"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Information flag bitmask for mean object from g filter detections (gFlags) (4)</DESCRIPTION>
+<!-- Information flag bitmask for mean object from g filter detections (gFlags) (4) \pFile{_640x550}{II/349/fflags.htx}{(Binary flag explanations)} -->
+
+
+<!-- No link in: \showFlag{${$cat}/fflags}{${}} -->
+    </FIELD>
+    <FIELD name="rmag" ucd="phot.mag;em.opt.R" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>[-6/30]? Mean PSF AB magnitude from r filter (6215{AA}) detections (rMeanPSFMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_rmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.5]? Error in rmag (rMeanPSFMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rKmag" ucd="phot.mag;em.opt.R" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_R" -->
+      <DESCRIPTION>? Mean Kron (1980) AB magnitude from r filter detections (rMeanKronMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_rKmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in rKmag (rMeanKronMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="rFlags" ucd="meta.code" datatype="int" width="8"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Information flag bitmask for mean object from r filter detections (rFlags) (4)</DESCRIPTION>
+<!-- Information flag bitmask for mean object from r filter detections (rFlags) (4) \pFile{_640x550}{II/349/fflags.htx}{(Binary flag explanations)} -->
+
+
+<!-- No link in: \showFlag{${$cat}/fflags}{${}} -->
+    </FIELD>
+    <FIELD name="imag" ucd="phot.mag;em.opt.I" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>[-5/30]? Mean PSF AB magnitude from i filter (7545{AA}) detections (iMeanPSFMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_imag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.5]? Error in imag (iMeanPSFMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="iKmag" ucd="phot.mag;em.opt.I" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_I" -->
+      <DESCRIPTION>? Mean Kron (1980) AB magnitude from i filter detections (iMeanKronMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_iKmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in iKmag (iMeanKronMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="iFlags" ucd="meta.code" datatype="int" width="8"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Information flag bitmask for mean object from i filter detections (iFlags) (4)</DESCRIPTION>
+<!-- Information flag bitmask for mean object from i filter detections (iFlags) (4) \pFile{_640x550}{II/349/fflags.htx}{(Binary flag explanations)} -->
+
+
+<!-- No link in: \showFlag{${$cat}/fflags}{${}} -->
+    </FIELD>
+    <FIELD name="zmag" ucd="phot.mag;em.opt.I" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_Z" -->
+      <DESCRIPTION>[-5/29]? Mean PSF AB magnitude from z filter (8679{AA}) detections (zMeanPSFMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_zmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.5]? Error in zmag (zMeanPSFMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zKmag" ucd="phot.mag;em.opt.I" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_SDSS_Z" -->
+      <DESCRIPTION>? Mean Kron (1980) AB magnitude from z filter detections (zMeanKronMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_zKmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in zKmag (zMeanKronMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="zFlags" ucd="meta.code" datatype="int" width="8"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Information flag bitmask for mean object from z filter detections (zFlags) (4)</DESCRIPTION>
+<!-- Information flag bitmask for mean object from z filter detections (zFlags) (4) \pFile{_640x550}{II/349/fflags.htx}{(Binary flag explanations)} -->
+
+
+<!-- No link in: \showFlag{${$cat}/fflags}{${}} -->
+    </FIELD>
+    <FIELD name="ymag" ucd="phot.mag;em.IR.J" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_MAG_Y" -->
+      <DESCRIPTION>[-5/29]? Mean PSF AB magnitude from y filter (9633{AA}) detections (yMeanPSFMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_ymag" ucd="stat.error;phot.mag;em.IR.J" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/0.5]? Error in ymag (yMeanPSFMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="yKmag" ucd="phot.mag;em.IR.J" datatype="double" width="7" precision="4" unit="mag"><!-- ucd="PHOT_MAG_Y" -->
+      <DESCRIPTION>? Mean Kron (1980) AB magnitude from y filter detections (yMeanKronMag)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_yKmag" ucd="stat.error;phot.mag" datatype="float" width="7" precision="4" unit="mag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in yKmag (yMeanKronMagErr)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="yFlags" ucd="meta.code" datatype="int" width="8"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Information flag bitmask for mean object from y filter detections (yFlags) (4)</DESCRIPTION>
+<!-- Information flag bitmask for mean object from y filter detections (yFlags) (4) \pFile{_640x550}{II/349/fflags.htx}{(Binary flag explanations)} -->
+
+
+<!-- No link in: \showFlag{${$cat}/fflags}{${}} -->
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+</RESOURCE>
+
+<RESOURCE ID="yCat_2363" name="II/363" type="results">
+  <DESCRIPTION>The band-merged unWISE Catalog (Schlafly+, 2019)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/ii/363">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/ii/363">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Schlafly E.F.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2019ApJS..240...30S">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2019">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/II/363">    Dataset landing page  </INFO>
+  <INFO name="publication_date" value="2023-12-20">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <TABLE ID="II_363_unwise" name="II/363/unwise">
+    <DESCRIPTION>the band-merged unWISE catalog (among 2,214,734,224 sources)</DESCRIPTION>
+<!-- The band-merged unWISE catalog (\originalcolumnnames) -->
+
+    <!-- RowName: -c=${$poseq}&-c.rs=0.004 -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: II/363/unwise -->
+    <FIELD name="objID" ucd="meta.id;meta.main" datatype="char" arraysize="16*"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Unique object identifier (unwise_objid)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>W1 right ascension, if available; otherwise W2 right ascension (J2000) (ra)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>W1 declination, if available; otherwise W2 declination (J2000) (dec)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FW1" ucd="phot.flux;em.IR.3-4um" datatype="float" width="11" precision="E4" unit="309.05nJy"><!-- ucd="PHOT_IR_3.4" -->
+      <DESCRIPTION>[-1337840/5.3E10] Flux in the W1 (3.4um) band in "Vega nMgy" (fluxW1) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="FW2" ucd="phot.flux;em.IR.4-8um" datatype="float" width="11" precision="E4" unit="167.66nJy"><!-- ucd="PHOT_IR_4.2" -->
+      <DESCRIPTION>[-4367380/7E10] Flux in the W2 (4.6um) band in "Vega nMgy" (fluxW2) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_FW1" ucd="stat.error;phot.flux;em.IR.3-4um" datatype="float" width="11" precision="E4" unit="309.05nJy"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1E10] Uncertainty in FW1 (statistical only) (dfluxW1) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_FW2" ucd="stat.error;phot.flux;em.IR.4-8um" datatype="float" width="11" precision="E4" unit="167.66nJy"><!-- ucd="ERROR" -->
+      <DESCRIPTION>[0/1E10] Uncertainty in FW2 (statistical only) (dflxW2) (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="q_W1" ucd="meta.code.qual" datatype="double" width="8" precision="5"><!-- ucd="CODE_QUALITY" -->
+      <DESCRIPTION>[0/1] Quality factor on W1 (1=good detection) (qfW1) (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="q_W2" ucd="meta.code.qual" datatype="double" width="8" precision="5"><!-- ucd="CODE_QUALITY" -->
+      <DESCRIPTION>[0/1] Quality factor on W2 (1=good detection) (qfW2) (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fFW1" ucd="meta.number" datatype="double" width="8" precision="4"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[-64/564] Fraction of W1 flux in this object's PSF that comes from this object (fracfluxW1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fFW2" ucd="meta.number" datatype="double" width="8" precision="4"><!-- ucd="STAT_PARAM" -->
+      <DESCRIPTION>[-29.1/156.5] Fraction of W2 flux in this object's PSF that comes from this object (fracfluxW2)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+<INFO name="matches" value="1">matching records</INFO>
+
+<INFO name="Warning" value="can't find table or catalogue: II/336/apass9pos"/>
+<INFO name="Warning" value="(patch vizier 20171220) accept several mainpos to add _V column"/>
+<INFO name="Warning" value="(patch vizier 20171220) accept several mainpos to add _V column"/>
+</RESOURCE>
+</VOTABLE>

@@ -1,0 +1,1885 @@
+{
+  "generated_utc": "2026-12-14T02:23:56.536851+00:00",
+  "eumemic_deep": {
+    "head": "e2eee928fd621f75c1621f6b4206d34bb222ae59",
+    "total_candidate_dirs": 77,
+    "cand_dir_hits": [],
+    "non_cand_paths_summary": [
+      ".github/workflows/pages.yml",
+      ".github/workflows/tests.yml",
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "REVIEWING.md",
+      "dag.lock.json",
+      "figures/allsky.png",
+      "figures/candidates_grid.png",
+      "figures/candidates_update2_grid.png",
+      "figures/candidates_update3_grid.png",
+      "figures/candidates_update4_grid.png",
+      "figures/candidates_update_grid.png",
+      "figures/toi4342.png",
+      "figures/validation_tic4206066.png",
+      "pipeline/ads_check.py",
+      "pipeline/allsky_figure.py",
+      "pipeline/binary_check.py",
+      "pipeline/build_allsky_targets.py",
+      "pipeline/build_faint_targets.py",
+      "pipeline/build_targets.py",
+      "pipeline/build_tce_targets.py",
+      "pipeline/build_toi_hosts.py",
+      "pipeline/candidate_table.py",
+      "pipeline/catalog.py",
+      "pipeline/catalog_checks.py",
+      "pipeline/centroid_sectors.py",
+      "pipeline/centroid_store.py",
+      "pipeline/centroid_table.py",
+      "pipeline/centroid_test.py",
+      "pipeline/cloud.py",
+      "pipeline/cloud_worker.py",
+      "pipeline/collect.py",
+      "pipeline/common.py",
+      "pipeline/compare_search.py",
+      "pipeline/dag/__init__.py",
+      "pipeline/dag/__main__.py",
+      "pipeline/dag/audit.py",
+      "pipeline/dag/codehash.py",
+      "pipeline/dag/context.py",
+      "pipeline/dag/graph.py",
+      "pipeline/dag/hashing.py",
+      "pipeline/dag/lock.py",
+      "pipeline/dag/markers.py",
+      "pipeline/dag/params.py",
+      "pipeline/doc_numbers.py",
+      "pipeline/download.py",
+      "pipeline/export_fold.py",
+      "pipeline/fa_classifier.py",
+      "pipeline/fast_trice.py",
+      "pipeline/fastbls.py",
+      "pipeline/fetch_known.py",
+      "pipeline/fetch_targets.py",
+      "pipeline/fetch_tic_by_id.py",
+      "pipeline/finalize_shard.py",
+      "pipeline/findability.py",
+      "pipeline/fit_batch.py",
+      "pipeline/fit_store.py",
+      "pipeline/fit_transit.py",
+      "pipeline/folders.py",
+      "pipeline/followup.py",
+      "pipeline/fpp.py",
+      "pipeline/fpp_batch.py",
+      "pipeline/fpp_check.py",
+      "pipeline/fpp_combine.py",
+      "pipeline/fpp_core.py",
+      "pipeline/fpp_fleet.py",
+      "pipeline/fpp_pool.py",
+      "pipeline/funnel.py",
+      "pipeline/independent_event_plot.py",
+      "pipeline/independent_products.py",
+      "pipeline/independent_sample.py",
+      "pipeline/independent_sensitivity.py",
+      "pipeline/independent_vet.py",
+      "pipeline/index_products.py",
+      "pipeline/index_s3.py",
+      "pipeline/inject_test.py",
+      "pipeline/inverted_clean.py",
+      "pipeline/known.py",
+      "pipeline/lcindex.py",
+      "pipeline/literature.py",
+      "pipeline/make_figures.py",
+      "pipeline/molusc_batch.py",
+      "pipeline/molusc_sample.py",
+      "pipeline/neighbors.py",
+      "pipeline/package_candidates.py",
+      "pipeline/params.toml",
+      "pipeline/pixel_vet.py",
+      "pipeline/predict.py",
+      "pipeline/rules.py",
+      "pipeline/run_shard.py",
+      "pipeline/s3cut.py",
+      "pipeline/search.py",
+      "pipeline/search_loop.sh",
+      "pipeline/shortlist.py",
+      "pipeline/site_data.py",
+      "pipeline/spoc_recheck.py",
+      "pipeline/stage_code.py",
+      "pipeline/store.py",
+      "pipeline/tce_refit.py",
+      "pipeline/tglc_manifest.py",
+      "pipeline/ticfield.py",
+      "pipeline/toi_search_loop.sh",
+      "pipeline/tpf_pixels.py",
+      "pipeline/tri_plan.py",
+      "pipeline/tri_store.py",
+      "pipeline/triage.sh",
+      "pipeline/triage_tce.sh",
+      "pipeline/triceratops_table.py",
+      "pipeline/vet.py",
+      "pipeline/vet_store.py",
+      "pyproject.toml",
+      "requirements-triceratops.txt",
+      "requirements.txt",
+      "results_public/README.md",
+      "results_public/all_signals.csv.gz",
+      "results_public/all_signals_faint_t1.csv.gz",
+      "results_public/all_signals_faint_t2.csv.gz",
+      "results_public/all_signals_long.csv.gz",
+      "results_public/all_signals_long_toi_hosts.csv.gz"
+    ],
+    "skipped_count": 61,
+    "skipped_sample": [
+      "figures/allsky.png",
+      "figures/candidates_grid.png",
+      "figures/candidates_update2_grid.png",
+      "figures/candidates_update3_grid.png",
+      "figures/candidates_update4_grid.png",
+      "figures/candidates_update_grid.png",
+      "figures/toi4342.png",
+      "figures/validation_tic4206066.png",
+      "pipeline/pixel_vet.py",
+      "pipeline/tpf_pixels.py",
+      "results_public/all_signals.csv.gz",
+      "results_public/all_signals_faint_t1.csv.gz",
+      "results_public/all_signals_faint_t2.csv.gz",
+      "results_public/all_signals_long.csv.gz",
+      "results_public/all_signals_long_toi_hosts.csv.gz",
+      "results_public/all_signals_tce.csv.gz",
+      "results_public/all_signals_toi_hosts.csv.gz",
+      "results_public/products/lightcurves.csv",
+      "results_public/products/lightcurves_current.csv",
+      "results_public/products/lightcurves_searched.csv",
+      "results_public/vetted_signals.csv.gz",
+      "results_public/vetted_signals_faint_t1.csv.gz",
+      "results_public/vetted_signals_faint_t2.csv.gz",
+      "results_public/vetted_signals_long.csv.gz",
+      "results_public/vetted_signals_long_toi_hosts.csv.gz",
+      "results_public/vetted_signals_tce.csv.gz",
+      "results_public/vetted_signals_toi_hosts.csv.gz",
+      "site/apple-touch-icon.png",
+      "site/favicon-32.png",
+      "site/favicon.svg",
+      "site/icon-512.png",
+      "site/og.png",
+      "tests/test_gaia_epoch.py",
+      "tests/test_known_epoch.py",
+      "validation/centroid_sectors_per_sector.csv.gz",
+      "validation/centroid_sectors_stars.csv.gz",
+      "validation/control_tic150428135_1.png",
+      "validation/control_tic150428135_2.png",
+      "validation/control_tic307210830_1.png",
+      "validation/control_tic307210830_2.png"
+    ],
+    "scanned_files": [
+      {
+        "path": "README.md",
+        "len": 95527,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "REVIEWING.md",
+        "len": 5840,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/README.md",
+        "len": 51321,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/candidates.csv",
+        "len": 3694,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/candidates_2026-10-08.csv",
+        "len": 10871,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/candidates_2026-10-08b.csv",
+        "len": 3674,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/candidates_2026-10-08c.csv",
+        "len": 4231,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/candidates_2026-10-08d.csv",
+        "len": 2580,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/candidates_allsky.csv",
+        "len": 866044,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/followup_faint_t1.csv",
+        "len": 5356,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/followup_faint_t2.csv",
+        "len": 12316,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/followup_kmdwarfs.csv",
+        "len": 5178,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/followup_long.csv",
+        "len": 324,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/followup_long_toi_hosts.csv",
+        "len": 453,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/followup_tce.csv",
+        "len": 8672,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/followup_toi_hosts.csv",
+        "len": 4603,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/funnel_allsky.csv",
+        "len": 5568,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/novelty_check.md",
+        "len": 7873,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/numbers.json",
+        "len": 5858,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/overrides.csv",
+        "len": 4434,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/README.md",
+        "len": 13307,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/centroid_batches.csv",
+        "len": 194,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/centroids.csv",
+        "len": 3815,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/fits.csv",
+        "len": 369242,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": [
+          {
+            "match": "75.66",
+            "snippet": "514_P1.7578,legacy,3b7d10f20e7568aa1f8314f4e3e28b078bbf664944d03eea0ca5b7c187ff2150,yes,,,passed,1.757815,0.000157,2460775.66855,2.06,12.89,0.53 candidates_allsky,298092113,1.85505,TIC298092113_P1.855,tic298092113_P1.8551,legacy,fae6026055198d1f"
+          },
+          {
+            "match": "37.83",
+            "snippet": "233_P5.2797,legacy,6ef1019682530980427ba993fded7abcc2f2cfb26d077bd29327af9de5c52f39,yes,,,passed,5.279728,0.000233,2460937.83517,2.03,4.2,0.78 candidates_allsky,164719050,5.313883,TIC164719050_P5.314,tic164719050_P5.3139,legacy,cbdf524dc3495188e"
+          }
+        ]
+      },
+      {
+        "path": "results_public/products/measurements_allsky.csv",
+        "len": 653175,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/measurements_earlier.csv",
+        "len": 10476,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/redo.csv",
+        "len": 1908,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/spoc_2min.csv",
+        "len": 8929,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/stage_code.json",
+        "len": 196,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/tic_fields.csv",
+        "len": 85649,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/tic_nonstellar.csv",
+        "len": 33545,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/triceratops.csv",
+        "len": 1131456,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/triceratops_batches.csv",
+        "len": 2347,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/triceratops_plan.csv",
+        "len": 313715,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": [
+          {
+            "match": "37.83",
+            "snippet": "8.8491699998267,2.53,1400,,,current, candidates_allsky,70525233,5.279728,L1,yes,tic70525233_P5.2797,70525233,5.279728,3937.83516999986,2.03,1695,,,current, candidates_allsky,164719050,5.313883,L1,yes,tic164719050_P5.3139,164719050,5.313883,1387."
+          }
+        ]
+      },
+      {
+        "path": "results_public/products/triceratops_rejected.csv",
+        "len": 25,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/products/vetting.csv",
+        "len": 888329,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "results_public/tiers_earlier_candidates.csv",
+        "len": 14177,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/candidates.html",
+        "len": 8871,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/candidates.js",
+        "len": 12781,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/common.js",
+        "len": 16533,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/home.js",
+        "len": 52234,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/index.html",
+        "len": 29267,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/methods.html",
+        "len": 13616,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/og.html",
+        "len": 11616,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/shell.js",
+        "len": 11609,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/transits.html",
+        "len": 8347,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "site/transits.js",
+        "len": 9002,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/catalog_crossmatch.md",
+        "len": 2190,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/centroid_calibration_neighbour_tois.csv",
+        "len": 14078,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/centroid_calibration_tois.csv",
+        "len": 164134,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/centroid_sectors.csv",
+        "len": 199540,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/centroid_sectors.md",
+        "len": 8839,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/centroid_sectors_list.csv",
+        "len": 257219,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/control_tic150428135_1.json",
+        "len": 6785,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/control_tic150428135_2.json",
+        "len": 7007,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/control_tic307210830_1.json",
+        "len": 10171,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/control_tic307210830_2.json",
+        "len": 9680,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/control_tic307210830_3.json",
+        "len": 10156,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/control_tic4206066_1.json",
+        "len": 1441,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/control_tic4206066_2.json",
+        "len": 1443,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/ctoi_matches.md",
+        "len": 4079,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/false_alarm_classifier.md",
+        "len": 13984,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/false_alarms_inverted_798769_stars.csv",
+        "len": 195628,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/findability.csv",
+        "len": 42855,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/findability.json",
+        "len": 841,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/findability.md",
+        "len": 7636,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/fpp_combination.md",
+        "len": 7566,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/gaia_companion_limits.csv",
+        "len": 91277,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/gaia_companion_limits.md",
+        "len": 6340,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/gaia_proper_motion.md",
+        "len": 3407,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/README.md",
+        "len": 13696,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/available_products.csv",
+        "len": 70075,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/events.csv",
+        "len": 138477,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/phase_controls.csv",
+        "len": 197614,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/product_quality.csv",
+        "len": 37785,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/products.csv",
+        "len": 70981,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/requirements.txt",
+        "len": 131,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/sectors.csv",
+        "len": 52762,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/signals.csv",
+        "len": 3116,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/source_snapshot.json",
+        "len": 1046,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/summary.csv",
+        "len": 18852,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/independent_boundary/without_qlp99plus.csv",
+        "len": 8295,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/injection_recovery_allsky_snr10_n700.csv",
+        "len": 74846,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/injection_recovery_snr10.csv",
+        "len": 9371,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/injection_recovery_snr10_n300.csv",
+        "len": 76634,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/inverted_clean_low.csv",
+        "len": 3934,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/later_reports.md",
+        "len": 2912,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/prior_listings.md",
+        "len": 3574,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/qlp_missing_errors.csv",
+        "len": 641,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/qlp_missing_errors.md",
+        "len": 3875,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/qlp_orbit_edges.md",
+        "len": 8140,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/spoc_2min_recheck.csv",
+        "len": 6902,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/tic_artifacts.md",
+        "len": 4771,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/tic_artifacts_rerun.csv",
+        "len": 8915,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/triceratops_inverted_close_neighbour.csv",
+        "len": 3509,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/triceratops_single_cadence.md",
+        "len": 13535,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      },
+      {
+        "path": "validation/triceratops_single_cadence_tic320503836.csv",
+        "len": 15766,
+        "truncated": false,
+        "id_hits": [],
+        "num_hits": []
+      }
+    ],
+    "total_id_hits": 0,
+    "total_num_hits": 3
+  },
+  "skydex_deep": {
+    "head": "14e750e338b37751ed90d2785958974b328b14a0",
+    "compare_4964fa4e_to_main_status": 200,
+    "delta_commit_count": 6,
+    "delta_commits": [
+      {
+        "sha": "b3f20443c1",
+        "date": "2026-12-14T00:28:34Z",
+        "msg": "Add candidate WDJ044018.25-074456.99 (WISEA J044018.26-074457.4) with SPHEREx DR1 spectrum (#1383)"
+      },
+      {
+        "sha": "51d3e7915f",
+        "date": "2026-12-14T00:28:39Z",
+        "msg": "chore: update findings/_timestamps.json [skip ci]"
+      },
+      {
+        "sha": "f7a177d05f",
+        "date": "2026-12-14T02:14:10Z",
+        "msg": "Add Gaia DR4 transits hold three pulsar-companion orbits (#1406)"
+      },
+      {
+        "sha": "54c09c6c96",
+        "date": "2026-12-14T02:14:19Z",
+        "msg": "chore: update findings/_timestamps.json [skip ci]"
+      },
+      {
+        "sha": "082a4fd660",
+        "date": "2026-12-14T02:21:29Z",
+        "msg": "Add 100 pc Gaia DR4 Dyson-sphere audit and JWST pre-MS dipper characterization (#1409)"
+      },
+      {
+        "sha": "14e750e338",
+        "date": "2026-12-14T02:21:36Z",
+        "msg": "chore: update findings/_timestamps.json [skip ci]"
+      }
+    ],
+    "delta_hits": [],
+    "interesting_k2_slug_count": 0,
+    "interesting_k2_slugs": [],
+    "scanned_k2_findings_hits": []
+  },
+  "exofinder_web": {
+    "head": "076f4e388afc5de00a04f6b646cc104c958dae32",
+    "web_files_scanned": 14,
+    "hits": [],
+    "files": [
+      "README.md",
+      "web/.gitignore",
+      "web/brand.py",
+      "web/index.html",
+      "web/package-lock.json",
+      "web/package.json",
+      "web/public/.assetsignore",
+      "web/public/.gitignore",
+      "web/src/App.jsx",
+      "web/src/Chart.jsx",
+      "web/src/fmt.js",
+      "web/src/index.css",
+      "web/src/main.jsx",
+      "web/vite.config.js"
+    ]
+  },
+  "planethunters_deep": {
+    "boards": {},
+    "users": {
+      "Dolorous_Edd": {
+        "status": 200,
+        "len": 13241,
+        "id_hits": [],
+        "num_hits": [],
+        "n_discussions_linked": 11,
+        "k2_snips": [
+          "                       C18 K2 Finds                                           Posted in           <a href=\"/boards/BPH",
+          "                       C16 K2 Finds                                           Posted in           <a href=\"/boards/BPH",
+          "                       C16 K2 Finds                                           Posted in           <a href=\"/boards/BPH"
+        ],
+        "discussion_ids_sample": [
+          "DPH0001ie0",
+          "DPH0001l3k",
+          "DPH0001l5s",
+          "DPH0001l6i",
+          "DPH0001l6p",
+          "DPH0001l71",
+          "DPH0001l7t",
+          "DPH0001l84",
+          "DPH0001l8o",
+          "DPH0001l8z",
+          "DPH0001l90"
+        ]
+      },
+      "Shellface": {
+        "status": 200,
+        "len": 11673,
+        "id_hits": [],
+        "num_hits": [],
+        "n_discussions_linked": 9,
+        "k2_snips": [
+          "                 C17 - C18 overlap targets request options                                           Posted in        ",
+          "a href=\"/boards/BPH0000007/discussions/DPH0001ien/#59498b8661ec3600ab00000f\">             C17 - C18 overlap targets request options                                           Posted in           <a hr",
+          "                 C17 - C18 overlap targets request options                                           Posted in        ",
+          "a href=\"/boards/BPH0000007/discussions/DPH0001ien/#5949576461ec3636680001aa\">             C17 - C18 overlap targets request options                                           Posted in           <a hr",
+          "                 C17 - C18 overlap targets request options                                           Posted in        ",
+          "a href=\"/boards/BPH0000007/discussions/DPH0001ien/#58dc310dea8d2b008e000e76\">             C17 - C18 overlap targets request options                                           Posted in           <a hr",
+          "                  C5 - C16 overlap targets                                           Posted in           <a href=\"/boa",
+          "              C5 - C16 overlap targets                                           Posted in           <a href=\"/boards/BPH0",
+          "              C2 - C15 overlap targets                                           Posted in           <a href=\"/boards/BPH0"
+        ],
+        "discussion_ids_sample": [
+          "DPH0000nue",
+          "DPH00019on",
+          "DPH0001ibm",
+          "DPH0001ici",
+          "DPH0001id0",
+          "DPH0001ie0",
+          "DPH0001ien",
+          "DPH0001iex",
+          "DPH0001iey"
+        ]
+      },
+      "zoo3hans": {
+        "status": 200,
+        "len": 11439,
+        "id_hits": [],
+        "num_hits": [],
+        "n_discussions_linked": 11,
+        "k2_snips": [
+          "                       C18 K2 Finds                                           Posted in           <a href=\"/boards/BPH",
+          "                       C16 K2 Finds                                           Posted in           <a href=\"/boards/BPH"
+        ],
+        "discussion_ids_sample": [
+          "DPH0001id0",
+          "DPH0001l71",
+          "DPH0001l7t",
+          "DPH0001l80",
+          "DPH0001l84",
+          "DPH0001l87",
+          "DPH0001l89",
+          "DPH0001l8o",
+          "DPH0001l8r",
+          "DPH0001l8z",
+          "DPH0001l90"
+        ]
+      },
+      "ajamyajax": {
+        "status": 200,
+        "len": 10507,
+        "id_hits": [],
+        "num_hits": [],
+        "n_discussions_linked": 10,
+        "k2_snips": [
+          "                       C16 K2 Finds                                           Posted in           <a href=\"/boards/BPH"
+        ],
+        "discussion_ids_sample": [
+          "DPH0000001",
+          "DPH0001fyy",
+          "DPH0001idh",
+          "DPH0001l3k",
+          "DPH0001l5s",
+          "DPH0001l71",
+          "DPH0001l7t",
+          "DPH0001l7y",
+          "DPH0001l7z",
+          "DPH0001l8z"
+        ]
+      },
+      "libmar96": {
+        "status": 404
+      },
+      "shutcheon": {
+        "status": 404
+      },
+      "Martti": {
+        "status": 404
+      },
+      "daryll": {
+        "status": 404
+      },
+      "mase22": {
+        "status": 404
+      }
+    },
+    "threads_scanned": {
+      "DPH00002x1": {
+        "title": "K2 mission data",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00002x1/",
+        "len": 10697,
+        "truncated": false,
+        "n_comments": 5,
+        "date_min": "2014-09-24T23:06:21Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00005xa": {
+        "title": "New C0 K2 Transits",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00005xa/",
+        "len": 34256,
+        "truncated": false,
+        "n_comments": 25,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00005yc": {
+        "title": "Questions about K2 data on Planet Hunters",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00005yc/",
+        "len": 11459,
+        "truncated": false,
+        "n_comments": 6,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00005zw": {
+        "title": "New C0 K2 CV&#39;s",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00005zw/",
+        "len": 15042,
+        "truncated": false,
+        "n_comments": 12,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00005zx": {
+        "title": "New C0 K2 HB&#39;s",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00005zx/",
+        "len": 15490,
+        "truncated": false,
+        "n_comments": 13,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00006vc": {
+        "title": "New C0 K2 EB&#39;s",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00006vc/",
+        "len": 30750,
+        "truncated": false,
+        "n_comments": 15,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00008fx": {
+        "title": "Known Variables in C0 K2 FOV",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00008fx/",
+        "len": 6871,
+        "truncated": false,
+        "n_comments": 1,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00008gd": {
+        "title": "K2 ET finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00008gd/",
+        "len": 9299,
+        "truncated": false,
+        "n_comments": 4,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00008lz": {
+        "title": "K2 asteroid candidates",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00008lz/",
+        "len": 23329,
+        "truncated": false,
+        "n_comments": 13,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00008nt": {
+        "title": "C1 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00008nt/",
+        "len": 301014,
+        "truncated": false,
+        "n_comments": 256,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0000bhy": {
+        "title": "C2 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0000bhy/",
+        "len": 282230,
+        "truncated": false,
+        "n_comments": 168,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0000nvq": {
+        "title": "C3 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0000nvq/",
+        "len": 261543,
+        "truncated": false,
+        "n_comments": 252,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0000qr5": {
+        "title": "C4 K2 finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0000qr5/",
+        "len": 206249,
+        "truncated": false,
+        "n_comments": 141,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0000t5g": {
+        "title": "RR Lyrae &amp; Cepheid variables in the Kepler K2 data set",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0000t5g/",
+        "len": 17706,
+        "truncated": false,
+        "n_comments": 9,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH00019on": {
+        "title": "C5 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00019on/",
+        "len": 411575,
+        "truncated": false,
+        "n_comments": 222,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [
+          "http://talk.planethunters.org/?_ga=1.110727493.1777704650.1398881647#/boards/BPH0000007/discussions/DPH00019on?page=6"
+        ],
+        "id_hits": [],
+        "num_hits": [
+          {
+            "match": "75.65",
+            "snippet": "at BKJD 2352.7 , depth 0.0002, duration 12 hours.</p> <p>EPIC 211328748 4 transits at BKJD 2324.13, 2341.29, 2358.47, 2375.65. Period about 17.17 days. Depth 0.00026. Duration about 4 hours.</p> <p>EPIC 211331236 Multiplanet candidate. One perio"
+          },
+          {
+            "match": "37.82",
+            "snippet": "starting at BKJD 2328.21, depth 0.0008, duration about 12.2 hours.</p> <p>EPIC 211827189 Maybe single transit at BKJD 2337.82, depth 0.0009, duration 6-7 hours..</p> <p>EPIC 211833449 P=0.2673 days, depth 0.03, starting at 2306.86</p> <p>EPIC 21"
+          },
+          {
+            "match": "75.65",
+            "snippet": "IC 211320412 Maybe single transit at BKJD 2352.7.</p> <p>EPIC 211328748 4 transits at BKJD 2324.13, 2341.29, 2358.47, 2375.65. Period about 17.17 days. Depth 0.00026. Duration about 4 hours.</p> <p>EPIC 211331236 Multiplanet candidate. One perio"
+          },
+          {
+            "match": "37.82",
+            "snippet": "s, starting at BKJD 2328.18, depth 0.0008, duration about 7 hours.</p> <p>EPIC 211827189 Maybe single transit at BKJD 2337.82, depth 0.0009, duration 6-7 hours..</p> <p>EPIC 211842983 Maybe single transit at BKJD 2322.3, depth 0.0004, duration a"
+          }
+        ]
+      },
+      "DPH0001a3a": {
+        "title": "Asteroid Flyby Kepler K2 Campaing 5 Epic212088849",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001a3a/",
+        "len": 9245,
+        "truncated": false,
+        "n_comments": 2,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001epn": {
+        "title": "A K2 session at #aas227",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001epn/",
+        "len": 7019,
+        "truncated": false,
+        "n_comments": 1,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001ff3": {
+        "title": "C6 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ff3/",
+        "len": 351474,
+        "truncated": false,
+        "n_comments": 252,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001ff3"
+        ],
+        "id_hits": [],
+        "num_hits": [
+          {
+            "match": "75.65",
+            "snippet": "le, to me it looks like a valid candidate)<br> 211328748 EPIC 211328748 4 transits at BKJD 2324.13, 2341.29, 2358.47, 2375.65. Period about 17.17 days. Depth 0.00026. Duration about 4 hours.<br> 211331236 EPIC 211331236 Multiplanet candidate. On"
+          }
+        ]
+      },
+      "DPH0001fj3": {
+        "title": "C7 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001fj3/",
+        "len": 434144,
+        "truncated": false,
+        "n_comments": 209,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": [
+          {
+            "match": "37.83",
+            "snippet": "       by         <a href=\"/users/JKD\">JKD</a>                         </p>        <p>EPIC 215918208 - likely a PC at 2537.83 BKJD, Duration ~5.88 hrs, Depth ~0.2%</p>         <p>Posted <time datetime=2016-05-05T21:10:13Z>May 5, 2016 10:10 PM</t"
+          },
+          {
+            "match": "37.84",
+            "snippet": ".2 hours +/-) <br/><br> s2=2475.484 p2=15.49 d2=0.1567 (3.76 hours +/-) <br/></p> <p>ttv1 = [2473.28,2494.77,2516.214,2537.845] <br/><br> ttv2 = [2475.484,2490.97,2506.46,2521.956]</p> <p>EPIC, 2MASS, J mag, H mag, K mag, J - H, H - K, (J-H spec"
+          }
+        ]
+      },
+      "DPH0001fyy": {
+        "title": "C8 K2 finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001fyy/",
+        "len": 243608,
+        "truncated": false,
+        "n_comments": 151,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=10",
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=2",
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=4",
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=5",
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=6",
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=7",
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=8",
+          "https://talk.planethunters.org/#/boards/BPH0000007/discussions/DPH0001fyy?page=9"
+        ],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001ibm": {
+        "title": "C2 - C15 overlap targets",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ibm/",
+        "len": 92107,
+        "truncated": false,
+        "n_comments": 60,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001ibn": {
+        "title": "C4 - C13 overlap targets",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ibn/",
+        "len": 31226,
+        "truncated": false,
+        "n_comments": 17,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001ici": {
+        "title": "C5 - C16 overlap targets",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ici/",
+        "len": 91479,
+        "truncated": false,
+        "n_comments": 35,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [
+          {
+            "match": "211904757",
+            "snippet": " at 2325.315</p> <p>212022415 - dip at 2321.03</p> <p>211941577</p> <p>211939409</p> <p>211938359</p> <p>211938121 Mentioned by zoo3hans in C5 K2 thread</p> <p>211904757   - single dip at 2318.29</p> <p>211897901 - single dip at 2348.61 Mentioned by zoo3hans in C5 K2 thread</p> <p>211829796 - single dip at 2312.8</p> <p>2118181"
+          },
+          {
+            "match": "211904757",
+            "snippet": "andidate</p> <p>211490999 | long | planet candidate</p> <p>211816003 | long | planet candidate</p> <p>211897901 | long | single-transit planet candidate</p> <p>211904757 | long | single-transit planet candidate</p> <p>211897691 | long | 2 planet system</p> <p>211736305 | long | planet candidate</p> <p>212088059 | long | M-dwarf"
+          }
+        ],
+        "num_hits": [
+          {
+            "match": "2318.29",
+            "snippet": "<p>211939409</p> <p>211938359</p> <p>211938121 Mentioned by zoo3hans in C5 K2 thread</p> <p>211904757   - single dip at 2318.29</p> <p>211897901 - single dip at 2348.61 Mentioned by zoo3hans in C5 K2 thread</p> <p>211829796 - single dip at 2312.8<"
+          }
+        ]
+      },
+      "DPH0001ick": {
+        "title": "Gaia mission: first data release",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ick/",
+        "len": 12390,
+        "truncated": false,
+        "n_comments": 4,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001icq": {
+        "title": "Possible explanations for the light dips in Tabby&#39;s Star",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001icq/",
+        "len": 7183,
+        "truncated": false,
+        "n_comments": 1,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001icw": {
+        "title": "C9 K2 finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001icw/",
+        "len": 79340,
+        "truncated": false,
+        "n_comments": 34,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": [
+          {
+            "match": "75.66",
+            "snippet": "ecimal degrees]   Dec [decimal degrees]   Distance [arc sec]   Kepler-band [mag]   Campaign Number <br/><br> 227719084 275.6665 -17.4103 0.0 9.396 9 <br/></p> <p>epic_number,tm_name,ra,dec,k2_teff,k2_rad,k2_mass,k2_kepmag,k2_pmra,k2_pmdec,k2_dis"
+          },
+          {
+            "match": "75.66",
+            "snippet": "r,tm_name,ra,dec,k2_teff,k2_rad,k2_mass,k2_kepmag,k2_pmra,k2_pmdec,k2_dist <br/><br> 227719084,2MASS J18223997-1724369,275.666538,-17.410258,,,,9.396,-0.700,-2.900, <br/></p> <p>Dist. ' Name AUID Coords (J2000) Const. Var. type Period (d) Mag. r"
+          }
+        ]
+      },
+      "DPH0001id0": {
+        "title": "C10 K2 finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001id0/",
+        "len": 190992,
+        "truncated": false,
+        "n_comments": 69,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001idc": {
+        "title": "Paste all the star&#39;s quarter together",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idc/",
+        "len": 9409,
+        "truncated": false,
+        "n_comments": 5,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001idd": {
+        "title": "A website for the WTF Star",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idd/",
+        "len": 7037,
+        "truncated": false,
+        "n_comments": 1,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001idf": {
+        "title": "Kepler SC finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idf/",
+        "len": 45014,
+        "truncated": false,
+        "n_comments": 13,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001idh": {
+        "title": "(from user ajamyajax)",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idh/",
+        "status": 404
+      },
+      "DPH0001idl": {
+        "title": "Kepler GO Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idl/",
+        "len": 25602,
+        "truncated": false,
+        "n_comments": 28,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001idt": {
+        "title": "C11 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idt/",
+        "len": 158179,
+        "truncated": false,
+        "n_comments": 42,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001ie0": {
+        "title": "C12 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0/",
+        "len": 144517,
+        "truncated": false,
+        "n_comments": 85,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001iek": {
+        "title": "Hunting for Exomoons in the Kepler Data and Analysis of KOI-1925/Kepler-409",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001iek/",
+        "len": 42764,
+        "truncated": false,
+        "n_comments": 29,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001ien": {
+        "title": "C17 - C18 overlap targets request options",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ien/",
+        "len": 21782,
+        "truncated": false,
+        "n_comments": 17,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001iex": {
+        "title": "(from user Shellface)",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001iex/",
+        "status": 404
+      },
+      "DPH0001iey": {
+        "title": "(from user Shellface)",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001iey/",
+        "status": 404
+      },
+      "DPH0001iez": {
+        "title": "any work on candidate planets around variable stars or planets with rings?",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001iez/",
+        "len": 11464,
+        "truncated": false,
+        "n_comments": 3,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001if6": {
+        "title": "Kepler dithered calibration data has been released.",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001if6/",
+        "len": 9726,
+        "truncated": false,
+        "n_comments": 3,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001if7": {
+        "title": "Kepler dithered calibration data finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001if7/",
+        "len": 27800,
+        "truncated": false,
+        "n_comments": 11,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001l3k": {
+        "title": "C13 K2 finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l3k/",
+        "len": 135294,
+        "truncated": false,
+        "n_comments": 53,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001l40": {
+        "title": "Refining Kepler Stellar Parameters",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l40/",
+        "len": 9454,
+        "truncated": false,
+        "n_comments": 2,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001l5s": {
+        "title": "C14 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l5s/",
+        "len": 129393,
+        "truncated": false,
+        "n_comments": 46,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      },
+      "DPH0001l6i": {
+        "title": "C15 K2 Finds",
+        "url": "https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i/",
+        "len": 110246,
+        "truncated": false,
+        "n_comments": 24,
+        "date_min": "2014-09-29T20:12:37Z",
+        "date_max": "2018-12-05T15:55:29Z",
+        "sub_pages": [],
+        "id_hits": [],
+        "num_hits": []
+      }
+    },
+    "boards_index_status": 200,
+    "board_links": [
+      "/boards/BPH0000001",
+      "/boards/BPH0000006",
+      "/boards/BPH0000009",
+      "/boards/BPH000000a"
+    ],
+    "BPH0000007_status": 200,
+    "BPH0000007_hrefs_sample": [
+      "/boards/BPH0000007/discussions/DPH00000t0",
+      "/boards/BPH0000007/discussions/DPH00002x1",
+      "/boards/BPH0000007/discussions/DPH00005e9",
+      "/boards/BPH0000007/discussions/DPH00005kg",
+      "/boards/BPH0000007/discussions/DPH00005nj",
+      "/boards/BPH0000007/discussions/DPH00005ot",
+      "/boards/BPH0000007/discussions/DPH00005xa",
+      "/boards/BPH0000007/discussions/DPH00005yc",
+      "/boards/BPH0000007/discussions/DPH00005zw",
+      "/boards/BPH0000007/discussions/DPH00005zx",
+      "/boards/BPH0000007/discussions/DPH00006qn",
+      "/boards/BPH0000007/discussions/DPH00006vc",
+      "/boards/BPH0000007/discussions/DPH000079d",
+      "/boards/BPH0000007/discussions/DPH00008fn",
+      "/boards/BPH0000007/discussions/DPH00008fx",
+      "/boards/BPH0000007/discussions/DPH00008gd",
+      "/boards/BPH0000007/discussions/DPH00008ip",
+      "/boards/BPH0000007/discussions/DPH00008it",
+      "/boards/BPH0000007/discussions/DPH00008iz",
+      "/boards/BPH0000007/discussions/DPH00008lz",
+      "/boards/BPH0000007/discussions/DPH00008nt",
+      "/boards/BPH0000007/discussions/DPH0000bhy",
+      "/boards/BPH0000007/discussions/DPH0000jdq",
+      "/boards/BPH0000007/discussions/DPH0000npe",
+      "/boards/BPH0000007/discussions/DPH0000nue",
+      "/boards/BPH0000007/discussions/DPH0000nvf",
+      "/boards/BPH0000007/discussions/DPH0000nvq",
+      "/boards/BPH0000007/discussions/DPH0000nxk",
+      "/boards/BPH0000007/discussions/DPH0000nxn",
+      "/boards/BPH0000007/discussions/DPH0000qr5",
+      "/boards/BPH0000007/discussions/DPH0000rht",
+      "/boards/BPH0000007/discussions/DPH0000t5g",
+      "/boards/BPH0000007/discussions/DPH0000v3t",
+      "/boards/BPH0000007/discussions/DPH0000wcs",
+      "/boards/BPH0000007/discussions/DPH0000xsy",
+      "/boards/BPH0000007/discussions/DPH0000yf8",
+      "/boards/BPH0000007/discussions/DPH000101n",
+      "/boards/BPH0000007/discussions/DPH00015cd",
+      "/boards/BPH0000007/discussions/DPH00019j4",
+      "/boards/BPH0000007/discussions/DPH00019on",
+      "/boards/BPH0000007/discussions/DPH00019p8",
+      "/boards/BPH0000007/discussions/DPH00019qe",
+      "/boards/BPH0000007/discussions/DPH00019ti",
+      "/boards/BPH0000007/discussions/DPH00019tp",
+      "/boards/BPH0000007/discussions/DPH0001a3a",
+      "/boards/BPH0000007/discussions/DPH0001agd",
+      "/boards/BPH0000007/discussions/DPH0001ajo",
+      "/boards/BPH0000007/discussions/DPH0001epn",
+      "/boards/BPH0000007/discussions/DPH0001f4l",
+      "/boards/BPH0000007/discussions/DPH0001f9k",
+      "/boards/BPH0000007/discussions/DPH0001fdy",
+      "/boards/BPH0000007/discussions/DPH0001ff3",
+      "/boards/BPH0000007/discussions/DPH0001fgj",
+      "/boards/BPH0000007/discussions/DPH0001fhe",
+      "/boards/BPH0000007/discussions/DPH0001fia",
+      "/boards/BPH0000007/discussions/DPH0001fis",
+      "/boards/BPH0000007/discussions/DPH0001fj3",
+      "/boards/BPH0000007/discussions/DPH0001fjg",
+      "/boards/BPH0000007/discussions/DPH0001fkh",
+      "/boards/BPH0000007/discussions/DPH0001fkl"
+    ],
+    "BPH0000007_detected_page_links": [],
+    "BPH0000007_discussions_found": 104
+  },
+  "zooniverse_broader": {
+    "exoplanet_explorers": {
+      "211904757": {
+        "count": 0,
+        "samples": []
+      },
+      "175264879": {
+        "count": 0,
+        "samples": []
+      },
+      "660995883467817472": {
+        "count": 0,
+        "samples": []
+      },
+      "GO16015": {
+        "count": 0,
+        "samples": []
+      },
+      "GO18027": {
+        "count": 0,
+        "samples": []
+      },
+      "3301.96": {
+        "count": 0,
+        "samples": []
+      },
+      "3453.28": {
+        "count": 0,
+        "samples": []
+      },
+      "75.665": {
+        "count": 0,
+        "samples": []
+      }
+    },
+    "planet_hunters_tess": {
+      "211904757": {
+        "count": 0,
+        "samples": []
+      },
+      "175264879": {
+        "count": 0,
+        "samples": []
+      },
+      "660995883467817472": {
+        "count": 0,
+        "samples": []
+      },
+      "GO16015": {
+        "count": 0,
+        "samples": []
+      },
+      "GO18027": {
+        "count": 0,
+        "samples": []
+      },
+      "3301.96": {
+        "count": 0,
+        "samples": []
+      },
+      "3453.28": {
+        "count": 0,
+        "samples": []
+      },
+      "75.665": {
+        "count": 0,
+        "samples": []
+      }
+    },
+    "eclipsing_binary_patrol": {
+      "211904757": {
+        "count": 0,
+        "samples": []
+      },
+      "175264879": {
+        "count": 0,
+        "samples": []
+      },
+      "660995883467817472": {
+        "count": 0,
+        "samples": []
+      },
+      "GO16015": {
+        "count": 0,
+        "samples": []
+      },
+      "GO18027": {
+        "count": 0,
+        "samples": []
+      },
+      "3301.96": {
+        "count": 0,
+        "samples": []
+      },
+      "3453.28": {
+        "count": 0,
+        "samples": []
+      },
+      "75.665": {
+        "count": 0,
+        "samples": []
+      }
+    },
+    "planet_patrol": {
+      "211904757": {
+        "count": 0,
+        "samples": []
+      },
+      "175264879": {
+        "count": 0,
+        "samples": []
+      },
+      "660995883467817472": {
+        "count": 0,
+        "samples": []
+      },
+      "GO16015": {
+        "count": 0,
+        "samples": []
+      },
+      "GO18027": {
+        "count": 0,
+        "samples": []
+      },
+      "3301.96": {
+        "count": 0,
+        "samples": []
+      },
+      "3453.28": {
+        "count": 0,
+        "samples": []
+      },
+      "75.665": {
+        "count": 0,
+        "samples": []
+      }
+    }
+  },
+  "go_abstracts": {
+    "https://heasarc.gsfc.nasa.gov/docs/kepler/k2/approved-programs.html": {
+      "status": 404
+    },
+    "https://keplerscience.arc.nasa.gov/k2-approved-programs.html": {
+      "status": 0
+    },
+    "https://archive.stsci.edu/k2/approved_programs.html": {
+      "status": 404
+    },
+    "abstract_GO16015_https://keplerscience.arc.nasa.gov/data/k2-programs/GO16015.txt": {
+      "status": 0,
+      "len": 0,
+      "preview": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "has_211904757": false
+    },
+    "abstract_GO16015_https://heasarc.gsfc.nasa.gov/docs/kepler/k2/data/k2-programs/GO16015.txt": {
+      "status": 404,
+      "len": 0,
+      "preview": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\n<html>\n<head>\n<title>HEASARC: Status Code 404 Dynamic Web Page</title>\n<!--\n\tThis defines the general header, closes <head>, and starts ",
+      "has_211904757": false
+    },
+    "abstract_GO18027_https://keplerscience.arc.nasa.gov/data/k2-programs/GO18027.txt": {
+      "status": 0,
+      "len": 0,
+      "preview": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "has_211904757": false
+    },
+    "abstract_GO18027_https://heasarc.gsfc.nasa.gov/docs/kepler/k2/data/k2-programs/GO18027.txt": {
+      "status": 404,
+      "len": 0,
+      "preview": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\">\n<html>\n<head>\n<title>HEASARC: Status Code 404 Dynamic Web Page</title>\n<!--\n\tThis defines the general header, closes <head>, and starts ",
+      "has_211904757": false
+    }
+  }
+}

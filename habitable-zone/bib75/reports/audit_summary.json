@@ -1,0 +1,127 @@
+{
+  "generated_utc": "2026-12-14T02:42:00Z",
+  "audit_scope": "Strict bibliography, public catalog metadata, raw community notes, Zenodo citizen science, public GitHub repos, and read-only ./bib211 prior evidence. Zero time series, flux/light curves, pixels, spectra, images, RVs, Gaia epoch data, or individual measured transit-time lists.",
+  "validation_claim": false,
+  "target": {
+    "epic": "211904757",
+    "tic": "175264879",
+    "gaia_dr2_dr3_dr4": "660995883467817472",
+    "twomass": "2MASS J08403514+1847490",
+    "wise": "WISE J084035.18+184748.0",
+    "superblink": "PM I08405+1847",
+    "ucac4": "UCAC4 544-046594",
+    "sdss_dr9": "1237667106891301002",
+    "hlsp_psfk2": "m44-ch-46-id-008223",
+    "ztf_alerce": "ZTF18aafaztr",
+    "k2_campaigns": [5, 16, 18],
+    "tess_sectors_ffi": [44, 45, 46, 72],
+    "tess_sectors_2min_spoc": [72]
+  },
+  "verdicts": {
+    "prior_public_c5_single_dip": true,
+    "prior_public_c16_shared_epoch_rejected_junk_tce": true,
+    "prior_public_c18_event_3453_28": false,
+    "prior_public_period_75_665d_or_37_8325d_or_aliases": false,
+    "prior_public_multi_campaign_linking_c5_c16_c18": false,
+    "prior_public_candidate_B_2308_50458_plus_26_671524d": false
+  },
+  "signal_separation": {
+    "hypothesis_A_recurring_75d": {
+      "c5_ph_note_bkjd": 2318.29,
+      "c5_refined_bkjd": 2318.31122,
+      "c16_bkjd": 3301.968,
+      "c18_bkjd": 3453.28,
+      "dt_c5_c16_days": 983.65678,
+      "dt_c16_c18_days": 151.312,
+      "dt_c5_c18_days": 1134.96878,
+      "ols_linear_k1_T0_bkjd": 2318.312514,
+      "ols_linear_k1_P_days": 75.66506,
+      "ols_residuals_days": [-0.001294, 0.009707, -0.008413],
+      "aliases_days": {
+        "2P_c16_c18_only_fails_c5_by_0.5cy": 151.312,
+        "P_k1": 75.66506,
+        "P_k2_half": 37.83253,
+        "P_k3": 25.221687,
+        "P_k4": 18.916265,
+        "P_k5": 15.133012,
+        "P_k6": 12.610843
+      },
+      "public_status": "C5 single dip at BKJD 2318.29 is public (Planet Hunters Talk DPH0001ici, 2016-10-10 Dolorous_Edd; 2016-12-19 Shellface -> GO16015 & GO18027). C16 epoch 3301.968 matches T0+P=3301.962573 (-7.81 min) of Dattilo+19 rejected Junk ('J') C16 TCE at unrelated P=20.8524 d. ZERO public reports of the ~75.665 d / 37.8325 d period, aliases, C18 epoch 3453.28, or multi-campaign recurrence."
+    },
+    "dattilo19_rejected_c16_tce": {
+      "source": "Dattilo et al. (2019, AJ 157, 169; VizieR J/AJ/157/169/table3)",
+      "epic": 211904757,
+      "num": 1,
+      "camp": 16,
+      "period_days": 20.85238417,
+      "t0_bkjd": 3281.110189,
+      "dur_hr": 1.587288497,
+      "rp_rs": 0.043291531,
+      "ip": 0.48185,
+      "label": "J (Junk; absent from table1 candidates)",
+      "t0_plus_p_bkjd": 3301.962573,
+      "offset_vs_c16_3301_968_minutes": -7.81,
+      "offset_vs_c5_2318_31122_days": -3.589297,
+      "offset_vs_c18_3453_28_days": 5.350738
+    },
+    "candidate_B_26_67d": {
+      "t0_bkjd": 2308.50458,
+      "period_days": 26.671524,
+      "period_ratio_A_over_B": 2.836923,
+      "period_ratio_Ahalf_over_B": 1.418462,
+      "c5_epochs_bkjd": [2308.50458, 2335.1761, 2361.84763, 2388.51915],
+      "c16_epochs_bkjd": [3268.67944, 3295.35097, 3322.02249],
+      "c18_epochs_bkjd": [3402.03706, 3428.70859, 3455.38011],
+      "offsets_vs_A_and_dattilo_days": {
+        "C5_PH_2318.29": 9.78542,
+        "C5_ref_2318.31122": 9.80664,
+        "C16_3301.968": 6.617032,
+        "C18_3453.28": -2.100112,
+        "Dattilo_T0_3281.110": 12.430745,
+        "Dattilo_T1_3301.963": 6.611605
+      },
+      "public_status": "ZERO public prior reports across all rechecked archives, papers, Zenodo, community forums, and public GitHub repositories."
+    },
+    "eumemic_exoplanets_raw_tess_null": {
+      "repo": "eumemic/exoplanets",
+      "head_sha": "e2eee928fd621f75c1621f6b4206d34bb222ae59",
+      "file": "results_public/all_signals_faint_t2.csv.gz",
+      "tic": 175264879,
+      "rank": 1,
+      "period_days": 1.881606,
+      "t0_btjd": 3263.939519,
+      "snr": 4.239,
+      "sde": 2.353,
+      "n_sectors": 1,
+      "in_vetted_signals": false,
+      "in_candidates": false,
+      "note": "Explicit null-detection receipt in TESS Sector 72: unvetted sub-threshold BLS noise peak at unrelated 1.88 d; absent from all 7 vetted_signals tables, all 77 candidate dirs, and all 11 eumemic Zenodo deposits."
+    }
+  },
+  "audit_coverage_counts": {
+    "planethunters_threads_scanned_bib75": 133,
+    "planethunters_volunteer_pages_checked": 4,
+    "zooniverse_projects_checked": 6,
+    "github_repos_deep_audited": 3,
+    "eumemic_signal_tables_scanned": 14,
+    "eumemic_signal_rows_scanned": 282317,
+    "skydex_findings_checked": 1306,
+    "exofinder_tree_entries_checked": 8312,
+    "arxiv_fulltext_tarballs_new_or_rechecked_bib75": 25,
+    "arxiv_fulltext_tarballs_combined_with_bib211": 59,
+    "vizier_cfa_http200_queries_bib75": 19,
+    "nea_tap_http200_queries_bib75": 7,
+    "zenodo_queries_bib75": 13,
+    "zenodo_records_file_scanned_bib75": 16,
+    "phantom_zenodo_total_verified": 70
+  },
+  "data_receipts": [
+    "bib75/data/01_github_repos_audit.json",
+    "bib75/data/02_github_deep_and_community.json",
+    "bib75/data/03_ephemeris_arxiv_zenodo_openalex.json",
+    "bib75/data/04_targeted_gaps_and_fixes.json",
+    "bib75/data/05_finish_remaining_checks.json",
+    "bib75/data/06_eumemic_faint_t2_exact_rows.json",
+    "bib75/data/07_scan_k2ojos_and_recent_arxiv.json"
+  ]
+}

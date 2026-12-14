@@ -1,0 +1,1472 @@
+
+===== PAGE 21 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+2.5
+All-Sky Data Cubes
+As part of the Year 1 reprocessing, all-sky data cubes were constructed in 102 spectral channels from the
+Year 1/DR1 calibrated spectral images.
+The data cubes include input from over 1.2 million individual
+images from the DR1 data set, with the exception of roughly 2000 images identified by the Science Team as
+containing significant image artifacts and scheduled for re-observations during Year 2. Some of these images
+are included in the Exposure Anomaly log at https://spherex.caltech.edu/page/anomalyimages.
+These data cubes were constructed using the algorithm described in the mosaic tool section (§3.4). We
+note that the Science Team, as well as others in the wider community, have developed other methods for
+generating large-scale or all-sky maps, including Cukierman et al. [2026], Hora et al. [2026], Murgia et al.
+[2026]. In each of these works, custom mitigations are applied to remove atmospheric emission or remove
+the striping discussed below. These mitigations require prior knowledge of emission line properties or per
+channel customization beyond the scope of these all-sky data cubes.
+For construction of the all-sky cubes, the ZODI layer (§2.2) is subtracted from the images. Additionally,
+the image flags are handled as follows: Input pixels with any of TRANSIENT, SUR ERROR, NONFUNC,
+DICHROIC, MISSING DATA, HOT, COLD, PHANMISS, NONLINEAR, PERSIST , CROSSTALK, STREAK,
+BLOOM, SNOWBALL, HALO or SATELLITE HALO are rejected. Where NHITS > 0, FLAGS is the bit-
+wise OR of the propagated flags (OVERFLOW, SOURCE, OUTLIER) of the contributing pixels. FLAGS
+= 0 with NaN corresponds to no coverage or a blanked channel.
+To construct the data cubes, the sky is divided into HiPS (Hierarchical Progressive Survey, Fernique
+et al. [2015]) tiles of HEALPix order 5 (NESTED numbering): 12,288 tiles of about 1.8° × 1.8°. Each tile
+has 512 × 512 12.9′′ pixels in the HPX projection. The HEALPix order and tile index are given as header
+keywords. The data cubes are available as FITS files for the underlying data at HEALPix Level 5 and as a
+tree of HiPS png files for visualization. Both sets of files are available at IRSA and described below.
+The data cubes are calculated using the spectral channels listed in Tables 29 to 34. Note that the data
+cube calculation only uses pixels in channels 1 to 17 for each detector, resulting in a total of 102 channels.
+Any small variations between these tables and the SPECTRAL CHANNELS extension are due to differences
+in display precision.
+2.5.1
+Data Format
+FITS cube: Each sky tile is stored as an MEF file comprising five HDUs: three image cube extensions and
+two binary tables. The contents of each extension are as follows:
+• IMAGE
+Calculated surface brightness flux in scientific units (MJy/sr), stored as a 512 × 512 ×
+102 cube.
+• NHITS
+Number of input image pixels, stored as a 512 × 512 × 102 cube.
+• FLAGS
+Bitmap of per-pixel status and processing flags, stored as a 512 × 512 × 102 cube (Sects.
+3.2.5, 3.2.9, 3.2.10).
+• SPECTRAL CHANNELS
+Table defining the spectral channel central and edge wavelengths,
+stored as 8 columns with 102 rows.
+• WCS-WAVE
+Spectral WCS lookup table mapping pixel coordinates to central wavelengths and
+bandwidths, formatted as a binary table with 3 columns and 1 row. (Sect. 4.3.1). The fidelity of this
+lookup table is suitable for visualization, but for science analysis, the Spectral WCS files (Sec. 4.3.1)
+should be used.
+HiPS Tree: To allow visualization across the whole sky, a tree of HiPS images has been calculated from
+the FITS cubes. The HiPS tree is a HiPS cube with one frame per spectral channel (102 frames). These
+files are in a PNG format and are intended only for visualization purposes, as dynamic range in these files
+is much lower than in the underlying FITS cubes, with a fixed display stretch of 0–40 MJy/sr with an asinh
+transfer function. These files were constructed with HipsGen from the CDS (Fernique et al. [2015]).
+Caltech/IPAC
+SPHEREx Project Document
+Page 21 of 84
+
+
+===== PAGE 22 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+2.5.2
+Known Issues
+There are several known issues in the data cubes images, some of which are related to the spectral sampling
+of the LVF. Some are the same issues as seen in the mosaic tool (§ 3.4) and will improve in the Year 2 (DR2)
+version of this product.
+• Dichroic Channels: The channels adjacent to the dichroic beamsplitter are sufficiently impacted by the
+image-level DICHROIC flag (§3.2.5) such that complete channel maps cannot be compiled with the
+data from Year 1. This impacts channel 17 at the long-wavelength end of detector 3 and channel 1
+at the short-wavelength end of detector, which correspond to channels 51 and 52 in the cube. These
+channels are included to preserve the correct channel spacing and labeling, but no data are included.
+These planes are all NaN with NHITS = 0 and FLAGS = 0, and are listed in the BLANKCH header
+keyword. We expect these channels to be included in the Year 2 all-sky data cubes.
+• Striping from Airglow Emission Lines: As described in Sect. 2.3, there are several atmospheric emission
+features that can be seen in SPHEREx data. These airglow emission features can create prominent
+stripe artifacts in SPHEREx mosaics. The most significant is the helium line at 1.083 µm, which
+appears as a bright horizontal band across all band 1 images. Because the Linear Variable Filter maps
+wavelength to detector position, pixels sensitive to the airglow wavelength form a stripe pattern that
+follows the LVF contour geometry.
+As in the mosaic tool, when multiple exposures are combined, the airglow signal varies both temporally
+and spatially between observations. This variation creates scan-correlated banding patterns in the final
+mosaic, where the stripe orientation and intensity depend on the survey scan pattern and the time-
+varying airglow amplitude.
+• Striping from Extended Source Spectral Features: Extended sources with strong spectral features
+(emission lines, absorption bands) produce similar stripe artifacts.
+When an extended object has
+significant flux at a specific wavelength—such as Brackett α emission at 4.052 µm in nebulae — the
+LVF causes this signal to appear as a horizontal stripe across the detector at the corresponding y-
+position.
+Because SPHEREx observes the same sky region at multiple spacecraft orientations, the stripe ori-
+entation rotates between observations. As in the mosaic tool, when these images are coadded, the
+stripes from different roll angles combine to create complex interference patterns. For sources with
+sharp spectral features, this can produce sawtooth or moir´e-like artifacts that do not average down
+with increased coverage.
+The underlying cause is the entanglement of spatial and spectral information inherent to the LVF
+design: different parts of the field of view are observed at different wavelengths simultaneously, making
+it impossible to fully separate spatial structure from spectral features within a single exposure.
+• Wavelength Display: The spectral channels are stored in a FITS-compliant format, but not all visual-
+ization tools will display the wavelength per channel.
+Caltech/IPAC
+SPHEREx Project Document
+Page 22 of 84
+
+
+===== PAGE 23 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+3
+The SPHEREx Data Processing
+Data Processing Operation
+The SPHEREx data pipeline follows a tiered structure consisting of five
+distinct processing levels:
+• Level 0: Raw telemetry processing, including on-board data handling, ingestion, decompression, and
+basic quality assessment.
+• Level 1: Conversion of raw measurements into engineering units, such as photocurrent in electrons
+per second.
+• Level 2: Photometrically and astrometrically calibrated spectral images and data cubes; calibrated
+spectral images form the QR data products.
+• Level 3: Forced photometry performed at predefined reference positions, yielding catalogs
+• Level 4: High-level science data products, including derived parameters such as galaxy redshifts, ice
+column densities, and deep image mosaics.
+The pipeline described in this document includes Levels 1 to 3. The pipeline also derives the relevant
+calibrations.
+Section 4 describes the calibration products, the algorithms used to derive them, and the
+current performance. For SPHEREx, the traditional flat field and photometric gain products are combined
+into the Absolute Gain Matrix (Sect. 4.2.1) due to the wavelength variations across the band. Details on
+the pipeline infrastructure and interfaces are given in Akeson et al. [2026].
+The SSDC is responsible for the development, implementation, and operation of processing pipelines
+from Level 1 through Level 3, in collaboration with the SST. Level 4 science products and advanced analysis
+algorithms are developed by the SST, tailored to the mission’s three scientific pillars. All public data products
+will be distributed through IRSA, which hosts an interactive suite of tools for data searching, visualization,
+and retrieval.
+The SPHEREx spectral images and associated calibration products released as part of the QR data set
+(Sect. 2) are processed by the SSDC. This section outlines the data processing procedures and algorithms,
+where applicable, that are applied to produce these QR products.
+Each subsection corresponds to the
+numbered pink boxes in Figure 5, which trace the data generation workflow.
+The pipeline version is encoded in one of the header keywords in the spectral images (VERSION). Table
+4 lists the pipeline versions used in quick release processing and a brief summary of the relevant changes
+between them.
+3.1
+Data Ingestion and Raw Image Processing
+The tasks described in this section correspond to Level 0 and Level 1 of the SPHEREx data processing
+pipeline.
+Onboard the observatory, the instrument’s warm electronics compute pixel-level slopes from the detector
+readouts, compress and packetize the data, and transfer them to the spacecraft for temporary storage. The
+spacecraft then telemeters these science packets to the ground via Ka-band multiple times per day (typically
+∼5). Upon receipt, the raw data are downlinked through the NASA NSN. At Caltech/IPAC, the SSDC
+ingests science data packets from Data Acquisition Processing & Handling Network Environment (DAPHNE)
+via Ka-band and engineering telemetry and navigation data from the Ground Data System (GDS) via S-
+band. These data streams are combined to generate Level 0 raw images. Each ingestion event includes the
+generation of a File Receipt Report, which is sent to GDS, and a push notification from DAPHNE confirming
+the availability of new data. At this stage, raw images and associated metadata are staged for processing by
+downstream pipelines.
+After each downlink, the data packets are decompressed, and any missing pixel blocks are flagged. Coarse
+astrometry is determined based on the survey plan and geometric offsets. This initial pointing solution is
+accurate to 2′ −10′ (and a rotation of a few degrees) and is to be refined later by the fine astrometry module
+(Section 3.2.8). To validate the SUR readout mode, an 8 × 34 pixel subsection of the detector is extracted
+and compared against the full SUR sequence to monitor noise performance and temporal stability. The raw
+pixel data are then converted from Analog Digital Units (ADU) to engineering units (electrons per second).
+For a small number of pixels, the Level 1 processing sets the pixel value to NaN. This is done if the on-board
+Caltech/IPAC
+SPHEREx Project Document
+Page 23 of 84
+
+
+===== PAGE 24 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Table 4: Processing pipeline versions used for quick release data
+Version
+Description
+6.2.1
+Initial version with calibrations derived from IOC and early science survey data
+6.2.2
+Changes to processing infrastructure, no changes for calibrated images
+6.2.4
+Updated PSF model in calibrated images
+6.3.0
+Updated proper motion application for astrometry and source masking
+6.4.0
+Version for qr-2 data; updates to PSF model, absolute gain, nonfunctional pixel map, spectral
+WCS and WCS-WAVE layer in image files, variance map and persistence parameters; inclusion of
+spacecraft location and velocity in spectral image header; updated SPHEREx Reference Catalog
+6.5.3-
+Updates to qr-2 data including: significant updates to decrease the number of fine astrometry
+6.5.5
+failures, new flagging for blooming, snowballs and cosmic ray halos, changes to persistence,
+beamsplitter ghost masking, and an updated nonfunctional pixel map.
+Applies to qr-2 data taken after 12/15/2025.
+6.4+psffix1-
+Files produced in previous versions of the pipeline with fixed PSF FITS
+6.5.5+psffix1
+layer header
+6.5.6
+Update to qr-2 to fix header description of PSF FITS layer ordering
+7.0 - 7.2
+Major pipeline update for Data Release 1, including significant updates to Persistence Masks,
+Bad Pixel Flagging, Fine Astrometry, Outliers Pixel Detection, Zodi Prediction, Photometric
+Measurements, and derivation of the Point Spread Function. Calibrations, including the absolute
+gain and spectral WCS have been updated.
+error bit and either the early overflow or SUR_ERROR flags are set (see Table 15). Corrections are applied for
+amplifier chain drifts using reference pixels and interleaved phantom pixels. These corrections are flagged
+and recorded alongside the image data.
+The resulting calibrated files are written in a standardized format and archived. As part of the Level 1
+file creation, templates for three of the atmospheric emission lines described in Sec. 2.3 - Helium, aurora, and
+shuttle glow - are correlated with the image. The templates for each line are available as calibration products
+at IRSA (see descriptions in Sec. 4.3.3). The helium line fit properties and amplitude and the correlation
+coefficients for the aurora and shuttle glow are provided in the Level 2 file header. Note that emission from
+these lines is NOT subtracted from the calibrated images, although the Helium line emission is removed
+from images used to calculate the flat field. Before advancing to Level 2 processing, each Level 1 image file
+undergoes a series of automated quality checks. A subset of these validation results is communicated back
+to the Mission Operations System (MOS) for operational monitoring.
+3.2
+Processing Steps
+Following Level 0 and Level 1 processing, Level 2 data processing is performed. At this stage, Level 1 images
+undergo astrometric and photometric calibration using a combination of ancillary catalogs and internally
+generated calibration products from the pipeline.
+3.2.1
+Source Blooming, Snowball and Transient Halo Flagging
+Source Blooming occurs when an astronomical source continues to photo-generate charge after the pixel has
+reached full well. This results in apparent spillover of the excess photo-generated charge into neighboring
+pixels which changes their charge collection rate (slope). In SPHEREx data, this can lead to early transient
+flagging if the source is bright enough to saturate the affected pixel within the first half of the exposure, a
+common occurrence in Bands 1, 2 and 3. Transient detection truncates the SUR algorithm and returns the
+slope corresponding only to frames prior to the transient. As the exposure progresses, neighboring pixels
+also fill, causing this phenomenon to bleed outward (or bloom, like a flower) from its source. This eventually
+terminates in a ring of late transients surrounding the early transient(s) as the effect continues into the
+second half of the exposure. Beyond the late transient ring, either the slope change is too gradual to be
+detected as a transient or the pixels in the first late transient ring do not reach saturation.
+Caltech/IPAC
+SPHEREx Project Document
+Page 24 of 84
+
+
+===== PAGE 42 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+with the actual SPHEREx measurements. For the purpose of this analysis, all SPHEREx Year-1 exposures at
+|b| > 30◦are used, and a median scaling factor is computed, per wavelength, across all considered exposures.
+At this high latitudes, the sky is assumed to be dominated by the ZL, with additional contributions from,
+e.g., the Diffuse Galactic Light (DGL) and the Integrated Galaxy Light (IGL). The result of the comparison
+gives a per-wavelength, all-sky calibration of the modified ZL Kelsall et al. [1998] model, and this is recorded
+as a layer in the LVF multi-extension files. The scaling factor as a function of wavelength is one of the
+calibration files available from IRSA (Sec. 4.3.4).
+3.2.12
+Level 2 DQA
+A series of simple, automated “sanity” checks is executed to verify the quality of the data, following the L2
+processing, and before the data can be ingested into the archive.
+The following tests are performed on a per-image basis:
+• Nonlinearity: No pixel in the image has a measured flux corrected by more than 50%
+• Variance: The measured per-pixel variance in the image is within the expected range
+• Persistence: No more than 20% of the pixels in the image are flagged with the PERSIST flag
+• Bad-Pixel Mask: No more than 1% of the pixels in the image are flagged;
+• Source Count: The number of astronomical sources found in the image is within the expected range
+• Source Mask: The number of masked pixels in the exposure is < 3 times the number of sources
+identified in the image from the Source Reference Catalog.
+• Outlier Pixels: The number of pixels flagged as OUTLIER is within a factor of 2 of the total number
+of pixels already flagged for other reasons
+• LVF layers: All required layers (data, flags, uncertainty, ZL, PSF cube) are present and correctly
+attached to the LVF file
+• Missing Value Pixels: All NaN or Inf pixels are properly flagged
+• Distortion: The image median of the pixel solid angles is within the expected range
+• Astrometry: The image astrometry has been successfully computed (FINAST = 0).
+If at least half of the eleven checks above are successful, the image is assigned an overall PASS grade.
+Overall, a spectral image is included in the archive at IRSA if the following three conditions are verified:
+• N_TRANSIENT < 435,000
+• Not included in the defined boundaries for the South Atlantic Anomaly (SAA).
+• FINAST flag = 0 (Sec. 3.2.8)
+• L2DQA = PASS
+As the data quality assessments are evaluated per spectral image band, some observations will not include
+all 6 bands in the archive.
+3.3
+Photometric Measurements
+The photometry module described here is used to derive photometric measurements used as part of deriving
+the absolute gain matrix (Sect. 4.1.1). It is also used in the Spectrophotometry Tool hosted at IRSA, which
+allows users to make photometric measurements of specified sources from the spectral images.
+Here we
+describe how those photometric measurements are made.
+This processing unit performs photometric measurements of astrophysical sources by leveraging astro-
+metric and source morphology information provided by the user, along with the pixel-level flag information
+propagated from preceding modules. The primary objective is to obtain optimally deblended photometry
+using prior knowledge. The corresponding inputs and outputs of this processing step are summarized in
+Table 24.
+Caltech/IPAC
+SPHEREx Project Document
+Page 42 of 84
+
+
+===== PAGE 43 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Table 24: Inputs and Outputs of the Forced Photometry Module
+Input
+Output
+Spectral images,
+Photometry catalog
+Source information,
+ePSF model,
+Variance map,
+Pixel solid angle map,
+Flag map,
+Input and Output Description
+The inputs to this module include spectral images, each containing a
+WCS solution capable of translating RA/DEC coordinates to pixel positions and to the associated wave-
+length. These images are dark-subtracted, flat-fielded, and brought to the physical unit of flux surface density
+(MJy/sr), enabling conversion of photometric measurements to absolute fluxes. The module works by finding
+the maximum likelihood solution for source fluxes by comparing the measured image with a generative model
+that predicts the scene given the instrument ePSF and known source positions. While not required, intrinsic
+galaxy morphology can be supplied for the generative modeling. Additional inputs used by the photometry
+tool include the variance map (Sect. 3.2.3), the position-dependent ePSF calibration product (Sect. 4.1.2), a
+pixel solid angle map incorporating optical distortion information, and flag maps (Sects. 3.2.5 and 3.2.10).
+Eventually, a derived sub-pixel response map may be incorporated as well, but is not currently implemented.
+The output of this module is a catalog of fluxes for all objects provided as input. For each source, the
+catalog reports the source ID (as defined in the input catalog), measured flux and associated uncertainty, the
+corresponding wavelength, and the (i, j) pixel coordinates. It also includes fit quality flags and a goodness-
+of-fit metric derived from the residual between the observed and modeled image. Please note that the best
+performance will in general be obtained if all sources that may contribute substantial flux in a given scene
+are provided for the fit.
+Description of Algorithm
+The algorithm is based on the Tractor software package10, which uses gener-
+ative modeling of astronomical images to measure a maximum likelihood solution. The Tractor constructs
+a model of the image by combining this prior information with instrument characteristics and then opti-
+mizes the model parameters by fitting to the observed data. The spatially varying ePSF calibration models
+described in Sect. 4.1.2 are used to generate the point-source response appropriate for each detector loca-
+tion. This forward modeling approach has been adopted in other tools, such as xID [Hurley et al., 2017] and
+T-PHOT [Merlin et al., 2016], which are tailored for crowded-field photometry with point sources and extended
+morphologies, respectively. The flexibility of the Tractor makes it well suited for SPHEREx photometry.
+Background subtraction
+A global spectral background is first computed for the full image using pixels
+not flagged as bad or containing source flux. This global background component is then removed. In addition,
+in the cutout provided to Tractor, a local background component is included as part of the generative model,
+with the residual local background level fit simultaneously with the source fluxes during the optimization.
+Forced photometry
+We use the Tractor in forced-photometry mode, applying it to sources with known
+positions and morphological models provided by the user. Source positions are not floated in the fit. The
+statistical foundations and modeling framework are described in Hogg et al. [2010], while the underlying
+optimization methods are based on the emcee affine-invariant ensemble sampler [Foreman-Mackey et al.,
+2013].
+The following outlines the step-by-step implementation of the photometry module:
+1. Load the input catalogs containing source positions, flags, and optionally, morphological parameters.
+2. Convert celestial coordinates to detector pixel coordinates (i, j).
+10http://thetractor.org,
+https://github.com/dstndstn/tractor
+Caltech/IPAC
+SPHEREx Project Document
+Page 43 of 84
+
+
+===== PAGE 44 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+3. Construct a cutout containing the source(s) of interest.
+4. Estimate an initial local background from a 15×15 region surrounding the cutout after masking known
+sources.
+5. Retrieve the position-dependent ePSF model for the corresponding detector region.
+6. Use the Tractor to construct a generative model of the cutout, incorporating source positions, mor-
+phological models, the local ePSF, and a local background component.
+7. Fit the generative model simultaneously for the source fluxes and local background using the cutout
+data and associated variance map.
+8. Convert the fluxes reported by the Tractor to µJy using the local pixel solid angle, derived from the
+distortion map.
+9. For each source in the central cutout, record the fitted flux, flux uncertainty, and corresponding wave-
+length.
+10. Increase the reported flux uncertainties to account for an observed irreducible scatter not fully captured
+by the variance map (see Note 1 below).
+11. Check for flagged pixels affecting each object and propagate the relevant flags to the output catalog.
+Apply additional photometry-specific flags indicating potential issues, such as strong non-linearity or
+saturation.
+12. Compute a fit quality metric (as defined in Note 2) based on the residual between the model and data
+within a defined aperture around each source.
+Note 1: Photometric Uncertainty Correction
+The statistical uncertainties reported by the Tractor
+are derived from the propagated variance map. Analysis of repeated measurements of stars indicates an
+additional irreducible scatter that is not fully captured by the variance layer. To account for this effect, the
+reported catalog uncertainties are increased according to
+σ2
+reported =
+√︂
+σ2
+Tractor + (0.03 · F)2
+(19)
+where F is the measured source flux. The additional term corresponds to a 3% systematic uncertainty
+added in quadrature to the statistical uncertainty and primarily affects high signal-to-noise measurements.
+The image variance map itself is unchanged. The correction is applied only to the catalog-reported photo-
+metric uncertainties.
+Note 2: Fit Quality Metric
+A simple metric will be reported for each photometered source based on
+the residual between the model and the image in comparison with the per-pixel uncertainty. For each source,
+we define a CirclePixelRegion11 around its sub-pixel position of radius 2.5 SPHEREx pixels. For pixels k
+falling within this region, we compute
+fit_quality = ⟨|pk −mk|/σk⟩,
+(20)
+where pk is the pixel value in the Level 2 image, mk is the Tractor model value at pixel k, and σk is the
+uncertainty in pixel k from the variance map. The fit quality should tend to be close to 1 for good fits and
+will be significantly larger if something went wrong.
+Flag usage
+We suggest masking flagged pixels in the following ways when estimating photometry from
+the calibrated spectral images, following the behavior of the pipeline and photometry tool.
+Flags for background estimation masking (see Table 16 for more info):
+• OVERFLOW
+• SUR ERROR
+• NONFUNC
+• MISSING DATA
+11From the AstroPy Regions package.
+Caltech/IPAC
+SPHEREx Project Document
+Page 44 of 84
+
+
+===== PAGE 45 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+• HOT
+• COLD
+• NONLINEAR
+• PERSIST
+• OUTLIER
+• SOURCE
+• TRANSIENT
+• BLOOM
+• SNOWBALL
+• HALO
+• SATELLITE HALO
+Flags for masking pixels for photometry calculations:
+• SUR ERROR
+• NONFUNC
+• MISSING DATA
+• HOT
+• COLD
+• NONLINEAR
+• PERSIST
+• BLOOM
+• SNOWBALL
+• HALO
+• SATELLITE HALO
+In addition to excluding selected flagged pixels from the photometric fit as described above, the L3
+photometry outputs an integer bitmask flags that encodes pixel flags that could have impacted the pho-
+tometry. This bitmask includes a summary CONTAINS BAD PIXEL (bit 32) warning flag. This flag is set
+when one or more pixels within a radius of 2.5 SPHEREx pixels from the source position have any of the
+following pixel-level flags set: TRANSIENT, OVERFLOW, SUR ERROR, NONFUNC, DICHROIC, MISS-
+ING DATA, HOT, COLD, NONLINEAR, CROSSTALK, GHOST, GHOST FPA, GHOST EXT, STREAK,
+PERSIST, BLOOM, SNOWBALL, HALO, or SATELLITE HALO. Thus, CONTAINS BAD PIXEL is a
+conservative warning that potentially problematic pixels occur near the source. However, it should only be
+interpreted as a warning and does not necessarily imply that the measurement should be excluded from
+scientific analyses. The exact combination of flags impacting a measurement can be inferred from the flags
+bitmask and used to make selection rules.
+Caltech/IPAC
+SPHEREx Project Document
+Page 45 of 84
+
+
+===== PAGE 46 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+3.4
+Mosaics
+3.4.1
+Overview
+The SPHEREx pipeline has the ability to create image mosaics from SPHEREx Level 2 (L2) calibrated
+spectral images. This processing combines multiple L2 images taken at different times and spacecraft ori-
+entations to produce co-added images for each spectral channel. This capability is used within the Mosaic
+Tool hosted by IRSA and for the all-sky data cubes which are part of the Year 1 and Year 2 Data Releases
+(see Sect. 2.1). Currently, this document describes the functionality for the IRSA Mosaic Tool. The IRSA
+Photometry Tool will continue to use the L2 calibrated images and does not use mosaics as input. For
+science applications requiring precision photometry, we recommend using the L2 spectral images directly.
+The mosaic creation process consists of the following high-level steps, each described in more detail below.
+1. Query and load L2 spectral images covering the target region
+2. Subtract the zodiacal light model (L2 image ZODI extension) from each image
+3. Apply bad pixel masking based on quality flags (L2 image FLAGS extension)
+4. For each spectral channel, extract pixels using a channel template (Sec. 3.4.4). The channel template
+and pre-calculated channel statistics are available as the spectral channels calibration product.
+5. Reproject extracted pixels to a common output grid
+6. Accumulate weighted contributions from all images
+7. Produce final averaged mosaic
+3.4.2
+Input Data
+Each L2 FITS file contains data from one of the 6 detectors for a single exposure and includes IMAGE,
+ZODI and FLAGS extensions, as described in Sec. 2.2.
+For the initial release of the Mosaic Tool, only L2 images from the All-Sky Survey are included. Images
+from Deep Field Surveys are excluded.
+3.4.3
+Data Loading and Preprocessing
+When loading an L2 file, the tool performs the following steps:
+1. Zodiacal Light Subtraction: The zodi-subtracted science image is computed as: data = IMAGE - ZODI
+2. Bad Pixel Masking: Pixels with any of the following quality flags are set to NaN and excluded from
+the mosaic (see Sec. 3.2.5 for definitions):
+• TRANSIENT, SUR ERROR, NONFUNC, DICHROIC, MISSING DATA
+• HOT, COLD, PHANMISS, NONLINEAR, PERSIST
+• CROSSTALK, GHOST, GHOST FPA, GHOST EXT
+• STREAK, BLOOM, SNOWBALL, HALO, SATELLITE HALO
+3. Flag Propagation: The following flags are propagated to the output mosaic: OVERFLOW, SOURCE,
+OUTLIER (see Sec. 3.2.5 for definitions).
+Caltech/IPAC
+SPHEREx Project Document
+Page 46 of 84
+
+
+===== PAGE 47 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+3.4.4
+Spectral Channel Definition
+SPHEREx uses Linear Variable Filters (LVFs) to provide spectroscopic capability.
+Each LVF creates a
+gradient across the detector where wavelength varies continuously with position along one axis (see Sec.
+1). This combination of spatial and spectral information within each exposure must be disentangled by the
+mosaic process.
+The tool uses a pre-defined spectral channel template to set the spectral channels. This template encodes
+which detector pixels belong to which spectral channel, following the natural geometry of the LVF response:
+• Each detector array is divided into 17 standard spectral channels (subchannels).
+• The contour boundaries follow iso-wavelength lines across the detector, but are not straight lines.
+• The same contour template applies to all six bands, but each band covers a different wavelength range.
+The spectral channels template is a 2D integer array where:
+• Values 1-17 indicate the spectral channel number
+• Other values (0 and 18) indicate pixels outside any standard channel (e.g., edges, corners)
+A FITS file with the spectral channel definitions is available at IRSA and described in Sec. 4.3.2.
+For each combination of array and subchannel, the following statistics are pre-computed from pixel-center
+wavelength and bandwidth calibration maps:
+Parameter
+Description
+Derivation
+WAVELENGTH
+Median wavelength
+Median of per-pixel wavelengths within channel mask
+WL MIN
+Minimum wavelength
+Minimum per-pixel wavelength (3-sigma clipped)
+WL MAX
+Maximum wavelength
+Maximum per-pixel wavelength (3-sigma clipped)
+R
+Median resolving power
+Median of per-pixel R within channel mask
+R STD
+R variation
+Standard deviation of input per-pixel resolving power
+BANDWIDTH
+Median bandwidth
+Median of per-pixel bandwidth within channel mask
+These pre-computed statistics are stored in the SPECTRAL CHANNELS extension of calibration prod-
+ucts, eliminating the need to recalculate them during mosaic construction.
+3.4.5
+Mosaic Grid
+The Mosaic Tool creates a grid for the requested mosaic using parameters defined by the user:
+• The center of the grid in right ascension and declination
+• Width and height of the mosaic
+• Pixel size (minimum of 6.15 arcsec)
+• Position angle
+The output WCS is constructed with the following constraints:
+• Odd pixel dimensions in both axes to ensure the reference pixel falls exactly at the grid center
+• Reference pixel (CRPIX) at the geometric center using FITS 1-based indexing
+• Pixel scale with RA increasing to the left (negative CDELT1) per standard convention
+• TAN (tangent-plane) output map projection
+For a grid of width W deg and height H deg with pixel scale p arcsec, the number of pixels in the x and
+y directions (nx and ny) are:
+• nx = floor(W ∗3600/p)|1 (force odd)
+• ny = floor(H ∗3600/p)|1 (force odd)
+• CRPIX = (nx/2 + 0.5, ny/2 + 0.5)
+Caltech/IPAC
+SPHEREx Project Document
+Page 47 of 84
+
+
+===== PAGE 48 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+3.4.6
+Reprojection Algorithm
+The mosaic tool uses a histogram-based reprojection as its primary method (see Cukierman et al. [2026],
+Section 4 for details). This is implemented as an intensity-weighted 2D histogram of the image-pixel position.
+In this binning scheme, each input pixel contributes to only a single mosaic pixel.
+For each input image, the reprojection computes a mapping from input to output pixel coordinates:
+• Build input pixel grid: Create coordinate arrays (ix, iy) for each pixel in the input image
+• Input to Sky transform: Convert input pixel coordinates to sky coordinates (RA, Dec) using the input
+WCS
+• Sky to Output transform: Convert sky coordinates to output pixel coordinates using the output WCS
+• Nearest-neighbor assignment: Round output coordinates to the nearest integer pixel
+Mathematically, for input pixel (xin, yin):
+(RA, Dec) = WCS in.pixel to world(xin, yin)
+(xout, yout) = WCS out.world to pixel(RA, Dec)
+(iout, jout) = round(xout, yout)
+Values are accumulated using histogram binning with the python function np.bincount:
+accumulator[jout, iout]+ = data[yin, xin]
+nhits[jout, iout]+ = 1
+The final mosaic is the weighted average:
+mosaic = accumulator/nhits
+(where nhits > 0)
+mosaic = NaN
+(where nhits = 0)
+where nhits is the number of contributing input pixels per output mosaic pixel.
+The properties of the adopted reprojection algorithm are:
+• Speed: O(N) complexity, fast for large images
+• No smoothing: Each input pixel contributes to exactly one output pixel
+• Integer hit counts: NHITS is always an integer pixel count
+• No noise correlation: Independent pixel assignments
+• Presence of gaps: Some output pixels may have no input data if coverage is sparse
+This method is equivalent to the ”pixel binning” approach described in Cukierman et al. [2026].
+3.4.7
+Mosaic building process
+The mosaic builder uses a file-centric optimization: each L2 file is opened once, and all spectral channels are
+processed before moving to the next file. This reduces file I/O by a factor of 17x compared to processing
+one channel at a time.
+For each spectral channel, the accumulation proceeds as:
+Initialize:
+acc_data[ny, nx] = 0
+# Weighted sum accumulator
+nhits[ny, nx] = 0
+# Hit count
+acc_flags[ny, nx] = 0
+# Bitwise OR of flags
+Caltech/IPAC
+SPHEREx Project Document
+Page 48 of 84
+
+
+===== PAGE 49 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+For each L2 file:
+Load image and flags
+Apply bad pixel mask (set bad pixels to NaN)
+Extract pixels within a spectral channel mask
+Compute pixel mapping (input to output)
+For each valid (non-NaN) pixel:
+acc_data[j_out, i_out] += value
+nhits[j_out, i_out] += 1
+For each pixel (including NaN):
+acc_flags[j_out, i_out] |= propagated_flags
+Finalize:
+mosaic = acc_data / nhits
+(where nhits > 0)
+The accumulation kernel is implemented using Numba’s JIT (just in time) compilation for native perfor-
+mance, running outside Python’s Global Interpreter Lock to enable multi-threaded file loading.
+3.4.8
+Output File
+The individual channel mosaics are combined into a 3-dimensional spectral cube in FITS format with the
+following extensions:
+Extension
+Content
+Shape
+Description
+PRIMARY
+-
+-
+Version metadata
+IMAGE
+3D cube
+(N, ny, nx)
+Stacked mosaics (MJy/sr)
+NHITS
+3D cube
+(N, ny, nx)
+Number of contributing input pixels per mosaic pixel
+FLAGS
+3D cube
+(N, ny, nx)
+bitwise OR of flags propagated from contributing input pixels
+SPECTRAL CHANNELS
+Table
+N rows
+Per-channel metadata
+WCS-WAVE
+Table
+1 row
+Spectral WCS lookup
+The SPECTRAL CHANNELS binary table contains:
+• DETECTOR: Array number
+• SUBCHAN: Subchannel number
+• WAVELENGTH: Pre-calculated wavelength (µm) from spectral channels file provided by instrument
+team
+• WL MIN, WL MAX: Pre-calculated wavelength range (µm) from spectral channels file provided by
+instrument team
+• BANDWIDTH: Pre-calculated bandwidth (µm) from spectral channels file provided by instrument
+team
+• R, R STD: Pre-calculated resolving power statistics from spectral channels file provided by instrument
+team
+The cube uses the FITS -TAB algorithm for tabular spectral coordinates.
+This allows non-uniform
+wavelength sampling to be accurately represented:
+• Axis 3 (WAVE-TAB): Wavelength lookup from WCS-WAVE table
+• Axis 4 (WAVE-TAB): Bandwidth lookup from WCS-WAVE table
+The WCS has 4 world axes (RA, Dec, wavelength, bandwidth) even though the image has only 3 pixel axes.
+Caltech/IPAC
+SPHEREx Project Document
+Page 49 of 84
+
+
+===== PAGE 50 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+3.4.9
+Data Quality and Flagging
+Bad pixels are identified by quality flags in the L2 input data, see Sect. 3.4.3 for the list of flags considered
+as bad by the mosaic algorithms. Pixels with bad flags are:
+• Set to NaN before reprojection
+• Excluded from accumulation (do not contribute to the weighted average)
+• Not included in the NHITS counter
+This ensures that bad pixels do not contaminate the final mosaic values.
+Selected flags (OVERFLOW, SOURCE, OUTLIER) are propagated to the output using bitwise OR:
+output_flags[j, i] = input1_flags | input2_flags | ... | inputN_flags
+This preserves information about which output pixels may be affected by saturated pixels, point sources,
+or outliers from any contributing input image.
+The FLAGS extension header includes MP <FLAG NAME> keywords defining the bit position of each
+propagated flag, following the IPAC Firefly visualization convention (needs reference)
+3.4.10
+Known Issues
+There are several visual artifacts that occur in the output images, mainly due to the spectral sampling of
+the LVF (Sect. 2.2).
+Striping from Airglow Emission Lines: As described in Sect. 2.3, there are several atmospheric
+emission features that can be seen in SPHEREx data. These airglow emission features can create prominent
+stripe artifacts in SPHEREx mosaics. The most significant is the helium line at 1.083 µm, which appears
+as a bright horizontal band across all band 1 images. Because the Linear Variable Filter maps wavelength
+to detector position, pixels sensitive to the airglow wavelength form a stripe pattern that follows the LVF
+contour geometry.
+When multiple exposures are combined into a mosaic, the airglow signal varies both temporally and
+spatially between observations. This variation creates scan-correlated banding patterns in the final mosaic,
+where the stripe orientation and intensity depend on the survey scan pattern and the time-varying airglow
+amplitude. Without mitigation, these stripes can severely contaminate the mosaic, potentially overwhelming
+faint astrophysical signals at these wavelengths.
+Striping from Extended Source Spectral Features: Extended sources with strong spectral features
+(emission lines, absorption bands) produce similar stripe artifacts. When an extended object has significant
+flux at a specific wavelength—such as Brackett α emission at 4.052 µm in nebulae — the LVF causes this
+signal to appear as a horizontal stripe across the detector at the corresponding y-position.
+Because SPHEREx observes the same sky region at multiple spacecraft orientations, the stripe orientation
+rotates between observations. When these images are coadded, the stripes from different roll angles combine
+to create complex interference patterns. For sources with sharp spectral features, this can produce sawtooth
+or moir´e-like artifacts that do not average down with increased coverage.
+The underlying cause is the entanglement of spatial and spectral information inherent to the LVF design:
+different parts of the field of view are observed at different wavelengths simultaneously, making it impossible
+to fully separate spatial structure from spectral features within a single exposure.
+Residual Artifacts from Incomplete L2 Masking: The L2 bad pixel masks may not capture all
+detector artifacts. The following known limitations apply:
+• Snowballs, blooming, and halo artifacts: Masking for these features was introduced starting with
+planning period 2025W51 1A (December 2025) and pipeline version 6.5. Quick Release 2 images from
+prior planning periods have these artifacts unmasked. All images will include this masking after the
+Year 1 data release.
+• Satellite streaks and crosstalk: Masking for satellite streaks is incomplete and crosstalk was not im-
+plemented in Quick Release 2 processing. All images will include this masking after the Year 1 data
+release.
+These unmasked artifacts propagate through the mosaic pipeline and appear in the final products.
+Caltech/IPAC
+SPHEREx Project Document
+Page 50 of 84
+
+
+===== PAGE 51 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Figure 16: Example of mosaic striping due to an emission line fearure. This is the Brackett α line in the
+North America Nebula.
+Caltech/IPAC
+SPHEREx Project Document
+Page 51 of 84
+
+
+===== PAGE 52 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+4
+Calibrations
+4.1
+Calibration Products
+Alongside its science products, SPHEREx generates calibration products that are routinely updated through
+the data processing pipelines (Sect. 3). These calibration datasets are delivered to the IRSA at regular inter-
+vals throughout the mission to ensure continued public access and scientific usability. The data processing
+pipeline and calibrations used for the QR products are initial versions, updated versions are provided for
+DR1 as part of the Year 1 reprocessing.
+4.1.1
+Absolute Gain Matrix
+The absolute gain matrix is a calibration product generated by the SSDC Absolute/Photometric Gain
+Calibration pipeline (Sect.
+4.2.1).
+It characterizes pixel-to-pixel gain variations within a given spectral
+channel k as well as relative gain differences between spectral channels. This product is delivered in parallel
+with the spectral images (Sect. 2.2).
+Data Format
+Each matrix (one per detector) encodes the absolute gain Gij for each pixel (i, j), calibrated
+in units of (MJy/sr) / (e−/s). It is distributed as a FITS image file with dimensions of 2,040 × 2,040 pixels.
+This file serves as the input to the Absolute Gain Correction module of the Level 2 pipeline (see Fig. 5).
+Image Header Description
+The header of an absolute gain matrix file encodes key metadata, including
+the array dimensions and the physical units of the pixel values. A representative header structure is shown
+in Table B.1.
+Data Product Size
+Each absolute gain matrix file is approximately 16 MB in size.
+4.1.2
+Effective Point Spread Function (ePSF) models
+For R7, we no longer attempt to measure the optical PSF with stacking and deconvolution. Instead, we
+measure the effective PSF (ePSF, Anderson and King [2000]). The ePSF calibration product is generated
+from SSDC Level 2 images (Sect. 4.2.3). The detector is divided into a regular spatial grid consisting of
+21 × 21 zones for Detectors 1, 2, 4, 5, and 6, and 11 × 41 zones for Detector 3, where the finer sampling
+along the dispersion direction better captures the small variations present on that detector. The ePSFs are
+derived from stacks of bright, isolated stars accumulated over many exposures, providing high signal-to-noise
+measurements that show excellent stability with time. The stellar cutouts are combined at an oversampling
+factor of five relative to the native detector pixels.
+The ePSF building procedure directly measures the
+effective point spread function, including the combined effects of the optical response, pixel response, and
+the position of the star within the detector pixels. One ePSF is generated for each detector zone and provided
+as a calibration product alongside the spectral images (Section 2.2).
+Data Format
+Each ePSF is represented by a two-dimensional array of size 33 × 33 pixels sampled at an
+oversampling factor of five relative to the native detector pixels. The calibration product is distributed as a
+FITS binary table containing one row per detector zone. For each zone, the table records the detector grid
+indices, the center and extent of the corresponding detector region, the number of stars contributing to the
+solution, the mean effective number of contributing observations, representative wavelength information, and
+the normalized 33 × 33 ePSF image. The detector coordinates stored in the table provide a direct mapping
+between detector position and the appropriate ePSF.
+Image Header Description
+The primary header contains metadata describing the calibration product.
+The binary table extension contains the per-zone metadata required to associate each ePSF with its corre-
+sponding detector location, including detector coordinates, zone dimensions, representative wavelength, and
+summary statistics describing the stellar sample used to construct the calibration.
+Caltech/IPAC
+SPHEREx Project Document
+Page 52 of 84
+
+
+===== PAGE 53 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Data Product Size
+Each detector ePSF calibration file is approximately 8 MB in size.
+4.1.3
+Dark Current
+The dark current maps are calibration products generated by the Absolute/Photometric Gain Calibration
+pipeline (Sect. 4.2.1).
+Data Format
+Each dark current map (one per detector) encodes the dark current for each pixel (i, j) in
+units of e−/s. They are distributed as FITS image files with dimensions of 2,040 × 2,040 pixels. These files
+serve as the input to the Dark Subtraction module of the Level 2 pipeline (see Fig. 5).
+Data Product Size
+Each absolute gain matrix file is approximately 16 MB in size.
+4.2
+Calibration Procedures
+4.2.1
+Photometric/Absolute Gain Calibration Derivation
+The absolute gain matrix is derived by combining a flat field / dark measurement with measured gain factors
+from primary calibrator stars.
+Derivation of flat-field / dark current
+The flat field response of each detector is derived simultaneously
+with the detector dark current by fitting the response of each pixel in units of e−/s against a reference flux
+level measured from the median brightness in the pixel’s spectral channel in each image. We define 510
+nominal spectral channels per detector for this procedure, such that the background within each channel
+is expected not to vary significantly in the spectral dimension. Because the detectors are always oriented
+the same way relative to the Sun, an additional linear tilt is fit within each spectral channel to account for
+changes in zodiacal background with solar elongation.
+Each pixel value is then compared with the global flux prediction at its location. For each image, only
+pixels expected not to contain significant astrophysical source flux are included in the fit. The slope of
+the relation over many images for each pixel represents the relative pixel response, or flat field, within the
+spectral channel, while the intercept yields the detector dark current in e−/s.
+For the current calibration, the flat field and dark current solutions were derived independently from
+four groups of survey exposures spanning the observing period, with each group containing approximately
+4,000 images per detector. The independently derived solutions were found to be stable within the statistical
+uncertainties, and a final calibration product was obtained by combining all groups into a single solution.
+Because the regression procedure removes large-scale modes that resemble the spectral-channel decom-
+position, an additional restoration step is applied to the flight-derived dark current maps. Large-scale modes
+measured from laboratory dark-current observations are restored to the flight-derived dark current while
+preserving the high signal-to-noise small-scale structure measured from the flight data.
+This correction
+removes broad artifacts introduced by the regression procedure while retaining the superior sensitivity of
+the flight-derived solution. The derived flat field responses per detector are shown in Figure 17, and the
+corresponding dark current maps are shown in
+Absolute gain measurement
+The absolute gain is determined from repeated observations of the primary
+spectrophotometric calibration stars as they are imaged across each detector. For each accepted observation,
+the previously calibrated photometry is first converted back into detector count rate by inverting the previous
+gain matrix and correcting for the local detector pixel solid angle. The expected stellar flux is then computed
+by integrating the appropriate stellar model through the SPHEREx transmission profile corresponding to
+the wavelength of the measurement. The predicted point-source flux is converted to an equivalent surface
+brightness using the detector-average pixel solid angle appropriate for that wavelength. The ratio of the
+predicted surface brightness to the measured detector count rate,
+Gmeas =
+Iν,pred
+(e−, s−1)meas
+(21)
+Caltech/IPAC
+SPHEREx Project Document
+Page 53 of 84
+
+
+===== PAGE 54 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Figure 17: The relative flat field response derived for the six SPHEREx detectors.
+constitutes an independent gain measurement for that wavelength.
+The primary calibration stars are selected from the CALSPEC database [Bohlin et al., 2014, 2017, 2022].
+For the current calibration, approximately 54,000 individual measurements of the 17 primary calibration
+stars were compared with updated HST and JWST stellar spectral models. Measurements are screened
+using the photometry quality flags and the wavelength range over which each stellar model is considered
+reliable before inclusion in the gain determination.
+Table 25: Stellar magnitude criteria used to select calibrator stars for SPHEREx.
+Band
+Wavelength
+Saturation†
+High-SNR Threshold (50σ)
+Range (µm)
+AB mag
+Flux (µJy)
+AB mag
+Flux (µJy)
+1
+0.75–1.11
+11.50
+91,200
+14.74
+4,610
+2
+1.11–1.64
+11.50
+91,200
+14.79
+4,410
+3
+1.64–2.42
+11.30
+109,600
+14.61
+5,200
+4
+2.42–3.82
+11.71
+75,200
+14.85
+4,170
+5
+3.82–4.42
+10.19
+304,800
+13.46
+15,000
+6
+4.42–5.00
+9.75
+457,100
+13.17
+19,600
+Notes: †: Magnitudes at which nonlinearity effects are expected to manifest based on a pre-launch performance
+model. All magnitudes are in AB. Flux densities are the corresponding AB flux densities in µJy.
+The set of stars used for absolute calibration is summarized in Table 26.
+These gain measurements
+are combined as a function of wavelength to derive a one-dimensional gain solution for each detector. The
+measurements are first grouped in wavelength, a running median is computed, and the resulting trend is
+adaptively smoothed to suppress statistical noise while preserving genuine spectral structure. The smoothed
+gain solution is represented by a monotonic piecewise cubic (PCHIP) interpolator and evaluated on the
+detector wavelength map to produce the final two-dimensional gain matrix.
+Finally, the gain matrix is
+divided by the measured flat-field response to produce the absolute gain matrices used to convert detector
+count rates into physical units of MJy sr−1.
+For all standard stars included in the calibration, instrumental fluxes Iijk at detector pixel pijk are
+Caltech/IPAC
+SPHEREx Project Document
+Page 54 of 84
+
+
+===== PAGE 55 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Figure 18: The dark current derived for the six SPHEREx detectors.
+regularly collected. In this formulation, i is the detector index, which ranges from 1 to 6, j is the integer
+observation index, which increments every time a new observation occurs, and k identifies the calibrator
+star.
+The SPHEREx spectral throughput function t(pijk, λ) and the wavelength of peak response λmean(pijk)
+for every detector pixel are determined from the pre-launch instrument calibration.
+For each calibrator
+observation, the corresponding high-resolution stellar spectrum Sk(λ) is integrated through the transmission
+profile appropriate for the measurement wavelength to estimate the expected bandpass-averaged point-source
+flux,
+Fν,pred =
+∫︁
+t(pijk, λ) Sk(λ) dλ
+∫︁
+t(pijk, λ) dλ
+.
+(22)
+The predicted point-source flux is converted to an equivalent surface brightness, denoted Iν,pred, by
+dividing by the detector-average pixel solid angle appropriate for the corresponding wavelength.
+The previously derived absolute gain matrix Gabs(pijk) and the local detector pixel solid angle Ωijk =
+Ωpix(pijk) are then used to invert the previous calibration and recover the measured detector count rate,
+(e−s−1)meas =
+Iν,meas
+Gabs(pijk),
+(23)
+where Iν,meas is the measured surface brightness in the calibrated image. Comparing the predicted surface
+brightness Iν,pred with the recovered detector count rate yields an independent estimate of the detector gain.
+In regions where the detector response varies smoothly with wavelength, the running-median solution
+provides an accurate representation of the gain. Around the dichroic transition, however, the gain changes
+more rapidly with wavelength. For the current calibration, measurements carrying only the DICHROIC quality
+flag are retained, and a more local interpolation is used through the transition region.
+This treatment
+substantially reduces residual structure in the primary calibrator measurements near the dichroic transition
+while preserving continuity with the remainder of the detector response.
+The resulting one-dimensional gain solutions are evaluated on the detector wavelength maps and combined
+with the measured flat-field response to produce the final absolute gain matrices used to convert SPHEREx
+images from e−/s to MJy,sr−1. The resulting gain matrices are shown in Figure 19.
+Caltech/IPAC
+SPHEREx Project Document
+Page 55 of 84
+
+
+===== PAGE 56 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Calibration uncertainty
+The uncertainty in the absolute calibration is estimated using observations of
+the primary calibration stars after application of the final gain matrices. All the primary spectral calibrators
+are bright, well-known standards drawn from the HST / CALSPEC database, for which the team has
+assembled reference spectra with very high per-channel significance. They include A stars, white dwarfs,
+and F and G stars, i.e., a diversity of spectral types. Therefore, the dominant sources of uncertainty in the
+SPHEREx absolute calibration are the systematics attached to the HST / CALSPEC standards themselves,
+which we estimate to be of order 1% or less, once they are averaged over the stars. For the great majority
+of SPHEREx channels, the absolute flux calibration is determined to an accuracy of <1% relative to these
+reference spectra, with uncertainties of similar magnitude. See Ashby et al. 2026 (in prep) for more details.
+Figure 19: The absolute gain matrices used to convert SPHEREx images from engineering to physical units.
+4.2.2
+Astrometric Calibration Derivation
+The initial pointing (coarse astrometry) for each exposure of each detector is derived from the planned point-
+ing and rotation angle (Sect. 3.1). The predicted position of the six detectors is computed by extrapolating
+the coordinate grid from detector five assuming an average focal distortion map. In the pipeline version R6.5
+and later, these calculations have been significantly improved with respect to past versions of the pipeline
+code. Specifically, additional shifts and rotations were added to the coarse astrometry solution, which are
+calculated from the true pointing. These additional adjustments lead to a final coarse astrometry pointing
+accuracy that is more than a factor of two better than in data processed with pipeline version < 6.5. The
+final astrometry solution (including the SIP distortion) is derived during the Fine Astrometry procedure as
+described in Section 3.2.8. In brief, during this two-step approach, an initial WCS+SIP solution is found
+using the astrometry.net package, which is then refined by iteratively running the scamp software. As as-
+trometric calibrators, proper motion-corrected Gaia stars are used. Since pipeline version R6.5, the median
+distortion map created from real observations is used as prior for the SIP solution (instead of the distortion
+map from ground testing). The derivation of an astrometric solution is challenging as SPHEREx observes
+regions of different star densities (e.g., compare the galactic bulge to an extragalactic field where the stellar
+density differs by several 100–1,000×). An iterative approach to select the calibrators and extract sources
+on the SPHEREx images optimizes this approach, resulting in a very low fraction of failures (<3 %). A
+significant fraction of failures is due to excessive numbers of pixels flagged as transients. Furthermore, the
+Caltech/IPAC
+SPHEREx Project Document
+Page 56 of 84
+
+
+===== PAGE 57 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Table 26: SPHEREx Photometric Standard Stars.
+Star
+Type
+Band-Averaged Magnitudes (AB)
+σ(sys)
+Band 1
+Band 2
+Band 3
+Band 4
+Band 5
+Band 6
+BD+29 2091‡
+F5
+9.94
+9.97
+10.32
+11.04
+11.76
+12.03
+2–4%
+1802271∗‡
+A2V
+12.39
+12.84
+13.43
+14.22
+14.94
+15.22
+2–4%
+Feige110†
+sdO
+12.70
+13.51
+14.33
+14.90
+...
+...
+2–4%
+AGK+81 266†
+sdO
+12.84
+13.68
+14.50
+15.08
+...
+...
+2–4%
+1732526‡
+A4V
+12.84
+13.23
+13.87
+14.59
+15.31
+15.59
+2–4%
+GRW+70 5824†‡
+DA2.4
+13.46
+14.23
+14.97
+...
+...
+...
+1%
+P330E∗
+G2V
+12.66
+12.70
+13.02
+13.78
+14.49
+14.79
+1%
+WD2341+322
+DA3.8
+13.51
+14.10
+...
+...
+...
+...
+1%
+P177D
+G0V
+13.12
+13.15
+13.49
+14.25
+14.95
+15.25
+2–4%
+The three primary HST calibrators. They are all white dwarfs, and very blue.
+G191B2B
+DA.8
+12.62
+13.51
+14.29
+14.89
+∼16.0
+∼16.2
+1%
+GD71
+DA1.5
+13.84
+14.70
+15.48
+16.05
+∼17.2
+∼17.5
+1%
+GD153
+DA1.2
+14.17
+15.05
+15.82
+16.41
+∼17.5
+∼17.8
+1%
+The JWST Cycle 1 calibrator targets that lie in the NEP EBL field.
+1743045∗‡
+A8III
+13.63
+13.91
+14.47
+15.20
+15.93
+16.20
+2–4%
+1757132∗‡
+A3V
+11.94
+12.26
+12.82
+13.55
+14.27
+14.55
+2–4%
+1805292∗‡
+A4V
+12.61
+13.00
+13.63
+14.36
+15.09
+15.36
+2–4%
+1808347∗‡
+A3V
+12.29
+12.62
+13.20
+13.93
+14.66
+14.93
+2–4%
+1812095∗‡
+A5V
+11.96
+12.32
+12.92
+13.65
+14.37
+14.65
+2–4%
+TOTAL STARS:
+16
+15
+12
+8
+1
+1
+TOTAL STARS w/ NEP:
+16
+15
+12
+9
+6
+6
+Notes: All suitable stars from the HST/CALSPEC database known to satisfy the brightness and saturation re-
+quirements in at least one SPHEREx band. Bold indicates either S/N < 50 per observation, or that the star is
+so bright that it intrudes into the nonlinear regime (BD+29 2091). The models and spectra for all stars listed have
+been inspected; No other validation has yet been done. In-Band average magnitudes computed only using SPHEREx
+observations with S/N> 50. † : Model not spanning all six SPHEREx Bands. ∗: Observed with NIRSpec in JWST
+Cycle 1 as part of PID 1678 or as part of the JWST instrumental cross-calibration program. ‡: Used for absolute
+calibration of the QR data.
+large distortion corrections (up to 15 SPHEREx pixels corresponding to ∼90′′ in the image corners) require
+an iterative approach to the final astrometric solution.
+In pipeline versions R6.5 and higher (used to process QR-2 data after 12/15/2025), the method to recover
+a large fraction of exposures which previously failed fine astrometry due to transients and crowding has been
+further improved. First, the logic of the iteration approach was optimized. It is now run more efficiently,
+allowing more iterations for exposures that failed previously. Second, another loop was added for failed
+calculations (meaning non-zero FINAST flag) in the original loop.
+Specifically, in this additional loop a
+transient flagging was applied to remove affected sources and a restriction to the brightest stars was added.
+This improves the initial solution and leads to faster and more robust convergence. These improvement led
+to a reduction of astrometry failures by a factor of two, mostly in the crowded regions of the galactic plane.
+In version R7 of the pipeline, an additional step following the main astrometry module was introduced
+to further reduce the number failed astrometric solutions.
+Specifically, the astrometry pipeline is rerun
+for images that failed (FINAST not equal to zero) using as prior the WCS and SIP solutions of so-called
+seed images. These were chosen to be images of adjacent small slews, dichroic detector pairs, or any other
+detectors within a small slew that have successful astrometry (i.e.
+FINAST equal to zero). This additional
+retry logic reduced the number of astrometric failures to sub-percent level.
+The success of the astrometric fit is indicated by the FINAST flag. Generally, 0 means good astrometry, 1
+Caltech/IPAC
+SPHEREx Project Document
+Page 57 of 84
+
+
+===== PAGE 58 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+means partial astrometric solution (expect offsets of a couple of pixels in the image corners where distortion
+solution is degraded), and everything else means poor astrometric solution (should not be used). Images
+processed with pipeline version R7 have additional indicators in their headers whether they have gone through
+the retry logic. These four header keywords include WCSRETRY, RETRY WCSMODE, WCSSEED, and
+WCSSEEDOBS to indicate that the image run through the retry mode, the retry mode (small slew, dichroic,
+etc), the detector number of the seed, and the observation ID of the corresponding seed image, respectively
+(see Section A).
+The final astrometric accuracy is tested and quantified by re-extracting bright stars on the images and
+matching them to the Gaia and 2MASS catalogs. Here we focus on exposures that are not in the SAA
+and have less than 300, 000 pixels flagged as transients (L2 N TRANSIENT flag). The left panel of Figure 20
+shows the resulting difference in RA and DEC between extracted star positions and Gaia/2MASS stars for
+detector 3. We find RMS values of <0.3′′. No significant changes in the residual are observed towards the
+corners (where larger distortion is expected), suggesting a robust astrometric solution. The right panel of
+Figure 20 shows the average distortion for each detector in pixels (1 px ∼6.15′′) derived from several hundred
+exposures. The maximum distortion in the corners of the exposures is ∼13 px or ∼80′′.
+Figure 20: Left: SPHEREx astrometric performance measured after the Level 2 astrometric correction mod-
+ule, showing positional uncertainties (RMS, in arcsec) in Right Ascension (RA, blue circles) and Declination
+(Decl, red squares) for each detector. The performance has been measured by matching extracted stellar
+sources to the Gaia DR3 catalog. No statistical difference in performance is observed between the center
+and the corners of the detector, suggesting a well-fitted distortion solution. Right: Average distortion (in
+pixels) and its direction obtained across each SPHEREx detector by the Fine Astrometry module.
+4.2.3
+PSF Measurement
+This processing unit generates a finely sampled grid of effective point-spread-function (ePSF) models across
+each detector array. The models are constructed empirically from measurements of isolated stars in the L2
+spectral images. The resulting ePSF products are one of the key deliverables of the Year 1 release (Sect. 2.1).
+The corresponding inputs and outputs of this processing step are summarized in Table 27.
+The ePSF representation was adopted following extensive testing against the previous optical-PSF recon-
+struction method. In particular, forced-photometry fits performed with the ePSF models produced systemat-
+ically lower fit residuals compared with the previous optical PSF model. ePSF models constructed indepen-
+dently from data obtained during different planning periods were also found to be consistent, demonstrating
+that the PSF is stable with time at the level required for SPHEREx photometry.
+Input and Output File Description
+The inputs to this module include calibrated L2 LVF exposures in
+units of MJy/sr, formatted as 2,040 × 2,040 detector-pixel arrays. Accurate astrometric solutions from the
+Fine Astrometry processing step (Sect. 3.2.8) are required to predict the sub-pixel locations of the calibration
+Caltech/IPAC
+SPHEREx Project Document
+Page 58 of 84
+
+
+===== PAGE 59 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+Table 27: Inputs and Outputs of the PSF Measurement Module
+Input
+Output
+Spectral images,
+Effective PSFs
+Fine astrometry information,
+Gaia DR3 catalog
+stars. Candidate point sources are selected from the Reference Catalog, including isolated, high-S/N stars
+from Gaia DR3 [Vallenari et al., 2023] with proper-motion determinations.
+The star inputs are restricted to bright, isolated sources that are not bright enough to be affected by
+detector non-linearity. Measurements containing flagged bad pixels are rejected. A local background model
+is fitted to each stellar cutout and subtracted before the cutout is given to the ePSF reconstruction algorithm.
+Stars are collected from many spectral images so that each detector zone is represented by several hundred
+clean stellar measurements spanning a range of sub-pixel positions.
+The output is a spatial library of normalized ePSF models for each detector. Detectors 1, 2, 4, 5, and 6
+are divided into 21×21 zones. Detector 3 is divided into 11×41 zones, with finer sampling along the spectral
+direction. This denser sampling was found to better capture the more rapid position-dependent changes on
+Detector 3 associated with birefringence in the dichroic beamsplitter.
+Each ePSF is sampled at five times the native detector resolution and is stored as a 33 × 33 array on the
+oversampled grid. The models and their associated metadata are stored in a FITS binary table, with one row
+corresponding to each detector zone. The table records the zone indices, its center and dimensions in detector
+coordinates, the number of stellar measurements used, the mean effective number of pixels, representative
+wavelength information, and the normalized ePSF model.
+Meaning of the Effective PSF
+It should be emphasized that the ePSF is not the optical PSF. It describes
+the distribution of flux recorded by the detector for a point source at a specified sub-pixel position.
+It
+therefore includes the optical response together with the detector-pixel response and any other stable effects
+present in the point-source images. Following the ePSF formalism of Anderson and King [2000], the value of
+the model at a given offset represents the fraction of the total point-source flux expected in a detector pixel
+whose center has that offset from the source position.
+The observed value in detector pixel j for an isolated point source may be written as
+Dj = F · Peff(xj −x⋆, yj −y⋆) + Bj + Nj,
+(24)
+where F is the source flux, (x⋆, y⋆) is its continuous detector position, (xj, yj) is the center of pixel j, Bj is
+the local background, Nj is noise, and Peff is the ePSF. Because Peff describes the response of native detector
+pixels directly, the detector-pixel response is not deconvolved from the model.
+The oversampled array provides a finely sampled numerical representation of Peff and allows the model to
+be evaluated for arbitrary sub-pixel source positions. The 5× oversampling provides the sampling required
+to predict the native-resolution pixel values as the source centroid moves within a detector pixel.
+Description of Algorithm
+The construction of the ePSF library consists of the following steps:
+1. Identification and binning of point sources: Bright, isolated stars are identified in the individual
+spectral images using the SPHEREx Reference Catalog. Sources affected by nearby objects, detector
+non-linearity, image boundaries, or flagged pixels are excluded. The accepted stellar measurements are
+assigned to spatial zones according to their detector coordinates.
+Detectors 1, 2, 4, 5, and 6 use a regular 21×21 zoning. Detector 3 uses an 11×41 zoning, with 41 zones
+along the spectral direction, to model the higher-frequency spatial variations induced by the dichroic
+beamsplitter. The center and width of every zone are recorded explicitly in the output table.
+2. Extraction and background subtraction: A native-resolution cutout is extracted around each
+accepted star. The local background is estimated from a Tractor model fit to the cutout that includes
+Caltech/IPAC
+SPHEREx Project Document
+Page 59 of 84
+
+
+===== PAGE 60 =====
+SSDC Data Product Specification
+SPHEREx Explanatory Supplement
+SSDC–DP–017
+Version 2.1, 2026-11-10
+a free background term. The fitted background is then subtracted before reconstruction. It was found
+that careful treatment of the background had a significant impact on the ePSF model fidelity.
+3. Iterative ePSF reconstruction: The clean stellar cutouts in each zone are supplied to an iterative
+ePSF builder12 based on the formalism of Anderson and King [2000]. The stars sample a range of
+sub-pixel centroid positions. Taken together, these measurements constrain the point-source response
+on a grid finer than the native detector sampling.
+An initial oversampled model is estimated from the ensemble of stellar cutouts. The model is evaluated
+at the measured position of each star and compared with its native-resolution pixel data. Information
+from the ensemble of stars is then used to update the oversampled model, and the procedure is repeated
+until the model is stable or the specified iteration limit is reached. Unlike the previous reconstruction
+method, this procedure does not construct an optical PSF by explicitly deconvolving the detector-pixel
+response.
+The reconstruction uses an oversampling factor of five in both detector dimensions. The final model
+in each zone contains 33 × 33 oversampled samples and is normalized to unit total flux.
+4. Temporal validation: The reconstruction and residual tests are repeated using stellar measurements
+drawn from different planning periods. The resulting models and forced-photometry performance are
+consistent across these data subsets. This test indicates that the spatially varying ePSF solution is
+stable with time and that a common ePSF calibration library can be applied.
+5. ePSF library generation: The final models are written to a FITS binary table with one row per
+detector zone. Along with the 33×33 model array, each row contains the grid indices BINX and BINY, the
+detector-coordinate center and dimensions of the zone, the number of accepted stellar measurements,
+the mean effective number of pixels, and representative central-wavelength and bandpass information.
+Effective size of the PSF (Neff):
+The effective number of pixels over which the PSF is spread is an
+empirical measure of the PSF size. It is defined as
+Neff =
+(︂∑︁
+j Pj
+)︂2
+∑︁
+j P 2
+j
+,
+(25)
+where Pj is the fraction of the source flux landing in native detector pixel j. For a model normalized such
+that ∑︁
+j Pj = 1, this reduces to
+Neff =
+1
+∑︁
+j P 2
+j
+.
+(26)
+Because the native-resolution flux distribution depends on the source’s sub-pixel position, the ePSF is
+evaluated at a large number of random source positions distributed in sub-pixel position. For each realization,
+the model is realized on the native detector pixels, and Neff is calculated from the resulting pixelized point-
+source model. The reported value, stored as NEFF MEAN, is the mean over these Monte Carlo sub-pixel
+realizations. See Figure 21 for the result of this measurement.
+Neff provides a compact measure of the area over which the point-source flux is distributed and is directly
+related to the expected uncertainty of PSF-weighted photometry. Its spatial variation also provides a useful
+diagnostic of changes in the width and morphology of the point-source response across each detector. The
+output table additionally records NSTAR, the number of accepted stellar measurements contributing to the
+reconstruction in each zone.
+4.3
+Additional Products and Inputs
+This section describes other calibration products or inputs to the pipeline that are available for users to
+download at IRSA.
+12https://photutils.readthedocs.io/en/stable/api/photutils.psf.EPSFBuilder.html
+Caltech/IPAC
+SPHEREx Project Document
+Page 60 of 84

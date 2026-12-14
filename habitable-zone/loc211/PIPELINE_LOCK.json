@@ -1,0 +1,116 @@
+{
+  "locked_utc": "2026-12-14T08:07:08Z",
+  "plan_sha256": "3946352eeb8bcafbb8b2317e59cd2095e4acd41eb056821ffaaab4148354ccec",
+  "blinded_selection_verified": true,
+  "primary_method": "M5_JOINT_ST_HYBRID",
+  "companion_baseline": "M0_PRF_WHITE_BASE",
+  "hyperparameters": {
+    "reg_radius_d": 5.5,
+    "win_half_d": 0.18,
+    "cov_shrink": 0.1,
+    "seg_const_frac": 0.5,
+    "roll_guard_mult": 3.0,
+    "drop_bit2048": true,
+    "expected_sign": 1
+  },
+  "calibration": {
+    "M5_JOINT_ST_HYBRID": {
+      "student_t_kappa": 1.9384626334872277,
+      "student_t_nu": 9.999998656874357,
+      "gaussian_kappa": 2.3720703430636805,
+      "thr68_t": 5.002656821146445,
+      "thr90_t": 11.33793635913148,
+      "thr95_t": 15.90633116297844,
+      "cv_oos_cov68": 0.6977564102564102,
+      "cv_oos_cov95": 0.95625,
+      "disjoint45_r68_arcsec": 0.7378638669777162,
+      "disjoint45_r95_arcsec": 1.2682153123531832
+    },
+    "M0_PRF_WHITE_BASE": {
+      "student_t_kappa": 2.453275965942705,
+      "student_t_nu": 9.999996889611625,
+      "gaussian_kappa": 2.810561134705069,
+      "thr68_t": 6.331253330167359,
+      "thr90_t": 14.349045223352077,
+      "thr95_t": 20.130706439923664,
+      "cv_oos_cov68": 0.6844551282051282,
+      "cv_oos_cov95": 0.9748397435897436,
+      "disjoint45_r68_arcsec": 0.8012955588392005,
+      "disjoint45_r95_arcsec": 1.599475998330963
+    }
+  },
+  "crlb_reference": {
+    "pure_photon_read_sky_8ev": {
+      "sigma_depth_ppm": 75.24041885636767,
+      "sigma_E_arcsec": 0.1615459356957245,
+      "sigma_N_arcsec": 0.16493033035134907,
+      "corr_EN": 0.01869139203499935,
+      "major_sigma_arcsec": 0.16550935032866118,
+      "minor_sigma_arcsec": 0.16095265814330872,
+      "r68_arcsec": 0.24663248434483695,
+      "r95_arcsec": 0.3998696788751946
+    },
+    "photon_plus_free_1d_roll_8ev": {
+      "sigma_depth_ppm": 75.48509954276697,
+      "sigma_E_arcsec": 0.33464820037974874,
+      "sigma_N_arcsec": 0.2010249224649783,
+      "corr_EN": 0.22323365731929595,
+      "major_sigma_arcsec": 0.33913491678628654,
+      "minor_sigma_arcsec": 0.19335962785910996,
+      "r68_arcsec": 0.4043127025725702,
+      "r95_arcsec": 0.7007269163687763
+    },
+    "emp_spatial_cov_white_8ev": {
+      "sigma_depth_ppm": 218.83655556080396,
+      "sigma_E_arcsec": 0.5678157091037177,
+      "sigma_N_arcsec": 0.3508750642207043,
+      "corr_EN": -0.10551429328562015,
+      "major_sigma_arcsec": 0.5697436999422539,
+      "minor_sigma_arcsec": 0.34773568492887247,
+      "r68_arcsec": 0.6951495092593338,
+      "r95_arcsec": 1.1896095711733823
+    },
+    "emp_spatial_cov_corr_8ev": {
+      "sigma_depth_ppm": 259.5835306677759,
+      "sigma_E_arcsec": 0.6635361816920611,
+      "sigma_N_arcsec": 0.40366774892096785,
+      "corr_EN": -0.1065111854329993,
+      "major_sigma_arcsec": 0.6657210907536834,
+      "minor_sigma_arcsec": 0.4000541779048527,
+      "r68_arcsec": 0.807757938335655,
+      "r95_arcsec": 1.3865398306280017
+    },
+    "pure_photon_c5": {
+      "sigma_depth_ppm": 128.7140027709121,
+      "sigma_E_arcsec": 0.2640482277612914,
+      "sigma_N_arcsec": 0.29200879114100114,
+      "corr_EN": 0.024862482373755292,
+      "major_sigma_arcsec": 0.2924072681188301,
+      "minor_sigma_arcsec": 0.2636068857954781,
+      "r68_arcsec": 0.41974898786728176,
+      "r95_arcsec": 0.6823486770345228
+    },
+    "pure_photon_c16": {
+      "sigma_depth_ppm": 122.48988229541136,
+      "sigma_E_arcsec": 0.327782682663589,
+      "sigma_N_arcsec": 0.303840707773877,
+      "corr_EN": 0.09177563248777357,
+      "major_sigma_arcsec": 0.3342793708242957,
+      "minor_sigma_arcsec": 0.29667821793313814,
+      "r68_arcsec": 0.47625151937659066,
+      "r95_arcsec": 0.775004303421053
+    },
+    "pure_photon_c18": {
+      "sigma_depth_ppm": 144.89200662018965,
+      "sigma_E_arcsec": 0.26233449692467137,
+      "sigma_N_arcsec": 0.26988900676397715,
+      "corr_EN": -0.03266635683706849,
+      "major_sigma_arcsec": 0.2718347689811063,
+      "minor_sigma_arcsec": 0.26031773397476227,
+      "r68_arcsec": 0.4019796646131162,
+      "r95_arcsec": 0.6519610233865198
+    },
+    "pm_diff_max_dchi2_crlb": 0.7422367472045164
+  },
+  "selection_rationale": "M5_JOINT_ST_HYBRID selected strictly on blinded Train+Audit injection benchmarks: lowest 45-disjoint-realization r95 (1.268\" vs 1.599\" M0 baseline, -20.7%), lowest Audit East roll-axis scatter (0.545\" vs 0.733\", -25.6%), highest 1.0\"/1.5\"/2.0\" offset rejection power (50.0/77.1/93.8% vs 41.7/66.7/87.5%), improved offset scale fidelity (slope 0.911 vs 0.872), and exact 2-fold OOS coverage (69.8% / 95.6% under Student-t kappa_t=1.94, nu=10.0). M0_PRF_WHITE_BASE retained as transparent companion baseline."
+}

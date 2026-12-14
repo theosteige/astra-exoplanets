@@ -1,0 +1,72 @@
+{
+  "stage": "STAGE_2_PRE_UNBLINDING_LOCK",
+  "utc": "2026-12-14T05:23:46.280811+00:00",
+  "stage1_lock_utc": "2026-12-14T05:11:04.854874+00:00",
+  "calibration_utc": "2026-12-14T05:21:59.376706+00:00",
+  "unblinded_target_files_present": 0,
+  "locked_primary_model": "M5_psf_plane_quad",
+  "locked_noise_parameters": {
+    "primary_model": "M5_psf_plane_quad",
+    "target_spoc_crowdsap": 0.85082281,
+    "target_clean_hold_scale": 1.0,
+    "target_stray_all_scale": 1.1265861029837931,
+    "c2_controls_med_stray_scale": 1.1447919392671937,
+    "locked_scale_cal": 1.1447919392671937,
+    "target_stray_med_se_raw_ppm": 2556.169120591311,
+    "target_stray_expected_err_cal_raw_ppm": 2926.281804656644,
+    "target_stray_expected_err_cal_corr_ppm": 3439.3551398282843,
+    "c2_blank_max_abs_z_at_tc": 1.9809148177005138,
+    "c2_ctrl_star_max_abs_z_at_tc": 1.1876062670750338
+  },
+  "free_disk_gib_at_lock": 14.0179,
+  "files": {
+    "scripts/tess72_core.py": {
+      "sha256": "7550a2c170816cdb4b7472b1c3726f6dfa2647181077f76725a34ffa6ad78b97",
+      "bytes": 28388
+    },
+    "scripts/calibrate_blind.py": {
+      "sha256": "765ecc8d25d41fd788182b08cc52d64c5c90526bd2bdb6c251e97d2c6e54c3bb",
+      "bytes": 40838
+    },
+    "scripts/measure_target_unblinded.py": {
+      "sha256": "4859f263dbce951da7f4b9f39b98c29f534aa026cc473083ccc81f0621f1d66b",
+      "bytes": 28518
+    },
+    "receipts/stage1_lock.json": {
+      "sha256": "bddfb4edd0a94f03065003689e05c6702ff800945aa033a234151069fd6524b5",
+      "bytes": 657
+    },
+    "receipts/tpf_fetch_receipts.json": {
+      "sha256": "df5df4cdbba1cfd006af443c56136da3678aee67dee68f0a65cdd9871163c748",
+      "bytes": 10955
+    },
+    "tables/calibration_summary.json": {
+      "sha256": "470dd298b070e794414f670dd33496990771e95d6b1d5ad0d1d7e23977b9b0c8",
+      "bytes": 894
+    },
+    "tables/calibration_model_selection.csv": {
+      "sha256": "ed82f2793a793255fa299509a5938f5e3e3321b0e6745ddfeb9b160b4389c7c4",
+      "bytes": 2683
+    },
+    "tables/calibration_straylight_anatomy.csv": {
+      "sha256": "7b9b1ba7511626278ec2ca973381d15aab0bde81349905a979bfa7ecd979ee1f",
+      "bytes": 1601
+    },
+    "tables/calibration_controls_at_target_timing.csv": {
+      "sha256": "e01217de4840f8795251be84c7b6b4a5f7d25f153a79dd081de8d1807022b9be",
+      "bytes": 10827
+    },
+    "tables/calibration_blank_pixels_at_target_timing.csv": {
+      "sha256": "a2e9cb8d60725e4195728c1bafb646315d84346d80fcd7710efd48f7900a2f33",
+      "bytes": 29251
+    },
+    "tables/calibration_control_known_planets.csv": {
+      "sha256": "6dcdecc4d98a9f48c15dfe71a3ed08bf9bca6e3d95194cb370835c8a14dc2fa6",
+      "bytes": 41004
+    },
+    "tables/calibration_primary_injections_power.csv": {
+      "sha256": "3abf1ff49b8c332033280985cfd871aed4d2795a6b997ca72623be3caf481ce2",
+      "bytes": 9631
+    }
+  }
+}
