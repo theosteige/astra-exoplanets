@@ -1,0 +1,3 @@
+# C19 allocation note before retrieval
+
+The same-channel comparison counts in the prose of [the protocol](PROTOCOL.md) were transposed. In the authoritative frozen [roster](sample.csv) EPIC 246296954 has **10** channel-64 comparisons and EPIC 245953583 has **7** channel-29 comparisons. Both require at least 4 eligible same-channel comparisons. This clerical correction preserves the original registration SHA-256 `e98c45e114efed207c224f9cb1253e0c95e193e155c2ca59232cf35d1c7fad91`, all membership, forecasts, code and decision thresholds. Neither the C19 comparison nor target observations had been retrieved at the time of correction.
