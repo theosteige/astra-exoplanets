@@ -1,0 +1,486 @@
+{
+  "tic": 11302733,
+  "utc": "2026-12-14T02:46:03.136699+00:00",
+  "jobs": [
+    {
+      "tic": 11302733,
+      "sector": 7,
+      "camera": 2,
+      "ccd": 3,
+      "col": 607.430696052754,
+      "row": 2009.3505897309064,
+      "midpoint": 1504.697916999925,
+      "edge": 39.64941026909355,
+      "ra": 122.8382139673796,
+      "dec": -22.02487693964125,
+      "role": "discovery",
+      "product": "spoc2",
+      "input_url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0000/1130/2733/tess2019006130736-s0007-0000000011302733-0131-s_lc.fits",
+      "sha256": "ff9f49bbb8fc5ba0471061198015e9b818c674890177498f685dbf7f418d8d84",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.83821397&dec=-22.02487694&x=15&y=15&units=px&sector=7"
+    },
+    {
+      "tic": 11302733,
+      "sector": 34,
+      "camera": 2,
+      "ccd": 3,
+      "col": 1579.336165106475,
+      "row": 1921.9833459819126,
+      "midpoint": 2241.979166999925,
+      "edge": 127.01665401808737,
+      "ra": 122.83829257744232,
+      "dec": -22.025029587570238,
+      "role": "discovery",
+      "product": "spoc2",
+      "input_url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0000/1130/2733/tess2021014023720-s0034-0000000011302733-0204-s_lc.fits",
+      "sha256": "1a84d8d6a762ff16029e888590ca5651f642e5121f1073b1f3ea12df65db9a9c",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.83829258&dec=-22.02502959&x=15&y=15&units=px&sector=34"
+    },
+    {
+      "tic": 11302733,
+      "sector": 88,
+      "camera": 2,
+      "ccd": 3,
+      "col": 1917.1920057839432,
+      "row": 1659.4971819288291,
+      "midpoint": 3703.5,
+      "edge": 175.80799421605684,
+      "ra": 122.8384484070451,
+      "dec": -22.02533218325992,
+      "role": "reserved",
+      "product": "qlp",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0088/0000/0000/1130/2733/hlsp_qlp_tess_ffi_s0088-0000000011302733_tess_v01_llc.fits",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.83844841&dec=-22.02533218&x=15&y=15&units=px&sector=88"
+    },
+    {
+      "tic": 11302733,
+      "sector": 109,
+      "camera": 4,
+      "ccd": 1,
+      "col": 823.9325244514065,
+      "row": 1554.5442662838163,
+      "midpoint": 4331.5,
+      "edge": 494.45573371618366,
+      "ra": 122.83851536537259,
+      "dec": -22.02546220541823,
+      "role": "unused discovery",
+      "product": "cut",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.83851537&dec=-22.02546221&x=15&y=15&units=px&sector=109"
+    },
+    {
+      "tic": 11302733,
+      "sector": 110,
+      "camera": 3,
+      "ccd": 4,
+      "col": 1484.7868249277608,
+      "row": 1946.929010193988,
+      "midpoint": 4357.5,
+      "edge": 102.070989806012,
+      "ra": 122.83851813753265,
+      "dec": -22.025467588501215,
+      "role": "unused discovery",
+      "product": "cut",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.83851814&dec=-22.02546759&x=15&y=15&units=px&sector=110"
+    },
+    {
+      "tic": 11302733,
+      "sector": 111,
+      "camera": 2,
+      "ccd": 2,
+      "col": 504.8810783007614,
+      "row": 1064.0949904423137,
+      "midpoint": 4383.5,
+      "edge": 460.8810783007614,
+      "ra": 122.8385209096927,
+      "dec": -22.025472971584204,
+      "role": "unused discovery",
+      "product": "cut",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.83852091&dec=-22.02547297&x=15&y=15&units=px&sector=111"
+    }
+  ],
+  "predictions": [
+    {
+      "tag": "dim",
+      "btjd": 1494.2901929990974,
+      "period": 15.478523408398097,
+      "hours": 1.6316960188422727,
+      "depth_ppm": 7875.880062499942,
+      "ingress": 0.1397507471963763,
+      "sign": 1,
+      "draws": "reports/tic11302733/11302733/dim/draws.csv",
+      "events": [
+        {
+          "sec": 7,
+          "role": "discovery",
+          "cycle": 0,
+          "btjd": 1494.2901929990974,
+          "quantiles": [
+            1494.2738399711059,
+            1494.2839046221688,
+            1494.2901929990974,
+            1494.2957611222655,
+            1494.306156009728
+          ]
+        },
+        {
+          "sec": 7,
+          "role": "discovery",
+          "cycle": 1,
+          "btjd": 1509.7687164074955,
+          "quantiles": [
+            1509.752635692836,
+            1509.7625953837469,
+            1509.7687125249342,
+            1509.7741758093707,
+            1509.7842637484807
+          ]
+        },
+        {
+          "sec": 34,
+          "role": "discovery",
+          "cycle": 48,
+          "btjd": 2237.259316602206,
+          "quantiles": [
+            2237.25130099263,
+            2237.254370169793,
+            2237.2594610886417,
+            2237.262826913482,
+            2237.264996461704
+          ]
+        },
+        {
+          "sec": 34,
+          "role": "discovery",
+          "cycle": 49,
+          "btjd": 2252.737840010604,
+          "quantiles": [
+            2252.7296424168094,
+            2252.7327570578477,
+            2252.7380477368247,
+            2252.7413822672333,
+            2252.743641004211
+          ]
+        },
+        {
+          "sec": 88,
+          "role": "reserved",
+          "cycle": 142,
+          "btjd": 3692.2405169916274,
+          "quantiles": [
+            3692.194652607349,
+            3692.2241848014937,
+            3692.240760914018,
+            3692.2546747170245,
+            3692.278118711956
+          ]
+        },
+        {
+          "sec": 88,
+          "role": "reserved",
+          "cycle": 143,
+          "btjd": 3707.719040400025,
+          "quantiles": [
+            3707.6727400117366,
+            3707.7026129779697,
+            3707.7192794353855,
+            3707.7333390810813,
+            3707.7569857081407
+          ]
+        },
+        {
+          "sec": 109,
+          "role": "unused discovery",
+          "cycle": 183,
+          "btjd": 4326.859976735949,
+          "quantiles": [
+            4326.79667443582,
+            4326.838255589998,
+            4326.8609216050045,
+            4326.879913643347,
+            4326.911830168172
+          ]
+        },
+        {
+          "sec": 109,
+          "role": "unused discovery",
+          "cycle": 184,
+          "btjd": 4342.338500144348,
+          "quantiles": [
+            4342.27475343513,
+            4342.316641788181,
+            4342.339460644767,
+            4342.3585780074045,
+            4342.390710799802
+          ]
+        },
+        {
+          "sec": 110,
+          "role": "unused discovery",
+          "cycle": 184,
+          "btjd": 4342.338500144348,
+          "quantiles": [
+            4342.27475343513,
+            4342.316641788181,
+            4342.339460644767,
+            4342.3585780074045,
+            4342.390710799802
+          ]
+        },
+        {
+          "sec": 110,
+          "role": "unused discovery",
+          "cycle": 185,
+          "btjd": 4357.817023552745,
+          "quantiles": [
+            4357.752832434439,
+            4357.795027986364,
+            4357.817999684531,
+            4357.837242371461,
+            4357.869591431433
+          ]
+        },
+        {
+          "sec": 110,
+          "role": "unused discovery",
+          "cycle": 186,
+          "btjd": 4373.295546961143,
+          "quantiles": [
+            4373.2309114337495,
+            4373.2734141845485,
+            4373.296538724294,
+            4373.315906735517,
+            4373.348472063063
+          ]
+        },
+        {
+          "sec": 111,
+          "role": "unused discovery",
+          "cycle": 186,
+          "btjd": 4373.295546961143,
+          "quantiles": [
+            4373.2309114337495,
+            4373.2734141845485,
+            4373.296538724294,
+            4373.315906735517,
+            4373.348472063063
+          ]
+        },
+        {
+          "sec": 111,
+          "role": "unused discovery",
+          "cycle": 187,
+          "btjd": 4388.774070369542,
+          "quantiles": [
+            4388.708990433059,
+            4388.751818520974,
+            4388.775101995436,
+            4388.794571099574,
+            4388.827352694694
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "bright",
+      "btjd": 1507.6454224158663,
+      "period": 16.175496548565803,
+      "hours": 1.660793133221824,
+      "depth_ppm": 6991.545539119518,
+      "ingress": 0.16484627787023784,
+      "sign": -1,
+      "draws": "reports/tic11302733/11302733/bright/draws.csv",
+      "events": [
+        {
+          "sec": 7,
+          "role": "discovery",
+          "cycle": -1,
+          "btjd": 1491.4699258673004,
+          "quantiles": [
+            1491.4423924160121,
+            1491.4586196632831,
+            1491.469922859243,
+            1491.4807982126765,
+            1491.4936872414328
+          ]
+        },
+        {
+          "sec": 7,
+          "role": "discovery",
+          "cycle": 0,
+          "btjd": 1507.6454224158663,
+          "quantiles": [
+            1507.6185276753667,
+            1507.634404595937,
+            1507.6454224158663,
+            1507.6560758848161,
+            1507.668662208917
+          ]
+        },
+        {
+          "sec": 34,
+          "role": "discovery",
+          "cycle": 45,
+          "btjd": 2235.5427671013276,
+          "quantiles": [
+            2235.531147404507,
+            2235.538384322525,
+            2235.5425683670614,
+            2235.5457919802698,
+            2235.5488648543756
+          ]
+        },
+        {
+          "sec": 34,
+          "role": "discovery",
+          "cycle": 46,
+          "btjd": 2251.7182636498933,
+          "quantiles": [
+            2251.7065884007843,
+            2251.713864506859,
+            2251.718090094928,
+            2251.721348384631,
+            2251.7245488421945
+          ]
+        },
+        {
+          "sec": 88,
+          "role": "reserved",
+          "cycle": 135,
+          "btjd": 3691.33745647225,
+          "quantiles": [
+            3691.2831702351687,
+            3691.3107967157034,
+            3691.336112742787,
+            3691.359172801132,
+            3691.3931452980733
+          ]
+        },
+        {
+          "sec": 88,
+          "role": "reserved",
+          "cycle": 136,
+          "btjd": 3707.512953020815,
+          "quantiles": [
+            3707.458116470891,
+            3707.4859604076705,
+            3707.511666007018,
+            3707.534874762709,
+            3707.569258283739
+          ]
+        },
+        {
+          "sec": 109,
+          "role": "unused discovery",
+          "cycle": 174,
+          "btjd": 4322.181821866316,
+          "quantiles": [
+            4322.105670861038,
+            4322.1434265976095,
+            4322.180582234913,
+            4322.212235930505,
+            4322.260407408069
+          ]
+        },
+        {
+          "sec": 109,
+          "role": "unused discovery",
+          "cycle": 175,
+          "btjd": 4338.357318414882,
+          "quantiles": [
+            4338.280605076979,
+            4338.318617867486,
+            4338.356089618081,
+            4338.38796046376,
+            4338.436481701633
+          ]
+        },
+        {
+          "sec": 110,
+          "role": "unused discovery",
+          "cycle": 176,
+          "btjd": 4354.532814963448,
+          "quantiles": [
+            4354.45553929292,
+            4354.493809137362,
+            4354.5316074791845,
+            4354.563684997014,
+            4354.612555995196
+          ]
+        },
+        {
+          "sec": 110,
+          "role": "unused discovery",
+          "cycle": 177,
+          "btjd": 4370.708311512013,
+          "quantiles": [
+            4370.630473508861,
+            4370.669000407239,
+            4370.707125340289,
+            4370.73940953027,
+            4370.78863028876
+          ]
+        },
+        {
+          "sec": 111,
+          "role": "unused discovery",
+          "cycle": 177,
+          "btjd": 4370.708311512013,
+          "quantiles": [
+            4370.630473508861,
+            4370.669000407239,
+            4370.707125340289,
+            4370.73940953027,
+            4370.78863028876
+          ]
+        },
+        {
+          "sec": 111,
+          "role": "unused discovery",
+          "cycle": 178,
+          "btjd": 4386.883808060579,
+          "quantiles": [
+            4386.805407724802,
+            4386.844191677115,
+            4386.882643201393,
+            4386.9151340635235,
+            4386.964704582324
+          ]
+        }
+      ]
+    }
+  ],
+  "files": {
+    "src/mix_blind.py": "b90747c4e59620d38bddf54fc25551691f083f749609810fe57ca45c4652d8c7",
+    "src/mix_fit.py": "9d45764765033b9c2827272fe76b23dc8c937e4f9bf6e38bad485873dcd60648",
+    "src/cut_compare.py": "aedb93b4f41a271b0f21410b3ef1b5a798941caed2936f5822351023a264fa7f",
+    "src/cut_train.py": "87b76ac77c4c92aaa06a878ee6d1ad12ebf6c95865cff4ddcf734e48fd7d3e82",
+    "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "src/mixed_search.py": "602940925432faff27d3c016832db776146d224a535d7c542b9b7df78098172c",
+    "src/footprint.py": "37e32ad7ac5ef0a3e8c2e5ca04170a9dcb6dd268f55a86874e4a82f37a364f1f",
+    "src/local_clock.py": "1e3722ffd0753b1286a8cc5c76b25113dd52fb0ca18dddd2f0de31efc169cc49",
+    "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "src/hybrid_ffi.py": "92f3a83834c56b96b74d329e6e8d035427fec48a9336a8c8d11cd183b61c68bc",
+    "src/hybrid_design.py": "d01afe3de79a1410798614cf74d02fb4efe9c02b89e79f6d901ace822856223e",
+    "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+    "src/whiten.py": "5b0d25b19085d63cf5ac9ec7de45b4c67317c68858358c80a15fd21e997180b0",
+    "src/select_stars.py": "3416fd6a3d9aaa0fbb7a86e0394e14b081987e97f8ac6596f737f6f793e2acd0",
+    "src/harmonics.py": "f06a1c63f049ecf66148ba3161ce8f7f36360ce925ef633929153a3d3a9f3caa",
+    "src/review.py": "6c28633c04e505d0bd391efec0050f4919c22a509e5cdde996bd97cb6fa41cad",
+    "src/ext_tess_pixels.py": "544768a7b209bef3a5ed38da09c2000e1939a27049269b7e8db36e6c6a731130",
+    "src/sequences.cpp": "b850418f010031c13cba65f9fbf2a7622e883b476caa60e88b9dd63d5de5a28a",
+    "notes/mixed-protocol.md": "0eae8d5223abdc79a51d690d4e9b037b504ef460bfa9f390ff3120b7bb207ef5",
+    "survey/hybrid/split.json": "3cdbbba35b8078ed885f2a49ad7a47324ba8752b5f59d8b89f4998b73f83aecb",
+    "reports/tic11302733/morphology.csv": "75219d468df1944d8426341fb0d22db1a6c0e2ebe9be1634c348a2bdd48e9505",
+    "reports/tic11302733/11302733/dim/aperture.json": "59a64f50382e1052047a43ab4e8e3f4daf55632203c760801738cf6f098a1a2e",
+    "reports/tic11302733/11302733/dim/draws.csv": "eab82a83b5eb3bf6b33bc849d81747ea81335245a0c546db758ce53f97ec2e5f",
+    "reports/tic11302733/11302733/dim/events.csv": "e214ba9cd9b12bdfda6ff0522dd8aa904f0388e70b94cc5d68625e4241038024",
+    "reports/tic11302733/11302733/dim/primary.json": "1f1ed91650a9ba22e9dbe231f4894e0081503814e3407d2104a82a2989482927",
+    "reports/tic11302733/11302733/dim/seed.json": "db2e2f9b6ef3fa2662b03a888eb2e04cbd7cbb8fca8c270b67204611fb37d759",
+    "reports/tic11302733/11302733/dim/short.json": "2aec7de6e8ef6bb45afbbfda1e4e3f781f6836f0147bc72ed261b80c2a3787fc",
+    "reports/tic11302733/11302733/bright/draws.csv": "86b503046dd342d546a25ffcb03e937d5c586e70073da8fb8c81b57d47aafe45",
+    "reports/tic11302733/11302733/bright/events.csv": "141bbce5d3ef7c0e1a8b95961a635c1f3ceb4cef0a9c1233255fec79961837da",
+    "reports/tic11302733/11302733/bright/primary.json": "cce5f87b0028ef44f61bfd550513cbd8539d951e40a6badb2c23b51d963d13d4",
+    "reports/tic11302733/11302733/bright/seed.json": "644059cf10814bb941f9e0a5ac0cad477680dc7bf99501672968064e563f56ea"
+  }
+}
