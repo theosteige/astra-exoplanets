@@ -1,0 +1,255 @@
+{
+ "utc": "2026-12-14T05:45:52.035850+00:00",
+ "n": 2533,
+ "corpora": {
+  "nasa_ps": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20pscomppars&format=csv",
+   "sha256": "badb371a007049722a0e076451c84897ebc1b1a2d800f2e4c7aa84c284d8a394"
+  },
+  "nasa_toi": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20toi&format=csv",
+   "sha256": "3a795a9902f35092a1a2b8de21686327cb92b1c30ba2c12571322969dd00268c"
+  },
+  "exo_toi": {
+   "url": "https://exofop.ipac.caltech.edu/tess/download_toi.php?sort=toi&output=csv",
+   "sha256": "5be485da08dec7b78828c26281430bc9a299f9e53ad1b1f5eab924f5a21ddce6"
+  },
+  "exo_ctoi": {
+   "url": "https://exofop.ipac.caltech.edu/tess/download_ctoi.php?sort=ctoi&output=csv",
+   "sha256": "08d1fb90193a3220561cf117cd846fc98ecdba471f249f508898eb73faa80846"
+  },
+  "k2": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20k2pandc&format=csv",
+   "sha256": "ed31d240397756a80014cf2edce34f701cfa1e929a21f4c7aa3e38ea32ed6b26"
+  },
+  "lastovka_candidate": {
+   "url": "https://zenodo.org/api/records/23504163/files/candidate_table.txt/content",
+   "sha256": "7399c3ebecf552a623cbf650fe49655e8c0c814ee225d3fb0dd543eacb919e58"
+  },
+  "lastovka_tce": {
+   "url": "https://zenodo.org/api/records/23504163/files/tce_table.txt/content",
+   "sha256": "236a28f976fbe85f4b71ab2eee20a8d2c558d2e6c5f7166639c389983a97f54a"
+  },
+  "H": {
+   "url": "https://doi.org/10.5281/zenodo.24033274",
+   "sha256": "06bf3a24e0370c0ce1e38a6f7212d6310caa0fb301feac7cbf384eed342a57ce",
+   "n_files": 31
+  },
+  "sky": {
+   "url": "https://codeload.github.com/macrogrants/skydex/zip/2cfc13d340e9d81d1b88fb073975e0f3c256e597",
+   "sha256": "3a7b295e098efcca5f8f81615b09f8c12c6944269aeb37e96bc47c56f6d47bc0",
+   "n_files": 1589
+  },
+  "exo": {
+   "url": "https://codeload.github.com/colindm/exofinder/zip/076f4e388afc5de00a04f6b646cc104c958dae32",
+   "sha256": "6563b451be481f1f4dc5438c7381c2e9063ae649778e8e10f816962f27e9c5d1",
+   "n_files": 7666
+  }
+ },
+ "method": "TIC field in NASA/ExoFOP tables. Exact numeric tokens and compact 2MASS for other corpora. A digit sequence can be a coincidental match. Markdown findings subset for Skydex. Follow up with all aliases and the raw ExoFOP target for any promoted period.",
+ "hits": [
+  {
+   "tic": 80417903,
+   "store": "nasa_ps",
+   "file": "nasa_ps.dat",
+   "alias": "80417903",
+   "excerpt": "GJ 27.1 b 15.81900000000"
+  },
+  {
+   "tic": 49064384,
+   "store": "nasa_ps",
+   "file": "nasa_ps.dat",
+   "alias": "49064384",
+   "excerpt": "GJ 3634 b 2.64561000000"
+  },
+  {
+   "tic": 77897915,
+   "store": "nasa_ps",
+   "file": "nasa_ps.dat",
+   "alias": "77897915",
+   "excerpt": "GJ 3341 b 14.20700000000"
+  },
+  {
+   "tic": 279922257,
+   "store": "nasa_toi",
+   "file": "nasa_toi.dat",
+   "alias": "279922257",
+   "excerpt": "6007.01 949.7905952"
+  },
+  {
+   "tic": 279922257,
+   "store": "exo_toi",
+   "file": "exo_toi.dat",
+   "alias": "279922257",
+   "excerpt": "6007.01 949.790595165536"
+  },
+  {
+   "tic": 595087,
+   "store": "k2",
+   "file": "k2.dat",
+   "alias": "0595087",
+   "excerpt": "0,0,0,0,0,0,57.2091947,0.0595087,-0.0595087,\"57.2091947&p"
+  },
+  {
+   "tic": 32032816,
+   "store": "lastovka_candidate",
+   "file": "candidate_table.txt",
+   "alias": "32032816",
+   "excerpt": "5 0.1979 0.0770 5.043 32032816 13.7130 56.254238 -68.0"
+  },
+  {
+   "tic": 32032816,
+   "store": "lastovka_tce",
+   "file": "tce_table.txt",
+   "alias": "32032816",
+   "excerpt": "135 0.1979 0.0770 PC 32032816 13.7130 56.254238 -68.0"
+  },
+  {
+   "tic": 189017508,
+   "store": "sky",
+   "file": "findings/gaia-dr3-133847437396606720-ir-excess.md",
+   "alias": "189017508",
+   "excerpt": "es (positive control TIC 189017508 valid)\" - \"VizieR, 1"
+  },
+  {
+   "tic": 62236403,
+   "store": "sky",
+   "file": "findings/tess-archival-confirmations-2026.md",
+   "alias": "62236403",
+   "excerpt": "99 - TIC 459928783 - TIC 62236403 - Gaia DR3 1147889215982"
+  },
+  {
+   "tic": 219439154,
+   "store": "sky",
+   "file": "findings/wd-1126-222-later-brightening-source.md",
+   "alias": "219439154",
+   "excerpt": "541237717085787008 - TIC 219439154 - Gaia DR4 3541237717085"
+  },
+  {
+   "tic": 62236403,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/candidates/62236403-tce-12534.json",
+   "alias": "62236403",
+   "excerpt": "c104c958dae32/candidates/62236403-tce-12534.json { \"tic\""
+  },
+  {
+   "tic": 129781877,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/129781877-tce-20236.json",
+   "alias": "129781877",
+   "excerpt": "46cc104c958dae32/checked/129781877-tce-20236.json { \"tic\""
+  },
+  {
+   "tic": 131844524,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/131844524-tce-349.json",
+   "alias": "131844524",
+   "excerpt": "46cc104c958dae32/checked/131844524-tce-349.json { \"tic\":"
+  },
+  {
+   "tic": 133234558,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/133234558-tce-553.json",
+   "alias": "133234558",
+   "excerpt": "46cc104c958dae32/checked/133234558-tce-553.json { \"tic\":"
+  },
+  {
+   "tic": 197866266,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/197866266-tce-43666.json",
+   "alias": "197866266",
+   "excerpt": "46cc104c958dae32/checked/197866266-tce-43666.json { \"tic\""
+  },
+  {
+   "tic": 219217331,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/219217331-tce-434.json",
+   "alias": "219217331",
+   "excerpt": "46cc104c958dae32/checked/219217331-tce-434.json { \"tic\":"
+  },
+  {
+   "tic": 219442820,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/219442820-tce-588.json",
+   "alias": "219442820",
+   "excerpt": "46cc104c958dae32/checked/219442820-tce-588.json { \"tic\":"
+  },
+  {
+   "tic": 260778617,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/260778617-tce-6263.json",
+   "alias": "260778617",
+   "excerpt": "46cc104c958dae32/checked/260778617-tce-6263.json { \"tic\":"
+  },
+  {
+   "tic": 293119090,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/293119090-tce-353.json",
+   "alias": "293119090",
+   "excerpt": "46cc104c958dae32/checked/293119090-tce-353.json { \"tic\":"
+  },
+  {
+   "tic": 337757672,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/337757672-tce-11846.json",
+   "alias": "337757672",
+   "excerpt": "46cc104c958dae32/checked/337757672-tce-11846.json { \"tic\""
+  },
+  {
+   "tic": 377030976,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/377030976-tce-548556.json",
+   "alias": "377030976",
+   "excerpt": "46cc104c958dae32/checked/377030976-tce-548556.json { \"tic"
+  },
+  {
+   "tic": 380169462,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/380169462-tce-20826.json",
+   "alias": "380169462",
+   "excerpt": "46cc104c958dae32/checked/380169462-tce-20826.json { \"tic\""
+  },
+  {
+   "tic": 392736653,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/392736653-tce-453.json",
+   "alias": "392736653",
+   "excerpt": "46cc104c958dae32/checked/392736653-tce-453.json { \"tic\":"
+  },
+  {
+   "tic": 59086175,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/59086175-tce-1432.json",
+   "alias": "59086175",
+   "excerpt": "46cc104c958dae32/checked/59086175-tce-1432.json { \"tic\":"
+  },
+  {
+   "tic": 94449825,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/94449825-tce-1052.json",
+   "alias": "94449825",
+   "excerpt": "46cc104c958dae32/checked/94449825-tce-1052.json { \"tic\":"
+  },
+  {
+   "tic": 94449825,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/checked/94449825-tce-1055.json",
+   "alias": "94449825",
+   "excerpt": "46cc104c958dae32/checked/94449825-tce-1055.json { \"tic\":"
+  },
+  {
+   "tic": 62236403,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/reviews/62236403-tce-12534/colindm.json",
+   "alias": "62236403",
+   "excerpt": "46cc104c958dae32/reviews/62236403-tce-12534/colindm.json {"
+  },
+  {
+   "tic": 62236403,
+   "store": "exo",
+   "file": "exofinder-076f4e388afc5de00a04f6b646cc104c958dae32/reviews/62236403-tce-12534/tcbdna.json",
+   "alias": "62236403",
+   "excerpt": "46cc104c958dae32/reviews/62236403-tce-12534/tcbdna.json {"
+  }
+ ]
+}
