@@ -1,0 +1,8 @@
+{
+  "nbytes": 1094,
+  "preview": "column_name,description\r\nivoid,The parent resource.\r\nschema_index,\"Index of the schema this table belongs to, if it belongs to a schema (otherwise NULL).\"\r\ntable_description,A free-text description of the table's contents.\r\ntable_name,\"The fully qualified name of the table. As per VODataService, this includes all catalog or schema prefixes needed to distinguish it in a query, and it comes with SQL delimiters where necessary.\"\r\ntable_index,An arbitrary identifier for the tables belonging to a resource.\r\ntable_title,\"A descriptive, human-interpretable name for the table.\"\r\ntable_type,\"A name for the role this table plays. Recognized values include \"\"output\"\", indicating this table is output from a query; \"\"base_table\"\", indicating a table whose records represent the main subjects of its schema; and \"\"view\"\", indicating that the table represents a useful combination or subset of other tables. Other values are allowed.\"\r\ntable_utype,An identifier for a concept in a data model that the data in this table as a whole represent.\r\nnrows,An estimate for the number of rows in the table.\r\n",
+  "sha256": "2eef4f3660004c914f184466386d62897c3be2ea79ecded86a63ed2bfed69d1a",
+  "status": 200,
+  "url": "https://dc.zah.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+64+column_name%2Cdescription+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27rr.res_table%27",
+  "utc": "2026-12-14T09:12:11.652346+00:00"
+}

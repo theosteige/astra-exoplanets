@@ -1,0 +1,8 @@
+{
+  "message": "<?xml-stylesheet href='/static/xsl/dalierror-to-html.xsl' type='text/xsl'?><VOTABLE version=\"1.5\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://vo.ari.uni-heidelberg.de/docs/schemata/VOTable.xsd\"><RESOURCE type=\"results\"><INFO name=\"QUERY_STATUS\" value=\"ERROR\">Could not access the jobs table. This probably means there is a stale lock on it.  Please notify the service operators.</INFO><INFO name=\"request\" value=\"http://dc.g-vo.org/tap/sync?REQUEST=doQuery&amp;LANG=ADQL&amp;FORMAT=csv&amp;QUERY=SELECT+TOP+3150+ivoid%2Cres_title%2Ctable_name%2Ctable_descriptio",
+  "nbytes": 1402,
+  "sha256": "e57601a7d752c496628e0175728058bf794090570a46b208adfae68119555c1f",
+  "status": 500,
+  "url": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+3150+ivoid%2Cres_title%2Ctable_name%2Ctable_description%2Cnrows+FROM+rr.res_table+NATURAL+JOIN+rr.resource+WHERE+ivoid+LIKE+%27ivo%3A%2F%2Fcds.vizier%2Fj%2F%25%27+AND+%281%3Divo_nocasematch%28res_title%2C%27%25M+dwarf%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25M-dwarf%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25late-type+stars%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25M+star%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25red+dwarf%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25planet+finder%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Doppler+planets%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25cold+Jupiter%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25temperate+planet%25%27%29%29",
+  "utc": "2026-12-14T09:17:10.287560+00:00"
+}
