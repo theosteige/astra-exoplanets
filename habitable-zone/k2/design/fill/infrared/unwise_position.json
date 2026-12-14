@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-14T08:14:56.944824+00:00",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 2500 ra,dec FROM unwise_2019 WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',209.10518466,-9.12573794,0.0027777778))"
+  },
+  "ok": true,
+  "status": 200,
+  "sha256": "939e7c49c0e1ecbb0870a2931a09bccaf13be38b7a4b5623ccb183fe528f39e2",
+  "size": 57,
+  "rows": 2
+}

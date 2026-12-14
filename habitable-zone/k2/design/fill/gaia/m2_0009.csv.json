@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-14T08:12:33.575341+00:00",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 25000 designation,ra,dec,j_m,j_cmsig,h_m,h_cmsig,k_m,k_cmsig,ph_qual,cc_flg,rd_flg,bl_flg FROM fp_psc WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',202.4387666,-5.0783711,0.0183333333))"
+  },
+  "sha256": "403b12e9bf1816b3f12884ed0ea9a13434f7b5c3b45490faa8b2cf9702c2a590",
+  "bytes": 177,
+  "requested": 1,
+  "received": 1,
+  "with_match": 1
+}

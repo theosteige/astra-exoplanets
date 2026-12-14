@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-14T08:08:36.573626+00:00",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 25000 designation,ra,dec,w1mpro,w2mpro,w1sigmpro,w2sigmpro,cc_flags,ph_qual,ext_flg FROM allwise_p3as_psd WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',127.0693398,10.6358806,0.0183333333))"
+  },
+  "sha256": "fcebf8a45812f77334ff5c463a9c12688e4ce088d841add515d4c7adcfb2c303",
+  "bytes": 1253,
+  "requested": 1,
+  "received": 15,
+  "with_match": 1
+}
