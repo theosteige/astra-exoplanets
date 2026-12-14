@@ -1,0 +1,5 @@
+# Campaign 12 literature screen
+
+The [Universidad de La Laguna thesis, p. 106](https://riull.ull.es/xmlui/bitstream/handle/915/24297/491505_1260670.pdf?sequence=1#page=106) lists EPIC 246049351 in Campaign 12 with a period of 4.333 ± 0.001 days and epoch BKJD 2906.757 ± 0.001. This matches the intervening dips in the [Campaign 12 analysis](../../k2/findings/tail19/). The six-cycle period in the habitable-zone search is an alias. The ExoFOP file list includes seven Gemini imaging or sensitivity products observed on 2021-09-23. The current lack of planet parameters in that JSON does not override the printed prior record.
+
+The other five stars checked here are EPIC 246364991, 246296954, 246149330, 245953583 and 246320132. No matching period was identified in the early checks. TIC 4519159 matched the digits of a botany DOI and an unrelated numerical field in a Roman Magellanic Cloud series. Some SciX pages did not return counts. The live arXiv search had been throttled. This is preliminary screening and cannot establish priority. All measurements in the original screen come from Campaign 12.
