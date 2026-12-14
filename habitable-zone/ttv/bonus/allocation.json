@@ -1,0 +1,63 @@
+{
+ "utc": "2026-12-14T03:35:44.863827+00:00",
+ "kind": "Kepler Q1-Q17 KBonus individual quarters. Strict 206 byte ranges only.",
+ "discovery": "325 role=train after independent timestamp and release",
+ "reserved": "180 role=test sealed, require independent forecast and release",
+ "science": 28,
+ "controls": 6,
+ "brightening_control": true,
+ "sealed": {
+  "PLAN.md": "2a2cc304f7202143fc684b0d9f75ea1c13ce0ca964f74463e3d55f084af273f5",
+  "roster.csv": "abe2ebfd0390208b2e43d5e1c2c27545b97b88d7a4995d2a923e1bcbfc13e9e1",
+  "roles.csv.gz": "b8b30bf31100a08ead45d6608900a5002dbb419f1778d4b15af3d24237839325",
+  "published.csv": "c5016a9bf443ffd665f2f095f938df945c492a2b87a91036baa468527610e466",
+  "heads.json": "9261f545aec954bd4f037ac9a079db5dc56a67bf895b8d13227a93272c219459",
+  "range.json": "db220211f8cd5f6c4fc9fc1bcfd242852cf974e317bf2a567d3c832cc6d631dc",
+  "aggregate.json": "18e1cfab399fe23129f028c2ff5e7cd9e1b057517fcddf9a875df48faadfe317",
+  "calendar.json": "09817cbbfa09ae99df98409ffab245b8008b5c4e1a978de2a41874b631f6225c",
+  "guards.json": "bb7a58b35808f79e4ecc9a4690b13a727b7bb1054338f20be1a632beb6b50504",
+  "sources.json": "e60c09cdc460c65072a4363fa5f00a3d12dc5c96a4267375983aba6e07e6eb7a",
+  "local.json": "108508b044697eddbb73f787236f820010c012e53a2682bc009b11f0d20ee542",
+  "control_choices.csv": "413c865141dd5f7d4b534605d2c2dca0d07a46e68a3ff6cacc3483bfe947fb9f",
+  "tic_aliases.csv": "89d0482f09b72a72a2c5faf015618530b0213f86aead1b19eee2b75b89e9a9a1",
+  "power.json": "563d0e96502c172d600b7f69a12470ab457a23ecde5a160642916e6b22549110",
+  "split.py": "7a2b10edaa2c54fe3ef865283c66d3266f848d39f00174ab58bc04dfacd533e7",
+  "priority.py": "5702ac6d207f79bffa2bfd9f9a18a53a24fd267c9067bd5f5c3e6913457016a8",
+  "opportunity.py": "3c6d1130c71bb3a79866bd5c0c7f7fe72bebeb5e21c039725f04d172a7a4bc8a",
+  "assess_meta.py": "28e8bd9d3b33174d4fe35d254bcbf5f69408fb5fc6486e8ece8dd01feb85905d",
+  "public_meta.py": "d364dfb4469c76cb9a6150a3d8ffa04bbe60935e075b1b655fa62c7c3fc6470b",
+  "power.py": "4696d1bc08c1ca762f635dcb6b98d0addcdc291cf67af4ebcdc1440106d14484",
+  "freeze.py": "3b58fdd55ab8b9af775360f7ed85a6b6a97ece355252a109757acebecd38275a"
+ },
+ "external": {
+  "ks.csv.gz": {
+   "digest": "79cc7255929bdd6c0da38c898adf1079e8c54f3503e6177a3320b5c83e962b37",
+   "uncompressed": "5483db7df3f27702590b4d022059972846858517b67fb94af15bea80e056ecc3",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Cra%2Cdec%2Ckepmag%2Cteff%2Cradius%2Cmass%2Crrmscdpp01p5%2Crrmscdpp03p0%2Crrmscdpp06p0%2Crrmscdpp12p0%2Cdutycycle%2Cdataspan%2Cst_quarters%2Ctm_designation+from+q1_q17_dr25_ks+where+kepmag%3C18.8&format=csv"
+  },
+  "koi.csv.gz": {
+   "digest": "a43383d103767cd02664b01736d2505c571b0d71baf703ea333b44b388eb8e54",
+   "uncompressed": "518a8c676115aeb163311b7d180f5a92321f21b5ec4ea06ea921e968505c880a",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_time0bk%2Ckoi_duration%2Ckoi_depth%2Ckoi_prad%2Ckoi_insol%2Ckoi_model_snr%2Ckoi_srad+from+cumulative&format=csv"
+  },
+  "tce.csv.gz": {
+   "digest": "716508bec3fdc1a70a2a1c63d22a0a1122f2b79f288210e413404d3a8f4ada62",
+   "uncompressed": "09a3e52558298ab0ef7f12370bdf091c2d4ba4f472bae00f4c5e68a39b386826",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ctce_plnt_num%2Ctce_period%2Ctce_time0bk%2Ctce_duration%2Ctce_depth%2Ctce_prad%2Ctce_max_mult_ev%2Ctce_model_snr+from+q1_q17_dr25_tce&format=csv"
+  },
+  "ps.csv.gz": {
+   "digest": "d0c37fa3394d277fe29f09aa2ce467425ce5fc33304223b83aeaaf804da868a1",
+   "uncompressed": "fb9c8eea424f5c5d23dbf298e77dddf38d9ad5b1c189f5d90fab50e56825ddf9",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Ctic_id%2Cgaia_dr3_id%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandur%2Cpl_rade%2Cpl_insol+from+ps+where+default_flag%3D1&format=csv"
+  },
+  "census.py": {
+   "digest": "a0c429fbd7ce2fac722e8bb2a3e9c6881fff4516962d7b90878a4410635a08d0"
+  },
+  "single_catalog.py": {
+   "digest": "8b9df60ca5ce24df1d44be43e51004966842eb16a2a7456eebd65d1b4661f3a1"
+  },
+  "frontier/census3.py": {
+   "digest": "0343541ce8e0ec6fc66400f76c920ea43b47e19b64e5e38a85668a5c84df2a43"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+source,usage,instrument,path,fields,rows,stars,projection_sha256
+history557,search,HARPS CLS,$HIST/results/rv_targets.csv,identity and sky position,557,557,b3e9a70ac63c24e3539289f13b68982c1fb50834d3e49ad087a6cf079605d4ec
+historybank,search,HARPS,$HIST/results/rv_search/bank_map.csv,identity and sky position,519,519,6be435f06f9228b0d2faa507dea4b91486ea31658be1c1e43c3b8992328613db
+historyMETA,bank,HARPS CLS,$HIST/data/rv/stars.parquet,name ra dec survey,6858,6858,f1efb968d4ec65fefe99574cd3fd97edb1c413e152f17f0bb2234e79cd51e835
+historyH,bank,HARPS,$HIST/data/rv/rvbank2/table1.parquet,Target RAJ2000 DEJ2000,3612,3609,63abf170af1608196b6d5397ca1cfb0b53c626a5834401bce3fa0626c00be9ef
+historyT16,bank,HIRES APF,$HIST/data/rv/tks16.parquet,Name,1499,8,40764c7cd7a86512838fec3ef403b476e34b622500083063d7aceaab0e0f0cb0
+historyT20,bank,HIRES APF,$HIST/data/rv/tks20_s.parquet,TOI TKS _RA _DE,86,86,828b63d54923d6b9c6956c867e84cc6b7679ba84b70cd9561d74186a3432ff5d
+historyT24,bank,HIRES APF,$HIST/data/rv/tks24.parquet,TOI TKS,4026,47,c5d0c30c8168f5f8fb36a4d4a0ec16b0ff6385e6eeee5443bcfe309310ee59d6
+neonDR1,bank,CARMENES,../rv_neon/data/carmenes_catalog_hz.parquet,carmenes_id name ra dec prior_tic,361,361,32e05f0bc08d8efe3bb2164685f15a829ab5b5b9639bd8d948771a34b8914411
+neonC,search,CARMENES,../rv_neon/reports/carmenes_hz_candidates_all.csv,identity and sky position,239,119,6d441f74ac45349379087c2c0384a6bf18940d816facfac23da6d8136b3c2bac
+neonH,search,HARPS ESPRESSO,../rv_neon/reports/prong2_harps_hz_peaks.csv,identity and sky position,51,20,4b8d1d14472173c28fd871cf68334ddf8390b4d600b84f8f3bb83bbd8b74ff63
+coordA,search,HARPS ESPRESSO,../rv_coord/reports/prongA_discovery_peaks.csv,identity and sky position,86,37,57eb242281c651dce90b2d5f9bf7c9175d84c7695c6464c0be6fa6243207763d
+coordC1,search,CARMENES,../rv_coord/reports/prongC1_carmenes_gp_peaks.csv,identity and sky position,12,9,5232407aa11e7bba1fcecccc3dc95739a53fc3209af9b3c4e948b27382ed7c81
+coordAL,lock,HARPS ESPRESSO,../rv_coord/locks/prongA_pool_lock.json,identity and sky position,61,60,f3e381fc5bf5fa9040fe95725081854f5ffde9b4659bd87ccb457a08a91c6296
+coordBL,lock,ESPRESSO,../rv_coord/locks/prongB_temporal_lock.json,identity and sky position,52,52,c4f089f96b7e99bdc1cd7eed151c2bd6ca2b689903d37ccc2b1d5a6529b4091d
+coordC2L,lock,HARPS-N,../rv_coord/locks/prongC2_harpn_temporal_lock.json,identity and sky position,16,16,6fec72a18e19254d37f429b2a402b65257ddd047b8532ef1fd1df2dc820bf2d6
+coordDL,lock,HARPS-N,../rv_coord/locks/prongD_hades_lock.json,identity and sky position,32,32,d9012e133557a466c5563492ec534ace10b495d9f62db9a1c6fb608c217cac40
+coordEL,lock,ESPRESSO,../rv_coord/locks/prongE_espresso_ext_lock.json,identity and sky position,31,31,a5611c57ec1e82f6ae68b22470e46d85490dd866642fd7d4ccf0cf3e69ce3414
+coordFL,lock,HIRES,../rv_coord/locks/prongF_cls_northern_lock.json,identity and sky position,124,124,b830e9421ec1688f96e6158dc90239e005c9eb42a0e36238a67a8f9c65aafcc4
+coordGL,lock,HARPS,../rv_coord/locks/prongG_harps_temporal_lock.json,identity and sky position,72,72,2fc957255e25a3efd9029c1ad2c5dc372fbe05b7d635a1885b115320c87ebe41
+coordHades,inventory,HARPS-N,../rv_coord/data/hades_stellar_params.parquet,Target SName ra dec,56,56,b0274c61d6e8a065836cdc1f1f7bcf409e47342c117f109242e995bc69d242aa
+coordT,inventory,HIRES,../rv_coord/data/talor19_hires_stars_meta.parquet,Name ra dec,1672,1672,1d86ad358f5b87669100ebcca2cd6f9fdf1acbbf4cab21385195ee2b08e29d5a
+coordN,inventory,HARPS-N,../rv_coord/reports/dace_harpn_inventory.csv,identity and sky position,43,43,c0e5b57ed46f2de1fb872549dea335a1a8d627239fafc9fff0bb34947aeecf15
+infraN,lock,SPIROU,../rv_infrared/locks/prong2b_spirou_temporal_lock.json,identity and sky position,9,9,039fca3fcf28ff763b2df7212da118281d1efe273f729f46ffe7aba66c522cd6
+infraI,inventory,SPIROU,../rv_infrared/reports/prong2_spirou_mdwarf_metadata_pool.csv,identity and sky position,78,78,e5e9bb720bae65a4a4a6e32c6abf81ea0ab09f8c7dd31706eae4e6c412d06a79
+south,lock,HARPS NIRPS,../rv_south/protocol/protocol_and_split_lock.json,identity and sky position,34,34,678a3354bd992466c76bcd1fbfe0a8b5217ef255db59f5401f036abe3da13ea6
+southI,inventory,HARPS NIRPS,../rv_south/catalog/eso_p3_mdwarf_sample.csv,identity and sky position,82,82,49296b989f286bae1ac98b2347f12e4b118ead07f44c69c3c7333e92163c9d6c
+outerCH,search,HARPS ESPRESSO HIRES,cheops/rv/exposures.csv,identity and sky position,151,61,e23369c3f016f8becfca71d9f54630d80e758c570b88129cab3bd19ec8ec3827
+k2,k2,K2,../k2/design/sample.csv,identity and sky position,5156,5156,069cdbbf3b56dd2a436ff77d2a0848052ccef8ecd897971e49259797d938cb70
+k2external,k2,K2,../k2/design/external/sample.csv,identity and sky position,1553,1553,44e65bafed6cae22c335a3d768f04e131ef39328cea03fcbe948cc81a156f2bd
+k2blocked,k2,K2,../k2/design/blocked/sample.csv,identity and sky position,8000,8000,05302b26697e2df08572f11a37f075b7571c4635aa9121554020f573ebb760a1
+k2latek,k2,K2,../k2/design/latek/sample.csv,identity and sky position,323,323,a41fb3867c3cc65ce45a7c163e82491edb2e8f56053a5c5a6c257a5c6dcc2424
+k2nearby,k2,K2,../k2/design/nearby/sample.csv,identity and sky position,175,175,bf45feed28a653aff5ad1050e392344d9625698e4cfb1d2ec15b9755ccadeb6c
+k2precision,k2,K2,../k2/design/precision/sample.csv,identity and sky position,219,219,daf8faaa9ce2fdbfaea999290eb4f66b52e6d592c969bee4e30420df42ee4185
