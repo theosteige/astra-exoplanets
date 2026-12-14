@@ -1,0 +1,70 @@
+{
+  "fields": [
+    {
+      "field": "recno",
+      "meaning": "recno Record number assigned by the VizieR team. Should Not be used for identification. ( meta.record ) ( RECORD )"
+    },
+    {
+      "field": "Star",
+      "meaning": "Star (char) (i) Stellar identifier ( meta.id;meta.main ) ( ID_MAIN )"
+    },
+    {
+      "field": "n_Star",
+      "meaning": "n_Star (char)  Note on Star (Note 1) ( meta.note ) ( NOTE )"
+    },
+    {
+      "field": "RVs",
+      "meaning": "RVs (char) Display radial velocities from Table 2 for this star ( meta.ref.url ) ( DATA_LINK )"
+    },
+    {
+      "field": "ZName",
+      "meaning": "ZName (char) Name assigned by Zechmeister et al. (2009, J/A+A/505/859 ) ( meta.id ) ( ID_ALTERNATIVE )"
+    },
+    {
+      "field": "SpType",
+      "meaning": "SpType (char) Spectral type ( src.spType ) ( SPECT_TYPE_MK )"
+    },
+    {
+      "field": "Vmag",
+      "meaning": "Vmag mag  V band magnitude ( phot.mag;em.opt.V ) ( PHOT_MAG_V )"
+    },
+    {
+      "field": "Nobs",
+      "meaning": "Nobs  Number of observations ( meta.number ) ( NUMBER )"
+    },
+    {
+      "field": "Urms",
+      "meaning": "Urms m/s  Velocity rms from Zechmeister et al. (2009, J/A+A/505/859 ) ( stat.stdev;phys.veloc ) ( VELOC_RMS )"
+    },
+    {
+      "field": "Vrms",
+      "meaning": "Vrms m/s  Velocity rms from our analysis ( stat.stdev;phys.veloc ) ( VELOC_RMS )"
+    },
+    {
+      "field": "Qdiff",
+      "meaning": "Qdiff m/s  Quadrature difference of the previous two columns ( phys.veloc;arith.diff ) ( VELOC_DIFF )"
+    },
+    {
+      "field": "VP",
+      "meaning": "VP Velocity Plot ( meta.ref.url ) ( DATA_LINK ) timeSerie"
+    },
+    {
+      "field": "Simbad",
+      "meaning": "Simbad ask the Simbad data-base about this object ( meta.ref.url ) ( DATA_LINK )"
+    },
+    {
+      "field": "_RA",
+      "meaning": "_RA deg (i) Right Ascension (J2000) from SIMBAD (not part of the original data) ( pos.eq.ra;meta.main ) ( POS_EQ_RA_MAIN )"
+    },
+    {
+      "field": "_DE",
+      "meaning": "_DE deg (i) Declination (J2000) from SIMBAD (not part of the original data) ( pos.eq.dec;meta.main ) ( POS_EQ_DEC_MAIN )"
+    }
+  ],
+  "nbytes": 39149,
+  "path": "J/AJ/158/251/table1",
+  "sha256": "e2d30681df730482709cc3d12623b2389de1b1b42eaceeff3720ab606e38bae1",
+  "status": 200,
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FAJ%2F158%2F251%2Ftable1",
+  "utc": "2026-12-14T05:41:37.174450+00:00"
+}

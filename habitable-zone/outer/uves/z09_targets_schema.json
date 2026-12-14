@@ -1,0 +1,110 @@
+{
+  "fields": [
+    {
+      "field": "recno",
+      "meaning": "recno Record number assigned by the VizieR team. Should Not be used for identification. ( meta.record ) ( RECORD )"
+    },
+    {
+      "field": "Name",
+      "meaning": "Name (char) Star name ( meta.id;meta.main ) ( ID_MAIN )"
+    },
+    {
+      "field": "OName",
+      "meaning": "OName (char) Other name ( meta.id ) ( ID_ALTERNATIVE )"
+    },
+    {
+      "field": "N",
+      "meaning": "N Number of measurements ( meta.number ) ( NUMBER )"
+    },
+    {
+      "field": "T",
+      "meaning": "T d Time baseline ( time.interval ) ( TIME_INTERVAL )"
+    },
+    {
+      "field": "sigma",
+      "meaning": "sigma m/s Radial velocity scatter ( stat.error;phys.veloc.dispersion ) ( VELOC_DISP )"
+    },
+    {
+      "field": "&lt;sigma&gt;",
+      "meaning": "<sigma> m/s Mean radial velocity measurement error ( stat.error;spect.dopplerVeloc ) ( INST_VELOC_SPACING )"
+    },
+    {
+      "field": "Com",
+      "meaning": "Com (char) Comment ( meta.note ) ( REMARKS )"
+    },
+    {
+      "field": "SpType",
+      "meaning": "SpType (char) MK spectral type ( src.spType ) ( SPECT_TYPE_MK )"
+    },
+    {
+      "field": "plot",
+      "meaning": "plot Velocity curve ( meta.ref.url ) ( DATA_LINK ) timeSerie"
+    },
+    {
+      "field": "Vmag",
+      "meaning": "Vmag mag V magnitude ( phot.mag;em.opt.V ) ( PHOT_MAG_V )"
+    },
+    {
+      "field": "d",
+      "meaning": "d pc Heliocentric distance (Note 1) ( pos.distance;pos.heliocentric ) ( POS_GAL_HC )"
+    },
+    {
+      "field": "Mass",
+      "meaning": "Mass solMass Stellar mass (Note 2) ( phys.mass ) ( PHYS_MASS_MISC )"
+    },
+    {
+      "field": "pmRA",
+      "meaning": "pmRA mas/yr Proper motion along RA ( pos.pm;pos.eq.ra ) ( POS_EQ_PMRA )"
+    },
+    {
+      "field": "e_pmRA",
+      "meaning": "e_pmRA mas/yr rms uncertainty on pmRA ( stat.error;pos.pm;pos.eq.ra ) ( ERROR )"
+    },
+    {
+      "field": "pmDE",
+      "meaning": "pmDE mas/yr Proper motion along DE ( pos.pm;pos.eq.dec ) ( POS_EQ_PMDEC )"
+    },
+    {
+      "field": "e_pmDE",
+      "meaning": "e_pmDE mas/yr rms uncertainty on pmDE ( stat.error;pos.pm;pos.eq.dec ) ( ERROR )"
+    },
+    {
+      "field": "plx",
+      "meaning": "plx mas Parallax (Note 1) ( pos.parallax.trig ) ( POS_PARLX_TRIG )"
+    },
+    {
+      "field": "e_plx",
+      "meaning": "e_plx mas rms uncertainty on plx ( stat.error;pos.parallax ) ( ERROR )"
+    },
+    {
+      "field": "SA",
+      "meaning": "SA m/s/yr Secular acceleration (d(RV(t))/dt) ( phys.acceleration ) ( PHYS_RADIATIVE-ACCEL )"
+    },
+    {
+      "field": "e_SA",
+      "meaning": "e_SA m/s/yr rms uncertainty on SA ( stat.error ) ( ERROR )"
+    },
+    {
+      "field": "FileName",
+      "meaning": "FileName (char) Name of the file with radial velocity measurements in \"rv\" subdirectory ( meta.id;meta.file ) ( ID_FILE )"
+    },
+    {
+      "field": "Simbad",
+      "meaning": "Simbad ask the Simbad data-base about this object ( DATA_LINK )"
+    },
+    {
+      "field": "_RA",
+      "meaning": "_RA deg (i) Right Ascension (J2000) from SIMBAD (not part of the original data) ( pos.eq.ra;meta.main ) ( POS_EQ_RA_MAIN )"
+    },
+    {
+      "field": "_DE",
+      "meaning": "_DE deg (i) Declination (J2000) from SIMBAD (not part of the original data) ( pos.eq.dec;meta.main ) ( POS_EQ_DEC_MAIN )"
+    }
+  ],
+  "nbytes": 49347,
+  "path": "J/A+A/505/859/targets",
+  "sha256": "ae5fd84296a50d4d3554c11ce5cccd7ac8ea76ad4144edc65a4f03b6b61838b7",
+  "status": 200,
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FA%2BA%2F505%2F859%2Ftargets",
+  "utc": "2026-12-14T05:41:34.335511+00:00"
+}
