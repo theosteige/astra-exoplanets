@@ -1,0 +1,52 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T02:25:00 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T02:25:00	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable3&-out=KOI%2CN%2Ctn%2CO-C%2Ce_O-C%2Cf_O-C%2COut%2COver&-out.max=unlimited&KOI=1422.05&N=31%2C32%2C33%2C34%2C35%2C36%2C37%2C38%2C39%2C42&tn=1115..1522	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_22250009
+#Name: J/ApJS/225/9
+#Title: Kepler TTVs. IX. The full long-cadence data set (Holczer+, 2016)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/225/9	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/225/9	    IVOID of underlying data collection
+#INFO	creator=Holczer T.	    First author or institution
+#INFO	cites=bibcode:2016ApJS..225....9H	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/225/9	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22250009	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-10-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_225_9_table3:
+#Name: J/ApJS/225/9/table3
+#Title: TTV, duration (TDV) and depth (TPV) changes of the transits of 2599 KOIs
+#Column	KOI	(F7.2)	[1.01/5970.01] Kepler Object Identifier	[ucd=meta.id;meta.main]
+#Column	N	(I4)	[0/2503] Transit number	[ucd=meta.number]
+#Column	tn	(F11.6)	Expected Barycentric Julian Date of mid-transit; BJD-2454900	[ucd=time.epoch]
+#Column	O-C	(F10.4)	[-1440/2710] The O-C time difference	[ucd=time.epoch;arith.diff]
+#Column	e_O-C	(F7)	[0/64000] Uncertainty in O-C	[ucd=stat.error;stat.fit.omc]
+#Column	f_O-C	(A1)	[*] Flag on O-C (1)	[ucd=meta.code]
+#Column	Out	(I2)	[0/62] Outlier flag (4)	[ucd=meta.code]
+#Column	Over	(I1)	[0/1] Overlap flag (5)	[ucd=meta.code]
+KOI	N	tn	O-C	e_O-C	f_O-C	Out	Over
+ 	 	d	min	min	 	 	
+-------	----	-----------	----------	-------	-	--	-
+1422.05	  31	1127.432985	   24.0000	  3e+01	 	 0	0
+1422.05	  32	1161.574754	   28.0000	  3e+01	 	 1	1
+1422.05	  33	1195.716523	    6.0000	  2e+01	 	 0	0
+1422.05	  34	1229.858292	  147.0000	  4e+01	 	 6	0
+1422.05	  35	1264.000062	   -1.0000	  3e+01	 	 0	0
+1422.05	  36	1298.141831	   -8.0000	  2e+01	 	 0	0
+1422.05	  37	1332.283600	   10.0000	  3e+01	 	 1	0
+1422.05	  38	1366.425369	   -4.0000	  3e+01	 	 1	0
+1422.05	  39	1400.567138	 -112.0000	  6e+01	 	 5	1
+1422.05	  42	1502.992445	   -5.0000	  3e+01	 	 0	0
+
