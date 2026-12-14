@@ -1,0 +1,46 @@
+{
+  "control_ids": {
+    "00445930-1516166": "92226327",
+    "22415815-6910089": "410153553"
+  },
+  "description": "Science sample excludes earlier search fields. Positive control samples are for known-planet recovery only.",
+  "files": {
+    "me_allocation.py": "e4eca14c845ae232e55f78ab35c8cdcd0cb053f5490bd3b110c53ef5fc62ac13",
+    "me_fetch.py": "6b665d3566d848fe1784eaea112727370fe71b8bb50fde8971749da4424f88c6",
+    "me_meta.py": "3f915dffe50644db6462e8b6ec8178a319280048e7eb16004224df0df7599dfc",
+    "me_plan.py": "bc0a95032362438c570bba832988aa7e37e0a1ecddd57283b5885ab85259aa08",
+    "me_roster.py": "3801d8ac281cd21148583d6a78aa264a818a3c042bad5032a57c3a481e056dc8",
+    "me_tic.py": "30a798f307357740d8b0fc45ed5168c01d007891c06cf7109e22a0bdc55df7b5",
+    "mearth/catalog_hits.csv": "fb89cd63ee62bf0ecd8dda2a4bd359dab3de74dcf3c50859f76ad6f9f0d53c6f",
+    "mearth/catalog_refs.json": "84fbc60a1b7bc66b0276a556349b0ff86b7921619c574200bb15dd9bf46b7b1e",
+    "mearth/component_pairs.csv": "61ff74f0e5e89bbc5b749691b87bf47053a295d17abe60b6902a941275564349",
+    "mearth/drops.csv": "5c65f310111a06ae55e6cb5772af27c3a07a15243d0a1445f811514899087eb5",
+    "mearth/links.csv.gz": "83d6962ef93aab736e6b57d149c1c670a00ed48db43866056979700ac924e735",
+    "mearth/n.json": "163dbb6669bc8c789f5699a49f9b6ed1040ecbc6e5e00886959a724a7b4cd779",
+    "mearth/planets.csv": "633c081eacf4e690028d5e9be5f7e6d62ca4719377b4b2237052d4f8515a36a1",
+    "mearth/qualified.csv.gz": "833348e6dfca831cb701ebcca431216a56424fce86ff8e2f1f22cd18ddba2a41",
+    "mearth/readme.json": "5d7151b9ae511dfa20c30a88dbe1823c7a58c6e3bdf4c394fdce3e72866cf37e",
+    "mearth/s.json": "8687cf17743847bb73ce7b6cacec929d335c480e31280a6e053fc123530c7ab5",
+    "mearth/selection.json": "df5def2eece6549024f40829ce780345fbc676a26edd2c6a72db55bc2ebde24e",
+    "mearth/stars.csv.gz": "373a934c8b30c94c7361b423c5dd1a89a1a6478739b69e199525b1324d904c55",
+    "mearth/tic.csv.gz": "68ed1704101b73eb3138ec7a29497218ad03a632f760b84660d8adfcb956f0ec",
+    "mearth/tic.json": "233468c732fe5da22c74150074856e0af751d195961fb9d44308f60aabf04fbf"
+  },
+  "final_k2": "84da682c1008a78644954fb5d6f7a44454a3a342e3e053c3bc49b2e00a923dbc",
+  "holdout": "All TESS data, including 2-minute and full-frame measurements. Other ground, space, and velocity archives require their own overlap review and a timestamped forecast. No test observations in scope here.",
+  "known_hosts": 16,
+  "metadata_guard": "TIC coordinate history supplemented by exact TIC ID exclusion. Sky matches use 300 arcsec plus proper motion allowances. Extra final check zero matches to K2 design/nearby/sample.csv.",
+  "prior_tic_sky": "39a7c6836bd2a9c679e68949c079c4192a7b5e5ce0c6e9c79968088f10e4bc6c",
+  "products": 327,
+  "rows": 1898895,
+  "scope": [
+    "Fetch only exact MEarth-North 2011\u201322 and MEarth-South 2014\u201322 point-source table links listed in links.csv.gz. No complete survey tarball, comparison light curves, image charts or whole-site common mode.",
+    "Use BJD TDB as supplied by DR11. Primary timing search uses unflagged F=0 measurements outside realtime R>0 triggers. Alternative sensitivity checks and control recovery may report triggered measurements separately.",
+    "Known LHS 1140 b,c and LHS 3844 b positive control stars are strictly excluded from candidate search. Use both flux signs with identical windows and quality cuts.",
+    "Any close MEarth fields are discovery together and count as a shared TESS validation footprint. Archive overlap exceeds independence whenever the same photons, reductions or stars are involved.",
+    "MEarth search is exploratory, including detrending and trial thresholds. Any test requires a separate locked BJD TDB timing distribution, independent observations, decision rules and raw checksums. No novelty or validation implied."
+  ],
+  "stage": "MEarth DR11 only, prior to any survey photometry",
+  "stars": 191,
+  "utc": "2026-12-14T00:45:23.311125+00:00"
+}
