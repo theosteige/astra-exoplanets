@@ -1,0 +1,87 @@
+{
+  "description": "Measured PA-dependent companion detection completeness for EPIC 211904757 / TIC 175264879 from same-exposure UKIRT WFCAM Cam 3 K-band PSF reconstruction (w20160122_02084_sf_st.fit[3]). Ready for direct interpolation in orbital simulations.",
+  "target": {
+    "epic": 211904757,
+    "tic": 175264879,
+    "gaia_dr4_source_id": 660995883467817472,
+    "ra_j2017_5_deg": 130.1467108207,
+    "dec_j2017_5_deg": 18.796492302,
+    "parallax_mas": 12.59034,
+    "distance_pc": 79.426,
+    "K_mag_2mass": 11.249,
+    "K_mag_err_2mass": 0.016
+  },
+  "observation": {
+    "telescope": "UKIRT",
+    "instrument": "WFCAM",
+    "camera": 3,
+    "detector": "RSC Hawaii 2 (RSC:H2:76)",
+    "filter": "K (WFCAM Mauna Kea K, ~2.20 um)",
+    "parent_frame": "w20160122_02084_sf_st.fit[3]",
+    "obsnum": 2084,
+    "mjd_obs_utc": 57409.453403,
+    "epoch_jyear_tcb": 2016.05737,
+    "exptime_per_frame_s": 5.0,
+    "njitter": 2,
+    "nustep": 4,
+    "local_pixel_scale_arcsec": 0.20158,
+    "local_jacobian_arcsec_per_pix": [
+      [
+        -0.0010476264214218977,
+        0.2014128391274308
+      ],
+      [
+        -0.20174329414714975,
+        6.937189382938413e-05
+      ]
+    ],
+    "predicted_psf_fwhm_arcsec": 0.8222
+  },
+  "grid": {
+    "sep_arcsec": [
+      0.25,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0
+    ],
+    "pa_deg_east_of_north": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      180.0,
+      210.0,
+      240.0,
+      270.0,
+      300.0,
+      330.0
+    ],
+    "delta_K_mag": [
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0
+    ],
+    "n_rows": 1056,
+    "recommended_primary_column": "comp_pa_cons",
+    "conservative_all8_column": "comp_pa_all8",
+    "moderate_3sig_column": "comp_pa_3sig",
+    "clean_audit_sensitivity_column": "comp_pa_clean_aud",
+    "interpolation_guidance": "Linearly interpolate comp_pa_cons in (sep_arcsec, delta_K) and periodically in pa_deg (mod 360 deg). Set completeness=0 for sep < 0.25 arcsec or delta_K > 5.0 mag unless combined with wider-field UKIRT/CFHT limits."
+  },
+  "protocol_lock_sha256": "b1d23f3c1376be591611039178d98885b33cf2f0ed923240722558bc52c5461f",
+  "epistemic_caveat": "Target image was previously inspected in ./image211/ and ./long211/; characterization only, no blind discovery claim."
+}
