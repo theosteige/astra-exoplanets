@@ -1,0 +1,1640 @@
+{
+  "utc": "2026-12-14T00:11:34.237242+00:00",
+  "times": "BKJD = BJD_TDB - 2454833. The btjd key is a generic day field.",
+  "files": {
+    "src/kepler_catalogs.py": "eba8b221c90e79f2c36b3cea5868709f1223177e026fe9efcda914a1af98a07d",
+    "src/kepler_design.py": "aa53b3db45c4b0aa1585cb719353bff9d1500f8a82455893bf24d0b803cceed6",
+    "src/kepler_get.py": "a7be1abb385daa02820612a64480c11fc248068a23bfe8b04ab565b2fa5a2edc",
+    "src/kepler_search.py": "f9b7fad86d267d196fe6d0d4d7995ed039f3af3c1e98c1d85082c05ec72cbdeb",
+    "src/kepler_review.py": "950c39d321456348dcbaab4f9dc9d560ca733866a087699f4f133bb95d6b14f0",
+    "src/kepler_test.py": "7bd9f13b0658a25897fffe2f1521fcc447917e4b5a30dce97e83833063349db7",
+    "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "src/cut_compare.py": "aedb93b4f41a271b0f21410b3ef1b5a798941caed2936f5822351023a264fa7f",
+    "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+    "src/local_clock.py": "1e3722ffd0753b1286a8cc5c76b25113dd52fb0ca18dddd2f0de31efc169cc49",
+    "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "src/mixed_search.py": "602940925432faff27d3c016832db776146d224a535d7c542b9b7df78098172c",
+    "src/sequences.cpp": "b850418f010031c13cba65f9fbf2a7622e883b476caa60e88b9dd63d5de5a28a",
+    "kepler/allocation.json": "40fc23d0ea178ca199bd585d90603ee3c7f44977c52fb6ad6ba4a376177d75f8",
+    "kepler/test.md": "3a3ed9d8194cc39e8d6162b36a0b79105bbda73a821bd233cb3fb4be05acf6b9",
+    "kepler/third/8454132/dip/input.json": "9333f8f2b375f9055358efb501cb80dcf9310e08369e5d69ca211cce46ea7ce2",
+    "kepler/third/8454132/dip/primary.json": "1cd2aa50ff7e14b6b6bf2c8bd349be160ca2ae783ca72781260f0a30784f895b",
+    "kepler/third/8454132/dip/sap.json": "501a6e670a54c250e34261347419f9095de9bb35129f2be9d041935ea466d15e",
+    "kepler/third/8454132/dip/short.json": "5fdf9b167a3c75727232402429a0aab17a495caf1a102adf88fc8451b98a30dd",
+    "kepler/third/8454132/dip/draws.csv": "2cec5200b7df1208397823268d961e84869de3ef2014a0f723c1c0678dbfe82d",
+    "kepler/third/8454132/dip/events.csv": "50dc3f3f2541f063fa70e56a62f1ee697be44fbab9a5780490fd4aba66d1fb5e",
+    "kepler/third/8454132/bright/input.json": "f6558e9390119481acd4ea4903f31db70e7b262697836d4db463fb35803d5699",
+    "kepler/third/8454132/bright/primary.json": "d6df9fb6b7e012dd8fdde6af4e41430138298de43e8f1b34dd81576a9a51e7bc",
+    "kepler/third/8454132/bright/draws.csv": "1e1c1d3225dbaf741bd10ad586eecd19aee55951ece9712e010a50dc6edb4be5",
+    "kepler/third/8454132/bright/events.csv": "60c195e761bf902c1acb0d1b1389cd204d33287f056f71a99b333b5e922659c9",
+    "kepler/third/6109501/dip/input.json": "f6e807f4ece8de1c279d89f002835041e802363b939419b4aa73e9787a24b8b3",
+    "kepler/third/6109501/dip/primary.json": "5c78a561974b34be5c9daf866105c24edd56d621de89bdb6ce6d33a39b110fe4",
+    "kepler/third/6109501/dip/sap.json": "043d7aac8c1d8968360ae29e98a94dee245d308dc69e44ffd4b3e09f5a83a501",
+    "kepler/third/6109501/dip/short.json": "75cfdf18fdbb4e183cae3a9b597885ac736c4d1518e10932cbbfce2bafa625e4",
+    "kepler/third/6109501/dip/draws.csv": "5ef35648ae6b97a5c84d29f131d8085563c9b32bab220661ca1e04cf64cd470b",
+    "kepler/third/6109501/dip/events.csv": "dd922213942693c4147f455f3cb205b3ec48d5f9c6334167bcf48393b7697b0d",
+    "kepler/third/6109501/bright/input.json": "70852ee7e0dfe4f9eb1f4c9dc52be95454999f86792a09538fa1abcf1dd37882",
+    "kepler/third/6109501/bright/primary.json": "60db76ab8d011f90defd5cfbaa57dbd5c5d1f567f12d906e597b459fc216cab2",
+    "kepler/third/6109501/bright/draws.csv": "b9f8abf8ccb5ac303cae243be68112953f3237f33e28d8390ef04a7b8a0ca9eb",
+    "kepler/third/6109501/bright/events.csv": "1c4885338df6cb457757d8e3eb6d8167b0cb1723512ea8ee0f2a3ef8f0777676",
+    "kepler/third/11020631/dip/input.json": "fcc7beb1c7a9bcc14cf5ff252cf25416b2c2b59b9f4297a1d736328a5c8d521c",
+    "kepler/third/11020631/dip/primary.json": "29e163440e9240a0166e263164764ec17f81c2a69421d0add7ee546bbbd112c0",
+    "kepler/third/11020631/dip/sap.json": "1b3c84e277ecf854a3c9188f48735fc860cd7f376b54032bdf32ff0665dd4d9c",
+    "kepler/third/11020631/dip/short.json": "593b949f51b9e36edee86515186283202d8301bea2e365e6adb9497ae5ae29b3",
+    "kepler/third/11020631/dip/draws.csv": "8ffb1da195d548826d541eb2e0c14d3b0cbc1b4ab5cca01976da8edbe3dbf9c3",
+    "kepler/third/11020631/dip/events.csv": "6f93b3d8c53c560f2443c5f3ce621088d196f9fe8604c996477614aea455de42",
+    "kepler/third/11020631/bright/input.json": "34bccb89cfb25e50384e70bf86dcdeba07ed754bdec4a0d50af216f90bb2f238",
+    "kepler/third/11020631/bright/primary.json": "c224b8b6cc1ee3177aeb497ac1ac056a2d8f6d00d11f31d4f1684707abd401c0",
+    "kepler/third/11020631/bright/draws.csv": "01ddd0435e165aebf42f47ff1707546079140c685394a836f155372f12ce7830",
+    "kepler/third/11020631/bright/events.csv": "29777375e1359af013ee05603bba51c88ab2f16156599e2bfe7b94e7fb0a4168",
+    "kepler/third/11515196/dip/input.json": "505ed4eb5c68cc20bd92d53164eed89d1cbb1b35a0ebfdc91900dc7ea3a31518",
+    "kepler/third/11515196/dip/primary.json": "cb0750c52cfd265e16e6ec33eb0cba869416481684e0173b7497bf1a5f10976e",
+    "kepler/third/11515196/dip/sap.json": "0652693d84d522f15e71b640e0ffe26c3d292ceccd3315378c208065dd3a5a2d",
+    "kepler/third/11515196/dip/short.json": "48bbf58dbf56d3c5eda21f38616d1462bcbbce672316da73534a70b32d794797",
+    "kepler/third/11515196/dip/draws.csv": "d7d4f118c98babd12581258d543f47d94924317054cbf396d200782e68b191ec",
+    "kepler/third/11515196/dip/events.csv": "40ca93e1158f8f7cf5ab4911e865d968f7e259c6c9c9a7b7e65db7cf797bb7e9",
+    "kepler/third/11515196/bright/input.json": "f60e654cf717799170b9f732d6e04baacf688468421da7f3f93c94ce435d3858",
+    "kepler/third/11515196/bright/primary.json": "5736db84d9778d4fa0447edcf38a892c790938e964dd9c35fac8e417c6ca6ec1",
+    "kepler/third/11515196/bright/draws.csv": "8ab032369af67fc9909034f2e0d94103cde755070c40ad40b686b4ffa82d78c1",
+    "kepler/third/11515196/bright/events.csv": "e5aa699e1c04cf2f97636217b6471aa9a0f40ed45268c22bcbd398a6682116a5",
+    "kepler/third/11093009/dip/input.json": "0a65d7b12a2c92f2facb41f7ec57bc4a2d03b44b2b6e0289396a4366848ef1ae",
+    "kepler/third/11093009/dip/primary.json": "4f89b43664e6c4319d5592a3857a33013d4724058f5f3ec32a7ac9de9559d006",
+    "kepler/third/11093009/dip/sap.json": "85f9e8d1f86858f8a56c9ba8aa10abd57682bcfe02c7799867d129e7bbd25041",
+    "kepler/third/11093009/dip/short.json": "c91dc83f0a2bba50e7607b2320fbee157aa993681d52655a1a39b9110139a639",
+    "kepler/third/11093009/dip/draws.csv": "114ab07f5bb3c3d081f51e197563cfcca5c2b1363a763bada27da460fe4e2f84",
+    "kepler/third/11093009/dip/events.csv": "f3a0b99b48c8960956caa3e437c0930203a75d8e508473035b0067bf39bb8a93",
+    "kepler/third/11093009/bright/input.json": "3c3ec3c14e30c304e513ac2e24d855b76deffe122ed680edf96e1d6a4a8df4f7",
+    "kepler/third/11093009/bright/primary.json": "0f13114262939e4adf361a28e47642aeab740cf16786c630cb12d1e6c17d77cf",
+    "kepler/third/11093009/bright/draws.csv": "765ed717d6c9755d871cb64089803a70dbeb568ad044871c6858149cfac271f2",
+    "kepler/third/11093009/bright/events.csv": "6df05bb2bdf1427c3a7f37787dd45315193aff39b41a623e2d3f7af3913e9a58",
+    "kepler/third/8161771/dip/input.json": "8d0b4b0b2e27a45a6c21890c1317fb893ba1dfe7312e364b94328fe514cf8c9e",
+    "kepler/third/8161771/dip/primary.json": "aa10dfe8d07ec94743029e00bd580d2e62b0dffedd095b827f8b400d4b7d3a3c",
+    "kepler/third/8161771/dip/sap.json": "57763aedd91db876e0c5d89fa7cf00f470b5665fa9ffd53a31ef871afb5e6874",
+    "kepler/third/8161771/dip/short.json": "4a5abea348f1b3d327adf9a8e540ff2cee76985fb5e727150b9adb57c6de266a",
+    "kepler/third/8161771/dip/draws.csv": "40f310d510d77042e3109acbdb83b64ff0bc75c52371f4962dfa617e79f618ec",
+    "kepler/third/8161771/dip/events.csv": "d27b204a8ad472dc487e7e08bd5e8b0d87cdc12cf3e8382456632ba5cb8af94f",
+    "kepler/third/8161771/bright/input.json": "a7a696fc87dc5d5fc49ad363f82a968250a5f03398706a5c7fb0e8a3c7edd0ed",
+    "kepler/third/8161771/bright/primary.json": "a965db7bb93986641a141ef509192a615059cb0551f4c1cb73fdf6f9cbe4267d",
+    "kepler/third/8161771/bright/draws.csv": "44afacbf34bd3337e09837d000d364e09319d3299308c56ae2f48efbdd778f64",
+    "kepler/third/8161771/bright/events.csv": "8409a770c057c99652ee5bde481d456efb59de00746109dc3d387136f2bd28cb",
+    "kepler/third/3630259/dip/input.json": "821f407a07591678a28022c8ac77c29a7f91b04e78e6b9027dcb1a45e0172bbc",
+    "kepler/third/3630259/dip/primary.json": "9f08344b7c7d986c53489152b022f4376d5ff578389b0b0701308fc6697632d3",
+    "kepler/third/3630259/dip/sap.json": "c656feadd8dcc2b11c6de6c1fec7e3e742cdda214821070b95a396912b2a484e",
+    "kepler/third/3630259/dip/short.json": "0bb2c6fc3bef29178a95f8829cd0a4f6236cddd9f4319340de019c7ab730f0f9",
+    "kepler/third/3630259/dip/draws.csv": "8128401e1bbd093914084d9e542a7ca0f1ca3e0ed96a75896fb9e7495639fb96",
+    "kepler/third/3630259/dip/events.csv": "87f7fab6507455332d661ba90433c34fdf4bee219fdbc4ffa6c1582ba2d5561e",
+    "kepler/third/3630259/bright/input.json": "4c2fda07695c2ea0399fd84129a5c4555f64ae38ba9c3f5252d112d695bb89bb",
+    "kepler/third/3630259/bright/primary.json": "7f8a639ff1324fa52a3b80de1a2fad83d82fef27fd16dceeb028de53f4f5688f",
+    "kepler/third/3630259/bright/draws.csv": "7b965f48812877680d445e4ee69dcaf98f9b6a362e61387994e6b1a81829464e",
+    "kepler/third/3630259/bright/events.csv": "0dcf963f748cda37887a4c54b95a05b8a88f276d3a0db9eeaae2677c1d7d928f",
+    "kepler/third/11610213/dip/input.json": "216fd77d68b343a7fe21f97bd2bf77f7ef4057dd736bed2cca0dbd988fdacf8a",
+    "kepler/third/11610213/dip/primary.json": "3dfb6579e80fd32c2eeb94cd8355fc9f619d969f7ad379a7d9ef625ca8306434",
+    "kepler/third/11610213/dip/sap.json": "12ceebf06667d8022f10b38739a38f183a4a5010ccd61418c4ebf04f49d0b589",
+    "kepler/third/11610213/dip/short.json": "8879feceecc942513d330191cdcea62b3b65b85ce483bd95e01e5e72fab49595",
+    "kepler/third/11610213/dip/draws.csv": "d2cea0d6889af8d57f072267e7e58170443a76dfc572b8a4d3083539a039c468",
+    "kepler/third/11610213/dip/events.csv": "ad3a25bf885bbfad6b7623650f20c735ca1f5cb2169822f964e41abeb15fe79c",
+    "kepler/third/11610213/bright/input.json": "a8853de8cd93431bea725a46839c5a1ca76f3fd40b3d391c89e495ed4ffe10b3",
+    "kepler/third/11610213/bright/primary.json": "ebdc64c284b7c548b1f0c540f7933860f3a9848e84c160cbbbe05a79f850860b",
+    "kepler/third/11610213/bright/draws.csv": "d5923e745bfc0051ca104576a2c68ad38e2e3ab8c0003b565e4c0054b55a4d91",
+    "kepler/third/11610213/bright/events.csv": "0fd8b65bf11d42f5f1c30465c166a7993c4b11c2b298a99eadd44acbc18c467e",
+    "kepler/third/5112117/dip/input.json": "198d9ff5066a063f3395dfc8bf1bd6626dd2dba98dd7a08640f73362e2df0810",
+    "kepler/third/5112117/dip/primary.json": "955f79e945f7b923b780b2ea38df09a4c03e5d1ec07d8508bc16f249e41c7cf4",
+    "kepler/third/5112117/dip/sap.json": "9914efebf62c424e01185c4f87d1cdb085281d58f4df9bbf302115f219e66ded",
+    "kepler/third/5112117/dip/short.json": "17593b13fcf3236abeb555fffcb3d2d80ecfedf8501971cf110a5bee71d513ed",
+    "kepler/third/5112117/dip/draws.csv": "27ffc85caa31308c3749f2115af8a64a06bdd06de4fcfd90ebd0cffa52c9feb3",
+    "kepler/third/5112117/dip/events.csv": "16d17e47c2999c1ff1dd1b98156a8ce97a53f45998fb53e52a9398a28662fdc4",
+    "kepler/third/5112117/bright/input.json": "20f4dd45a788078928138fc82c6fd459b10cd9e8eda577ed449c3dae64634081",
+    "kepler/third/5112117/bright/primary.json": "ca863266a383a02fd51565542c4599ef84464ce9c5d3e1a33f843bb4ad269fa9",
+    "kepler/third/5112117/bright/draws.csv": "575c0616caf1693db83919116bdcbc150b7104625ec699e6679baf4418926ca4",
+    "kepler/third/5112117/bright/events.csv": "4734cb77de186a7ff112c5640a52c95d605b0efba2cbb8bffebd18cd64eecbee",
+    "kepler/third/8827784/dip/input.json": "89272c01dbe00c06fb0724ae8312a06dc185846e57f0522e402a2c790b94b3ba",
+    "kepler/third/8827784/dip/primary.json": "a97d2f6537459dc5ec2b62b677ec8387089ffb5ca6a7fdd484cdb12748377ef8",
+    "kepler/third/8827784/dip/sap.json": "042c270db7b955ffefff2f849575c138b367b0f785775a420d99a51cde0f228d",
+    "kepler/third/8827784/dip/short.json": "2b670484d79628ccdb4af0bb5d098a9477345db3a0e3a0f36855961d46b955cf",
+    "kepler/third/8827784/dip/draws.csv": "4b94aada3cfa772ca63c09dbde4402262c7800fb861ab8056f51e5c2fe81b4e0",
+    "kepler/third/8827784/dip/events.csv": "f1aaeaaa679a5273bb0c876f765a9ccd9001d220f699df616630a4515962495d",
+    "kepler/third/8827784/bright/input.json": "a6719592beccc8196c8072a9eea713ac71032039e7d462c1d6611174efd4816a",
+    "kepler/third/8827784/bright/primary.json": "fcf61fdbf2883d1011e2d784aedc8f4f9f3013445df08c7df6448b35f5e21b45",
+    "kepler/third/8827784/bright/draws.csv": "c151df7b303644b90e10a75662b986725cdc8a7b474020b6964215933dbd4d99",
+    "kepler/third/8827784/bright/events.csv": "7df30b6210ce574b94bfd078420a1ed9ac675c2c72c91c9993b7de6ccce33ee2",
+    "kepler/third/11403355/dip/input.json": "6430f6191ea2f1cdbb37b26b229ecd57f35516fba29f9c7bbc74cb296c864e99",
+    "kepler/third/11403355/dip/primary.json": "55aa06c3bd98f30ebfcd81e894dcc20a62c6dd0e0ca188727cdf2b1dff320d11",
+    "kepler/third/11403355/dip/sap.json": "e834ffa1bfe27fa99df3a7d5a6f7e349d010e94a056d3b076faf1d65efe2b940",
+    "kepler/third/11403355/dip/short.json": "450b71648444f0860aec2578e2f44a04583e2f6f8bd1397cf0329121657ad425",
+    "kepler/third/11403355/dip/draws.csv": "0077ee2c8968b0718de16516a0af27669dfdec57fe01133bc9b5aa5a7361e4f2",
+    "kepler/third/11403355/dip/events.csv": "60add8addcbbdf93d6d1925c75cfeb1c34fe2919141249c3136be73643187bb1",
+    "kepler/third/11403355/bright/input.json": "ff27c4910f2806e93e00b528ac6e1d54fa05451f88de4d0a5ca60cbcd7c7fc68",
+    "kepler/third/11403355/bright/primary.json": "6d4e27e62c331a6aa1b56ec16ae0a6d2bc19e5e9e5bf7696a516616f32972c0b",
+    "kepler/third/11403355/bright/draws.csv": "985148fe35fdbdc78385d7cd273402d67c2ce87b7a78d89c9fd450e7da66d458",
+    "kepler/third/11403355/bright/events.csv": "1a015df25af2bf976786b4dee69b066e319416593765c2e18a72a1e13c62ec15",
+    "kepler/third/9874337/dip/input.json": "abb27b802f149368c9045580e180672c2c52ca654411d4de6ad257857cc2a698",
+    "kepler/third/9874337/dip/primary.json": "370edf07c1cd76852ced25e9bfdf89a7969cf636ab4734c715145af2da68181a",
+    "kepler/third/9874337/dip/sap.json": "71806d978e06e2a7b9454172d25b314101db1e98b0de139dff2bf3fec2875a90",
+    "kepler/third/9874337/dip/short.json": "edf031e47c9b4fde2160a1306984ac5530fbe8540416bb68eb9a63a68ec7c8fe",
+    "kepler/third/9874337/dip/draws.csv": "06bd9b731f7f0a80a3a40e784e8dcca17972632873bbaf89838be65548d193c6",
+    "kepler/third/9874337/dip/events.csv": "36e57a64c369cae205c7b6ea76664a32fca42076f0af57173fcb4a01f9055987",
+    "kepler/third/9874337/bright/input.json": "bbb6d7e693c19bebc60744c355e44c9eabca5f6601ab2b73b30d9f2c897b416b",
+    "kepler/third/9874337/bright/primary.json": "e15711b5a05b117e9918d521b61c8f91492d06253370b94833c535d3ab28b6d2",
+    "kepler/third/9874337/bright/draws.csv": "9835165a7d4688cb62f502a032d84e9ef7acaa7fdff96c138f2955a6126f8f14",
+    "kepler/third/9874337/bright/events.csv": "28d27ad491da6d472ce7ac8ff895627a81359a479df72851c739511af0d8749b",
+    "kepler/third/10579525/dip/input.json": "4eefbbf8a4cbce179d0516cc97d0f51f625b8163f9d24c619dc0c8750e256f65",
+    "kepler/third/10579525/dip/primary.json": "be3f45d1e1070f5f36c3a0ab6b9e5c2cfae5725a421734983de01274ac79cdbc",
+    "kepler/third/10579525/dip/sap.json": "76419434fbf32ea7c4c73557f84d50090422ee86392dfbc58f0c9830daa31864",
+    "kepler/third/10579525/dip/short.json": "fd53313d407aca35daa28cfb8c8716f3b17f6b894a8781cec811fe03f2c25f68",
+    "kepler/third/10579525/dip/draws.csv": "1e5a5bfd67837bd261bd8b58a6921bf75170fb01d367db4b9b59f474479e29cc",
+    "kepler/third/10579525/dip/events.csv": "0a6b172e4fb2be5915af9e9c966e7a94cda5f1aa6c9cee01f962c4db8d19bfd4",
+    "kepler/third/10579525/bright/input.json": "82ec43a734bb2fe0430513df7cf2e882b46984c9304aca763c11cf88f53a0a31",
+    "kepler/third/10579525/bright/primary.json": "2bd06d9e18b92cbd58d37c378bace0931f9ac8196dd543e9ee76ad68647536d4",
+    "kepler/third/10579525/bright/draws.csv": "e67bce2ed68464cc9545cbbe559723c0178eb430b05fbfe0f6a5a67c1dc5f3d4",
+    "kepler/third/10579525/bright/events.csv": "8ad02ca935e442bd144ec0ee122257fb95f930ac9fdf1aaf923899cb94c2b3be",
+    "kepler/third/12062354/dip/input.json": "f1c5b37dae3fa413bc4a120c11d87561c0fa30857e28c9550dbf73dce3a4f8e1",
+    "kepler/third/12062354/dip/primary.json": "61e2334f5a16995e20f8eed06fad4d7f3bc0ade0520e7c5874f592de99d9c264",
+    "kepler/third/12062354/dip/sap.json": "ec22823a1818782e712e5a5fe41768360dc9ab1c72ede64eeb21b4203d39f753",
+    "kepler/third/12062354/dip/short.json": "12d42381b2bd5ca753962b63feb0791f4751ca2119a24d689ed96f9ff3d61fc3",
+    "kepler/third/12062354/dip/draws.csv": "546be8d1bf6b2b41ba3b9a205b4d23a8d33c979697a6bdfcc9bd0a0d0ee3d9bf",
+    "kepler/third/12062354/dip/events.csv": "2a09194667bf7a54a1f586627a6294bf468ace49a3231480fcc5e3038540bd05",
+    "kepler/third/12062354/bright/input.json": "7544f24312e3a1a9187c2239473111f665458ede8c83bd339c06548e6b80a706",
+    "kepler/third/12062354/bright/primary.json": "c75a738e78a11b44f0dad8a38f379f74c34cd3090b6a121603623d4e7702d2bb",
+    "kepler/third/12062354/bright/draws.csv": "a9614f7d85b283cbd0ac23bf939c6d30ce72fbad67b49ae251b5ce8dfacaa722",
+    "kepler/third/12062354/bright/events.csv": "a21b82107ad5e32a6e1d05dafd0132c4d3f7cdb6a0dafd720786cee93b316fa4",
+    "kepler/third/7385913/dip/input.json": "0bca4f9b2f19ea83b82ed784818b4ba4e3c7266368298e3eb56987d0a438db3b",
+    "kepler/third/7385913/dip/primary.json": "4a9e43f363cda2aa2a66aa10a7aee58590adccddd6fc3a1685a1aa3fedc32821",
+    "kepler/third/7385913/dip/sap.json": "8d4a2ab2462fb8f7a88072f5e46c041dbb9c055573cb184f6155aee64b42123d",
+    "kepler/third/7385913/dip/short.json": "ff02e528a10f81f65fb95c1c9a9ed7bba959afa4de2d90ef9f8a29f296a63ad1",
+    "kepler/third/7385913/dip/draws.csv": "9125d7b161216bcf2b2b6ee9eb7dfec087b5f29a87d1f5fdd2fee8c6ff0be639",
+    "kepler/third/7385913/dip/events.csv": "980a4d87fe942a95ddf9e52188a7dccd53cb6398c450010d196e5aa07f622178",
+    "kepler/third/7385913/bright/input.json": "36a689a01ef5d18527ff88e282576450a7e43e357a50e640c1eb352294519f88",
+    "kepler/third/7385913/bright/primary.json": "b33f5c21f10ffed4efa9f93385e7ea5695a0197a3ea704dbf0897d207fd7e34c",
+    "kepler/third/7385913/bright/draws.csv": "0769f612d5e1158577a22038cc4f8bdbf9a1179173faffeed5e12e83243c12c6",
+    "kepler/third/7385913/bright/events.csv": "c19093fc192b73a43684ec3a1ba0b015555f09e9268e2528f86e7d2818c80182",
+    "kepler/third/10134582/dip/input.json": "ff3c13f91ece6663c47038a97c874d3e1a0701ef066a995b5dbfe3ede33e1259",
+    "kepler/third/10134582/dip/primary.json": "0fb478e88928120f72735e280c158cf094445f02f61840db78d176ca959cd819",
+    "kepler/third/10134582/dip/sap.json": "970cda88e5b3ad9ab1244e03eeac8e93ee033a5cc9ed2cc0d4c459f838121155",
+    "kepler/third/10134582/dip/short.json": "d64995d799f1d849f9a260f782e6898ce1cf5ac3f6ea72f09690a4423ecd4787",
+    "kepler/third/10134582/dip/draws.csv": "8b5bd6d2b4a0a24fdf88102ab327e2c3f5ef88024a9eff3a19b5f91cec5777e0",
+    "kepler/third/10134582/dip/events.csv": "1e56ab9b498374accc96ffe2b9566c357e46097197e6a28380c14539c3a3fa46",
+    "kepler/third/10134582/bright/input.json": "0f89935b51ffa5619de6f812f8801dfb53f5160a23ef76ed69d7197d560fd9db",
+    "kepler/third/10134582/bright/primary.json": "30045a0a3fb0c9b55f9c928942bc9ed249dfc33479fb774ffaf9bb8f51968952",
+    "kepler/third/10134582/bright/draws.csv": "112ae2d86ab8aaff3e44c8952d757f25791da7af45aa57dd99f0bf4ceeaf766d",
+    "kepler/third/10134582/bright/events.csv": "475dce6399a4d2107348b7cf7d8220cc9f8375dd14760e628a61bb8ba3a6920b",
+    "kepler/third/12349560/dip/input.json": "dc6399bbc21e6c85aa0d893d40a790532e5ee98e2a8c929dfbc3da045bc8d14e",
+    "kepler/third/12349560/dip/primary.json": "20524c929af401c34f9e414160597e3ed4d41db5411bf132f88834327b049399",
+    "kepler/third/12349560/dip/sap.json": "e7b8c2e9ab0e343eb6aa64f4588a2d6875f313699f9c66fe9b8ea2e3df95c54a",
+    "kepler/third/12349560/dip/short.json": "204a5fb7da68ebec3299d2f6189934b46cd92cdd9874877f8f9046485357120a",
+    "kepler/third/12349560/dip/draws.csv": "f4a1aacb7a05f60829506d74221d065b7706441447525829efb114f20d8ec88c",
+    "kepler/third/12349560/dip/events.csv": "5273adf50f8083ae47494b2d8f9102193d987c0727f06ec6a3b74978f81528be",
+    "kepler/third/12349560/bright/input.json": "3ab1b712e8f855b5aea293a6108b7b3700cad5ad14ee8309ebbeb6011f201cac",
+    "kepler/third/12349560/bright/primary.json": "c145f9b3f7ae93ff26e330bb722843138118067da6bd552bf1e5216578786bf5",
+    "kepler/third/12349560/bright/draws.csv": "e69e8d6959bb3e6812732b659feeddcd16bed8baf6095059105b0ccdea8877df",
+    "kepler/third/12349560/bright/events.csv": "64d5a0fa4b785f530aeda4ec6bd9b45ff9c058896f84ebfbed77fd9e8b54de03",
+    "kepler/third/10135473/dip/input.json": "599ba9523e032823a122b844c23a5b723f21e5e1d215b444ae70adb3f468f52e",
+    "kepler/third/10135473/dip/primary.json": "c18fa76d0fc0ab5e72b45e770b6af9af61a78cc4430506433cb28abdf88b1ffa",
+    "kepler/third/10135473/dip/sap.json": "553e12d5de1d85224c9ee13976a0ebc9e6d4279d35f8f4104d66d5e26a1fd6f9",
+    "kepler/third/10135473/dip/short.json": "27fb6a747d5f51bb71141fac62f942fc1deb93b5f05073f58df6d57555f8224b",
+    "kepler/third/10135473/dip/draws.csv": "73065f5051d110f4e3d312e6ceef1d1ec44c94663fcca41d2938977044e17bde",
+    "kepler/third/10135473/dip/events.csv": "d3229a02da814ef5b40afcd56cdd296dc74715f3fccc89c342ed27794f66e612",
+    "kepler/third/10135473/bright/input.json": "1270c1b8eb62b3c359b2f4cdd86266be229681ef88d4276e25ca7fdd8273e1a6",
+    "kepler/third/10135473/bright/primary.json": "1532103cd576dfa9f4e6ec03f047c58b00f16e80efa8ab7d131da58c78620d38",
+    "kepler/third/10135473/bright/draws.csv": "0fc8d62d5270edf00f6331fbb25541962b7e037528af5316d56c8c8334ad0d7c",
+    "kepler/third/10135473/bright/events.csv": "f1d1cd2ca52252de9e72136f19ece0eb9c121e6ab4ebd07d84ef4b69b9f1d92d",
+    "kepler/third/6071189/dip/input.json": "85874a7aca01cf076de796bc3e2423997807612afe4b3fec2712833c08f543ae",
+    "kepler/third/6071189/dip/primary.json": "5165a4a28d979f6a4838390da0347c42e9412a0eaff9d8c8d1f401ef01672199",
+    "kepler/third/6071189/dip/sap.json": "9c02974f9ef53b348db003616f406f8486ea01bac661d828da07128bd55a3512",
+    "kepler/third/6071189/dip/short.json": "b017070ffd3fd7d158b1a9eb825bd5aeb3f8fcbf10eb33b17badb6502f2bce14",
+    "kepler/third/6071189/dip/draws.csv": "8c3209e30baf1b05efe637b962e8f66f6f9d773878acec82a067dea4e26d4ea6",
+    "kepler/third/6071189/dip/events.csv": "62dc9fb9cb23f5a0549df32c7795f1c89b8a6da70992960ef4bfa0abfdabc782",
+    "kepler/third/6071189/bright/input.json": "592de76410cb05c39429748e1e3351fa1c87a7b5c4644407b735580d378c3c8f",
+    "kepler/third/6071189/bright/primary.json": "3aba2fddd5a8bb958136d7844508fff885cf3b40f0dcefec4721b2bce07f4b33",
+    "kepler/third/6071189/bright/draws.csv": "e60d4705a2046b30a7e947a39b8eeb2f8c09c5e0de06de71196fd693c498c544",
+    "kepler/third/6071189/bright/events.csv": "bb300516bde4948c830d0e555f317984098d1763ab0f437176f304a42e55cdcf",
+    "kepler/third/10118816/dip/input.json": "7af0878603c73bcb4d1eb06e61ddd13b29797ffc840948f8df54ea79179a48e4",
+    "kepler/third/10118816/dip/primary.json": "3ef7a3e5f22403610844040db9b44dadeb2483ca59a73723d4f259782d2ebdd0",
+    "kepler/third/10118816/dip/sap.json": "2e3dba0b77aca1dcd36aeea6d758665219b2cfa28444d894683a0b89e66d1751",
+    "kepler/third/10118816/dip/short.json": "2bec982320195a0fe42af7208ddfac92158875b844181aabad56bedf6942a790",
+    "kepler/third/10118816/dip/draws.csv": "9b0f3b1f649d6ba76d6b3dd4b6a02165a8917024433deab8b404f6bdf44c7f3d",
+    "kepler/third/10118816/dip/events.csv": "9987e39659ea1bc3c7b16365e21caf8122654b0d04aec900502ed9ab53e8d85f",
+    "kepler/third/10118816/bright/input.json": "cbd4b227da3f543d5184d03a4b463fcf93390d1871fbf3b1beb0b7cd50ee9e96",
+    "kepler/third/10118816/bright/primary.json": "e2db0554a86b487696485ae030dcf177481f21282baad493d429abf3650d178b",
+    "kepler/third/10118816/bright/draws.csv": "be75cc80ca422537a7b3673fab8df213ab4bfbf12b0717d82497db4df6de6c49",
+    "kepler/third/10118816/bright/events.csv": "b0fa5e01e3339bb14ac98d5a4fd553aff050bcdc0640bea0b2ca6a0a3f779189",
+    "kepler/third/11623002/dip/input.json": "a5ee99f2603ea1858cad20f7abdefc9e9eb52c39f3a719dd012092377c135619",
+    "kepler/third/11623002/dip/primary.json": "4df8a404686752e96b52dc4dc5a3c39fc9166d1dc23d8e5f0c332742dfc2a797",
+    "kepler/third/11623002/dip/sap.json": "c53ba9e7c3185419b0b536366e0bab83b35c7c7299e6b1476ca3832a6f661c3d",
+    "kepler/third/11623002/dip/short.json": "94326f41fe9f47200abd42b0a6dd710d52566b8901dc7f26ebb79d01050d1cc2",
+    "kepler/third/11623002/dip/draws.csv": "2e00ab3e821f5e15e4a3f5eab94d4e3b35ae7c93c1046a682ebee1bcf6ec313e",
+    "kepler/third/11623002/dip/events.csv": "1cb90462bcf01438339303344ac5a059c43eb2f85504b4958b25d3dc2e979a39",
+    "kepler/third/11623002/bright/input.json": "0ca4853021f6aa9896b38e5bb3cc56afeffbbe7ccd7a56cb75ef530459eb694a",
+    "kepler/third/11623002/bright/primary.json": "c47f8bcefd3109d7dd251eed9d16ad3bb2f0fb1059445ad5f18382401c1b8033",
+    "kepler/third/11623002/bright/draws.csv": "768fbd0decc6b33ad6b7f056f37a01bb00cf079b9574ff7be8e630bd694e485a",
+    "kepler/third/11623002/bright/events.csv": "8e9e84e2e6f42fdfe7dcd62c5ae5112ca0df78bb0e86db702a6785d56820f496",
+    "kepler/third/6751411/dip/input.json": "a8f7a87510e49b6f99b8b583742b1743d8da4b4eb609d1f5a4cc1eadc074cfba",
+    "kepler/third/6751411/dip/primary.json": "13252ee269dfecf280b98cdf88215924ad680f1dee920773a5c8ad8c3ef1c2c4",
+    "kepler/third/6751411/dip/sap.json": "14a96ef2d05f4d54621c31abf43ae2d2c87650e4a2d6a6a9c011536183789ea7",
+    "kepler/third/6751411/dip/short.json": "6fc3b01bf6e50353eb772bed59eb3aa5621d3dce13e7327f380aba1fc350f892",
+    "kepler/third/6751411/dip/draws.csv": "1b5bd9da36b240a4865583feb15e5e3121f75823131f9a99a6a1e7739953ad18",
+    "kepler/third/6751411/dip/events.csv": "b9c8a650877293a49442984239d43d70ddafe06aab77e0444cc3250d78d9ac06",
+    "kepler/third/6751411/bright/input.json": "5de3bdaec0f3c2391bef02be46a790169d8229691a7c2b3d98dcbb9d8d6a355a",
+    "kepler/third/6751411/bright/primary.json": "956569dec1ba845ce6fd9675e35d236c6f95b5e96a5dce409f6f8288b95408b0",
+    "kepler/third/6751411/bright/draws.csv": "3d500aa1992d2e960801ef3d79a7e8e410f1661e1937deb6d3211d70ab2696b1",
+    "kepler/third/6751411/bright/events.csv": "eb2a9169a8b85a98cce029cee1f2f4641edc40bfadc99241e72dff6489025b5f",
+    "kepler/third/3953916/dip/input.json": "b529c85f7b901bf6d98f8e030306c619fdb1f63e7b822d1bad68f1e89bd0e7e0",
+    "kepler/third/3953916/dip/primary.json": "4703b20d536786371b988edc2204be4bc4b737a7e8fbd0a3f39b5d30ac708d4d",
+    "kepler/third/3953916/dip/sap.json": "c683b69adb05e4b13e9d434fa58836b2fbc0bae565365758bfa22d46ddbfb64f",
+    "kepler/third/3953916/dip/short.json": "34e548786a2f3892ffa5d6367514e1496df48bf12b8542a695d4c659e9e99e58",
+    "kepler/third/3953916/dip/draws.csv": "671d99f72cf36cf70aa3446698027f6aadfa258c437f83076a103c9b889d9968",
+    "kepler/third/3953916/dip/events.csv": "6d97311ee350de6fed8eb668861acfb72c61c825ee806a2b32e1b5ac3acb0f46",
+    "kepler/third/3953916/bright/input.json": "0158a8299edb0fb290548043770fe1e0dad933a308f6602f0e712ca797c2c20d",
+    "kepler/third/3953916/bright/primary.json": "55bfbfc571d3c84a7cfeebf9a75bca33cca49979e23434f075885c1c7661cc8c",
+    "kepler/third/3953916/bright/draws.csv": "c47ca88df6bd145b746a17cc22ae659280c8e8a5c7c556a5ad4260eeb719860a",
+    "kepler/third/3953916/bright/events.csv": "6dd76fb2c9369ae11c9fec9889eb56e792b6957938082474f4c09cef5a673398",
+    "kepler/third/12159044/dip/input.json": "f4dc90bda76c213a078fb4d31b51be5a011eac069259f1102f831058d3e218b3",
+    "kepler/third/12159044/dip/primary.json": "0abcbf0e72852ce1facd6de60aaee31198174a7549cb0072a5f535218ca4820a",
+    "kepler/third/12159044/dip/sap.json": "6fae96a39bd06781a8e084e6b37f554cdd202b099b9b146f253bafcfcbfe942a",
+    "kepler/third/12159044/dip/short.json": "55603a44d20e0e1884796e3806e1e5f14c81f7fc6c185aa2eea3822254ccba7a",
+    "kepler/third/12159044/dip/draws.csv": "e6b53a06b6d7d8133704dd7919beaf6e4f815505df7087a2c6b1a15a6bcdff5c",
+    "kepler/third/12159044/dip/events.csv": "5b0e44ab78a83d87118d2022c47edbcf73977b5ff0b6f50dc1a48d6ceecca24f",
+    "kepler/third/12159044/bright/input.json": "9e430e2e8cd927ec628829a771a9bde5c322ea072661d394125a9bead5fc8619",
+    "kepler/third/12159044/bright/primary.json": "64f73284ce01ee67ceb57256947f05c14f1d8c0e9a9d07717ddec81c7d448a70",
+    "kepler/third/12159044/bright/draws.csv": "171dd51bac90221cdf8f390dbed1d2b8d7a1f882fd0b7b163b04ffaad2e40fa2",
+    "kepler/third/12159044/bright/events.csv": "6a71ec23ac9d7ab3d63a79d5c791a636351f2309abb4e2de69cfb1e1137ff2c3",
+    "kepler/third/12885212/dip/input.json": "d949873ba99b22eba1cb4f0b6ab3f4bd8397c56dcb8dfc553bd782619b68f127",
+    "kepler/third/12885212/dip/primary.json": "faba0947ba1cb927975902cc5b6a54e72b75e790361c907b6b7260317dbee278",
+    "kepler/third/12885212/dip/sap.json": "258a01312984fb590ed9a02279320b000adc30d46aa1256c133634d06aaead5e",
+    "kepler/third/12885212/dip/short.json": "f5770adfe81f76551da32c7a3fe89b1ace2461023da9765f7463f6687d4067ad",
+    "kepler/third/12885212/dip/draws.csv": "61abd3d7cca58420d03ff292db0e679155e9cca73a5e54c53d91d5d25e9cd7e1",
+    "kepler/third/12885212/dip/events.csv": "92fddb79edf31e30380c676dab3e9500bdc0d58d4588a867fcfd13ea6fff31b8",
+    "kepler/third/12885212/bright/input.json": "96dcdbd7b7e7377deea57d8c136c7ade1f5971be3f58d2ee1be5f1b86d046251",
+    "kepler/third/12885212/bright/primary.json": "6ce19d1be9ee812831c635ee715773f932512f99d974b2a2c507431330839d2a",
+    "kepler/third/12885212/bright/draws.csv": "7c8dc28a8234e93914b28ccb06370d4654071ad86a99e5e2b5f684079ba63d75",
+    "kepler/third/12885212/bright/events.csv": "e14066d4fef10d4cc4dd78e4c645aeb3c5eb46ac2c82745722356ff6fe262a6d",
+    "kepler/third/5696316/dip/input.json": "c0186566264eadd943a398324ff175774a58752ff6a42b243e27289bd2624542",
+    "kepler/third/5696316/dip/primary.json": "796f7382019b53c326bd9b609da0415fd17ca282dcc9a39a62cc1f7bd61e5853",
+    "kepler/third/5696316/dip/sap.json": "fd2eef6268911dae257eb46e3dca9e655b88ddbe8e994d169e9716037f12e1b5",
+    "kepler/third/5696316/dip/short.json": "2d65e40068479def002841f7ffca7d075a649128c2d6ac3e642851d226d6981c",
+    "kepler/third/5696316/dip/draws.csv": "a4516415710408fd4237298f5f27de99fbe7a194a6c8ecbbca56696eb9dd90f0",
+    "kepler/third/5696316/dip/events.csv": "1e7f050f096bfd3febe929ba6f19e19057013f4ed5aa797c124ddcfd99a49b27",
+    "kepler/third/5696316/bright/input.json": "43bab5e22229e9a44f8786609277927043d15a6cd41a38227c6f4cc834957905",
+    "kepler/third/5696316/bright/primary.json": "3a4158b40c20036f1e7d834ec187da8056c5bdb930357f2bbed2e7b6b5d3089a",
+    "kepler/third/5696316/bright/draws.csv": "ac3f0e0214135dc2fe5f520e49b60d57c8c622b19ab3f8ec813b7d5e1c213442",
+    "kepler/third/5696316/bright/events.csv": "2f007dddd8a0b732ec9a01b0c1ff78f0b8d7adf264ca5627e62925af98b7345b",
+    "kepler/third/9775844/dip/input.json": "2f4c85d21fa8ae9742d03e8d8ed2301f561bcec730d429cca200a13bf2c97054",
+    "kepler/third/9775844/dip/primary.json": "f39742ab1b883993e80042acf5c79447dee4dc8948ac93acb856cd198cbeed23",
+    "kepler/third/9775844/dip/sap.json": "15487c68afc9d8e698dc4ecc4933591ae4cfbd8bb1b367e23ed9c4825a978a19",
+    "kepler/third/9775844/dip/short.json": "5121fed309d4d5fa1b322b0c1b6c18bb6397f55f736bba8b3b463fdc20c996e7",
+    "kepler/third/9775844/dip/draws.csv": "255c05bba5626fb7ea7d64daad9b1eefaa4c6b2b15c16b38983ab63c434aa64e",
+    "kepler/third/9775844/dip/events.csv": "e788c4716e36b7761e0d0cfec33bcdb95eede1daa322d3df6497dacdfdefb216",
+    "kepler/third/9775844/bright/input.json": "0796408b06eff018409fd59d54063bbc113161b6625396aedd78ddf8752889b3",
+    "kepler/third/9775844/bright/primary.json": "0354821483ab1bf3202aa9f8687dd3e6075085731ec246581ef7405f318c49d7",
+    "kepler/third/9775844/bright/draws.csv": "2712bf987bc37649f54b05dbfee1a0e3b71f091b9c58f40d80ce3f0693849249",
+    "kepler/third/9775844/bright/events.csv": "b1082658784499321af161c9d710036f2c4a80bc056c6b7dbf982018b158804c",
+    "kepler/third/7886755/dip/input.json": "fc63965295dedfc0077218b9a33a3f3f8b0ce49bffcac2e01d43e94c23839b4e",
+    "kepler/third/7886755/dip/primary.json": "0214b7a9d0ab0a4647ff4847efc4e4de48b803830122442d10d4180b8c61be53",
+    "kepler/third/7886755/dip/sap.json": "842fe18742bd01f7712376a58439217dc504fd102600621b5f3e1a23b7ef767c",
+    "kepler/third/7886755/dip/short.json": "634a121a6b880514199f582c45c8b92a5ba2292bfeef9842d67dcdcac17704d3",
+    "kepler/third/7886755/dip/draws.csv": "0a9ed261daf78b5aeb93d010eb3e0519aa659f6714e5d1574ba2639c04ebe782",
+    "kepler/third/7886755/dip/events.csv": "d39544d0c64fdce7297955e86f1dfeb93a29fc34891299dfd46ef01f8f04ffdb",
+    "kepler/third/7886755/bright/input.json": "aa48631bd2207505afd61bc6436ca6335e515bc3927d3a973e9e59a548ed82e1",
+    "kepler/third/7886755/bright/primary.json": "9fc65bfb55069148cdac965d4673a0d2024f4242e5013adef4b1749e366bc338",
+    "kepler/third/7886755/bright/draws.csv": "615ee84b92ba274e2adbfff748f7ce47748963dcf49cb00119ead958f5059008",
+    "kepler/third/7886755/bright/events.csv": "6541e172d9651462f15ab91164749420718ebc49251120fcc5e879d077412e88"
+  },
+  "targets": [
+    {
+      "KIC": 8454132,
+      "train": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        4,
+        7,
+        13
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 1324.315634998487,
+          "period": 136.8443411973149,
+          "hours": 5.652402070160449,
+          "ingress": 0.1561401745197786,
+          "depth_ppm": 309.60154250364894,
+          "draws": "kepler/third/8454132/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 610.240321852009,
+          "period": 241.16632853239113,
+          "hours": 9.672002663728659,
+          "ingress": 0.2037647862507317,
+          "depth_ppm": -174.2438180691827,
+          "draws": "kepler/third/8454132/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 6109501,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        9,
+        11,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 258.10943712366367,
+          "period": 119.13113186998059,
+          "hours": 7.71643276302482,
+          "ingress": 0.14389654788424502,
+          "depth_ppm": 349.3636389632213,
+          "draws": "kepler/third/6109501/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 240.12619275756256,
+          "period": 225.54573957286973,
+          "hours": 3.9130178932340276,
+          "ingress": 0.18952198951006707,
+          "depth_ppm": -614.0034508149588,
+          "draws": "kepler/third/6109501/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11020631,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        10,
+        11,
+        13,
+        15,
+        17
+      ],
+      "test": [
+        4,
+        7,
+        9,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 260.6518953826415,
+          "period": 204.47908104452512,
+          "hours": 11.314984823065382,
+          "ingress": 0.1823104624215324,
+          "depth_ppm": 458.4184719392842,
+          "draws": "kepler/third/11020631/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 212.87095852372212,
+          "period": 205.77703210194494,
+          "hours": 9.000576899013078,
+          "ingress": 0.16338962981636548,
+          "depth_ppm": -260.1664931505369,
+          "draws": "kepler/third/11020631/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11515196,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        6,
+        11,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 210.33886650290967,
+          "period": 168.7945552321181,
+          "hours": 6.255658135226919,
+          "ingress": 0.06884023651672733,
+          "depth_ppm": 177.23059136123558,
+          "draws": "kepler/third/11515196/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 221.71812826404832,
+          "period": 163.2372209323451,
+          "hours": 5.29124165196135,
+          "ingress": 0.1725415138695161,
+          "depth_ppm": -157.6984830502366,
+          "draws": "kepler/third/11515196/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11093009,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        8,
+        13,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 948.7546168001427,
+          "period": 182.53977696207232,
+          "hours": 6.785821132361691,
+          "ingress": 0.13356546691190382,
+          "depth_ppm": 472.2082954231847,
+          "draws": "kepler/third/11093009/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 689.3022071569434,
+          "period": 127.50014928053668,
+          "hours": 6.027430505630966,
+          "ingress": 0.1380677877752097,
+          "depth_ppm": -380.5251959673214,
+          "draws": "kepler/third/11093009/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 8161771,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        7,
+        9,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 155.8414487057023,
+          "period": 174.51722233516168,
+          "hours": 8.143146163926385,
+          "ingress": 0.1313846086555851,
+          "depth_ppm": 384.4125075940808,
+          "draws": "kepler/third/8161771/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 486.291225846437,
+          "period": 250.52756408633968,
+          "hours": 10.19140127506762,
+          "ingress": 0.10202812450923532,
+          "depth_ppm": -299.75668612147933,
+          "draws": "kepler/third/8161771/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 3630259,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        2,
+        7,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 462.70685241919097,
+          "period": 236.47703087531545,
+          "hours": 10.45096719003872,
+          "ingress": 0.08794025148606462,
+          "depth_ppm": 283.7027528370403,
+          "draws": "kepler/third/3630259/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 899.2048596436376,
+          "period": 331.3520453199737,
+          "hours": 8.008167574844665,
+          "ingress": 0.14730650859902863,
+          "depth_ppm": -174.42362068105217,
+          "draws": "kepler/third/3630259/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11610213,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        10,
+        13,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 139.69414742335417,
+          "period": 206.348738043248,
+          "hours": 7.0106667170880455,
+          "ingress": 0.18342398806501387,
+          "depth_ppm": 437.2090306722539,
+          "draws": "kepler/third/11610213/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 137.57879800314618,
+          "period": 145.92905984477923,
+          "hours": 7.10106140815784,
+          "ingress": 0.1962998214326094,
+          "depth_ppm": -347.32047438647595,
+          "draws": "kepler/third/11610213/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 5112117,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        11,
+        13,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        9,
+        12,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 759.209466299477,
+          "period": 139.52627282579994,
+          "hours": 7.385626959206269,
+          "ingress": 0.12462489187292444,
+          "depth_ppm": 406.98931774289235,
+          "draws": "kepler/third/5112117/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 505.0342986205387,
+          "period": 158.6882241142837,
+          "hours": 3.936596163613389,
+          "ingress": 0.1837442124202406,
+          "depth_ppm": -459.3908706274707,
+          "draws": "kepler/third/5112117/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 8827784,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        4,
+        6,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 143.07649771036913,
+          "period": 223.25491230929237,
+          "hours": 10.22059482087602,
+          "ingress": 0.2230679694072146,
+          "depth_ppm": 507.97866666973323,
+          "draws": "kepler/third/8827784/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 745.0265980821321,
+          "period": 288.3090288027365,
+          "hours": 11.71473652814323,
+          "ingress": 0.1605043190544703,
+          "depth_ppm": -306.895638274357,
+          "draws": "kepler/third/8827784/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11403355,
+      "train": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        2,
+        4,
+        11,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 627.5563508851619,
+          "period": 101.17904147967002,
+          "hours": 4.784174316515754,
+          "ingress": 0.10913828169622916,
+          "depth_ppm": 443.5682395705337,
+          "draws": "kepler/third/11403355/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 661.1364280382262,
+          "period": 246.97357586222145,
+          "hours": 8.620460746896695,
+          "ingress": 0.10484996168966015,
+          "depth_ppm": -695.5091116295056,
+          "draws": "kepler/third/11403355/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 9874337,
+      "train": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        3,
+        6,
+        9,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 194.86855524535494,
+          "period": 125.20243376337336,
+          "hours": 4.133743747623563,
+          "ingress": 0.2043921048647661,
+          "depth_ppm": 189.91363487396953,
+          "draws": "kepler/third/9874337/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 352.86619014697686,
+          "period": 310.3999946671781,
+          "hours": 6.622575300328205,
+          "ingress": 0.18692468489170522,
+          "depth_ppm": -174.72033800394078,
+          "draws": "kepler/third/9874337/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10579525,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        8,
+        13,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 1276.820951049829,
+          "period": 106.87477920301795,
+          "hours": 6.301363867746914,
+          "ingress": 0.15981561864001798,
+          "depth_ppm": 404.3109314656054,
+          "draws": "kepler/third/10579525/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 563.6116710310047,
+          "period": 147.86291234831648,
+          "hours": 3.8213988947045965,
+          "ingress": 0.18491731664582542,
+          "depth_ppm": -389.0460480188,
+          "draws": "kepler/third/10579525/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 12062354,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        8,
+        11,
+        13
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 401.68567083870664,
+          "period": 134.96331994751128,
+          "hours": 4.634810813414039,
+          "ingress": 0.1734087091875698,
+          "depth_ppm": 603.8212309461965,
+          "draws": "kepler/third/12062354/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 293.8986666678546,
+          "period": 181.79577254238657,
+          "hours": 2.444493983124463,
+          "ingress": 0.22524373524533362,
+          "depth_ppm": -885.041596137622,
+          "draws": "kepler/third/12062354/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 7385913,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        6,
+        9,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 686.168471892617,
+          "period": 137.5029594673772,
+          "hours": 5.962274939827495,
+          "ingress": 0.16319154660274743,
+          "depth_ppm": 640.327086550098,
+          "draws": "kepler/third/7385913/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 155.12314374948988,
+          "period": 68.65510914000257,
+          "hours": 1.8592797244312897,
+          "ingress": 0.16495093181829007,
+          "depth_ppm": -674.6313074787564,
+          "draws": "kepler/third/7385913/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10134582,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        9,
+        14,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 614.7785724809797,
+          "period": 132.2237398349137,
+          "hours": 4.528031188865247,
+          "ingress": 0.1774465475274641,
+          "depth_ppm": 292.15952252330834,
+          "draws": "kepler/third/10134582/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 415.85577531410786,
+          "period": 89.19656878755531,
+          "hours": 3.304817574850682,
+          "ingress": 0.2422430944985546,
+          "depth_ppm": -207.78630104164608,
+          "draws": "kepler/third/10134582/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 12349560,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        5,
+        10,
+        12,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 214.50652946140804,
+          "period": 119.23900604269036,
+          "hours": 3.8630206583130753,
+          "ingress": 0.17876237139808596,
+          "depth_ppm": 850.3779387273931,
+          "draws": "kepler/third/12349560/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 263.3444493408686,
+          "period": 262.54878372747703,
+          "hours": 5.901662480265265,
+          "ingress": 0.2051101185064042,
+          "depth_ppm": -767.9794506344242,
+          "draws": "kepler/third/12349560/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10135473,
+      "train": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        3,
+        5,
+        10,
+        12
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 258.08980479347275,
+          "period": 226.05140768633402,
+          "hours": 5.474240642084625,
+          "ingress": 0.1496717772891639,
+          "depth_ppm": 434.945661426636,
+          "draws": "kepler/third/10135473/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 658.0493481489965,
+          "period": 214.86942781673827,
+          "hours": 3.6107095812324963,
+          "ingress": 0.20117904287831195,
+          "depth_ppm": -322.59955616481005,
+          "draws": "kepler/third/10135473/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 6071189,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        6,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 210.5513812551323,
+          "period": 102.83924137939348,
+          "hours": 4.541248419578602,
+          "ingress": 0.1702176401917815,
+          "depth_ppm": 124.84319067401664,
+          "draws": "kepler/third/6071189/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 751.6685425411549,
+          "period": 279.71782016582034,
+          "hours": 3.0533031414977536,
+          "ingress": 0.20453105535893792,
+          "depth_ppm": -88.0595864401491,
+          "draws": "kepler/third/6071189/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10118816,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        7,
+        10,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 329.44258332825814,
+          "period": 73.56026040739866,
+          "hours": 4.539454215948048,
+          "ingress": 0.14073453506644062,
+          "depth_ppm": 406.2059376803962,
+          "draws": "kepler/third/10118816/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 359.12554545974854,
+          "period": 124.92986545338653,
+          "hours": 2.27218860214387,
+          "ingress": 0.19296085326110435,
+          "depth_ppm": -787.7615955738229,
+          "draws": "kepler/third/10118816/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11623002,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        8,
+        11,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 224.16165462434023,
+          "period": 62.50913897943432,
+          "hours": 4.7338059916323525,
+          "ingress": 0.15527013831016256,
+          "depth_ppm": 289.58190822653285,
+          "draws": "kepler/third/11623002/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 257.98429987385856,
+          "period": 203.7182707804012,
+          "hours": 5.618103323888877,
+          "ingress": 0.1243831631260447,
+          "depth_ppm": -500.06250688404054,
+          "draws": "kepler/third/11623002/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 6751411,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        6,
+        9,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 1281.7926493338123,
+          "period": 69.8927151091521,
+          "hours": 5.582294735299776,
+          "ingress": 0.19132731824512939,
+          "depth_ppm": 137.17264813369286,
+          "draws": "kepler/third/6751411/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 187.2480920390302,
+          "period": 83.73212249459141,
+          "hours": 2.3643797569814016,
+          "ingress": 0.17152804857012446,
+          "depth_ppm": -200.40747562409717,
+          "draws": "kepler/third/6751411/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 3953916,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        2,
+        7,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 549.6397607636658,
+          "period": 171.51258808350036,
+          "hours": 3.634240825242705,
+          "ingress": 0.1802410613757799,
+          "depth_ppm": 374.04803239748765,
+          "draws": "kepler/third/3953916/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 939.8592319404661,
+          "period": 108.93043349305145,
+          "hours": 2.9088391160343834,
+          "ingress": 0.12329082712883148,
+          "depth_ppm": -336.8206192724057,
+          "draws": "kepler/third/3953916/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 12159044,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        9,
+        11,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 245.7239189061911,
+          "period": 152.13338196394514,
+          "hours": 4.105352806855081,
+          "ingress": 0.17332326293174283,
+          "depth_ppm": 229.81771480072143,
+          "draws": "kepler/third/12159044/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 180.7556736566126,
+          "period": 186.49017630921077,
+          "hours": 3.8981920674707977,
+          "ingress": 0.1895212837226207,
+          "depth_ppm": -164.2328388348455,
+          "draws": "kepler/third/12159044/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 12885212,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        2,
+        7,
+        10,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 437.2515143321172,
+          "period": 236.69105977682113,
+          "hours": 11.315057813514356,
+          "ingress": 0.16930838394493383,
+          "depth_ppm": 660.3297698399584,
+          "draws": "kepler/third/12885212/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 132.44909036792313,
+          "period": 233.35152756403835,
+          "hours": 3.767256881226618,
+          "ingress": 0.16466003356857917,
+          "depth_ppm": -858.3503481399429,
+          "draws": "kepler/third/12885212/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 5696316,
+      "train": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        5,
+        8,
+        10,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 170.45305120457814,
+          "period": 82.16370684565219,
+          "hours": 4.50306486491757,
+          "ingress": 0.19569758341345886,
+          "depth_ppm": 477.3724171792216,
+          "draws": "kepler/third/5696316/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 590.1957590007587,
+          "period": 32.57987920724438,
+          "hours": 1.579259870965476,
+          "ingress": 0.1937313835313103,
+          "depth_ppm": -572.1818313899461,
+          "draws": "kepler/third/5696316/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 9775844,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        8,
+        11,
+        13
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 583.3310221808086,
+          "period": 192.51248804153784,
+          "hours": 11.36542538182519,
+          "ingress": 0.18773025193444431,
+          "depth_ppm": 264.4027668458548,
+          "draws": "kepler/third/9775844/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 970.1422437503801,
+          "period": 180.55673047547518,
+          "hours": 3.350209868498743,
+          "ingress": 0.17296992190140204,
+          "depth_ppm": -354.41679667103097,
+          "draws": "kepler/third/9775844/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 7886755,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        3,
+        8,
+        11,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 224.7315506555701,
+          "period": 211.24462350557607,
+          "hours": 9.047110735205516,
+          "ingress": 0.13391222091753796,
+          "depth_ppm": 181.36070058307604,
+          "draws": "kepler/third/7886755/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 204.13899705829257,
+          "period": 346.503628071921,
+          "hours": 5.238918978021856,
+          "ingress": 0.24932918337343393,
+          "depth_ppm": -179.73986639111106,
+          "draws": "kepler/third/7886755/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    }
+  ]
+}
