@@ -1,0 +1,375 @@
+{
+  "action": "https://koa.ipac.caltech.edu/cgi-bin/bgServices/nph-bgExec",
+  "ctype": "text/html",
+  "form": "https://koa.ipac.caltech.edu/cgi-bin/KOA/nph-KOAlogin?more",
+  "koaid": "KP.20230110.37298.41.fits",
+  "layout": {
+    "context": {
+      "KP.20230110.37298.41.fits": [
+        [
+          "td",
+          "tr",
+          "table",
+          "div",
+          "div",
+          "body",
+          "html",
+          "[document]"
+        ],
+        26,
+        {
+          "exact": true,
+          "flags": [
+            "fits"
+          ],
+          "function": [],
+          "keys": [],
+          "official": true,
+          "routes": [],
+          "scheme": "",
+          "stem": true
+        },
+        0
+      ],
+      "Lev2": [
+        [
+          "i",
+          "li",
+          "li",
+          "li",
+          "ul",
+          "h6",
+          "div",
+          "td",
+          "tr",
+          "table",
+          "body",
+          "html",
+          "[document]"
+        ],
+        38,
+        {
+          "exact": false,
+          "flags": [
+            "lev2",
+            "view",
+            "list",
+            "preview"
+          ],
+          "function": [],
+          "keys": [],
+          "official": true,
+          "routes": [],
+          "scheme": "",
+          "stem": false
+        },
+        0
+      ],
+      "Level 2": [
+        [
+          "b",
+          "li",
+          "li",
+          "li",
+          "ul",
+          "h6",
+          "div",
+          "td",
+          "tr",
+          "table",
+          "body",
+          "html",
+          "[document]"
+        ],
+        7,
+        {
+          "exact": false,
+          "flags": [
+            "level"
+          ],
+          "function": [],
+          "keys": [],
+          "official": true,
+          "routes": [],
+          "scheme": "",
+          "stem": false
+        },
+        0
+      ]
+    },
+    "forms": [
+      {
+        "action": {
+          "exact": false,
+          "flags": [],
+          "function": [],
+          "keys": [],
+          "official": true,
+          "routes": [
+            "/cgi-bin/KOA/nph-confirm"
+          ],
+          "scheme": "",
+          "stem": false
+        },
+        "inputs": [
+          {
+            "checked": false,
+            "disabled": false,
+            "name": "email",
+            "tag": "input",
+            "type": "text"
+          },
+          {
+            "checked": true,
+            "disabled": false,
+            "label": "lev0",
+            "name": "include",
+            "tag": "input",
+            "type": "radio"
+          },
+          {
+            "checked": false,
+            "disabled": false,
+            "label": "lev1",
+            "name": "include",
+            "tag": "input",
+            "type": "radio"
+          },
+          {
+            "checked": false,
+            "disabled": false,
+            "label": "n2unp",
+            "name": "n2unp",
+            "tag": "input",
+            "type": "checkbox"
+          },
+          {
+            "checked": false,
+            "disabled": false,
+            "label": "trs",
+            "name": "trs",
+            "tag": "input",
+            "type": "checkbox"
+          }
+        ],
+        "method": "post",
+        "name": "theForm"
+      },
+      {
+        "action": {
+          "exact": false,
+          "flags": [],
+          "function": [],
+          "keys": [],
+          "official": true,
+          "routes": [
+            "/cgi-bin/KOA/nph-weather"
+          ],
+          "scheme": "",
+          "stem": false
+        },
+        "inputs": [
+          {
+            "checked": false,
+            "disabled": false,
+            "name": "datestr",
+            "tag": "input",
+            "type": "text"
+          },
+          {
+            "checked": false,
+            "disabled": false,
+            "label": "Go",
+            "name": "-",
+            "tag": "input",
+            "type": "submit"
+          }
+        ],
+        "method": "get",
+        "name": "-"
+      },
+      {
+        "action": {
+          "exact": false,
+          "flags": [],
+          "function": [],
+          "keys": [],
+          "official": false,
+          "routes": [],
+          "scheme": "https",
+          "stem": false
+        },
+        "inputs": [
+          {
+            "checked": false,
+            "disabled": false,
+            "name": "q",
+            "tag": "input",
+            "type": "text"
+          },
+          {
+            "checked": false,
+            "disabled": false,
+            "label": "Search",
+            "name": "btnG",
+            "tag": "input",
+            "type": "submit"
+          },
+          {
+            "checked": true,
+            "disabled": false,
+            "label": "-",
+            "name": "sitesearch",
+            "tag": "input",
+            "type": "radio"
+          },
+          {
+            "checked": false,
+            "disabled": false,
+            "label": "-",
+            "name": "sitesearch",
+            "tag": "input",
+            "type": "radio"
+          },
+          {
+            "checked": false,
+            "disabled": false,
+            "name": "ie",
+            "tag": "input",
+            "type": "hidden"
+          }
+        ],
+        "method": "get",
+        "name": "-"
+      },
+      {
+        "action": {
+          "exact": false,
+          "flags": [],
+          "function": [],
+          "keys": [],
+          "official": true,
+          "routes": [
+            "/cgi-bin/KOA/nph-KOAlogin"
+          ],
+          "scheme": "",
+          "stem": false
+        },
+        "inputs": [
+          {
+            "checked": false,
+            "disabled": false,
+            "name": "logout",
+            "tag": "input",
+            "type": "hidden"
+          }
+        ],
+        "method": "post",
+        "name": "LogoutForm"
+      }
+    ],
+    "iframes": [
+      {
+        "exact": false,
+        "flags": [],
+        "function": [],
+        "keys": [],
+        "official": false,
+        "routes": [],
+        "scheme": "https",
+        "stem": false
+      },
+      {
+        "exact": false,
+        "flags": [],
+        "function": [],
+        "keys": [],
+        "official": false,
+        "routes": [],
+        "scheme": "https",
+        "stem": false
+      },
+      {
+        "exact": false,
+        "flags": [],
+        "function": [],
+        "keys": [],
+        "official": true,
+        "routes": [],
+        "scheme": "",
+        "stem": false
+      },
+      {
+        "exact": false,
+        "flags": [],
+        "function": [],
+        "keys": [],
+        "official": true,
+        "routes": [],
+        "scheme": "",
+        "stem": false
+      },
+      {
+        "exact": false,
+        "flags": [],
+        "function": [],
+        "keys": [],
+        "official": true,
+        "routes": [],
+        "scheme": "",
+        "stem": false
+      },
+      {
+        "exact": false,
+        "flags": [],
+        "function": [],
+        "keys": [],
+        "official": true,
+        "routes": [],
+        "scheme": "",
+        "stem": false
+      }
+    ],
+    "links": [
+      "/Datasets",
+      "/UserGuide",
+      "/UserGuide/HIRES/extracted.html",
+      "/UserGuide/PyKOA/TAPClients.html",
+      "/UserGuide/about.html",
+      "/UserGuide/download.html",
+      "/UserGuide/download.html#extracted",
+      "/UserGuide/download.html#n2unp",
+      "/UserGuide/download.html#trs",
+      "/UserGuide/download.html#unpack",
+      "/UserGuide/interactive_table.html",
+      "/UserGuide/program_interface_guide.html",
+      "/UserGuide/search/date_formats.html",
+      "/UserGuide/weather_help.html",
+      "/acknowledge.html",
+      "/applications/Helpdesk",
+      "/applications/KI",
+      "/applications/KOA/login.html",
+      "/image_policy.html",
+      "/news.html",
+      "/newsletter",
+      "/privacy.html",
+      "/related_archives.html"
+    ],
+    "paths": [
+      "/cgi-bin/IceTable/nph-iceTbl",
+      "/cgi-bin/KOA/nph-KOAlogin",
+      "/cgi-bin/KOA/nph-KOArel",
+      "/cgi-bin/KOA/nph-confirm",
+      "/cgi-bin/KOA/nph-weather"
+    ]
+  },
+  "listing": "0adc11b81e1143ce5666964881ebf0f5b2d8b6b2abc34a6740f0512fae654f9f",
+  "matched": [
+    "KP.20230110.37298.41.fits"
+  ],
+  "nbytes": 14136,
+  "response_sha": "d3790419724adbbf19058192d8d7011ff68906d98b1b91f9fc1e2853b07f536c",
+  "status": 200,
+  "status_form": 200,
+  "utc": "2026-12-14T04:09:33.647338+00:00"
+}
