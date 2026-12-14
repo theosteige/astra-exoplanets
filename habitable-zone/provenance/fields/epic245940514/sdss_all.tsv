@@ -1,0 +1,60 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T06:37:19 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T06:37:19	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F154%2Fsdss16&-c=352.14157044561637+-11.201061574&-c.rs=8&-out.all=&-out.max=30	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=352.141570-11.201062,rs=8.	
+#Constraint -out.max=30
+
+#RESOURCE=yCat_5154
+#Name: V/154
+#Title: Sloan Digital Sky Surveys (SDSS), Release 16 (DR16) (Ahumada+, 2020)
+#INFO	ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/v/154	    IVOID of underlying data collection
+#INFO	creator=Ahumada R.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249....3A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/V/154	    Dataset landing page
+#INFO	publication_date=2026-03-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_0.000:	ICRS
+#Table	V_154_sdss16:
+#Name: V/154/sdss16
+#Title: * output of the SDSS photometric catalog
+#Column	objID	(I19)	SDSS unique object identifier (1)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)	Right Ascension of the object (ICRS) at Epoch="MJD" (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	Declination of the object (ICRS) at Epoch="MJD" (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	mode	(I1)	[1/4] PhotoMode (1=primary, 2=secondary, 3=family, 4=outside)	[ucd=meta.code.class]
+#Column	class	(I1)	[0/8]? Type of object (3=galaxy, 6=star) (type) (2)	[ucd=src.class]
+#Column	clean	(I1)	[0/1] Clean photometry flag (1=clean; 0=unclean)	[ucd=meta.code]
+#Column	e_RA_ICRS	(F9.3)	[0/51703] Mean error on RAdeg (raErr)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DE_ICRS	(F9.3)	[0/22795] Mean error on DEdeg (decErr)	[ucd=stat.error;pos.eq.dec]
+#Column	umag	(F6.3)	[4/37.3]? Model magnitude in u filter AB scale (u) (7)	[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)	[3.7/39.6]? Model magnitude in g filter AB scale (g) (7)	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[3.8/40.4]? Model magnitude in r filter AB scale (r) (7)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)	[2.6/39.5]? Model magnitude in i filter AB scale (i) (7)	[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)	[3.5/37.2]? Model magnitude in z filter AB scale (z) (7)	[ucd=phot.mag;em.opt.I]
+#Column	e_umag	(F8.3)	[8.9e-8/3444]? Mean error on umag (err_u)	[ucd=stat.error;phot.mag]
+#Column	e_gmag	(F8.3)	[3.8e-8/5955]? Mean error on gmag (err_g)	[ucd=stat.error;phot.mag]
+#Column	e_rmag	(F7.3)	[5.2e-8/915]? Mean error on rmag (err_r)	[ucd=stat.error;phot.mag]
+#Column	e_imag	(F7.3)	[0/634]? Mean error on imag (err_i)	[ucd=stat.error;phot.mag]
+#Column	e_zmag	(F8.3)	[9.4e-8/3529]? Mean error on zmag (err_z)	[ucd=stat.error;phot.mag]
+#Column	zsp	(F8.5)	[-0.012/7.06]? Spectroscopic final redshift (when SpObjID>0) (spec_z) (6)	[ucd=src.redshift]
+#Column	e_zsp	(F11.5)	[-6/30689]? Mean error on zsp (negative for bad fit) (spec_zErr) (6)	[ucd=stat.error]
+#Column	f_zsp	(I3)	[0/902]? Zwarning flag (spec_zWarning) (6)(9)	[ucd=meta.code]
+#Column	zph	(F7.4)	[5e-4/1]? Photometric redshift estimated by robust fit to nearest neighbors in a reference set (photoz_z) (12)	[ucd=src.redshift]
+#Column	e_zph	(F7.4)	[0.003/0.3]? Estimated error of the photometric redshift (photoz_zErr) (12)	[ucd=stat.error]
+#Column	<zph>	(F7.4)	[0.009/0.9]? Average redshift of the nearest neighbors; if significantly different from zph this might be a better estimate than zph (photoz_nnAvgZ) (12)	[ucd=src.redshift.phot]
+#Column	Q	(I1)	[1/3] Quality of the observation: 1=bad; 2=barely acceptable; 3=good (field_quality) (13)	[ucd=meta.code.qual;obs.param;obs]
+#Column	SDSS16	(a24)	SDSS-DR16 name based on J2000 position; provided by CDS	[ucd=meta.id]
+#Column	Sp-ID	(a16)	? Spectroscopic Plate-MJD-Fiber identifier (plate-mjd-fiberID)	[ucd=meta.id]
+#Column	MJD	(F10.4)	Mean observation date (average calculated by CDS from the uMJD, gMJD, rMJD, iMJD, zMJD)	[ucd=time.epoch]

@@ -1,0 +1,66 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T06:37:27 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T06:37:27	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F349%2Fps1&-c=339.3036395469441+-15.987192236&-c.rs=8&-out.all=&-out.max=30	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=339.303640-15.987192,rs=8.	
+#Constraint -out.max=30
+
+#RESOURCE=yCat_2349
+#Name: II/349
+#Title: The Pan-STARRS release 1 (PS1) Survey - DR1 (Chambers+, 2016)
+#INFO	ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/349	    IVOID of underlying data collection
+#INFO	creator=Chambers K.C. et al.	    First author or institution
+#INFO	cites=bibcode:2016arXiv161205560C	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/349	    Dataset landing page
+#INFO	publication_date=2024-06-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_349_ps1:
+#Name: II/349/ps1
+#Title: Pan-STARRS DR1 catalogue, output (on a total of 1,919,106,885 sources)
+#Column	RAJ2000	(F13.9)	Right ascension (J2000) (weighted mean) at epoch "Epoch" (raMean) (1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F13.9)	Declination (J2000) (weighted mean) at epoch "Epoch" (decMean) (1)	[ucd=pos.eq.dec;meta.main]
+#Column	objID	(I18)	Unique object identifier (objID)	[ucd=meta.id;meta.main]
+#Column	f_objID	(I10)	Information flag bitmask indicating details of the photometry (objInfoFlag) (2)	[ucd=meta.code]
+#Column	Qual	(I3)	Subset of objInfoFlag denoting whether this object is real or a likely false positive (qualityFlag) (3)	[ucd=meta.code.qual]
+#Column	e_RAJ2000	(F12.4)	? Right ascension standard deviation from single epoch detections (raMeanErr)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F12.4)	? Declination standard deviation from single epoch detections (decMeanErr)	[ucd=stat.error;pos.eq.dec]
+#Column	Epoch	(F15.9)	? Modified Julian Date (MJD) of the mean epoch (epochMean)	[ucd=time.epoch]
+#Column	Ns	(I2)	[0/50] Number of stack detections (nStackDetections)	[ucd=meta.number]
+#Column	Nd	(I3)	[3/369] Number of single epoch detections in all filters (nDetections)	[ucd=meta.number]
+#Column	gmag	(F8.4)	[-33/33]? Mean PSF AB magnitude from g filter (4866{AA}) detections (gMeanPSFMag)	[ucd=phot.mag;em.opt.B]
+#Column	e_gmag	(F7.4)	[0/0.5]? Error in gmag (gMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	gKmag	(F7.4)	? Mean Kron (1980) AB magnitude from g filter detections (gMeanKronMag)	[ucd=phot.mag;em.opt.B]
+#Column	e_gKmag	(F7.4)	? Error in gKmag (gMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	gFlags	(I8)	Information flag bitmask for mean object from g filter detections (gFlags) (4)	[ucd=meta.code]
+#Column	rmag	(F7.4)	[-6/30]? Mean PSF AB magnitude from r filter (6215{AA}) detections (rMeanPSFMag)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmag	(F7.4)	[0/0.5]? Error in rmag (rMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	rKmag	(F7.4)	? Mean Kron (1980) AB magnitude from r filter detections (rMeanKronMag)	[ucd=phot.mag;em.opt.R]
+#Column	e_rKmag	(F7.4)	? Error in rKmag (rMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	rFlags	(I8)	Information flag bitmask for mean object from r filter detections (rFlags) (4)	[ucd=meta.code]
+#Column	imag	(F7.4)	[-5/30]? Mean PSF AB magnitude from i filter (7545{AA}) detections (iMeanPSFMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_imag	(F7.4)	[0/0.5]? Error in imag (iMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	iKmag	(F7.4)	? Mean Kron (1980) AB magnitude from i filter detections (iMeanKronMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_iKmag	(F7.4)	? Error in iKmag (iMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	iFlags	(I8)	Information flag bitmask for mean object from i filter detections (iFlags) (4)	[ucd=meta.code]
+#Column	zmag	(F7.4)	[-5/29]? Mean PSF AB magnitude from z filter (8679{AA}) detections (zMeanPSFMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_zmag	(F7.4)	[0/0.5]? Error in zmag (zMeanPSFMagErr)	[ucd=stat.error;phot.mag]
+#Column	zKmag	(F7.4)	? Mean Kron (1980) AB magnitude from z filter detections (zMeanKronMag)	[ucd=phot.mag;em.opt.I]
+#Column	e_zKmag	(F7.4)	? Error in zKmag (zMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	zFlags	(I8)	Information flag bitmask for mean object from z filter detections (zFlags) (4)	[ucd=meta.code]
+#Column	ymag	(F7.4)	[-5/29]? Mean PSF AB magnitude from y filter (9633{AA}) detections (yMeanPSFMag)	[ucd=phot.mag;em.IR.J]
+#Column	e_ymag	(F7.4)	[0/0.5]? Error in ymag (yMeanPSFMagErr)	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	yKmag	(F7.4)	? Mean Kron (1980) AB magnitude from y filter detections (yMeanKronMag)	[ucd=phot.mag;em.IR.J]
+#Column	e_yKmag	(F7.4)	? Error in yKmag (yMeanKronMagErr)	[ucd=stat.error;phot.mag]
+#Column	yFlags	(I8)	Information flag bitmask for mean object from y filter detections (yFlags) (4)	[ucd=meta.code]

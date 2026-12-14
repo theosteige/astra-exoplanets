@@ -1,0 +1,337 @@
+{
+ "lock": "06d4e0f13986802e04218108a5b4f03efb0ebae3c4efffe491b44355eb25bdd9",
+ "stars": 40,
+ "discovery_files": 354,
+ "reserve_files": 205,
+ "discovery_raw": 150249600,
+ "discovery_selected": 1168315,
+ "controls": [
+  {
+   "KIC": 4852528,
+   "name": "Kepler-80 b",
+   "rank_dim": 1,
+   "rank_bright": 2,
+   "score": 39.092316492042585,
+   "n": 44,
+   "retrospective": "recovered for follow-up"
+  },
+  {
+   "KIC": 10271806,
+   "name": "Kepler-224 e",
+   "rank_dim": 1,
+   "rank_bright": 1,
+   "score": 11.404501039407554,
+   "n": 28,
+   "retrospective": "recovered for follow-up"
+  },
+  {
+   "KIC": 9150827,
+   "name": "Kepler-1749 b",
+   "rank_dim": 1,
+   "rank_bright": 1,
+   "score": 19.829166500708084,
+   "n": 54,
+   "retrospective": "recovered for follow-up"
+  },
+  {
+   "KIC": 10905746,
+   "name": "Kepler-1651 b",
+   "rank_dim": 1,
+   "rank_bright": 1,
+   "score": 49.256451002086074,
+   "n": 27,
+   "retrospective": "recovered for follow-up"
+  },
+  {
+   "KIC": 9718066,
+   "name": "Kepler-378 b",
+   "rank_dim": 1,
+   "rank_bright": null,
+   "score": 12.765416532238977,
+   "n": 46,
+   "retrospective": "recovered for follow-up"
+  },
+  {
+   "KIC": 9718066,
+   "name": "Kepler-378 c",
+   "rank_dim": 1,
+   "rank_bright": null,
+   "score": 9.348173572949069,
+   "n": 28,
+   "retrospective": "recovered for follow-up"
+  },
+  {
+   "KIC": 9823519,
+   "name": "Kepler-1350 b",
+   "rank_dim": 1,
+   "rank_bright": 1,
+   "score": 25.64089278676377,
+   "n": 72,
+   "retrospective": "recovered for follow-up"
+  }
+ ],
+ "injection": {
+  "1.0": {
+   "pairs": 6,
+   "dim": 3,
+   "bright": 3
+  },
+  "1.6": {
+   "pairs": 6,
+   "dim": 5,
+   "bright": 5
+  },
+  "2.4": {
+   "pairs": 6,
+   "dim": 6,
+   "bright": 6
+  }
+ },
+ "refits": 1744,
+ "n_star_in_band_rank_ge65": {
+  "1": 6,
+  "-1": 9
+ },
+ "single_point_removal": [
+  {
+   "KIC": 9718066,
+   "choice": 1,
+   "raw": 8.84111066844103,
+   "trim": 7.180924973241987
+  },
+  {
+   "KIC": 9718066,
+   "choice": 2,
+   "raw": 8.385597572542453,
+   "trim": 5.177775040597278
+  },
+  {
+   "KIC": 10328699,
+   "choice": 1,
+   "raw": 8.252911569093984,
+   "trim": 6.193355738394397
+  },
+  {
+   "KIC": 9015810,
+   "choice": 1,
+   "raw": 8.11106294983156,
+   "trim": 6.9851481419977794
+  }
+ ],
+ "alias_veto": {
+  "4": {
+   "period": 59.35314029793655,
+   "n": 4,
+   "z": -0.11673053819149995,
+   "sap": 0.1912073828868581,
+   "flag": false
+  },
+  "11": {
+   "period": 21.58296010834056,
+   "n": 25,
+   "z": 1.087558006895267,
+   "sap": 2.400406081425605,
+   "flag": false
+  },
+  "22": {
+   "period": 10.79148005417028,
+   "n": 46,
+   "z": 1.49492183881578,
+   "sap": 2.339507868134062,
+   "flag": false
+  },
+  "44": {
+   "period": 5.39574002708514,
+   "n": 95,
+   "z": 1.0837428260688815,
+   "sap": 0.8601699116556055,
+   "flag": false
+  }
+ },
+ "test_files": 16,
+ "remaining": 189,
+ "test_raw": 7211520,
+ "test_selected": 56821,
+ "test_results": [
+  {
+   "KIC": 9718066,
+   "choice": 1,
+   "known": false,
+   "period": 237.4125611917462,
+   "forecast_ppm": 181.567817107477,
+   "forecast_error_ppm": 29.493454086406366,
+   "status": "not recovered",
+   "z": 2.1688623002055474,
+   "n": 2,
+   "quarters": 2,
+   "covered": true,
+   "depth": 160.2950062718616,
+   "error": 73.90741507963422,
+   "p_phase": 0.014962154550255237,
+   "p_bright": 0.016722408026755852,
+   "phase_draws": 5680,
+   "secondary_z": -1.3282556560314218,
+   "oddeven": null,
+   "positive": 1,
+   "sap_z": 0.48453989493763056,
+   "gates_failed": [
+    "integrated",
+    "phase",
+    "sap",
+    "point",
+    "broad",
+    "omission",
+    "quarter"
+   ]
+  },
+  {
+   "KIC": 9718066,
+   "choice": 2,
+   "known": false,
+   "period": 118.70651454432135,
+   "forecast_ppm": 159.78594773861352,
+   "forecast_error_ppm": 27.155032363481915,
+   "status": "not recovered",
+   "z": -0.05953889818160402,
+   "n": 4,
+   "quarters": 4,
+   "covered": true,
+   "depth": -2.1560152981468583,
+   "error": 36.211877679876366,
+   "p_phase": 0.5237470480188927,
+   "p_bright": 0.5187614799265284,
+   "phase_draws": 7621,
+   "secondary_z": -0.12230229865622835,
+   "oddeven": -2.8034594705998477,
+   "positive": 1,
+   "sap_z": -0.1938963557460706,
+   "gates_failed": [
+    "integrated",
+    "phase",
+    "sap",
+    "point",
+    "broad",
+    "line",
+    "depth",
+    "omission",
+    "quarter",
+    "polarity",
+    "extra_parity",
+    "distinct_odd"
+   ]
+  },
+  {
+   "KIC": 9718066,
+   "choice": 0,
+   "known": true,
+   "period": 16.09227518,
+   "forecast_ppm": 128.5,
+   "forecast_error_ppm": 44.974999999999994,
+   "status": "recovered for follow-up",
+   "z": 8.878765896845053,
+   "n": 33,
+   "quarters": 7,
+   "covered": true,
+   "depth": 112.98403712298226,
+   "error": 12.725196095453938,
+   "p_phase": 0.0001298532658096351,
+   "p_bright": 0.0001298532658096351,
+   "phase_draws": 7700,
+   "secondary_z": -0.4869274433791761,
+   "oddeven": -1.4084009363674956,
+   "positive": 32,
+   "sap_z": 10.357296201316124,
+   "gates_failed": []
+  },
+  {
+   "KIC": 9718066,
+   "choice": -1,
+   "known": true,
+   "period": 28.9060526,
+   "forecast_ppm": 99.0,
+   "forecast_error_ppm": 34.65,
+   "status": "recovered for follow-up",
+   "z": 7.418008388524621,
+   "n": 20,
+   "quarters": 7,
+   "covered": true,
+   "depth": 101.4306480655854,
+   "error": 13.673568800824595,
+   "p_phase": 0.0001283532280836863,
+   "p_bright": 0.0001283532280836863,
+   "phase_draws": 7790,
+   "secondary_z": -2.4384927704354937,
+   "oddeven": -0.6363503647476003,
+   "positive": 17,
+   "sap_z": 8.35404579289444,
+   "gates_failed": []
+  },
+  {
+   "KIC": 10328699,
+   "choice": 1,
+   "known": false,
+   "period": 100.67112385827289,
+   "forecast_ppm": 263.35788786358233,
+   "forecast_error_ppm": 50.37058480362064,
+   "status": "not recovered",
+   "z": -1.1115724761596657,
+   "n": 5,
+   "quarters": 5,
+   "covered": true,
+   "depth": -77.57684610173675,
+   "error": 69.79018261567109,
+   "p_phase": 0.8590587044534413,
+   "p_bright": 0.8626012145748988,
+   "phase_draws": 7903,
+   "secondary_z": 0.12466362219633996,
+   "oddeven": null,
+   "positive": 1,
+   "sap_z": -2.0045916553826695,
+   "gates_failed": [
+    "integrated",
+    "phase",
+    "sap",
+    "point",
+    "broad",
+    "line",
+    "depth",
+    "omission",
+    "quarter",
+    "polarity"
+   ]
+  },
+  {
+   "KIC": 9015810,
+   "choice": 1,
+   "known": false,
+   "period": 100.3751338447003,
+   "forecast_ppm": 807.7785750590343,
+   "forecast_error_ppm": 157.44134785319667,
+   "status": "not recovered",
+   "z": 0.24758627199879638,
+   "n": 3,
+   "quarters": 3,
+   "covered": true,
+   "depth": 56.32649444234737,
+   "error": 227.50249433305092,
+   "p_phase": 0.40463585634568605,
+   "p_bright": 0.39648018314494204,
+   "phase_draws": 6988,
+   "secondary_z": 0.6840597974167815,
+   "oddeven": null,
+   "positive": 1,
+   "sap_z": -1.1946957240472107,
+   "gates_failed": [
+    "integrated",
+    "phase",
+    "sap",
+    "point",
+    "broad",
+    "line",
+    "omission",
+    "quarter",
+    "polarity"
+   ]
+  }
+ ]
+}
