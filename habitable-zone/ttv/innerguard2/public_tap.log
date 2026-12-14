@@ -1,0 +1,9 @@
+error https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync HTTPSConnectionPool(host='tapvizier.cds.unistra.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%22KI
+error https://tapvizier.u-strasbg.fr/TAPVizieR/tap/sync HTTPSConnectionPool(host='tapvizier.u-strasbg.fr', port=443): Max retries exceeded with url: /TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%22KIC%
+Traceback (most recent call last):
+  File "$WORK/columns.py", line 18, in <module>
+    if __name__=='__main__':query()
+                            ^^^^^^^
+  File "$WORK/columns.py", line 17, in query
+    raise RuntimeError('CDS TAP mirror unavailable')
+RuntimeError: CDS TAP mirror unavailable
