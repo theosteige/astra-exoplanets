@@ -1,0 +1,105 @@
+{
+  "META": {
+    "endpoint": "adv_search/find"
+  },
+  "PARAMETERS": {
+    "limit": 5000,
+    "format": "json",
+    "default_limit": 1000,
+    "default_offset": 0,
+    "default_sort": "md5sum",
+    "oldest": null,
+    "previd": null,
+    "last": 5000,
+    "json_payload": {
+      "outfields": [
+        "md5sum",
+        "archive_filename",
+        "original_filename",
+        "proposal",
+        "instrument",
+        "telescope",
+        "proc_type",
+        "prod_type",
+        "obs_type",
+        "ifilter",
+        "exposure",
+        "caldat",
+        "dateobs_min",
+        "dateobs_max",
+        "ra_min",
+        "ra_max",
+        "dec_min",
+        "dec_max",
+        "filesize",
+        "seeing",
+        "depth",
+        "url",
+        "release_date"
+      ],
+      "search": [
+        [
+          "proposal",
+          "2015A-0048"
+        ],
+        [
+          "instrument",
+          "newfirm"
+        ],
+        [
+          "caldat",
+          "2015-03-01",
+          "2015-03-31"
+        ]
+      ]
+    }
+  },
+  "HEADER": {
+    "dec_min": "str",
+    "dec_max": "str",
+    "original_filename": "str",
+    "dateobs_max": "str",
+    "caldat": "datetime64",
+    "depth": "np.float64",
+    "archive_filename": "str",
+    "obs_type": "category",
+    "ra_max": "str",
+    "proc_type": "category",
+    "ra_min": "str",
+    "dateobs_min": "str",
+    "instrument": "category",
+    "proposal": "category",
+    "telescope": "category",
+    "url": "str",
+    "release_date": "datetime64",
+    "prod_type": "category",
+    "seeing": "np.float64",
+    "ifilter": "category",
+    "filesize": "np.int64",
+    "md5sum": "str",
+    "exposure": "np.float64",
+    "file:dec_min": "str",
+    "file:dec_max": "str",
+    "file:original_filename": "str",
+    "file:dateobs_max": "str",
+    "file:caldat": "datetime64",
+    "file:depth": "np.float64",
+    "file:archive_filename": "str",
+    "file:obs_type": "category",
+    "file:ra_max": "str",
+    "file:proc_type": "category",
+    "file:ra_min": "str",
+    "file:dateobs_min": "str",
+    "file:instrument": "category",
+    "file:proposal": "category",
+    "file:telescope": "category",
+    "file:url": "str",
+    "file:release_date": "datetime64",
+    "file:prod_type": "category",
+    "file:seeing": "np.float64",
+    "file:ifilter": "category",
+    "file:filesize": "np.int64",
+    "file:md5sum": "str",
+    "file:exposure": "np.float64"
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "project": "newfirm211",
+  "generated_utc": "2026-12-14T13:28:23.612292+00:00",
+  "target": {
+    "epic": "EPIC 211904757",
+    "tic": "TIC 175264879",
+    "gaia_dr4_source_id": 660995883467817472,
+    "gaia_ref_epoch_tcb": "J2017.5 (MJD 57936.375)"
+  },
+  "archive_sources": {
+    "primary_imaging": "NOIRLab Astro Data Archive (program 2015A-0048, KPNO 4m NEWFIRM, 2015-03-09)",
+    "metadata_crosscheck": "CADC TAP CAOM2 (collection=NOAO, proposal_id=2015A-0048)",
+    "static_astrometry": "Read-only local Gaia DR4 field (cfh2000/data/gaia_dr4_field_cfh12k.parquet)"
+  },
+  "locks": {
+    "stage1_pre_retrieval": {
+      "stage": "STAGE1_PRE_RETRIEVAL_PROTOCOL_LOCK",
+      "locked_utc": "2026-12-14T13:05:55.425422+00:00",
+      "pixels_retrieved_bytes": 0,
+      "metadata_only_network_bytes": 43218072,
+      "metadata_only_requests": 102,
+      "files": {
+        "newfirm211/PROTOCOL.md": "eb1a3f8b1529a622f4df444a82232ac0435ffcaeb299aac34e2c87776e55a0fd",
+        "newfirm211/data/frozen_control_catalog.csv": "5fb17f4d3bd8c43f883cf9cb772b21897c68937afd8c2b2f0261ef1ed67a2f91",
+        "newfirm211/data/frozen_36_exposures.csv": "6c2202667fcf83e7ffe3344890dcc8a0cceb493744471e087873d242719fb483",
+        "newfirm211/raw_meta/02_header_footprint_audit.csv": "0d2e58e22746b1430d36bb812494a0b9fd43fbac8fe4a06924255805b42c3c8b",
+        "cfh2000/data/gaia_dr4_field_cfh12k.parquet": "151708fe10e2575c1cdf5d55898f589f75bec7db399fc77cbe05575d1c069882"
+      }
+    },
+    "stage2_pre_unblind": {
+      "stage": "STAGE2_PRE_UNBLIND_CALIBRATION_LOCK",
+      "locked_utc": "2026-12-14T13:22:03.430604+00:00",
+      "target_cutouts_opened": false,
+      "primary_estimator": "V0_E2_RIDGE4_650_P3 (2-pass ridge=4.0 spatial 2x asymmetric ePSF, pix<=650 cps & DQ=0, ZPX-removed WLS cubic P3 plate)",
+      "unopened_sealed_target_sha256": "5bb32576d9bd4697b6790b32f80151099c21ae873a6b91d1534794b095f6a9c5",
+      "calibration_outputs_sha256": {
+        "newfirm211/results/stage2_control_calibration_summary.json": "f561c98bffc6f29dd1a0c31063ae72f199136062c4234ac901995597c78a0e9c",
+        "newfirm211/results/stage2_controls_primary_v0.csv": "a2fdd8e3ce516423c515a9880c853fbc2adbe7b20fc869067c02f7a2eb26c490",
+        "newfirm211/results/stage2_signed_injections_KXs_im4.csv": "e388887b6b2450b342ae7c3c552c2719d6c3cff3b0415e7867ddb60a32494dfd",
+        "newfirm211/results/stage2_signed_injections_other_bands.csv": "04cc7b8134676cd40977b9bca7dd58a230d496df6c40dcff8f91708c5c78aa37"
+      }
+    }
+  },
+  "streamed_archive_products": [
+    {
+      "archive_name": "k4n_150309_032422_ooi_HX_v1.fits.fz",
+      "filter": "HX",
+      "chip": "im3",
+      "ooi_url": "https://astroarchive.noirlab.edu/api/retrieve/e7eabbdc0b162ccc0062b24c29775b21/",
+      "ooi_bytes": 10442880,
+      "ooi_sha256": "282bdb5047479c7798f2c127b9a75b973b1cbee8e2601e6988aa3281523205ed",
+      "ood_archive_name": "k4n_150309_032422_ood_HX_v1.fits.fz",
+      "ood_url": "https://astroarchive.noirlab.edu/api/retrieve/0053af145981605ede2feb291a497e5a/",
+      "ood_bytes": 783360,
+      "ood_sha256": "173e0f5f089a6ef3f390f15e4601147710ebf3a97ed174206275a995d94948d4"
+    },
+    {
+      "archive_name": "k4n_150309_034503_ooi_HX_v1.fits.fz",
+      "filter": "HX",
+      "chip": "im4",
+      "ooi_url": "https://astroarchive.noirlab.edu/api/retrieve/6e3ea6d93b983ee7730dd96e8023c6ba/",
+      "ooi_bytes": 10445760,
+      "ooi_sha256": "652d66fe3e16ac3783503b4425adaf2c769f672ca1479e07cf2ab68b649c96db",
+      "ood_archive_name": "k4n_150309_034503_ood_HX_v1.fits.fz",
+      "ood_url": "https://astroarchive.noirlab.edu/api/retrieve/0a6251796bf81e6b14e85fdf8779e2eb/",
+      "ood_bytes": 803520,
+      "ood_sha256": "ecc74d69cb815d6e5fb0a68e557e80ee3f6f06afb0c4c2519e69da2f270a7169"
+    },
+    {
+      "archive_name": "k4n_150309_031851_ooi_JX_v1.fits.fz",
+      "filter": "JX",
+      "chip": "im3",
+      "ooi_url": "https://astroarchive.noirlab.edu/api/retrieve/64f4c75d757755ebbca35ccb4a3297b3/",
+      "ooi_bytes": 10454400,
+      "ooi_sha256": "e2efea1dedba26556ab50a7dbf27ca9b7d752dc2e75d310700f51b771ba5639b",
+      "ood_archive_name": "k4n_150309_031851_ood_JX_v1.fits.fz",
+      "ood_url": "https://astroarchive.noirlab.edu/api/retrieve/3e945f6759cb010dbf41f5c8ba0f5feb/",
+      "ood_bytes": 794880,
+      "ood_sha256": "3c4436a159f254839fb64084bf37f1507d1460788ddda24248c8358a3df758cb"
+    },
+    {
+      "archive_name": "k4n_150309_035108_ooi_JX_v1.fits.fz",
+      "filter": "JX",
+      "chip": "im4",
+      "ooi_url": "https://astroarchive.noirlab.edu/api/retrieve/4db91847f7125e10ca74b2bbe2a93818/",
+      "ooi_bytes": 10457280,
+      "ooi_sha256": "03262a21610fe9cc06f5427fe513e94e2fa99fc274c86e6a352242f74469a07a",
+      "ood_archive_name": "k4n_150309_035108_ood_JX_v1.fits.fz",
+      "ood_url": "https://astroarchive.noirlab.edu/api/retrieve/85c211f48dbbff72ffa200de3a61725b/",
+      "ood_bytes": 812160,
+      "ood_sha256": "6ff3cdd12985d9b2d8c5b11f8f68ea3c162329ca90bc6f60ea40ca8701249120"
+    },
+    {
+      "archive_name": "k4n_150309_032957_ooi_KXs_v1.fits.fz",
+      "filter": "KXs",
+      "chip": "im3",
+      "ooi_url": "https://astroarchive.noirlab.edu/api/retrieve/5d338c346f1503a673424fa914ee6dd8/",
+      "ooi_bytes": 10460160,
+      "ooi_sha256": "eabb57cfeec63a9c95dcd0f3b63ca8a26befd20bc11c7757e0def1578557b11a",
+      "ood_archive_name": "k4n_150309_032957_ood_KXs_v1.fits.fz",
+      "ood_url": "https://astroarchive.noirlab.edu/api/retrieve/8c055c6b63b4dfbd9db38d7aea059ad1/",
+      "ood_bytes": 797760,
+      "ood_sha256": "98f3e110c1c2ca1a31f9535295a0adde70e82d6c1753927c51c4051b62699ad6"
+    },
+    {
+      "archive_name": "k4n_150309_033853_ooi_KXs_v1.fits.fz",
+      "filter": "KXs",
+      "chip": "im4",
+      "ooi_url": "https://astroarchive.noirlab.edu/api/retrieve/684584edf10f5ad9b12176dd83e573bd/",
+      "ooi_bytes": 10465920,
+      "ooi_sha256": "c94d64cb1efa5240caaa43d1380a67d36a7d8942b7861bab9a7ae6a8bbf9ba4c",
+      "ood_archive_name": "k4n_150309_033853_ood_KXs_v1.fits.fz",
+      "ood_url": "https://astroarchive.noirlab.edu/api/retrieve/6d51f70c1551ad09570ca277cf0eaebb/",
+      "ood_bytes": 774720,
+      "ood_sha256": "032e05f6325bf5e0fdd88d54f5d0dbfe1606f24dfd47ef42e3e488eb800434f3"
+    }
+  ],
+  "resource_compliance": {
+    "retained_bytes": 21692780,
+    "retained_mb": 21.69,
+    "retained_budget_mb": 120.0,
+    "peak_scratch_mb_est": 11.3,
+    "peak_scratch_budget_mb": 300.0,
+    "network_bytes": 110710872,
+    "network_mb": 110.71,
+    "network_budget_mb": 2200.0,
+    "network_requests": 114,
+    "rate_limit_min_interval_s": 1.15,
+    "single_threaded_blas": true,
+    "disk_floor_gib": 10.5,
+    "tier1b_halted_by_host_disk_floor": true
+  },
+  "files": [
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 11207,
+      "sha256": "eb1a3f8b1529a622f4df444a82232ac0435ffcaeb299aac34e2c87776e55a0fd"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 22845,
+      "sha256": "9178b1f7da54b0c58c5b31fbc2c315f9f987a285d4ee55510ed697736fd9e5ad"
+    },
+    {
+      "path": "calibration.lock.json",
+      "bytes": 950,
+      "sha256": "05da4860f13f3fd86edb24a8e8d74dee3cbd9db8a1a0994331d52bf05554712a"
+    },
+    {
+      "path": "data/control_cutouts_tier1a_probe.npz",
+      "bytes": 5406136,
+      "sha256": "2be32991a88a51b4efe91ef5c3bd45670de709868a128a00e8c586ed4b900f23"
+    },
+    {
+      "path": "data/control_cutouts_tier1a_probe_index.csv",
+      "bytes": 86517,
+      "sha256": "1524b11a868020032dc6c28f558546d8596ca2c4fbd5fd5694da99b64384bf10"
+    },
+    {
+      "path": "data/frozen_36_exposures.csv",
+      "bytes": 21676,
+      "sha256": "6c2202667fcf83e7ffe3344890dcc8a0cceb493744471e087873d242719fb483"
+    },
+    {
+      "path": "data/frozen_control_catalog.csv",
+      "bytes": 143536,
+      "sha256": "5fb17f4d3bd8c43f883cf9cb772b21897c68937afd8c2b2f0261ef1ed67a2f91"
+    },
+    {
+      "path": "data/net_budget.json",
+      "bytes": 136,
+      "sha256": "e60bbbb365e8696912ce793748a46da9ddf57083e7059c18efc29393270ea1df"
+    },
+    {
+      "path": "data/network_log.jsonl",
+      "bytes": 38896,
+      "sha256": "98a3629eabb00881aea87f9c5cd6e040f576a2e5e17d0a137e56a987b010eba2"
+    },
+    {
+      "path": "data/target_sealed_tier1a_probe.npz",
+      "bytes": 50701,
+      "sha256": "5bb32576d9bd4697b6790b32f80151099c21ae873a6b91d1534794b095f6a9c5"
+    },
+    {
+      "path": "data/target_sealed_tier1a_probe_index.csv",
+      "bytes": 887,
+      "sha256": "646cdf6db008d461e6acdbd97dbd30d1fc742887a934f8d1719937d70dcf7938"
+    },
+    {
+      "path": "figures/fig1_footprint_saturation_and_coma_rescue.png",
+      "bytes": 244258,
+      "sha256": "640b9b5dd811822384e0a88a1443969f19378fdc3f778748d9d69eb35e0222c2"
+    },
+    {
+      "path": "figures/fig2_target_astrometry_and_signed_injections.png",
+      "bytes": 352589,
+      "sha256": "7e795057fa1e684927cd16c781f88b97f2b724b35d8f52e46e9f0e4178cd3389"
+    },
+    {
+      "path": "protocol.lock.json",
+      "bytes": 802,
+      "sha256": "d3e4a10a0d88994e8ddeb4785d2f43301bbe18ffcdd2cf1d1365b27ced198d47"
+    },
+    {
+      "path": "raw_meta/01_cadc_noao_newfirm.csv",
+      "bytes": 123637,
+      "sha256": "f7c3b4461b62f4283e7ab76a9ea0af68a6e400006665fcbbb94af1a54937fd75"
+    },
+    {
+      "path": "raw_meta/01_noirlab_covering.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "raw_meta/01_noirlab_meta_header.json",
+      "bytes": 2393,
+      "sha256": "0ad3f7a4897eb40ebee1ba27ac2d4b344cab79d4b204c2a660e683022d21c4b9"
+    },
+    {
+      "path": "raw_meta/01b_noirlab_night_all.json",
+      "bytes": 9185453,
+      "sha256": "27d5aca12d255fab783ed5ff7e65d01adecc3ecbe3972ea20c911844232b1ade"
+    },
+    {
+      "path": "raw_meta/01b_noirlab_target_matched.json",
+      "bytes": 429201,
+      "sha256": "76bd2bdc8763486104e6f30dcde593c30fa46b08b8917f0109d1aad0638fd3c8"
+    },
+    {
+      "path": "raw_meta/01c_noirlab_all_instcal_near.json",
+      "bytes": 145696,
+      "sha256": "48e5d3efea35fb79cfe9f1211d4d224cea814533ac282f862c368e723e9f0f24"
+    },
+    {
+      "path": "raw_meta/01c_noirlab_all_products_near.json",
+      "bytes": 735946,
+      "sha256": "977bf6d40bc29e62df78990c3280aef557bf6f0f3ea6a2929ae4eee76d95b11e"
+    },
+    {
+      "path": "raw_meta/02_header_footprint_audit.csv",
+      "bytes": 32202,
+      "sha256": "0d2e58e22746b1430d36bb812494a0b9fd43fbac8fe4a06924255805b42c3c8b"
+    },
+    {
+      "path": "raw_meta/02_parsed_headers_sanitized.json",
+      "bytes": 1495832,
+      "sha256": "0ab00aaf83beb8375db2454e48ac3e6201bd9803bf72d2912a05b622726a3390"
+    },
+    {
+      "path": "raw_meta/cutout_receipts_tier1a_probe.json",
+      "bytes": 10917,
+      "sha256": "6c8833842ebce5ba02fa34aafd6c53fc7e65a64a895dad598b7cfad903442e25"
+    },
+    {
+      "path": "results/stage2_control_calibration_summary.json",
+      "bytes": 13250,
+      "sha256": "f561c98bffc6f29dd1a0c31063ae72f199136062c4234ac901995597c78a0e9c"
+    },
+    {
+      "path": "results/stage2_controls_primary_v0.csv",
+      "bytes": 303114,
+      "sha256": "a2fdd8e3ce516423c515a9880c853fbc2adbe7b20fc869067c02f7a2eb26c490"
+    },
+    {
+      "path": "results/stage2_signed_injections_KXs_im4.csv",
+      "bytes": 319767,
+      "sha256": "e388887b6b2450b342ae7c3c552c2719d6c3cff3b0415e7867ddb60a32494dfd"
+    },
+    {
+      "path": "results/stage2_signed_injections_KXs_im4_red_xcheck.csv",
+      "bytes": 20892,
+      "sha256": "5710287c90b1d395e3b77a633fc5cc928a2b4eda433b0317ebfd15ea9c475d72"
+    },
+    {
+      "path": "results/stage2_signed_injections_other_bands.csv",
+      "bytes": 149374,
+      "sha256": "04cc7b8134676cd40977b9bca7dd58a230d496df6c40dcff8f91708c5c78aa37"
+    },
+    {
+      "path": "results/target_companion_power_grid.csv",
+      "bytes": 3314,
+      "sha256": "9299c406e6a5aaad3486d9148fec804f18fbad7ac7b735eb0a60b7e50da62aff"
+    },
+    {
+      "path": "results/target_crossband_offsets.csv",
+      "bytes": 553,
+      "sha256": "146437da34ac973202bafa850bcec3983ee77f493c1fb091e6630f748a3d4466"
+    },
+    {
+      "path": "results/target_saturation_verification.csv",
+      "bytes": 744,
+      "sha256": "b0ca1269697afff9bc4a7b7610bdca6264840ab1323435c964ce80fc703ec73e"
+    },
+    {
+      "path": "results/target_sensitivity_matrix.csv",
+      "bytes": 3010,
+      "sha256": "a91aa2226b4a406c73ee008fb54eb8fe1c0bcfad38e63f15c1e4ee22b09da092"
+    },
+    {
+      "path": "results/target_signed_injections_KXs_im4.csv",
+      "bytes": 199253,
+      "sha256": "59b81266b37f6454e305ea07e3604f9d14ad4d248deedc3771b7703534f11422"
+    },
+    {
+      "path": "results/target_unblind_summary.json",
+      "bytes": 10138,
+      "sha256": "51c532a3f00bd48acdf6e565d34593d204216a6a29d308897235e570ddceb456"
+    },
+    {
+      "path": "results/tier1a_2pass_spatial_epsf650.csv",
+      "bytes": 283590,
+      "sha256": "44dce118d70943e60684dded031f926194f398a26bbb1e168dd22b1e81dbcf97"
+    },
+    {
+      "path": "results/tier1a_controls_moffat.csv",
+      "bytes": 321494,
+      "sha256": "f18d8743d747332f1d6d95db97f0aacadd8d3fc52ae2b76008c2f45a640e0a1e"
+    },
+    {
+      "path": "results/tier1a_controls_wingmasked.csv",
+      "bytes": 321384,
+      "sha256": "6bda78542b8c28fcf6c281f418dd309346b9b43b38897afa3d6ef6a6d6f6b375"
+    },
+    {
+      "path": "results/tier1a_zpx_c1_moffat.csv",
+      "bytes": 474556,
+      "sha256": "05030ce498efd11e2141a1df36749fe6111b42d482a5719b0925bec5b968698c"
+    },
+    {
+      "path": "results/tier1a_zpx_c4_wing700.csv",
+      "bytes": 468694,
+      "sha256": "b540458c2141b8f22996d6af3f159034a20db94f0ff69839353a36d3dad8aa8d"
+    },
+    {
+      "path": "scripts/01_query_newfirm_metadata.py",
+      "bytes": 5402,
+      "sha256": "93b97a5fbf1a48d50b4c975aa5cdf0141f90ea90a2a67c4d90836ec7043115b3"
+    },
+    {
+      "path": "scripts/01b_noirlab_match.py",
+      "bytes": 4647,
+      "sha256": "17538e3c760c857556fd47a62d181ae07e4d162741ee09c329ab20ebfb556fff"
+    },
+    {
+      "path": "scripts/01c_noirlab_complete_and_headers.py",
+      "bytes": 6133,
+      "sha256": "3b86d3ab594e0e6b933ff8f8157ead781e9f5ab365bbaf60eebfb3474b3c968b"
+    },
+    {
+      "path": "scripts/02_fetch_all_headers_and_footprint.py",
+      "bytes": 11128,
+      "sha256": "f6a4b94638c404300df395d0099fa612b46e86f822f055e00ef47582f371858b"
+    },
+    {
+      "path": "scripts/02b_design_frozen_controls.py",
+      "bytes": 9112,
+      "sha256": "a1e06d4ccc53040669a2d840f11ccf9013f204cd830a4ea6c4b7d777cccf1751"
+    },
+    {
+      "path": "scripts/03_build_frozen_catalog_and_lock.py",
+      "bytes": 14351,
+      "sha256": "5a95cb1bf0ea7f7a3d710b735eb39655254ec2b7ef91750a6a4235f67d123e7b"
+    },
+    {
+      "path": "scripts/04_stream_chips_to_cutouts.py",
+      "bytes": 9592,
+      "sha256": "293053be19cab583e52c3935f8fea24bb27fc1875ddb4469766e59ab35bf9a23"
+    },
+    {
+      "path": "scripts/05_tier1a_blind_linearity_and_plate_audit.py",
+      "bytes": 20142,
+      "sha256": "9e38e574deea1313731ade03d2f526a9d76d31d1404f03d32fc59543206bd186"
+    },
+    {
+      "path": "scripts/05b_tier1a_full_zpx_and_saturation_audit.py",
+      "bytes": 20170,
+      "sha256": "4c7ea978a50f12e56689481c5e6c5efc1a42b8350f9c118e05fdcc064e468d9f"
+    },
+    {
+      "path": "scripts/05c_exact_zpx_and_bright_astrom_test.py",
+      "bytes": 25507,
+      "sha256": "260316534ad3d8f4f3d244d0796739e15f277477c2edc5e20141737202219983"
+    },
+    {
+      "path": "scripts/05d_diagnose_bright_star_physics.py",
+      "bytes": 9318,
+      "sha256": "d62dbe4dc1efd167301a9e74adecd3078b72512a169eb3879022150d2f65218e"
+    },
+    {
+      "path": "scripts/05e_test_asymmetric_epsf_wing.py",
+      "bytes": 13034,
+      "sha256": "01b7b049c8e4e29bbcd5e568342f15af7feb9b7a52c67bb4d5eee0c5a79cd9c0"
+    },
+    {
+      "path": "scripts/05f_deep_epsf_and_dcr_audit.py",
+      "bytes": 10151,
+      "sha256": "50bb0b11f2c7069b054a5d1a3ab77afeb6d9d4e8b9c62f863e7baad4b4382a7c"
+    },
+    {
+      "path": "scripts/05g_optimize_controls_no_leak.py",
+      "bytes": 11696,
+      "sha256": "d1d403819e85db15412ce6a575a8cbb884cd6495422250b4eabfa25830576b23"
+    },
+    {
+      "path": "scripts/06_stage2_blind_calibration_and_lock.py",
+      "bytes": 35577,
+      "sha256": "543726dcfe0a0f4c0d5801fe9e243b2960065a3df0f2d4680793cb39027d8543"
+    },
+    {
+      "path": "scripts/07_unblind_target_and_power.py",
+      "bytes": 28021,
+      "sha256": "83b8de07c1fa444252144427355fc873bd1f192cb7b9594cc369ee2645170005"
+    },
+    {
+      "path": "scripts/08_make_figures_and_manifest.py",
+      "bytes": 11320,
+      "sha256": "de49671b79a901d50b7c128db8243f566d26316c780a778d1ca25d86232f0954"
+    },
+    {
+      "path": "scripts/09_generate_manifest_and_audit.py",
+      "bytes": 5918,
+      "sha256": "e1d0875302eb812667dd784cbe68402c0bedd48cabfdfc0df1981cb0abb86858"
+    },
+    {
+      "path": "scripts/net_guard.py",
+      "bytes": 6018,
+      "sha256": "6d4241190e296436554a44a24ceb641bcea7d83611333b8d9aa22bcdc592bce7"
+    }
+  ]
+}
