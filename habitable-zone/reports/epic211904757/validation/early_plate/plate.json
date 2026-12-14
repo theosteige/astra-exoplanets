@@ -1,0 +1,137 @@
+{
+  "inputs": {
+    "raw_meta/wsa_fits_header_receipts.json": "42e5e52a759a1f57eac2d655d5784bba85b99fb9d726c381b2499dc3c27f33a0",
+    "results/control_calibration_summary.json": "589c40a7cd9dec81c82e3dad7ad41357a2222c4e65e331867cfd61e6aaa0998c",
+    "results/target_unblind_summary.json": "b94d40ab2ee8331ef771ea0db04d060ccf6810dd1a75f3f45aea316a5a76491f",
+    "data/cam2_frozen_catalog.csv": "4da321e523e35ff791145708de331e9c06383791e6d418cc22a9d5157fa359fc",
+    "data/target_sealed_stamps_f32.npz": "fd78a23d2cbe97ced164dbb3ed1139533aac6aa7c7b8dcda8b6d906e80245772",
+    "data/nontarget_control_stamps_f32.npz": "e4a3bade33ddce7e38dd77610b810b88c172ad2f29776109230852ae2608bef5",
+    "results/calibrated_nontarget_models.npz": "a6c8572f9819d385572142ebd961b037e58fcd930dc28c9695bee3546e6ab35d",
+    "scripts/wfcam06_core.py": "5177ab9c56fe9ac1c926e0182b5adff51ff53e2e4f8c826fcd118060f3ee9f04",
+    "scripts/08_unblind_target_and_injections.py": "6ec1abbd356243f7f7abb148a4c3430a522dbd70c249629fd1a76ab016fe57e7",
+    "results/controls_astrom_loo_K06.csv": "aafb1b955f28c97f296f5d9f380e0dec02017c5842e992a9809ce19224088510",
+    "results/controls_astrom_loo_J09.csv": "bcb3cbb90ee82ee0edbe945b6e53a3a1e1d57e37b3d22bc08af0ebaf00c64ffe",
+    "results/controls_astrom_loo_Z06.csv": "fdf0eed7b7a24a28434cc514b9c84e81558e508686a8eb71977ac91817f89da6"
+  },
+  "target": 660995883467817472,
+  "matched": 28,
+  "solutions": {
+    "K06": {
+      "band": "K06",
+      "epoch": 2006.8833669915548,
+      "pf": [
+        0.9056604466528131,
+        -0.23753077689234073
+      ],
+      "published": [
+        4.838407568608247,
+        1.175253533018143
+      ],
+      "value": [
+        4.878303237374475,
+        1.1197738509328659
+      ],
+      "cov": [
+        [
+          46.83696093245179,
+          13.970629707055728
+        ],
+        [
+          13.970629707055728,
+          38.852650130462045
+        ]
+      ],
+      "boot": [
+        [
+          94.29262193245178,
+          29.588876586623165
+        ],
+        [
+          29.588876586623165,
+          86.56785013046205
+        ]
+      ],
+      "n": 32,
+      "dof": 22,
+      "plate": "P3_cub"
+    },
+    "J09": {
+      "band": "J09",
+      "epoch": 2009.3355488272618,
+      "pf": [
+        -0.9701728188548673,
+        0.25672795416341665
+      ],
+      "published": [
+        7.474162123785874,
+        -1.41923528401162
+      ],
+      "value": [
+        7.513859950826948,
+        -1.4747472470849772
+      ],
+      "cov": [
+        [
+          51.191212950016656,
+          12.896400544708099
+        ],
+        [
+          12.896400544708099,
+          56.1709080999769
+        ]
+      ],
+      "boot": [
+        [
+          84.98718395001666,
+          24.8569554420392
+        ],
+        [
+          24.8569554420392,
+          125.69334009997692
+        ]
+      ],
+      "n": 32,
+      "dof": 22,
+      "plate": "P3_cub"
+    },
+    "Z06": {
+      "band": "Z06",
+      "epoch": 2006.8860793529939,
+      "pf": [
+        0.8998174731801203,
+        -0.23585060574430977
+      ],
+      "published": [
+        -1.976807119305107,
+        -1.0711532927577743
+      ],
+      "value": [
+        -1.936195444339873,
+        -1.1265689414454805
+      ],
+      "cov": [
+        [
+          68.76424668566985,
+          2.310454880284327
+        ],
+        [
+          2.310454880284327,
+          55.49950243436769
+        ]
+      ],
+      "boot": [
+        [
+          113.08600668566984,
+          3.9283727918413223
+        ],
+        [
+          3.9283727918413223,
+          97.56034243436768
+        ]
+      ],
+      "n": 28,
+      "dof": 18,
+      "plate": "P3_cub"
+    }
+  }
+}
