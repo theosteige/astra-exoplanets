@@ -30,7 +30,7 @@ def run(mode,lo,hi,workers):
     stats=np.zeros(4,dtype='i8')
     with ThreadPoolExecutor(workers)as ex:
         for base in range(0,len(todo),40):
-            if shutil.disk_usage('.').free<14.05*2**30:
+            if shutil.disk_usage('.').free<13.78*2**30:
                 print('Paused at',base,'for space',flush=True)
                 return
             tasks=[ex.submit(cp.download,r,vis[r.tic])for r in todo[base:base+40]]

@@ -29,7 +29,7 @@ def predictions(x):
 def download(r,seq):
     p=hf.loc(r.tic)
     if p.is_file():return (0,0,0,0)
-    if shutil.disk_usage('.').free<14*2**30:raise RuntimeError('disk space')
+    if shutil.disk_usage('.').free<13.76*2**30:raise RuntimeError('disk space')
     errors=[];records=[];parts=[];nbytes=0;hits=0
     for sec,v in sorted(seq.items()):
         for lab,link in hf.urls(r,v):
