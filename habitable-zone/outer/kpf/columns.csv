@@ -1,0 +1,274 @@
+table_name,column_name,description,datatype
+koa_kpf,skyfbill,Sky fiber LED back illuminator power,char
+koa_kpf,skysel,Sky Select Shutter at exposure midpoint,char
+koa_kpf,srcshttr,Source shutters commanded for exposure,char
+koa_kpf,sscalfw,Sci/Cal FW Position,char
+koa_kpf,stelev,[deg] top shutter elevation,double
+koa_kpf,stvigne,top shutter vignette (t/f),char
+koa_kpf,targdec,[deg] DCS Target Dec,char
+koa_kpf,targepoc,DCS Target epoch,double
+koa_kpf,targequi,DCS Target equinox,double
+koa_kpf,targfram,target-frame,char
+koa_kpf,targname,DCS Target name,char
+koa_kpf,targplax,[arcsec] target parallax,double
+koa_kpf,targpmdc,[arcsec/yr] target proper motion dec,double
+koa_kpf,targpmra,[s/yr] target proper motion ra,double
+koa_kpf,targra,[h] DCS Target RA,char
+koa_kpf,targradv,[km/s] target radial velocity,int
+koa_kpf,targwave,target-wavelength,double
+koa_kpf,telescop,Telescope,char
+koa_kpf,telfocus,[mm] Telescope focus,double
+koa_kpf,tertdest,DCS Tertiary user destination,char
+koa_kpf,tertposn,DCS Tertiary user position,char
+koa_kpf,tertstst,DCS Tertiary status string,char
+koa_kpf,tfields,number of table fields,int
+koa_kpf,tharday,Daily ThAr power status,char
+koa_kpf,thargd,Gold ThAr power status,char
+koa_kpf,thauon,ThAr Gold was last turned on at this time,char
+koa_kpf,thauton,ThAr Gold has been on for this long,double
+koa_kpf,thdayon,ThAr Daily was last turned on at this time,char
+koa_kpf,thdayton,ThAr Daily has been on for this long,double
+koa_kpf,timeerr,resp from time serv,char
+koa_kpf,timesys,The time system.,char
+koa_kpf,timshttr,Timed shutters commanded for exposure,char
+koa_kpf,tracking,DCS Servos tracking status,char
+koa_kpf,trigtarg,Cameras that were sent triggers,char
+koa_kpf,tubeflex,[arcsec] Telescope tube flexure,double
+koa_kpf,tubetemp,[degC] Telescope tube temperature,double
+koa_kpf,uauon,UNe Gold was last turned on at this time,char
+koa_kpf,uauton,UNe Gold has been on for this long,int
+koa_kpf,udayon,UNe Daily was last turned on at this time,char
+koa_kpf,udayton,UNe Daily has been on for this long,double
+koa_kpf,uneday,Daily UNe power status,char
+koa_kpf,unegd,Gold UNe power status,char
+koa_kpf,unixbeg,Unix timestamp used for start time,double
+koa_kpf,unixend,Unix timestamp used for end time,double
+koa_kpf,ut,DCS Universal Time,char
+koa_kpf,utc,KOA: UTC keyword set from UT keyword,char
+koa_kpf,vacscfb,Vac Sci fiber (1b) on,char
+koa_kpf,vacscreq,Vac Sci fiber (1b) requested,char
+koa_kpf,vacskfb,Vac Sci fiber (2b) on,char
+koa_kpf,vacskreq,Vac Sci fiber (2b) requested,char
+koa_kpf,vignette,dome vignette (t/f),char
+koa_kpf,waveblue,wavelength (angstroms) based on detectors used.,int
+koa_kpf,wavecntr,wavelength (angstroms) based on detectors used.,int
+koa_kpf,wavered,wavelength (angstroms) based on detectors used.,int
+koa_kpf,wxdomhum,KOA: Weather dome humidity,double
+koa_kpf,wxdomtmp,KOA: Weather dome temperature,double
+koa_kpf,wxdwpt,KOA: Weather dewpoint,double
+koa_kpf,wxouthum,KOA: Weather outside humidity,double
+koa_kpf,wxouttmp,KOA: Weather outside temperature,double
+koa_kpf,wxpress,KOA: Weather pressure,double
+koa_kpf,wxtime,KOA: Weather measurement time,char
+koa_kpf,wxwndir,KOA: Weather wind direction,double
+koa_kpf,wxwndsp,KOA: Weather wind speed,double
+koa_kpf,xtension,binary table extension,char
+koa_kpf,dec,"Declination in decimal degrees, J2000 equinox",double
+koa_kpf,filehand,Path to the file in the archive,char
+koa_kpf,ra,"RA in decimal degrees, J2000 equinox",double
+koa_kpf,semid,SEMESTER and PROGID,char
+koa_kpf,utdatetime,Combined DATE_OBS and UT as a timestamp,char
+koa_kpf,x,Spatial Coordinate X,double
+koa_kpf,y,Spatial Coordinate Y,double
+koa_kpf,z,Spatial Coordinate Z,double
+koa_kpf,spt_ind,Spatial Index,int
+koa_kpf,skyfb,Sky fiber (2a) on,char
+koa_kpf,koaid,Unique identifier for each file KP.20170208_00008.fits,char
+koa_kpf,propint,Proprietary period,int
+koa_kpf,filesize_mb,FITS file size in megabytes,double
+koa_kpf,koaimtyp,KOA image type,char
+koa_kpf,adctrack,Is the ADC Tracking,char
+koa_kpf,agitsta,Agitator status kpfmot.AGITATOR,char
+koa_kpf,airmass,DCS Airmass,double
+koa_kpf,ampsec,amplifier section,char
+koa_kpf,autactiv,DCS Guider active,char
+koa_kpf,autfwhm,[pix] DCS Guider fwhm,double
+koa_kpf,autxcent,[asec] DCS Guider x centroid,double
+koa_kpf,autycent,[asec] DCS Guider y centroid,double
+koa_kpf,axestat,DCS axes control status,char
+koa_kpf,az,[deg] DCS Azimuth,double
+koa_kpf,bitpix,array data type,int
+koa_kpf,cafbs,"Ca HK fibers (6,7) on",char
+koa_kpf,cal_obj,Calibration fiber source,char
+koa_kpf,calmon,Calibration intensity monitor position,char
+koa_kpf,calocal,collimation-azimuth-local,double
+koa_kpf,cameras,Detectors in assembly request,int
+koa_kpf,careq,"Ca HK fibers (6,7) requested",char
+koa_kpf,ca_hk,Was this camera found?,char
+koa_kpf,ccdgain,Current measured amplifier gain in e-/DN Abby S,double
+koa_kpf,celocal,collimation-elevation-local,double
+koa_kpf,currinst,Selected instrument,char
+koa_kpf,datalvl,Data Product Base Level,char
+koa_kpf,date_ut,End of exposure from kpfexpose.ENDTIME,char
+koa_kpf,date_beg,Start of exposure from kpfexpose,char
+koa_kpf,date_end,End of exposure from kpfexpose.ENDTIME,char
+koa_kpf,date_mid,"Halfway point of the exposure, unweighted",char
+koa_kpf,date_obs,Date dcs1.DATE,char
+koa_kpf,datlevel,KOA: Data reduction level,int
+koa_kpf,ddec,[asec/s] DCS Diff Dec rate,double
+koa_kpf,cdec,[deg] Declination,char
+koa_kpf,decbase,DCS Dec base,char
+koa_kpf,decoff,[asec] DCS Dec offset,double
+koa_kpf,diffptdw,[decC] Diff between pri mirro temp dewpt,double
+koa_kpf,diffstdw,[decC] Diff between sec mirro temp dewpt,double
+koa_kpf,domeposn,DCS Dome user position,double
+koa_kpf,domestst,DCS Dome status string,char
+koa_kpf,dqa_date,KOA: Data quality assess time,char
+koa_kpf,dqa_vers,KOA: Data quality assess code version,char
+koa_kpf,dra,[s/s] DCS Diff RA rate,double
+koa_kpf,dtrack,DCS differential tracking status,char
+koa_kpf,el,[deg] DCS Elevation,double
+koa_kpf,elapsed,Actual exposure time from kpfexpose.ELAPSED,double
+koa_kpf,equinox,DCS Equinox,double
+koa_kpf,expfbill,Exposure meter fiber LED back illuminator power,char
+koa_kpf,expmeter,Was this camera found?,char
+koa_kpf,expscifb,ExpM Science fiber (8ab) on,char
+koa_kpf,expscreq,ExpM Science fiber (8ab) requested,char
+koa_kpf,expskyfb,ExpM Science fiber (9) on,char
+koa_kpf,exptime,Requested exposure time,double
+koa_kpf,extend,The extension end.,char
+koa_kpf,extname,The extension name.,char
+koa_kpf,faver,Written by FITSAssemble version 1.3,char
+koa_kpf,fffb,Flatfield fiber (10ab) on,char
+koa_kpf,fffw,Flatfield FW Position,char
+koa_kpf,ffreq,Flatfield fiber (10ab) requested,char
+koa_kpf,ffshtr,Flat field fiber shutter at exposure midpoint,char
+koa_kpf,ffsource,Flat field broad band power status,char
+koa_kpf,ficalfbs,"FIU Cal fibers (4,5) on",char
+koa_kpf,ficalreq,"FIU Cal fibers (4,5) requested",char
+koa_kpf,fiumode,FIU operating mode,char
+koa_kpf,focalstn,focal-station,char
+koa_kpf,foldnam,Named Position of FIU Fold mirror,char
+koa_kpf,foldval,Position of FIU Fold mirror in mm,double
+koa_kpf,frameno,The frame number from the start of KPF.,int
+koa_kpf,gain00,gain for AD chan 0,int
+koa_kpf,gain01,gain for AD chan 1,int
+koa_kpf,gain02,gain for AD chan 2,int
+koa_kpf,gain03,gain for AD chan 3,int
+koa_kpf,gcount,number of groups,int
+koa_kpf,gracf,Last user-chosen ACF key Kwd green ACF,char
+koa_kpf,gracffi,ACF file from ACF key Kwd green ACFFILE,char
+koa_kpf,gracffln,Green acf file loaded,char
+koa_kpf,gracfmd5,Green MD5 sum for the acf file,char
+koa_kpf,grcamd_v,camerad build date Kwd green CAMD_VER,char
+koa_kpf,grcds0,Kwd green CDS0,char
+koa_kpf,grcds1,Kwd green CDS1,char
+koa_kpf,grcds2,Kwd green CDS2,char
+koa_kpf,grcds3,Kwd green CDS3,int
+koa_kpf,grdate,FITS file write time Kwd green DATE,char
+koa_kpf,grdate_b,Shutter-open time Kwd green DATE-BEG,char
+koa_kpf,grdate_e,Shutter-close time Kwd green DATE-END,char
+koa_kpf,green,Was this camera found?,char
+koa_kpf,greenfn,The GREEN detector frame number from the start of KPF.,char
+koa_kpf,grelaps,Shutter-elapsed time Kwd green ELAPSED,double
+koa_kpf,grexpti,exposure time in msec Kwd green EXPTIME,int
+koa_kpf,grfilena,this filename Kwd green FILENAME,char
+koa_kpf,grfirmwa,co,char
+koa_kpf,grframe,Kwd green FRAMENO,int
+koa_kpf,grhdrshi,number of HDR right-shift bits Kwd green HDRSHI,int
+koa_kpf,grobserv,Observer name Kwd green OBSERVER,char
+koa_kpf,grprogna,Program name Kwd green PROGNAME,char
+koa_kpf,grshutt,shutter was enabled Kwd green SHUTTEN,int
+koa_kpf,grtest,test fitskey from modes file Kwd green TEST,int
+koa_kpf,grtm_zo,time zone Kwd green TM_ZONE,char
+koa_kpf,guidfwhm,KOA: Guide star FWHM value,double
+koa_kpf,guiding,DCS Guiding status,char
+koa_kpf,guidtime,KOA: Guide star FWHM measure time,char
+koa_kpf,guidwave,guidestar-wavelength,double
+koa_kpf,ha,DCS Hour angle,char
+koa_kpf,hatch,Status of the hatch on the exterior of the FIU,char
+koa_kpf,hclsn,S/N of lamp in use,char
+koa_kpf,hduvers,The HDU version.,int
+koa_kpf,hkfbill,Ca H and K fiber LED back illuminator power,char
+koa_kpf,imtype,Image Type,char
+koa_kpf,instangl,porg-to-instrument angle,double
+koa_kpf,instrume,Instrument name,char
+koa_kpf,instslct,Selected Instrument,char
+koa_kpf,kpfera,KPF ERA that the data falls under,char
+koa_kpf,kwfilenm,Filename of keyword,char
+koa_kpf,lst,DCS Local sidereal time,char
+koa_kpf,mjd_obs,Modified Julian day,double
+koa_kpf,naxis,number of array dimensions,int
+koa_kpf,naxis1,length of dimension 1,int
+koa_kpf,naxis2,length of dimension 2,int
+koa_kpf,oa,KOA: Observing Assistant name,char
+koa_kpf,object,Object,char
+koa_kpf,observat,Observatory name,char
+koa_kpf,observer,Observer names,char
+koa_kpf,elaptime,KOA: Total integration time,double
+koa_kpf,obsmode,Basic mode of observation,char
+koa_kpf,octagon,selected octagon value,char
+koa_kpf,octbb,Octagon broad band power status,char
+koa_kpf,offset00,offset for AD chan 0,int
+koa_kpf,offset01,offset for AD chan 1,int
+koa_kpf,offset03,offset for AD chan 3,int
+koa_kpf,ofname,KOA: Original file name,char
+koa_kpf,otimshtr,Timed shutters open at exposure midpoint,char
+koa_kpf,outdir,Output directory for file in OFNAME,char
+koa_kpf,outfile,filename prefix kpf,char
+koa_kpf,parang,[deg] DCS Parallactic angle astrometric,double
+koa_kpf,parantel,[deg] DCS Parallactic angle telescope,double
+koa_kpf,pcount,number of group parameters,int
+koa_kpf,pmfm,PMFM value,double
+koa_kpf,poname,DCS Point origin name,char
+koa_kpf,poname1,DCS Point origin name1,char
+koa_kpf,poxpos,pointing-origin-x-position,double
+koa_kpf,poypos,pointing-origin-y-position,double
+koa_kpf,pres,[hPa] Pressure at Vaisala kpfmet.PRES,double
+koa_kpf,primtemp,[degC] Telescope pri temperature,double
+koa_kpf,progid,KOA: Program ID,char
+koa_kpf,proginst,KOA: Program institution,char
+koa_kpf,progname,Program name from kpfexpose,char
+koa_kpf,progpi,KOA: Program principal investigator,char
+koa_kpf,progtitl,KOA: Program title set,char
+koa_kpf,cra,[h] Right ascension,char
+koa_kpf,rabase,DCS RA base,char
+koa_kpf,raoff,[asec] DCS RA offset,double
+koa_kpf,rdacf,Last user-chosen ACF key Kwd red ACF,char
+koa_kpf,rdacffi,ACF file from ACF key Kwd red ACFFILE,char
+koa_kpf,rdacffln,Red acf file loaded,char
+koa_kpf,rdacfmd5,Red MD5 sum for the acf file,char
+koa_kpf,rdcamd_v,camerad build date Kwd red CAMD_VER,char
+koa_kpf,rdcds0,Kwd red CDS0,char
+koa_kpf,rdcds1,Kwd red CDS1,char
+koa_kpf,rdcds2,Kwd red CDS2,char
+koa_kpf,rdcds3,Kwd red CDS3,int
+koa_kpf,rddate,FITS file write time Kwd red DATE,char
+koa_kpf,rddate_b,Shutter-open time Kwd red DATE-BEG,char
+koa_kpf,rddate_e,Shutter-close time Kwd red DATE-END,char
+koa_kpf,rdelaps,Shutter-elapsed time Kwd red ELAPSED,double
+koa_kpf,rdexpti,exposure time in msec Kwd red EXPTIME,int
+koa_kpf,rdfilena,this filename Kwd red FILENAME,char
+koa_kpf,rdfirmwa,controller,char
+koa_kpf,rdframe,Kwd red FRAMENO,int
+koa_kpf,rdhdrshi,number of HDR right-shift bits Kwd red HDRSHIFT,int
+koa_kpf,rdobserv,Observer name Kwd red OBSERVER,char
+koa_kpf,rdprogna,Program name Kwd red PROGNAME,char
+koa_kpf,rdshutt,shutter was enabled Kwd red SHUTTEN,int
+koa_kpf,rdtest,test fitskey from modes file Kwd red TEST,int
+koa_kpf,rdtm_zo,time zone Kwd red TM_ZONE,char
+koa_kpf,red,Was this camera found?,char
+koa_kpf,redfn,The RED detector frame number from the start of KPF.,char
+koa_kpf,relh,Relative humidity at Vaisala kpfmet.RELH,double
+koa_kpf,rotcalan,rotator-calibration-angle,double
+koa_kpf,rotzero,rotator-zero-angle,int
+koa_kpf,sbelev,[deg] bottom shutter elevation,double
+koa_kpf,sbvigne,bottom shutter vignette (t/f),char
+koa_kpf,sci_obj,Science fiber source,char
+koa_kpf,scifb,Science fiber (1a) on,char
+koa_kpf,scifbill,Science fiber LED back illuminator power,char
+koa_kpf,scisel,Science Select shutter at exposure midpoint,char
+koa_kpf,scramsht,Scrambler shutter at exposure midpoint,char
+koa_kpf,secfocus,[mm] Secondary focus,double
+koa_kpf,secmtemp,[degC] Telescope sec temperature,double
+koa_kpf,secstst,DCS Secondary status string,char
+koa_kpf,secthetx,[asec] DCS Secondary theta x,double
+koa_kpf,secthety,[asec] DCS Secondary theta y,double
+koa_kpf,semester,Calculated SEMESTER from UT DATE-OBS,char
+koa_kpf,sicalfb,SimCal fiber (3ab) on,char
+koa_kpf,sicalreq,SimCal fiber (3ab) requested,char
+koa_kpf,simcalfw,Simual Cal FW Position,char
+koa_kpf,simcalsh,Simult Cal shutter at exposure midpoint,char
+koa_kpf,simple,conforms to FITS standard,char
+koa_kpf,sky_obj,Sky fiber source,char
+koa_kpf,offset02,offset for AD chan 2,int

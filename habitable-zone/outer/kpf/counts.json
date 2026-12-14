@@ -1,0 +1,8 @@
+{
+  "extracted": "d8a8d62003a0efab376c32428a9db6e061d0c634529d7b62a20b0a7fcc834b28",
+  "nbytes": 13456,
+  "sha256": "230586caf4d204b7884d74fe9c683f6ca16ead4ed9d4ebcb5d85f4c406c97c95",
+  "status": 200,
+  "url": "https://koa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+targname%2Ccount%28%2A%29+as+n%2Cavg%28ra%29+as+mean_ra%2Cavg%28dec%29+as+mean_de+FROM+koa_kpf+WHERE+koaimtyp%3D%27object%27+and+datlevel%3D0+and+ra+is+not+null+and+dec+is+not+null+and+exptime%3E%3D30+and+%28%28propint%3D18+and+mjd_obs%3C60808%29+or+%28propint%3D12+and+mjd_obs%3C60992%29+or+%28propint%3D6+and+mjd_obs%3C61172%29+or+%28propint%3D0+and+mjd_obs%3C61355%29%29+GROUP+BY+targname+HAVING+count%28%2A%29%3E%3D15",
+  "utc": "2026-12-14T03:51:55.970852+00:00"
+}
