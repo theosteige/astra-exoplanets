@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-14T09:53:17.218620+00:00",
+  "url": "https://dc.g-vo.org/tap/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT TOP 25000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,pmra_error,pmdec_error,phot_g_mean_mag,phot_rp_mean_mag,phot_bp_mean_mag,ruwe,astrometric_excess_noise,phot_bp_rp_excess_factor,visibility_periods_used FROM gaia.dr3lite WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',128.8485207,10.4915287,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',130.9060632,19.7173911,0.0183333333)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',132.5720386,22.1645818,0.0183333333))"
+  },
+  "sha256": "81ea260236298217d9c89d7a1e1fddc159d2233b56039bb6a21b373dfc80f2a5",
+  "bytes": 4428,
+  "requested": 3,
+  "received": 25,
+  "with_match": 3
+}
