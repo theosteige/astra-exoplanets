@@ -1,0 +1,568 @@
+{
+  "files": {
+    "XR_TIME.md": "51d68d333c5e1d780f690f08b69fcad34758a33bd45e9ba435e3bced2b2eb2d1",
+    "YR_PLAN.md": "a852ac6a2a49c1b9ec847374ff4a81457752182134f528ba40fd169d0052432a",
+    "co_candidate_counts.py": "6656f61c8bf0c2a9ea444d23d593043c7d6ede18a854baeb3c3bb56b14844895",
+    "co_claims.py": "15a02048b43e18d4269dd838a45c927b7c847c2290fb8372c5b924e64abd7814",
+    "co_counts.py": "530916aea356d45ae3c55eb52e9385be1d43b94181f8fd97f31001b780a9a602",
+    "co_geometry.py": "10128235647575088b80f07bce3d7c19e39861537bad9679a77f604191603371",
+    "co_guard.py": "218cffee600db935bd71a00d95c79841fa7b55784049f10a44e7750eb820fcd6",
+    "co_join.py": "99e9a55952651ae6e0354aae6317846316504414ef6c970fd3367c644b3af4f4",
+    "co_known.py": "82959bb6de7559a89669440ee39720fbeb0a7fb48d74a0c85e126d5042350035",
+    "co_match.py": "46d1c138b25951f16fb5d5f336d2209ec83afa9e5d38b892d6832914bcbefd61",
+    "co_overlap.py": "f37c3b494f80a8e3c538b8aadaf74fae6ecf64f0457f1cb2ade86775c156b16f",
+    "co_query.py": "0dd0c59e462a9f9b2dbe502268a42f895137a612e86442e23e28be240be119cc",
+    "co_safety.py": "ee9836f776b38ac08e067202fc6852105361349a014f2bb8b57e5c00ab28fc3c",
+    "co_time.py": "f8fad4ea11646f2a80a046eab19e0ca9329c52fc06c7d4ebbd346afe7a59c401",
+    "dt_guard.py": "9ce944ad69f4e9003a170c42aedf33588943c5a2a6420fcd338b03143cfd9b95",
+    "dt_static.py": "3e35296417f8112b02c27b1fce2fc96fb658b7ade16146a51b1b41b64583eed0",
+    "dt_tables.py": "a5796c71088653cf85aa90a30eaf27c5bb8e9b8914cce22fd37f9bf604818659",
+    "gaps/calendar/records.csv.gz": "fed6c2e707e80521c6f38a8b2c3e92b2c6c949cfb2893666f431cd82d12ec684",
+    "gg_prior.py": "c7664420e9749f41a5b8511f938583ca7b4ea1f2c27ca81439130032bcb4d5d4",
+    "gp_aliases.py": "85d07da80b9e3e44812817a737e34e7ee12b96ae6bccb2a34f6bbad86d177b6d",
+    "gp_calendar.py": "b5aa2bbc05bba1321822e0cc98ad47a1139498c008b67270136650f79caa9a6e",
+    "gp_dates.py": "6d4db995c298b4c5deb5c8a744f7d9178bb56a85b215896a76a9e684ac429bb7",
+    "gp_guard.py": "6869428382fe74adeee2492c7c7d9c655b6214b048f98c9b8f1532691ccb7990",
+    "gx_gcns.py": "904c7ead195bb94f885807d98da6d4bd6228fcab035d7bd09ee04a5d20433d66",
+    "gx_guard.py": "5b9a5a483cb8303497b23ea72008f6fcb7ed4b3574c6cf86f37c1c73aa3ef0b3",
+    "gx_schema.py": "bc37d1cb3d5ed7105b64eb0a67d6619799021af5c86d8f0963d6efa2738d6e9a",
+    "harpn649/allocation.json": "6b710c01c72b053d382f389c05e1b4ae2a41a3afd6996bb2a2eb63fff80a1daa",
+    "harpn649/calendar/hn.csv": "dddcbc69f703e1878cbe374dabb71338a2426a6a5746a34e0266bafa1cf4f54c",
+    "harpn649/dates/guard_D.csv.gz": "f2239f760bdd580dbb17fb603970c32a52d5682a36f2add5af6cd16573ec8cbc",
+    "harpn649/late.json": "88db6038551ceee9678c8de33d671d133ecb58fca23d4aaed127d69ad4d8795c",
+    "harpn649/repair/exclusions.csv": "379fb9566b64e2a2ee7e40f060473de9832aaebee72f546bbbb66d144696a814",
+    "harpn649/repair/valid.csv.gz": "6c04f6751383aa07114246832bf7ad7ae140ed46bf055479b2f96ad0a38db788",
+    "hw_columns.py": "93bb24d0a669ae2b8f3ca82203f5881391d95ad5e21698263082c2e17f2a98a9",
+    "hw_dates.py": "67b4d4329ec5a6402aa50b9a1d77093f19d14f0ff2cb334933324e3be383f753",
+    "hw_eso.py": "b86c5ff1a1cfbe069bc5a07fddbebbea0e4f236958808ad08fa6193aa377d9df",
+    "hw_inventory.py": "f21021326eb213176d3288b96fe1becb93b24eabe68900a855d1696ca9b8f00d",
+    "hw_mirror.py": "aedc80a8122c2918d639bd4d163fff6a7aa4c47df58e94902f75bdd91d966bbc",
+    "hw_static.py": "bbba483b6e0325aa877cdfe763d8a62a98f6fb46ea1e182db19d988731aac413",
+    "hx_audit.py": "25e3f60ff0e471b8c32881fb53ba57c23f6c574f38bcfdc34595bfcba2806682",
+    "hx_forms.py": "d3aca91b674079a1f977b74c7efa59cf8c611da9511c1090340a802bb1bf5c9e",
+    "hx_guard.py": "a07b479b3a0f0de744406cd702e0ee31fd7dbf930d693f74ff6106658ae9984a",
+    "hx_match.py": "05aa5728a9773ba8711423a1d5523f628268f4fcd2af4f975ed5d30713a7273e",
+    "hx_nights.py": "0d5c1825621bb44b8c287040014b7e1b52588781da09aef9788045111c0f43b4",
+    "hx_power.py": "623899d6a34ad49ee9ab53f4936273d96902b404545791d1b142636837cc2b84",
+    "hx_time.py": "9c0b40ec2729317a0575657cdafe2f2e39040500a13452055fed65ba1694058a",
+    "joint1151/withheld.csv": "a7c0ed2d6fe141510ad3a8e47f252d44f1a07895a4a9c2205792feb73b4ad59c",
+    "jr_calendar.py": "148f1f1077c0f6b466623719fc2487ea46a87a5f654a1a138e9d20275a65a55c",
+    "jr_dates.py": "7076be4171912ab80a16aed9c141147cd732971700787398b9b2e5f72bd8eb80",
+    "jr_guard.py": "d8cabc9b0429f9d1f602bdfe83a986536115a6030a44a4b6d5aef3ab11bbbf43",
+    "jr_lit.py": "4ffd4ef32a5e1420e45acbdf0a7f3d505027fa012457fb82bca68c6af5d971bc",
+    "jr_release.py": "eacfc98b5d12e67ce2d5f75034ee3bb3d5e7fde9f9a98c5e88cc962a90e04227",
+    "kp_guard.py": "0c0ab2c5d6b128f854cd617d6fabe2455a508de78cb0b45d8bf5eee4a5fa8891",
+    "kp_schema.py": "153bb0934fabe7ec8e97025ad507016236471cf3ba13259a0aa30592b32bf52c",
+    "ma_guard.py": "2e3f931031ed508bb66521d50ed1709223a97097a3fce4c7785dfa38c01e2015",
+    "nd_static.py": "dcd4a450a718ca38db65a954f9023f81682f3add6d82899eb7b55a8a6cfb23a8",
+    "north/parts.csv": "04d4b1f5e55f9c8e42ff3cbbdeab8071749f300e82559ae5bf0d6d0577ebe33c",
+    "nr_counts.py": "b03dc028bbe0aca6792d039f80b707cdc9903015b3e118dd1f64d4bc7831684d",
+    "nr_gcns.py": "d86ccbbad6baebc1b567a35b67980ae2b8213fa22082e898519c4c909254f8c9",
+    "nr_group.py": "4f5aa0b5c29a4a18d46554abae8361b2d2cbf9e3cedd58905e3b954a88180e7b",
+    "nr_guard.py": "66eeea8249b51c983cb0f87911897bc0c4099a083a4119263d9ad5b50b126983",
+    "nv_base.py": "8b7b8d9dfd6ddb8dd81f776de59c356b3cc8b05f3d836e13868012d5af4963ba",
+    "nv_disjoint.py": "80cc2a91a73e69a7c4ea443e8d3eca9f875c6aced629fe308ae1c029091f67f5",
+    "nv_guard.py": "b25fe0109ba30f94f970e4889b12b9684fe57afc4e52d4c691f4af1b90babe0f",
+    "nv_meta.py": "2fe4edac6e18f150eab021d063a83f1de140457f0ca1cde5e50bd91750f77114",
+    "nv_roster.py": "e264003bdbb9819812d885021a3233921f6a41af67f332926675c1f4e9159fee",
+    "nv_schema.py": "2050996a7ca33f89716b657e0f5baae1b576e4b5e2d2f4c3173c66dd55eae2fa",
+    "nv_viz.py": "53f8705d2af8fc3f486c1f49ec6f9f748b917955673316dccde3768f35d53d5b",
+    "qr_nasa.py": "cc9c5f7d2a4d3f0f0204431485fc417cf1a3d6636a750c30f766d748e428c6f8",
+    "qr_prior.py": "df30011c826537fd0096bd5e7dc06f93b2d238a85cacd10f7469b27d2318f1a2",
+    "qr_viz.py": "19de2da4a14830d159679c19c8fd0e7ccdf45bab5df49a52302a73b5817e0baf",
+    "quiet/parts.csv": "edafbfe66381b57c014736da49fec7d32cfaa591ba4eac181ccc1da19313ab3b",
+    "ro_cond.py": "77cae42f3d4e4d3cd9fbe3dbd2d9a0b8e02e4fec812b58a4974b5e447fe2fb29",
+    "ro_cross.py": "37245f29e7e850b37180c2c36c8ba26ade424878d72f4bf537b9d7b4ffe9c90a",
+    "ro_dates.py": "b5f0e2a11ca2b32a993086712166904a2165dd5984d51d7d51124bfbe9ff7a7b",
+    "ro_guard.py": "b112299ea1ed09eca4bd80aa2ae047c75bb40c19e6e1488b305c8ffd11078bd9",
+    "ro_power.py": "62baecec30171e0a54763af3f141d11c6d9bad7dbe41a5cf82ba44787f830650",
+    "ro_prior.py": "9e3ffb593691cb04ec34461132cb6413bc84f1f59b0b41da8cac1068da5b678f",
+    "ro_release.py": "73ff7537471f15c7f37b7ac92b950fb7edc78c0132d90840bd4593541ed4b7e8",
+    "ro_schedule.py": "6f260589b61a247b1b9d2abbe94bc89f323c1b15c08db77f7037e95807724f82",
+    "ro_transport.py": "99698f24747a4b56df4138984dac2d5ca6a3e701c4afbe61f7efdaa8aae77978",
+    "ropes/allocation.json": "cae55c8b5606202a420fce0bfde9471cc40208a23fb72f7d25504f7a33ac2cf2",
+    "ropes/timing/gj_328.csv": "8e895da4f202a69c1556443972b8743e7d90d74cdaa2c33021cb76a7c8d897a7",
+    "ropes/timing/hd_R.csv": "b47d24db3fbc38763f6494f6c1286d7ed95e44a32b70630ca808b35492ef38d9",
+    "sj_dates.py": "cc37391956436b298df64f1d520d6b548432eab06e06ab4189ab2cdd189f3585",
+    "sj_guard.py": "b13d1865e8230965742d48e70de52edf857ada16bbcf0717bc8f910a1b0ecaf6",
+    "sp_claims.py": "7c8166ab4ad6c0cbd81fd76980d58b31060c7cae5d892dc7b0e545ca52655cba",
+    "sp_guard.py": "cc8c19a3be9ae795f8de093a1b1168d783ba7f154b38338b4d05c312e30b313e",
+    "sp_meta.py": "14e3ae70c27ff811e001be18b0a68fdda35cb3300926c570b01412de4c888af4",
+    "sp_names.py": "8373f3da554ecf3874dda7f1c70c5c2c992f42f133b0425af224a25414448491",
+    "sp_positions.py": "256f37a1338feca29d68556b49ee084e79dcdd50550cc9c21266a66d846873c1",
+    "sp_time.py": "dcf9b8627ae234f0a1a86522e87de49007cd899ef83cd08a7b54379f01618cbf",
+    "tt_public.py": "6017f6257e4d02f723a93adbfe4490681cd9c0c778f7aae384a3b508e1ddd348",
+    "tt_rank.py": "240490c6765bfcc99fb8c25fb5deec7a6bcfe569d958e87e645dd972a2ff1f2d",
+    "tt_reports.py": "3de5582b2d7acc94874d7855f484c71951febe219df6de7f34440221043213eb",
+    "tt_roster.py": "e01d98eccb4d9ed571828451f7df230938a5e487e1424ddb2ff8cf03a7f0df80",
+    "uv_guard.py": "82941e6b02d796d761be27d5a80ab2d9d0418bd4ad3cdab0ddb097a9d4804daf",
+    "uv_history.py": "a4372d69bdf719ac00a53ac59490dc8c0c302992fd48c52cac54e3f6bf1bf005",
+    "uv_meta.py": "aef6fd9178ae1a2325d97499dcab24ec4f7b9e0915a73652cc17a79af3603e3c",
+    "uv_names.py": "e44ab52581f7c1b0d53627c1e1c6a5d00c302e0a3b5acba233330a8f6c173a8d",
+    "uv_positions.py": "c73a8a7e1e1b85dba7ed1b3869033599f461c5bf313edb7d56b834a86b5816c1",
+    "uv_roster.py": "a5154dc50cedd18d1a7d514cc4d96c11778a12de2b268b5ac1e2deacaefa854f",
+    "uv_safety.py": "312b5320416c8a45b557ded9b3d78ee52943fa1cd8808d870f4fb49d36879f3f",
+    "wx_meta.py": "ce0348dc64f9ea6a91c0ae03cba4ea2a1ec440d81592adf053fc8b708bd0d8e2",
+    "xg_guard.py": "d2fde41b3a860be4418522cfe777c7971d20cfde90ce6ec9a1becac0962292b5",
+    "xg_inventory.py": "612b7721b8d1176b341003bc3ad76b28f5e4caf8765ed15250b3f94899b1fa22",
+    "xm/final_roles.csv.gz": "49ea1d89ab31518be81051c892616cfc283fabc40bac52d600c1b8fdcd29f645",
+    "xm_counts.py": "3dd2d6f63979c6f9d97980b0bef7a36a4a95c5c42d227fa78491dead96ef3698",
+    "xm_guard.py": "e979a36bc654524fb123737425afbf945d96520881ae400dc423a15eea1d8732",
+    "xm_history.py": "b65afde56a81e81b45f836e264344aaeed005b1f84f8ae7455e5cb8a8115238b",
+    "xm_reg.py": "315f570f2c93cd993f2f459e160c0a388061afdaddee58731077f22da5332551",
+    "xr_dates.py": "8291162210aa2256c2a2ebfbd40aca0e6f6c8d16fc39b9eafd30f10a73462892",
+    "xr_dict.py": "3f267ed433ebcdbebd195610c1b801b26086b4fff9152662a41db9378a761234",
+    "xr_geometry.py": "7dc56f65fe79c2344de145cc37a836af40fc9c402ebd08590b41721bee70c692",
+    "xr_guard.py": "e3673c363cbbd6f42bda36371a19970f493a76b6a80e37a39f85c3f1e11086a8",
+    "xr_lock.py": "609456e71843d1f2b71975ec70c32f91ad18f1c505c26023d0199399fd1687c1",
+    "xr_metadata.py": "1fda9c0f74a3d292e578219d0544c7181b228c48b5257466b7ae48d73c713445",
+    "xr_prior.py": "11272c00d1c90bf40c85f786b5eeb39dc04a153c674d8acafe62cde98120f4b9",
+    "xr_static.py": "e7e5e75aac9747ca9da077d8606e79861dac6107b5d3cf215bf63d499b91c6ba",
+    "xrayrv/aliases.csv": "b5372a7b91357f4c308bf178ee4f1244c55aba47859d8c17c467810627415a29",
+    "xrayrv/archives.csv": "01de5f25444b74b8e03e31af4af7e2b27918fdbadf55c2ae86750a6360b5775e",
+    "xrayrv/catalogs.jsonl": "0f805e8b7068f5cfb6ff50a93543018979dca11a6aea4936187d4b49bb5487d4",
+    "xrayrv/conditional.csv": "6c30b411bb0c74b228003942786e1fbec98667c3c130053413b2cd4421114d14",
+    "xrayrv/fields.jsonl": "3cd41162f6c8ff6b74ef3109752f11a4d6e47f10112ca9d23cd60089da0c6152",
+    "xrayrv/guard.csv": "d9deb870b65e11304f69f862c70a973827f4ef35c5481eeb8ef05b2b738b7718",
+    "xrayrv/history.csv.gz": "57d3dbe6fa24b797ea9545e61c2404c8ac701124f3f695c8e3b0062e485c799b",
+    "xrayrv/history.json": "aa763cb5786dbb4815f4e44a967d894318e018eb349ab4be65afa8a7dfe38387",
+    "xrayrv/hits.csv": "caa0ac93f1085ed4f9ce37e66766c3d3c5b8ccc3263f72adad1949d710c1a0ad",
+    "xrayrv/intersections.csv": "50056058f926af3a765644ca5f3f3aa815554ee042bdedb9718002ef1f802fae",
+    "xrayrv/last.csv": "9ec86576c475db80ee5883378a79817f7dfa41886a0b1697aab3e9a30d340a20",
+    "xrayrv/model_spread.csv": "ae820a588d89aaffeca61c01b7fef408c591f3628431d18a44f4460f96df2c67",
+    "xrayrv/orbits.csv": "d9783cc8166576ae25e49ac2a727a19e015a5f8e9d3172a6c9681ab76f025c29",
+    "xrayrv/orbits.json": "1b17c042221fd7519b48c5483df5b8bbaeebd0910d4898480447f8a8dac4883a",
+    "xrayrv/readme.jsonl": "30c2f036d4936007d7b8d5410a29fbc92f532fab1fb992fc872de91ca831c625",
+    "xrayrv/stars.csv": "276b698e081e61af5613d00f70c2564319c9d5af84a37fd6f40adf77fc67a803",
+    "yields/masks/schedule.csv.gz": "a3b63e2290cdeb1f4eb461e9725df22f483d113a41a3c3a4d69526c4383e0ca9",
+    "yr_counts.py": "9008a4d79439fd27d8d58ad6002108ffcd6d2ab650caff0d881da1be67b95a9c",
+    "yr_guard.py": "abe87fb1ca47be17c4a06c7ccc26be65598f1569a3764765c4f349164dd53056",
+    "yr_targets.py": "95a149dc47ff834034f27e4617d11c941340a15fcb91f46d430baa7e5acc67a8"
+  },
+  "plan": {
+    "exclusions": "Companion mask and old forecast periods are vetoes only. No RV amplitudes, uncertainties or activity proxies. All prior tests and all photometry stay closed.",
+    "floor": 9.3,
+    "guards": {
+      "rv_coord/locks/prongA_pool_lock.json": "3230f982d14dd267688c797e6d8d791ce35f1c18a583a865706ba42f8edc24e7",
+      "rv_coord/locks/prongB_temporal_lock.json": "c2c8cc40fef44424635610692343a878c2c00d3815e4bb0691b098cf7da5c083",
+      "rv_coord/locks/prongC2_harpn_temporal_lock.json": "bc87c99842441b0c75b8bf83264cd8710562bec66b937241808091db9a95d328",
+      "rv_coord/locks/prongD_hades_lock.json": "69d9caace1c7cc079e2318c4271562250e621551ce9d4ce2eddf6a2eea970999",
+      "rv_coord/locks/prongE_espresso_ext_lock.json": "212577c97659ea4e04bf00b2f2570b01f5212464670670c1dd0848be3027baab",
+      "rv_coord/locks/prongF_cls_northern_lock.json": "47669a526b5ff0ab60f42ffdbc4b06a1a0f57e295ba6ed49c4bfa35b9d981749",
+      "rv_coord/locks/prongG_harps_temporal_lock.json": "0ad18ea33d61310640a18cbbcb8cbe13d377feb23a4b102bce6a147d2d6ad924",
+      "rv_neid/protocol/protocol_and_split_lock.json": "bf789d041a9427563d5a2d3acaec13092734a32b61fbde612b5c73b9be35d4b6",
+      "rv_south/protocol/protocol_and_split_lock.json": "8a455c4aebe1c4f1b7857b3e692237ceae45ea394cb6db4f06243788d87b830e"
+    },
+    "scope": [
+      {
+        "columns": [
+          "CPS",
+          "Inst",
+          "ObID",
+          "BJD",
+          "recno"
+        ],
+        "filters": {
+          "CPS": [
+            "164922"
+          ]
+        },
+        "id": "cls164",
+        "n": 742,
+        "offset": 0.0,
+        "path": "legacy/data/rv/cls6.parquet",
+        "time": "BJD"
+      },
+      {
+        "columns": [
+          "CPS",
+          "Inst",
+          "ObID",
+          "BJD",
+          "recno"
+        ],
+        "filters": {
+          "CPS": [
+            "99492"
+          ]
+        },
+        "id": "cls994",
+        "n": 197,
+        "offset": 0.0,
+        "path": "legacy/data/rv/cls6.parquet",
+        "time": "BJD"
+      },
+      {
+        "columns": [
+          "CPS",
+          "Inst",
+          "ObID",
+          "BJD",
+          "recno"
+        ],
+        "filters": {
+          "CPS": [
+            "99491"
+          ]
+        },
+        "id": "companion",
+        "n": 242,
+        "offset": 0.0,
+        "path": "legacy/data/rv/cls6.parquet",
+        "time": "BJD"
+      },
+      {
+        "columns": [
+          "target_catname",
+          "instrument_name",
+          "instrument_group",
+          "rjd",
+          "date_night",
+          "file_rootname"
+        ],
+        "filters": {
+          "target_catname": [
+            "* 83 Leo B"
+          ]
+        },
+        "id": "dace",
+        "n": 603,
+        "offset": 2400000.0,
+        "path": "legacy/data/rv/followup/dace/363549734.csv.gz",
+        "time": "rjd"
+      },
+      {
+        "columns": [
+          "main_id_simbad",
+          "tel_object",
+          "adp_dpid",
+          "mjd_obs",
+          "drs_bjd"
+        ],
+        "filters": {
+          "main_id_simbad": [
+            "*  83 Leo B"
+          ]
+        },
+        "id": "harps",
+        "n": 94,
+        "offset": 0.0,
+        "path": "legacy/data/rv/harps.parquet",
+        "time": "drs_bjd"
+      },
+      {
+        "columns": [
+          "Target",
+          "recno",
+          "BJD"
+        ],
+        "filters": {
+          "Target": [
+            "HD99492",
+            "GJ429"
+          ]
+        },
+        "id": "bank",
+        "n": 100,
+        "offset": 0.0,
+        "path": "legacy/data/rv/rvbank2/table4.parquet",
+        "time": "BJD"
+      },
+      {
+        "columns": [
+          "target_name",
+          "t_min",
+          "obs_publisher_did"
+        ],
+        "filters": {
+          "target_name": [
+            "HD99492",
+            "HD099492"
+          ]
+        },
+        "id": "eso",
+        "n": 88,
+        "offset": 2400000.5,
+        "path": "rv_coord/data/eso_p3_harps_post2017_meta.parquet",
+        "time": "t_min"
+      },
+      {
+        "columns": [
+          "target_name",
+          "t_min",
+          "obs_publisher_did"
+        ],
+        "filters": {
+          "target_name": [
+            "G3812355294262255104",
+            "G3812355328621651328"
+          ]
+        },
+        "id": "esp",
+        "n": 5,
+        "offset": 2400000.5,
+        "path": "rv_coord/data/eso_p3_espresso_meta.parquet",
+        "time": "t_min"
+      },
+      {
+        "columns": [
+          "tic",
+          "harps_name",
+          "last_btjd",
+          "exclude_through_mjd"
+        ],
+        "filters": {
+          "tic": [
+            "363549734"
+          ]
+        },
+        "id": "prev",
+        "n": 1,
+        "offset": 2400000.5,
+        "path": "legacy/results/rv_search/forecast/targets.csv",
+        "time": "exclude_through_mjd"
+      },
+      {
+        "columns": [
+          "tic",
+          "target_name",
+          "instrument_name",
+          "t_min",
+          "obs_id",
+          "obs_publisher_did"
+        ],
+        "filters": {
+          "tic": [
+            "363549734"
+          ]
+        },
+        "id": "forecast",
+        "n": 2,
+        "offset": 2400000.5,
+        "path": "legacy/results/rv_search/forecast/metadata.csv",
+        "time": "t_min"
+      },
+      {
+        "columns": [
+          "tic",
+          "t",
+          "source",
+          "instrument",
+          "obs",
+          "night"
+        ],
+        "filters": {
+          "tic": [
+            363549734
+          ]
+        },
+        "id": "native",
+        "n": 2,
+        "offset": 2457000.0,
+        "path": "legacy/results/rv_search/tests/native.parquet",
+        "time": "t"
+      },
+      {
+        "columns": [
+          "tic",
+          "source",
+          "instrument",
+          "night",
+          "t"
+        ],
+        "filters": {
+          "tic": [
+            "363549734"
+          ]
+        },
+        "id": "nights_DACE",
+        "n": 2,
+        "offset": 2457000.0,
+        "path": "legacy/results/rv_search/tests/nights_DACE.csv",
+        "time": "t"
+      },
+      {
+        "columns": [
+          "tic",
+          "source",
+          "instrument",
+          "night",
+          "t"
+        ],
+        "filters": {
+          "tic": [
+            "363549734"
+          ]
+        },
+        "id": "nights_ESO",
+        "n": 2,
+        "offset": 2457000.0,
+        "path": "legacy/results/rv_search/tests/nights_ESO.csv",
+        "time": "t"
+      },
+      {
+        "columns": [
+          "tic",
+          "source",
+          "instrument",
+          "night",
+          "t"
+        ],
+        "filters": {
+          "tic": [
+            "363549734"
+          ]
+        },
+        "id": "nights_ESOonly",
+        "n": 2,
+        "offset": 2457000.0,
+        "path": "legacy/results/rv_search/tests/nights_ESOonly.csv",
+        "time": "t"
+      },
+      {
+        "columns": [
+          "tic",
+          "name",
+          "p",
+          "reduction",
+          "mode",
+          "prior_period",
+          "prior_name"
+        ],
+        "filters": {
+          "tic": [
+            "363549734"
+          ]
+        },
+        "id": "prior_names",
+        "n": 13,
+        "offset": null,
+        "path": "legacy/results/rv_search/forecast/peaks.csv",
+        "time": null
+      },
+      {
+        "choices": [
+          0.0,
+          2400000.0,
+          2450000.0,
+          24500000.0
+        ],
+        "columns": [
+          "recno",
+          "BJD"
+        ],
+        "filters": {},
+        "id": "hn164",
+        "n": 314,
+        "path": "J/A+A/639/A50/table1",
+        "requests": [
+          {
+            "params": {
+              "-out": "recno,BJD",
+              "-out.form": "TSV",
+              "-out.max": "315",
+              "-source": "J/A+A/639/A50/table1"
+            },
+            "service": "asu",
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+          },
+          {
+            "params": {
+              "-out": "recno,BJD",
+              "-out.form": "TSV",
+              "-out.max": "315",
+              "-source": "J/A+A/639/A50/table1"
+            },
+            "service": "asu",
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+          },
+          {
+            "params": {
+              "FORMAT": "csv",
+              "LANG": "ADQL",
+              "MAXREC": 315,
+              "QUERY": "SELECT \"recno\",\"BJD\" FROM \"J/A+A/639/A50/table1\"  ORDER BY recno",
+              "REQUEST": "doQuery"
+            },
+            "service": "tap",
+            "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync"
+          },
+          {
+            "params": {
+              "-out": "recno,BJD",
+              "-out.form": "TSV",
+              "-out.max": "315",
+              "-source": "J/A+A/639/A50/table1"
+            },
+            "service": "asu",
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+          }
+        ],
+        "since": 2456270.0,
+        "time": "BJD",
+        "until": 2458490.0
+      },
+      {
+        "choices": [
+          2400000.0
+        ],
+        "columns": [
+          "recno",
+          "BJD"
+        ],
+        "filters": {},
+        "id": "hn994",
+        "n": 176,
+        "path": "J/A+A/678/A90/hd99492",
+        "requests": [
+          {
+            "params": {
+              "-out": "recno,BJD",
+              "-out.form": "TSV",
+              "-out.max": "177",
+              "-source": "J/A+A/678/A90/hd99492"
+            },
+            "service": "asu",
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+          },
+          {
+            "params": {
+              "-out": "recno,BJD",
+              "-out.form": "TSV",
+              "-out.max": "177",
+              "-source": "J/A+A/678/A90/hd99492"
+            },
+            "service": "asu",
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+          },
+          {
+            "params": {
+              "FORMAT": "csv",
+              "LANG": "ADQL",
+              "MAXREC": 177,
+              "QUERY": "SELECT \"recno\",\"BJD\" FROM \"J/A+A/678/A90/hd99492\"  ORDER BY recno",
+              "REQUEST": "doQuery"
+            },
+            "service": "tap",
+            "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync"
+          },
+          {
+            "params": {
+              "-out": "recno,BJD",
+              "-out.form": "TSV",
+              "-out.max": "177",
+              "-source": "J/A+A/678/A90/hd99492"
+            },
+            "service": "asu",
+            "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+          }
+        ],
+        "since": 2456000.0,
+        "time": "BJD",
+        "until": 2460600.0
+      }
+    ]
+  },
+  "protection": "Only registered dates, IDs, mask labels and historical period identifiers. No new numerical RV, activity or light curves, no imaging.",
+  "utc": "2026-12-14T13:23:41.325036+00:00"
+}
