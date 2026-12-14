@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    {
+      "nbytes": 41681,
+      "sha256": "d2d1edcbadbb7d805af6a4db4eb11ba002d9f9f1e9dad3aaaf0fd39b6844354e",
+      "status": 200,
+      "url": "https://archive.eso.org/tap_obs/sync?FORMAT=csv&LANG=ADQL&MAXREC=132&QUERY=SELECT+obs_publisher_did%2Cdp_id%2Cobs_creator_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cobs_collection%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2Ccalib_level%2Cobs_release_date%2Cdataproduct_subtype%2Cem_min%2Cem_max%2Cem_xel%2Cem_res_power+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27spectrum%27+AND+calib_level%3E%3D2+AND+instrument_name%3D%27NIRPS%27+AND+obs_collection%3D%27NIRPS%27+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+AND+t_min%3E%3D59945.+AND+t_min%3C60676.+AND+obs_creator_did+IS+NOT+NULL+AND+obs_creator_did+NOT+LIKE+%27%25TRUNCAT%25%27+AND+target_name%3D%27GJ406%27+ORDER+BY+t_min%2Cdp_id&REQUEST=doQuery",
+      "utc": "2026-12-14T10:04:16.249545+00:00"
+    }
+  ],
+  "count": 131,
+  "id": "nr406",
+  "registration": "9949ed5925165e6b2b4b1b80767df0b44956458c88209cbca5859d5c51c11e0c",
+  "sha256": "e2e12f101cde3ea2c8613d8708da651c47273f481e4b2a00b6742c8ec3a237ca"
+}

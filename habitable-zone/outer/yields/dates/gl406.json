@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    {
+      "nbytes": 122521,
+      "sha256": "47db4899d117b453ea21ec5dad4844f583eeb323ee7fbc2c5ed3059e918a517f",
+      "status": 200,
+      "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?FORMAT=csv&LANG=ADQL&MAXREC=696&QUERY=SELECT+o.target_name%2Co.obsID+AS+obs_id%2Cp.productID+AS+product_id%2Ca.uri%2Cp.time_bounds_lower+AS+mjd_start%2Cp.time_bounds_upper+AS+mjd_end%2Cp.time_exposure+AS+exposure%2CCOORD1%28CENTROID%28p.position_bounds%29%29+AS+ra%2CCOORD2%28CENTROID%28p.position_bounds%29%29+AS+dec%2Cp.dataRelease+AS+public_date+FROM+caom2.Observation+AS+o+JOIN+caom2.Plane+AS+p+ON+o.obsID+%3D+p.obsID+JOIN+caom2.Artifact+AS+a+ON+p.planeID+%3D+a.planeID+WHERE+o.collection+%3D+%27CFHT%27+AND+o.instrument_name+%3D+%27SPIRou%27+AND+p.productID+LIKE+%27%25v%27+AND+p.dataRelease+%3C%3D+%272026-12-13%27+AND+a.uri+LIKE+%27%25v.fits%27+AND+o.target_name+%3D+%27Gl406%27+ORDER+BY+p.time_bounds_lower+ASC&REQUEST=doQuery",
+      "utc": "2026-12-14T10:04:12.005863+00:00"
+    }
+  ],
+  "count": 695,
+  "id": "gl406",
+  "registration": "9949ed5925165e6b2b4b1b80767df0b44956458c88209cbca5859d5c51c11e0c",
+  "sha256": "2c9dc4c06057b6e5bc4e40fac6d4999a593eb65865651e704b329416c0552073"
+}

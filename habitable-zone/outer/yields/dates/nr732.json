@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    {
+      "nbytes": 12074,
+      "sha256": "4aa3d85aca72005fe2cae98e7ddd700a8e177e6abfa11a969ae89fc9562fea89",
+      "status": 200,
+      "url": "https://archive.eso.org/tap_obs/sync?FORMAT=csv&LANG=ADQL&MAXREC=38&QUERY=SELECT+obs_publisher_did%2Cdp_id%2Cobs_creator_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cobs_collection%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2Ccalib_level%2Cobs_release_date%2Cdataproduct_subtype%2Cem_min%2Cem_max%2Cem_xel%2Cem_res_power+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27spectrum%27+AND+calib_level%3E%3D2+AND+instrument_name%3D%27NIRPS%27+AND+obs_collection%3D%27NIRPS%27+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+AND+t_min%3E%3D59945.+AND+t_min%3C60676.+AND+obs_creator_did+IS+NOT+NULL+AND+obs_creator_did+NOT+LIKE+%27%25TRUNCAT%25%27+AND+target_name%3D%27TOI-732%27+ORDER+BY+t_min%2Cdp_id&REQUEST=doQuery",
+      "utc": "2026-12-14T10:04:19.680561+00:00"
+    }
+  ],
+  "count": 37,
+  "id": "nr732",
+  "registration": "9949ed5925165e6b2b4b1b80767df0b44956458c88209cbca5859d5c51c11e0c",
+  "sha256": "3bf81e9eb760beb7d0c6b3faff4f7a015dca19fa3219d333fe0cf19a9f54bb58"
+}
