@@ -1,0 +1,1580 @@
+{
+  "validated_utc": "2026-12-14T01:45:23.027641+00:00",
+  "ccd211_schema_xml_sha256": "cbf085061f498b4057490835699b9c605f929e6a3fac069fc98a6a5d3b1a721e",
+  "cal211_schema_xml_sha256": "cbf085061f498b4057490835699b9c605f929e6a3fac069fc98a6a5d3b1a721e",
+  "schema_xml_identical_to_ccd211": true,
+  "all_27_arrow_schemas_identical_to_ccd211": true,
+  "n_controls": 27,
+  "total_transits": 2490,
+  "total_clean_1d_gclass2_af_windows": 18926,
+  "peak_rss_mb": 71.7,
+  "controls": [
+    {
+      "control_id": "PC01",
+      "file": "data/pc01_2432077290659277952_epoch_image.parquet",
+      "file_bytes": 146678,
+      "file_sha256": "6c67f43eb63a092432a4e0a6b737ba98b5509305bb509cb133da53c4b792711b",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2432077290659277952,
+      "n_transits": 65,
+      "n_unique_transit_ids": 65,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 354.3358016652952,
+      "dec0_deg": -13.455808916645086,
+      "g_class_counts": {
+        "2": 65
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 65,
+        "is_2d": 0,
+        "full_12pix_ac": 65,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 585,
+        "non_missing": 571,
+        "clean_1d": 510,
+        "clean_1d_gclass2": 510,
+        "transits_with_clean_1d": 60,
+        "transits_with_clean_1d_gclass2": 60,
+        "nonfinite": 0,
+        "lpc_nan": 44,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 8
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 60,
+        "max_gap_mod180_clean_deg": 88.53,
+        "max_gap_mod180_all_deg": 88.53,
+        "mod180_18deg_bins_clean": [
+          14,
+          11,
+          0,
+          0,
+          0,
+          0,
+          17,
+          4,
+          10,
+          4
+        ]
+      },
+      "af_gates": {
+        "0": 582,
+        "108": 3
+      }
+    },
+    {
+      "control_id": "PC02",
+      "file": "data/pc02_2134828342186122624_epoch_image.parquet",
+      "file_bytes": 183917,
+      "file_sha256": "133ff99f8adcb5ec5e105ebdb188ccb78888e2dc5cf3b17dfbb9eac8c9270bc6",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2134828342186122624,
+      "n_transits": 89,
+      "n_unique_transit_ids": 89,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 295.288399265736,
+      "dec0_deg": 49.37970562212674,
+      "g_class_counts": {
+        "2": 89
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 89,
+        "is_2d": 0,
+        "full_12pix_ac": 89,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 801,
+        "non_missing": 792,
+        "clean_1d": 724,
+        "clean_1d_gclass2": 724,
+        "transits_with_clean_1d": 83,
+        "transits_with_clean_1d_gclass2": 83,
+        "nonfinite": 0,
+        "lpc_nan": 45,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 20
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 83,
+        "max_gap_mod180_clean_deg": 9.05,
+        "max_gap_mod180_all_deg": 9.05,
+        "mod180_18deg_bins_clean": [
+          7,
+          11,
+          11,
+          10,
+          6,
+          10,
+          4,
+          11,
+          6,
+          7
+        ]
+      },
+      "af_gates": {
+        "0": 792,
+        "32": 9
+      }
+    },
+    {
+      "control_id": "PC03",
+      "file": "data/pc03_3519902656020508288_epoch_image.parquet",
+      "file_bytes": 201732,
+      "file_sha256": "96c99f9ed0848ea8175d05b21eaa922f1c15c76c32a115d61afc7f5126e78d3b",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 3519902656020508288,
+      "n_transits": 101,
+      "n_unique_transit_ids": 101,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 185.02008257102457,
+      "dec0_deg": -18.216314120947803,
+      "g_class_counts": {
+        "2": 101
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 101,
+        "is_2d": 0,
+        "full_12pix_ac": 101,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 909,
+        "non_missing": 891,
+        "clean_1d": 786,
+        "clean_1d_gclass2": 786,
+        "transits_with_clean_1d": 93,
+        "transits_with_clean_1d_gclass2": 93,
+        "nonfinite": 0,
+        "lpc_nan": 69,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 18
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 93,
+        "max_gap_mod180_clean_deg": 85.97,
+        "max_gap_mod180_all_deg": 85.97,
+        "mod180_18deg_bins_clean": [
+          4,
+          36,
+          10,
+          23,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      },
+      "af_gates": {
+        "0": 909
+      }
+    },
+    {
+      "control_id": "PC04",
+      "file": "data/pc04_2086316205543022336_epoch_image.parquet",
+      "file_bytes": 190205,
+      "file_sha256": "dde95a5fe8624fa8f6cdff7348cda80f5385bb05102f6fec65d6d7996c5f91a6",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2086316205543022336,
+      "n_transits": 95,
+      "n_unique_transit_ids": 95,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 297.48685215696094,
+      "dec0_deg": 46.99667606087036,
+      "g_class_counts": {
+        "2": 95
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 95,
+        "is_2d": 0,
+        "full_12pix_ac": 95,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 855,
+        "non_missing": 837,
+        "clean_1d": 740,
+        "clean_1d_gclass2": 740,
+        "transits_with_clean_1d": 87,
+        "transits_with_clean_1d_gclass2": 87,
+        "nonfinite": 0,
+        "lpc_nan": 69,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 18
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 87,
+        "max_gap_mod180_clean_deg": 9.67,
+        "max_gap_mod180_all_deg": 9.67,
+        "mod180_18deg_bins_clean": [
+          9,
+          8,
+          13,
+          10,
+          7,
+          9,
+          10,
+          7,
+          5,
+          9
+        ]
+      },
+      "af_gates": {
+        "0": 855
+      }
+    },
+    {
+      "control_id": "PC05",
+      "file": "data/pc05_6526627531293499136_epoch_image.parquet",
+      "file_bytes": 328625,
+      "file_sha256": "53b03ab6351dcc2da65a57e16d83c471eed6a81f939e6e6172b1fe6f8fb02957",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 6526627531293499136,
+      "n_transits": 173,
+      "n_unique_transit_ids": 173,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 351.29072556727976,
+      "dec0_deg": -47.94559973122799,
+      "g_class_counts": {
+        "0": 1,
+        "2": 172
+      },
+      "frac_g_class_2": 0.9942,
+      "transit_acq": {
+        "is_1d": 172,
+        "is_2d": 1,
+        "full_12pix_ac": 171,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 1
+      },
+      "af_windows": {
+        "total_slots": 1557,
+        "non_missing": 1527,
+        "clean_1d": 1416,
+        "clean_1d_gclass2": 1416,
+        "transits_with_clean_1d": 166,
+        "transits_with_clean_1d_gclass2": 166,
+        "nonfinite": 0,
+        "lpc_nan": 42,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 37
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 166,
+        "max_gap_mod180_clean_deg": 45.3,
+        "max_gap_mod180_all_deg": 45.3,
+        "mod180_18deg_bins_clean": [
+          23,
+          31,
+          2,
+          0,
+          19,
+          38,
+          19,
+          13,
+          11,
+          10
+        ]
+      },
+      "af_gates": {
+        "0": 1546,
+        "16": 2,
+        "74": 1,
+        "106": 8
+      }
+    },
+    {
+      "control_id": "PC06",
+      "file": "data/pc06_1738235013439067008_epoch_image.parquet",
+      "file_bytes": 137041,
+      "file_sha256": "43353348be366f67a26f75d53f4ea76ef78705e52f3cb55e4fc5fe08aa5a11d5",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 1738235013439067008,
+      "n_transits": 58,
+      "n_unique_transit_ids": 58,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 314.21398943404546,
+      "dec0_deg": 8.702527495418984,
+      "g_class_counts": {
+        "2": 58
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 58,
+        "is_2d": 0,
+        "full_12pix_ac": 58,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 522,
+        "non_missing": 513,
+        "clean_1d": 447,
+        "clean_1d_gclass2": 447,
+        "transits_with_clean_1d": 53,
+        "transits_with_clean_1d_gclass2": 53,
+        "nonfinite": 0,
+        "lpc_nan": 44,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 18
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 53,
+        "max_gap_mod180_clean_deg": 77.29,
+        "max_gap_mod180_all_deg": 77.29,
+        "mod180_18deg_bins_clean": [
+          8,
+          23,
+          0,
+          0,
+          0,
+          0,
+          12,
+          3,
+          5,
+          2
+        ]
+      },
+      "af_gates": {
+        "0": 514,
+        "32": 8
+      }
+    },
+    {
+      "control_id": "PC07",
+      "file": "data/pc07_1166072973642049664_epoch_image.parquet",
+      "file_bytes": 256961,
+      "file_sha256": "0181959ed25b99d84bbdc5afef960a0f4c9e8f2dad7a027a1078d02f2205b1f0",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 1166072973642049664,
+      "n_transits": 78,
+      "n_unique_transit_ids": 78,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 234.46387432411376,
+      "dec0_deg": 10.887544051110543,
+      "g_class_counts": {
+        "1": 9,
+        "2": 69
+      },
+      "frac_g_class_2": 0.8846,
+      "transit_acq": {
+        "is_1d": 69,
+        "is_2d": 9,
+        "full_12pix_ac": 69,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 702,
+        "non_missing": 693,
+        "clean_1d": 569,
+        "clean_1d_gclass2": 569,
+        "transits_with_clean_1d": 65,
+        "transits_with_clean_1d_gclass2": 65,
+        "nonfinite": 0,
+        "lpc_nan": 34,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 8
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 65,
+        "max_gap_mod180_clean_deg": 71.59,
+        "max_gap_mod180_all_deg": 71.3,
+        "mod180_18deg_bins_clean": [
+          7,
+          4,
+          6,
+          22,
+          0,
+          0,
+          0,
+          13,
+          6,
+          7
+        ]
+      },
+      "af_gates": {
+        "0": 702
+      }
+    },
+    {
+      "control_id": "PC08",
+      "file": "data/pc08_313386725455221760_epoch_image.parquet",
+      "file_bytes": 823539,
+      "file_sha256": "3a0258bf7e376ccdc4faf626b4f6bab85e6b4210d2b7cd6fef341caaccf12a10",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 313386725455221760,
+      "n_transits": 70,
+      "n_unique_transit_ids": 70,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 15.809434414398465,
+      "dec0_deg": 31.683217603689073,
+      "g_class_counts": {
+        "1": 68,
+        "2": 2
+      },
+      "frac_g_class_2": 0.0286,
+      "transit_acq": {
+        "is_1d": 2,
+        "is_2d": 68,
+        "full_12pix_ac": 0,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 2
+      },
+      "af_windows": {
+        "total_slots": 630,
+        "non_missing": 619,
+        "clean_1d": 2,
+        "clean_1d_gclass2": 2,
+        "transits_with_clean_1d": 2,
+        "transits_with_clean_1d_gclass2": 2,
+        "nonfinite": 0,
+        "lpc_nan": 70,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 38
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 2,
+        "max_gap_mod180_clean_deg": 153.22,
+        "max_gap_mod180_all_deg": 79.7,
+        "mod180_18deg_bins_clean": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "af_gates": {
+        "0": 626,
+        "12": 4
+      }
+    },
+    {
+      "control_id": "PC09",
+      "file": "data/pc09_1601317640794435328_epoch_image.parquet",
+      "file_bytes": 206045,
+      "file_sha256": "2523ecc4007b8b96239ca05a3a3cbef96ced2ea3354617b31b394c4ad7d8b2e3",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 1601317640794435328,
+      "n_transits": 104,
+      "n_unique_transit_ids": 104,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 231.63720153556267,
+      "dec0_deg": 55.37358573344029,
+      "g_class_counts": {
+        "2": 104
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 104,
+        "is_2d": 0,
+        "full_12pix_ac": 104,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 936,
+        "non_missing": 917,
+        "clean_1d": 825,
+        "clean_1d_gclass2": 825,
+        "transits_with_clean_1d": 96,
+        "transits_with_clean_1d_gclass2": 96,
+        "nonfinite": 0,
+        "lpc_nan": 69,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 13
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 96,
+        "max_gap_mod180_clean_deg": 11.7,
+        "max_gap_mod180_all_deg": 11.7,
+        "mod180_18deg_bins_clean": [
+          14,
+          3,
+          20,
+          8,
+          11,
+          9,
+          7,
+          5,
+          13,
+          6
+        ]
+      },
+      "af_gates": {
+        "0": 936
+      }
+    },
+    {
+      "control_id": "PC10",
+      "file": "data/pc10_3181367767473561088_epoch_image.parquet",
+      "file_bytes": 165244,
+      "file_sha256": "8ca339f1f5c9c68e099b280862e33acde121c5c87a05bbd3c2da08e996171a69",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 3181367767473561088,
+      "n_transits": 77,
+      "n_unique_transit_ids": 77,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 73.01480862923172,
+      "dec0_deg": -10.97378797780784,
+      "g_class_counts": {
+        "2": 77
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 77,
+        "is_2d": 0,
+        "full_12pix_ac": 77,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 693,
+        "non_missing": 678,
+        "clean_1d": 600,
+        "clean_1d_gclass2": 600,
+        "transits_with_clean_1d": 70,
+        "transits_with_clean_1d_gclass2": 70,
+        "nonfinite": 0,
+        "lpc_nan": 54,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 16
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 70,
+        "max_gap_mod180_clean_deg": 64.69,
+        "max_gap_mod180_all_deg": 64.69,
+        "mod180_18deg_bins_clean": [
+          5,
+          7,
+          20,
+          0,
+          0,
+          0,
+          18,
+          4,
+          10,
+          6
+        ]
+      },
+      "af_gates": {
+        "0": 684,
+        "104": 1,
+        "105": 8
+      }
+    },
+    {
+      "control_id": "PC11",
+      "file": "data/pc11_398417079233858688_epoch_image.parquet",
+      "file_bytes": 198790,
+      "file_sha256": "19c5e813d4b3b366d351cdfb17fb40bca802b0686073c41ccbe5c3db45a75cf0",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 398417079233858688,
+      "n_transits": 100,
+      "n_unique_transit_ids": 100,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 18.96055851620512,
+      "dec0_deg": 47.03390414924226,
+      "g_class_counts": {
+        "2": 100
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 100,
+        "is_2d": 0,
+        "full_12pix_ac": 97,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 3
+      },
+      "af_windows": {
+        "total_slots": 900,
+        "non_missing": 891,
+        "clean_1d": 718,
+        "clean_1d_gclass2": 718,
+        "transits_with_clean_1d": 85,
+        "transits_with_clean_1d_gclass2": 85,
+        "nonfinite": 0,
+        "lpc_nan": 135,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 36
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 85,
+        "max_gap_mod180_clean_deg": 58.67,
+        "max_gap_mod180_all_deg": 58.67,
+        "mod180_18deg_bins_clean": [
+          26,
+          18,
+          0,
+          0,
+          0,
+          13,
+          8,
+          5,
+          8,
+          7
+        ]
+      },
+      "af_gates": {
+        "0": 900
+      }
+    },
+    {
+      "control_id": "PC12",
+      "file": "data/pc12_2101188990094347648_epoch_image.parquet",
+      "file_bytes": 185030,
+      "file_sha256": "7d26e45740bf130f8915d6bc5b08813e3d6dd71800b1e58c736a47fb048c3082",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2101188990094347648,
+      "n_transits": 91,
+      "n_unique_transit_ids": 91,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 290.4617939671135,
+      "dec0_deg": 40.562500223621186,
+      "g_class_counts": {
+        "2": 91
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 91,
+        "is_2d": 0,
+        "full_12pix_ac": 91,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 819,
+        "non_missing": 807,
+        "clean_1d": 732,
+        "clean_1d_gclass2": 732,
+        "transits_with_clean_1d": 85,
+        "transits_with_clean_1d_gclass2": 85,
+        "nonfinite": 0,
+        "lpc_nan": 53,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 10
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 85,
+        "max_gap_mod180_clean_deg": 11.05,
+        "max_gap_mod180_all_deg": 11.05,
+        "mod180_18deg_bins_clean": [
+          8,
+          8,
+          11,
+          10,
+          7,
+          10,
+          9,
+          4,
+          7,
+          11
+        ]
+      },
+      "af_gates": {
+        "0": 819
+      }
+    },
+    {
+      "control_id": "PC13",
+      "file": "data/pc13_2129746468160336768_epoch_image.parquet",
+      "file_bytes": 184396,
+      "file_sha256": "aada686c22c3f6d96291f6dd37e3448b3f1f2ee045ff85634afe0db1247babc0",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2129746468160336768,
+      "n_transits": 85,
+      "n_unique_transit_ids": 85,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 292.0134772927949,
+      "dec0_deg": 49.01912950836823,
+      "g_class_counts": {
+        "0": 1,
+        "2": 84
+      },
+      "frac_g_class_2": 0.9882,
+      "transit_acq": {
+        "is_1d": 84,
+        "is_2d": 1,
+        "full_12pix_ac": 84,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 765,
+        "non_missing": 746,
+        "clean_1d": 687,
+        "clean_1d_gclass2": 687,
+        "transits_with_clean_1d": 80,
+        "transits_with_clean_1d_gclass2": 80,
+        "nonfinite": 0,
+        "lpc_nan": 40,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 17
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 80,
+        "max_gap_mod180_clean_deg": 9.02,
+        "max_gap_mod180_all_deg": 9.02,
+        "mod180_18deg_bins_clean": [
+          11,
+          8,
+          9,
+          5,
+          5,
+          9,
+          10,
+          8,
+          10,
+          5
+        ]
+      },
+      "af_gates": {
+        "0": 765
+      }
+    },
+    {
+      "control_id": "PC14",
+      "file": "data/pc14_2103650727906368384_epoch_image.parquet",
+      "file_bytes": 196115,
+      "file_sha256": "4218c7ae24d1a5004c4bd58354c88d262699c98cd0c5b297a8c42287c14c9841",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2103650727906368384,
+      "n_transits": 97,
+      "n_unique_transit_ids": 97,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 284.64889038415754,
+      "dec0_deg": 41.014954787261075,
+      "g_class_counts": {
+        "2": 97
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 97,
+        "is_2d": 0,
+        "full_12pix_ac": 97,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 873,
+        "non_missing": 852,
+        "clean_1d": 786,
+        "clean_1d_gclass2": 786,
+        "transits_with_clean_1d": 93,
+        "transits_with_clean_1d_gclass2": 93,
+        "nonfinite": 0,
+        "lpc_nan": 34,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 13
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 93,
+        "max_gap_mod180_clean_deg": 9.2,
+        "max_gap_mod180_all_deg": 9.2,
+        "mod180_18deg_bins_clean": [
+          8,
+          10,
+          10,
+          10,
+          9,
+          11,
+          8,
+          9,
+          6,
+          12
+        ]
+      },
+      "af_gates": {
+        "0": 873
+      }
+    },
+    {
+      "control_id": "PC15",
+      "file": "data/pc15_2116882456991858688_epoch_image.parquet",
+      "file_bytes": 201310,
+      "file_sha256": "a3864fcf640148e61fd0bd8b68e40b9db707237052be235bd55366f20cf782d8",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2116882456991858688,
+      "n_transits": 101,
+      "n_unique_transit_ids": 101,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 281.29027889950083,
+      "dec0_deg": 43.413412757821995,
+      "g_class_counts": {
+        "2": 101
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 101,
+        "is_2d": 0,
+        "full_12pix_ac": 101,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 909,
+        "non_missing": 890,
+        "clean_1d": 799,
+        "clean_1d_gclass2": 799,
+        "transits_with_clean_1d": 94,
+        "transits_with_clean_1d_gclass2": 94,
+        "nonfinite": 0,
+        "lpc_nan": 62,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 7
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 94,
+        "max_gap_mod180_clean_deg": 9.29,
+        "max_gap_mod180_all_deg": 9.29,
+        "mod180_18deg_bins_clean": [
+          7,
+          12,
+          9,
+          9,
+          10,
+          14,
+          7,
+          11,
+          7,
+          8
+        ]
+      },
+      "af_gates": {
+        "0": 909
+      }
+    },
+    {
+      "control_id": "PC16",
+      "file": "data/pc16_4930157916443166464_epoch_image.parquet",
+      "file_bytes": 242413,
+      "file_sha256": "b24a8ec437c0470466e9c52db5e614ec36ef49e8d0b88a77abc1094ab8e976c5",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 4930157916443166464,
+      "n_transits": 126,
+      "n_unique_transit_ids": 126,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 23.280593962234725,
+      "dec0_deg": -47.88208660683634,
+      "g_class_counts": {
+        "2": 126
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 126,
+        "is_2d": 0,
+        "full_12pix_ac": 125,
+        "ac_trimmed": 1,
+        "shape_af_nonstandard": 1
+      },
+      "af_windows": {
+        "total_slots": 1134,
+        "non_missing": 1116,
+        "clean_1d": 999,
+        "clean_1d_gclass2": 999,
+        "transits_with_clean_1d": 116,
+        "transits_with_clean_1d_gclass2": 116,
+        "nonfinite": 0,
+        "lpc_nan": 90,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 5
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 116,
+        "max_gap_mod180_clean_deg": 10.52,
+        "max_gap_mod180_all_deg": 10.52,
+        "mod180_18deg_bins_clean": [
+          7,
+          13,
+          14,
+          14,
+          16,
+          8,
+          7,
+          18,
+          8,
+          11
+        ]
+      },
+      "af_gates": {
+        "0": 1134
+      }
+    },
+    {
+      "control_id": "PC17",
+      "file": "data/pc17_4698206042957553024_epoch_image.parquet",
+      "file_bytes": 191023,
+      "file_sha256": "bf4488bf9958e890231634f8ff2d4b9cc509b0d1c1ae64f3126abb53fe08c9d0",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 4698206042957553024,
+      "n_transits": 87,
+      "n_unique_transit_ids": 87,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 29.60808260849137,
+      "dec0_deg": -66.33914952958109,
+      "g_class_counts": {
+        "0": 1,
+        "2": 86
+      },
+      "frac_g_class_2": 0.9885,
+      "transit_acq": {
+        "is_1d": 86,
+        "is_2d": 1,
+        "full_12pix_ac": 85,
+        "ac_trimmed": 1,
+        "shape_af_nonstandard": 1
+      },
+      "af_windows": {
+        "total_slots": 783,
+        "non_missing": 770,
+        "clean_1d": 663,
+        "clean_1d_gclass2": 663,
+        "transits_with_clean_1d": 77,
+        "transits_with_clean_1d_gclass2": 77,
+        "nonfinite": 0,
+        "lpc_nan": 79,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 9
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 77,
+        "max_gap_mod180_clean_deg": 9.91,
+        "max_gap_mod180_all_deg": 9.91,
+        "mod180_18deg_bins_clean": [
+          14,
+          8,
+          8,
+          2,
+          10,
+          5,
+          6,
+          9,
+          8,
+          7
+        ]
+      },
+      "af_gates": {
+        "0": 783
+      }
+    },
+    {
+      "control_id": "PC18",
+      "file": "data/pc18_1920322591496371200_epoch_image.parquet",
+      "file_bytes": 210348,
+      "file_sha256": "066b72554322deb287cae0036d940e8841109876cc8db7689a34b6ec2a956c87",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 1920322591496371200,
+      "n_transits": 107,
+      "n_unique_transit_ids": 107,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 354.0928528876818,
+      "dec0_deg": 39.66181765310034,
+      "g_class_counts": {
+        "2": 107
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 107,
+        "is_2d": 0,
+        "full_12pix_ac": 106,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 1
+      },
+      "af_windows": {
+        "total_slots": 963,
+        "non_missing": 944,
+        "clean_1d": 823,
+        "clean_1d_gclass2": 823,
+        "transits_with_clean_1d": 97,
+        "transits_with_clean_1d_gclass2": 97,
+        "nonfinite": 0,
+        "lpc_nan": 87,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 23
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 97,
+        "max_gap_mod180_clean_deg": 51.9,
+        "max_gap_mod180_all_deg": 51.9,
+        "mod180_18deg_bins_clean": [
+          11,
+          22,
+          0,
+          0,
+          13,
+          19,
+          5,
+          4,
+          13,
+          10
+        ]
+      },
+      "af_gates": {
+        "0": 963
+      }
+    },
+    {
+      "control_id": "PC19",
+      "file": "data/pc19_6153267707881741056_epoch_image.parquet",
+      "file_bytes": 176446,
+      "file_sha256": "b58aa1426de9ffbf6ca17b395c1293089fc3384a0676e39dd93320e8953b56e6",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 6153267707881741056,
+      "n_transits": 86,
+      "n_unique_transit_ids": 86,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 190.28081082800853,
+      "dec0_deg": -38.72131520302828,
+      "g_class_counts": {
+        "2": 83,
+        "3": 3
+      },
+      "frac_g_class_2": 0.9651,
+      "transit_acq": {
+        "is_1d": 86,
+        "is_2d": 0,
+        "full_12pix_ac": 84,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 2
+      },
+      "af_windows": {
+        "total_slots": 774,
+        "non_missing": 765,
+        "clean_1d": 622,
+        "clean_1d_gclass2": 612,
+        "transits_with_clean_1d": 75,
+        "transits_with_clean_1d_gclass2": 72,
+        "nonfinite": 0,
+        "lpc_nan": 89,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 35
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 75,
+        "max_gap_mod180_clean_deg": 68.11,
+        "max_gap_mod180_all_deg": 68.11,
+        "mod180_18deg_bins_clean": [
+          8,
+          7,
+          4,
+          11,
+          23,
+          0,
+          0,
+          0,
+          19,
+          3
+        ]
+      },
+      "af_gates": {
+        "0": 765,
+        "100": 9
+      }
+    },
+    {
+      "control_id": "PC20",
+      "file": "data/pc20_1848602684968273920_epoch_image.parquet",
+      "file_bytes": 259860,
+      "file_sha256": "24edf7877524ef2fa7e5a5a104e473cce691851a0480dac7e0bfbbe883d75139",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 1848602684968273920,
+      "n_transits": 135,
+      "n_unique_transit_ids": 135,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 320.77682873740895,
+      "dec0_deg": 29.02541032580115,
+      "g_class_counts": {
+        "2": 135
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 135,
+        "is_2d": 0,
+        "full_12pix_ac": 135,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 1215,
+        "non_missing": 1204,
+        "clean_1d": 1070,
+        "clean_1d_gclass2": 1070,
+        "transits_with_clean_1d": 127,
+        "transits_with_clean_1d_gclass2": 127,
+        "nonfinite": 0,
+        "lpc_nan": 63,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 38
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 127,
+        "max_gap_mod180_clean_deg": 36.17,
+        "max_gap_mod180_all_deg": 36.17,
+        "mod180_18deg_bins_clean": [
+          8,
+          6,
+          19,
+          0,
+          24,
+          22,
+          28,
+          5,
+          7,
+          8
+        ]
+      },
+      "af_gates": {
+        "0": 1193,
+        "32": 17,
+        "108": 5
+      }
+    },
+    {
+      "control_id": "PC21",
+      "file": "data/pc21_2550544720751273728_epoch_image.parquet",
+      "file_bytes": 130374,
+      "file_sha256": "99dd49239f2d5d1d30bc5686462700cc4e25663602743e1224d90fb9f58bfe08",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2550544720751273728,
+      "n_transits": 54,
+      "n_unique_transit_ids": 54,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 8.93048418274581,
+      "dec0_deg": 2.5529512219829518,
+      "g_class_counts": {
+        "2": 54
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 54,
+        "is_2d": 0,
+        "full_12pix_ac": 54,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 486,
+        "non_missing": 474,
+        "clean_1d": 428,
+        "clean_1d_gclass2": 428,
+        "transits_with_clean_1d": 51,
+        "transits_with_clean_1d_gclass2": 51,
+        "nonfinite": 0,
+        "lpc_nan": 27,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 14
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 51,
+        "max_gap_mod180_clean_deg": 90.19,
+        "max_gap_mod180_all_deg": 90.19,
+        "mod180_18deg_bins_clean": [
+          12,
+          8,
+          0,
+          0,
+          0,
+          0,
+          17,
+          3,
+          6,
+          5
+        ]
+      },
+      "af_gates": {
+        "0": 486
+      }
+    },
+    {
+      "control_id": "PC22",
+      "file": "data/pc22_874033511257297280_epoch_image.parquet",
+      "file_bytes": 216374,
+      "file_sha256": "a000730c89c46aa937d8aece29f2abd995e9864252da16d699d9ad7e6592f259",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 874033511257297280,
+      "n_transits": 108,
+      "n_unique_transit_ids": 108,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 117.62823259536965,
+      "dec0_deg": 25.871851775793864,
+      "g_class_counts": {
+        "2": 108
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 108,
+        "is_2d": 0,
+        "full_12pix_ac": 108,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 972,
+        "non_missing": 958,
+        "clean_1d": 903,
+        "clean_1d_gclass2": 903,
+        "transits_with_clean_1d": 105,
+        "transits_with_clean_1d_gclass2": 105,
+        "nonfinite": 0,
+        "lpc_nan": 26,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 11
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 105,
+        "max_gap_mod180_clean_deg": 89.91,
+        "max_gap_mod180_all_deg": 89.91,
+        "mod180_18deg_bins_clean": [
+          6,
+          29,
+          18,
+          6,
+          0,
+          0,
+          0,
+          0,
+          16,
+          30
+        ]
+      },
+      "af_gates": {
+        "0": 972
+      }
+    },
+    {
+      "control_id": "PC23",
+      "file": "data/pc23_968319107238655232_epoch_image.parquet",
+      "file_bytes": 149736,
+      "file_sha256": "5b0737cd50e97bc0c00e2a49f89a589b46c7392de687c341abd749f73c91db5b",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 968319107238655232,
+      "n_transits": 66,
+      "n_unique_transit_ids": 66,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 95.9633194440055,
+      "dec0_deg": 45.66654652431328,
+      "g_class_counts": {
+        "2": 66
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 66,
+        "is_2d": 0,
+        "full_12pix_ac": 66,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 594,
+        "non_missing": 586,
+        "clean_1d": 545,
+        "clean_1d_gclass2": 545,
+        "transits_with_clean_1d": 63,
+        "transits_with_clean_1d_gclass2": 63,
+        "nonfinite": 0,
+        "lpc_nan": 27,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 3
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 63,
+        "max_gap_mod180_clean_deg": 80.11,
+        "max_gap_mod180_all_deg": 80.11,
+        "mod180_18deg_bins_clean": [
+          2,
+          8,
+          16,
+          0,
+          0,
+          0,
+          0,
+          16,
+          19,
+          2
+        ]
+      },
+      "af_gates": {
+        "0": 594
+      }
+    },
+    {
+      "control_id": "PC24",
+      "file": "data/pc24_2418627755191701504_epoch_image.parquet",
+      "file_bytes": 273622,
+      "file_sha256": "fa92bbf1fa7697f9ac2ad548924b5bf145a377574a70ed8251819c1ef0b9a1dc",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2418627755191701504,
+      "n_transits": 66,
+      "n_unique_transit_ids": 66,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 358.0395739675109,
+      "dec0_deg": -15.801081105980325,
+      "g_class_counts": {
+        "1": 13,
+        "2": 52,
+        "3": 1
+      },
+      "frac_g_class_2": 0.7879,
+      "transit_acq": {
+        "is_1d": 53,
+        "is_2d": 13,
+        "full_12pix_ac": 52,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 1
+      },
+      "af_windows": {
+        "total_slots": 594,
+        "non_missing": 581,
+        "clean_1d": 423,
+        "clean_1d_gclass2": 423,
+        "transits_with_clean_1d": 49,
+        "transits_with_clean_1d_gclass2": 49,
+        "nonfinite": 0,
+        "lpc_nan": 39,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 22
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 49,
+        "max_gap_mod180_clean_deg": 86.65,
+        "max_gap_mod180_all_deg": 86.65,
+        "mod180_18deg_bins_clean": [
+          6,
+          10,
+          0,
+          0,
+          0,
+          0,
+          15,
+          6,
+          12,
+          0
+        ]
+      },
+      "af_gates": {
+        "0": 594
+      }
+    },
+    {
+      "control_id": "PC25",
+      "file": "data/pc25_2078325436070515712_epoch_image.parquet",
+      "file_bytes": 201743,
+      "file_sha256": "dbc63bbd29ee502d3e9893907b4ad603c67d3df32e6a310486389b1ca58e6d78",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2078325436070515712,
+      "n_transits": 100,
+      "n_unique_transit_ids": 100,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 294.540467182029,
+      "dec0_deg": 44.190976453312054,
+      "g_class_counts": {
+        "2": 100
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 100,
+        "is_2d": 0,
+        "full_12pix_ac": 100,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 900,
+        "non_missing": 884,
+        "clean_1d": 774,
+        "clean_1d_gclass2": 774,
+        "transits_with_clean_1d": 93,
+        "transits_with_clean_1d_gclass2": 93,
+        "nonfinite": 0,
+        "lpc_nan": 52,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 37
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 93,
+        "max_gap_mod180_clean_deg": 10.16,
+        "max_gap_mod180_all_deg": 10.16,
+        "mod180_18deg_bins_clean": [
+          8,
+          9,
+          11,
+          10,
+          10,
+          11,
+          11,
+          7,
+          10,
+          6
+        ]
+      },
+      "af_gates": {
+        "0": 880,
+        "74": 1,
+        "106": 7,
+        "107": 5,
+        "108": 7
+      }
+    },
+    {
+      "control_id": "PC26",
+      "file": "data/pc26_2133011639737470464_epoch_image.parquet",
+      "file_bytes": 222515,
+      "file_sha256": "8a9e6a4348d96dce75891a0700be23b3d4412076129a3ab5c7be657f9a7ae814",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2133011639737470464,
+      "n_transits": 85,
+      "n_unique_transit_ids": 85,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 287.5902678010571,
+      "dec0_deg": 51.06060846856241,
+      "g_class_counts": {
+        "1": 4,
+        "2": 81
+      },
+      "frac_g_class_2": 0.9529,
+      "transit_acq": {
+        "is_1d": 81,
+        "is_2d": 4,
+        "full_12pix_ac": 81,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 765,
+        "non_missing": 753,
+        "clean_1d": 637,
+        "clean_1d_gclass2": 637,
+        "transits_with_clean_1d": 75,
+        "transits_with_clean_1d_gclass2": 75,
+        "nonfinite": 0,
+        "lpc_nan": 45,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 21
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 75,
+        "max_gap_mod180_clean_deg": 9.47,
+        "max_gap_mod180_all_deg": 9.47,
+        "mod180_18deg_bins_clean": [
+          7,
+          2,
+          11,
+          6,
+          10,
+          7,
+          8,
+          8,
+          6,
+          10
+        ]
+      },
+      "af_gates": {
+        "0": 754,
+        "32": 2,
+        "76": 1,
+        "108": 8
+      }
+    },
+    {
+      "control_id": "PC27",
+      "file": "data/pc27_2087264293805174016_epoch_image.parquet",
+      "file_bytes": 180531,
+      "file_sha256": "8533325819e25d32ebf418b76ffe6b655fefb9e0ab8253fa21da2b0e57300475",
+      "schema_matches_ccd211": true,
+      "voparquet_version": "1.0",
+      "source_id": 2087264293805174016,
+      "n_transits": 86,
+      "n_unique_transit_ids": 86,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 297.1699860439637,
+      "dec0_deg": 50.14745964608261,
+      "g_class_counts": {
+        "2": 86
+      },
+      "frac_g_class_2": 1.0,
+      "transit_acq": {
+        "is_1d": 86,
+        "is_2d": 0,
+        "full_12pix_ac": 86,
+        "ac_trimmed": 0,
+        "shape_af_nonstandard": 0
+      },
+      "af_windows": {
+        "total_slots": 774,
+        "non_missing": 758,
+        "clean_1d": 708,
+        "clean_1d_gclass2": 708,
+        "transits_with_clean_1d": 83,
+        "transits_with_clean_1d_gclass2": 83,
+        "nonfinite": 0,
+        "lpc_nan": 25,
+        "lpc_finite_outlier": 0,
+        "trunc_or_discard_windows": 17
+      },
+      "scan_geometry": {
+        "n_clean_transits_with_spa": 83,
+        "max_gap_mod180_clean_deg": 9.09,
+        "max_gap_mod180_all_deg": 9.09,
+        "mod180_18deg_bins_clean": [
+          8,
+          8,
+          9,
+          13,
+          3,
+          14,
+          9,
+          9,
+          5,
+          5
+        ]
+      },
+      "af_gates": {
+        "0": 774
+      }
+    }
+  ]
+}
