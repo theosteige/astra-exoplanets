@@ -1,0 +1,29 @@
+{
+  "access": "Reuse previously opened two-minute discovery visits only, from the unaltered split.csv. No first access to any test sector or auxiliary archive. 437 earlier observation subsets and 103 existing prior cache files require extracted hashes. Reacquire the 511 evicted files by original full-archive SHA-256. If a local copy expires, the same original public archive bytes are also permissible. No substitutes with changed archive hash. Each sector has exactly one role. No other TESS products or new timing archive can be added under this seal.",
+  "context": 32,
+  "controls": "Aspirational timing controls TOI-270 c/d, additional known systems LP 791-18 c, TOI-1266 b/c and TOI-700 c/d. Apply signed shape tests and sign-symmetric timing perturbation controls. Record timing failures and synthetic recovery, especially where TTVs are too small to detect. Check known companion frequencies, stellar rotation aliases, harmonics, timing systematics and catalog contamination.",
+  "files": {
+    "split.sha256.json": "35032683780f0a8d9a980bddc4d6366b36f791fdae5bc5a53d19a2a54177292f",
+    "tt_fetch.py": "bc7bebd1239412c8c0c52853ad409ea550f01b0429d01f62deed1a8fa1e46178",
+    "tt_lock.py": "bf05e6587ed80bcd62f013565127250fe98f1bc34c5748701411509b67c552d1",
+    "tt_public.py": "6017f6257e4d02f723a93adbfe4490681cd9c0c778f7aae384a3b508e1ddd348",
+    "tt_rank.py": "240490c6765bfcc99fb8c25fb5deec7a6bcfe569d958e87e645dd972a2ff1f2d",
+    "tt_reports.py": "3de5582b2d7acc94874d7855f484c71951febe219df6de7f34440221043213eb",
+    "tt_roster.py": "e01d98eccb4d9ed571828451f7df230938a5e487e1424ddb2ff8cf03a7f0df80",
+    "ttv/history.json": "9ccf936bc8f8e8c7e95c213196ab045c7e255fc9afb0b255bdb1d6a2fac22d4f",
+    "ttv/objects.csv": "c554608e64e923be7a26f2ac4700cd21684e9570ba2d4cbc733a67692f3a5ef7",
+    "ttv/positions.csv": "13ec886a14cc2c54108626bed3fa116f4f1e3197584edd24ce7df7b012d971d3",
+    "ttv/primary.csv": "644adcdc30f4f9d91d5b12662eb4df11a98824c969a35a75ab04622e638016f4",
+    "ttv/rank.csv": "2d4217fa7d5fa85af5304f5a738daa235d0e1866fcd990625d550466929f9e75",
+    "ttv/reports.json": "cb053bede968a191c87a72393dbe9def00df17f890bcd1528bd0b2d6c7985bbf",
+    "ttv/stars.csv": "3632934304b0ca7e085bf3cefbac459e0668a6c9c922dc52b2ceb5c0208eec90",
+    "ttv/visits.csv.gz": "813b2901253167b7f84abeece8d2d10e72ef83a25befaf34ef647c04aecea280"
+  },
+  "nvisits": 1051,
+  "primary": 78,
+  "prior": "H Company, Skydex, Exofinder screening is input. Initial public ExoFOP metadata retrieval is still running. Review raw metadata, competing reports and literature before deep dynamical follow-up. All code using this list is strictly exploratory. A new timing signal or fitted period does not imply a measured mass, a zone match, public novelty or a planet.",
+  "reserve": "No holdouts are authorized. A new test requires disjointness audit followed by externally timestamped predictions and rules tied to the new data before retrieving any timing or flux measurements.",
+  "selection": "TESS hosts in the original roster. Omit Kepler, EPIC, KOI and K2 host names. Include positive controls and catalogued inner transits expected to yield >=5 events with nominal per-transit S/N >=3 and a low-order commensurability within 6% of the optimistic-zone range. Integer ratios and fractional ratios are in tt_rank.py. Roster is authoritative. TOI and APC flags are not confirmations. Proxy timing sensitivity only ranks these systems.",
+  "targets": 73,
+  "utc": "2026-12-14T01:47:08.352387+00:00"
+}
