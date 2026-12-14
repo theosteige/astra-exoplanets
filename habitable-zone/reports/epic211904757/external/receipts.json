@@ -1,0 +1,955 @@
+{
+  "asassn/gaia.json.meta": {
+    "start": "2026-12-14T00:20:56.889713+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://asassn-v3.ifa.hawaii.edu/v3/stars/11011452/gaia",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/stars/11011452/gaia",
+    "bytes": 8827,
+    "end": "2026-12-14T00:20:57.255737+00:00",
+    "sha256": "6a80fbcf4281296ad7089fcdf2fa24eff2c9d4b81566ed23f6dd243e1a54d1ca"
+  },
+  "asassn/gaia_phot.json.meta": {
+    "start": "2026-12-14T00:20:59.867211+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://asassn-v3.ifa.hawaii.edu/v3/stars/11011452/gaia/photometry",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/stars/11011452/gaia/photometry",
+    "bytes": 15225,
+    "end": "2026-12-14T00:21:00.226374+00:00",
+    "sha256": "d63fde9cf7a4878c6e5f020e67bec20718f538e35dfdaebb8d8f24013bcfcf65"
+  },
+  "asassn/lc.json.meta": {
+    "start": "2026-12-14T00:21:02.839618+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://asassn-v3.ifa.hawaii.edu/v3/stars/11011452/lc",
+      {
+        "format": "json"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/stars/11011452/lc?format=json",
+    "bytes": 555914,
+    "end": "2026-12-14T00:21:04.615435+00:00",
+    "sha256": "b9b159fb6302b7784ec0a12b4dba7019abeb9d38e1a395ee9d0b586166bbee7f"
+  },
+  "asassn/match.json.meta": {
+    "start": "2026-12-14T00:20:53.809917+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://asassn-v3.ifa.hawaii.edu/v3/stars/gaia/dr4/660995883467817472",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://asassn-v3.ifa.hawaii.edu/v3/stars/gaia/dr4/660995883467817472",
+    "bytes": 540,
+    "end": "2026-12-14T00:20:54.280469+00:00",
+    "sha256": "4ac2aaa6aed3d37b2e6ad1beb9eec8b016a2e239fb15ab5a24c015772a7dce55"
+  },
+  "esa/EPOCH_ASTROMETRY.zip.meta.1797207998897442000.failed": {
+    "start": "2026-12-14T00:25:27.014163+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/data-server/data",
+      {
+        "VALID_DATA": "false",
+        "ID": "660995883467817472",
+        "RELEASE": "Gaia DR4",
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "fits",
+        "RETRIEVAL_TYPE": "EPOCH_ASTROMETRY",
+        "USE_ZIP_ALWAYS": "true"
+      },
+      true
+    ],
+    "status": 500,
+    "url": "https://gea.esac.esa.int/data-server/data",
+    "bytes": 1722,
+    "end": "2026-12-14T00:26:38.897338+00:00",
+    "failure": "500 Server Error: 500 for url: https://gea.esac.esa.int/data-server/data"
+  },
+  "esa/EPOCH_PARAMETERS_RVS_SINGLE.zip.meta.1797207927007331000.failed": {
+    "start": "2026-12-14T00:25:16.150320+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/data-server/data",
+      {
+        "VALID_DATA": "false",
+        "ID": "660995883467817472",
+        "RELEASE": "Gaia DR4",
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "fits",
+        "RETRIEVAL_TYPE": "EPOCH_PARAMETERS_RVS_SINGLE",
+        "USE_ZIP_ALWAYS": "true"
+      },
+      true
+    ],
+    "end": "2026-12-14T00:25:27.007251+00:00",
+    "failure": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "esa/EPOCH_SPECTRUM_RVS.zip.meta.1797207916142486000.failed": {
+    "start": "2026-12-14T00:24:03.711670+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/data-server/data",
+      {
+        "VALID_DATA": "false",
+        "ID": "660995883467817472",
+        "RELEASE": "Gaia DR4",
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "fits",
+        "RETRIEVAL_TYPE": "EPOCH_SPECTRUM_RVS",
+        "USE_ZIP_ALWAYS": "true"
+      },
+      true
+    ],
+    "status": 500,
+    "url": "https://gea.esac.esa.int/data-server/data",
+    "bytes": 1724,
+    "end": "2026-12-14T00:25:16.142384+00:00",
+    "failure": "500 Server Error: 500 for url: https://gea.esac.esa.int/data-server/data"
+  },
+  "esa/all_source_astrometry.csv.meta": {
+    "start": "2026-12-14T00:23:21.900365+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.all_source_astrometry WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.all_source_astrometry+WHERE+source_id%3D660995883467817472",
+    "bytes": 2566,
+    "records": 1,
+    "end": "2026-12-14T00:23:43.375119+00:00",
+    "sha256": "c2f44f288fd85d70652c846b8ae4d2e3c9392c1bc516d7ab6dbfe45458aca40b"
+  },
+  "esa/all_source_flags.csv.meta": {
+    "start": "2026-12-14T00:23:12.311034+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.all_source_flags WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.all_source_flags+WHERE+source_id%3D660995883467817472",
+    "bytes": 780,
+    "records": 1,
+    "end": "2026-12-14T00:23:21.891800+00:00",
+    "sha256": "3369305e45970df78a9e042ad4b31a216610ec664031bc6682ad3b8e437b9769"
+  },
+  "esa/all_source_rvs.csv.meta": {
+    "start": "2026-12-14T00:23:01.611134+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.all_source_rvs WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.all_source_rvs+WHERE+source_id%3D660995883467817472",
+    "bytes": 2601,
+    "records": 1,
+    "end": "2026-12-14T00:23:12.302246+00:00",
+    "sha256": "e29cf1479137493693d8b92b8a4fb8dc0f5731c885e25964c3ec37b02c3c34d6"
+  },
+  "esa/ap_chem.csv.meta": {
+    "start": "2026-12-14T00:25:38.475002+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.ap_chem WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.ap_chem+WHERE+source_id%3D660995883467817472",
+    "bytes": 4835,
+    "records": 1,
+    "end": "2026-12-14T00:25:41.454799+00:00",
+    "sha256": "49e105396cdd34bb8c0cdf21244718a1e4261944432e46c0dde4430d434f927d"
+  },
+  "esa/ap_rvs.csv.meta": {
+    "start": "2026-12-14T00:25:12.729035+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.ap_rvs WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.ap_rvs+WHERE+source_id%3D660995883467817472",
+    "bytes": 2647,
+    "records": 1,
+    "end": "2026-12-14T00:25:22.282104+00:00",
+    "sha256": "886991bc6b69ae0fbdf137bad9c1b1e633327a767b7ebf03426be2893a148546"
+  },
+  "esa/ap_rvs_epoch.csv.meta": {
+    "start": "2026-12-14T00:25:22.288419+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.ap_rvs_epoch WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.ap_rvs_epoch+WHERE+source_id%3D660995883467817472",
+    "bytes": 2675,
+    "records": 0,
+    "end": "2026-12-14T00:25:38.466505+00:00",
+    "sha256": "a5ed40fc3a970ffcb24856a31f7571490e457c918d95bee22601c73c75753767"
+  },
+  "esa/ap_xp.csv.meta": {
+    "start": "2026-12-14T00:25:01.940622+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.ap_xp WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.ap_xp+WHERE+source_id%3D660995883467817472",
+    "bytes": 3476,
+    "records": 1,
+    "end": "2026-12-14T00:25:12.722504+00:00",
+    "sha256": "c70c3622eaf23b2ed78460fd6177b0ef59718832e7059a5a3729b1312887438b"
+  },
+  "esa/nss_acceleration_astro.csv.meta": {
+    "start": "2026-12-14T00:22:39.035728+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.nss_acceleration_astro WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_acceleration_astro+WHERE+source_id%3D660995883467817472",
+    "bytes": 1107,
+    "records": 0,
+    "end": "2026-12-14T00:22:45.197975+00:00",
+    "sha256": "58074165b768eac4d3db006ad1c7f67ac116c6a407105989bdd935f711261a9f"
+  },
+  "esa/nss_multiple_orbits.csv.meta.1797207751124396000.failed": {
+    "start": "2026-12-14T00:22:29.305959+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.nss_multiple_orbits WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 503,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_multiple_orbits+WHERE+source_id%3D660995883467817472",
+    "bytes": 1151,
+    "end": "2026-12-14T00:22:31.124311+00:00",
+    "failure": "503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_multiple_orbits+WHERE+source_id%3D660995883467817472"
+  },
+  "esa/nss_multiplicity.csv.meta": {
+    "start": "2026-12-14T00:22:22.746846+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.nss_multiplicity WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_multiplicity+WHERE+source_id%3D660995883467817472",
+    "bytes": 54,
+    "records": 0,
+    "end": "2026-12-14T00:22:29.297678+00:00",
+    "sha256": "423ebedb08dab23235727475a4016e8220250fc81c2823f4d5325d256f691f9c"
+  },
+  "esa/nss_non_linear_spectro.csv.meta.1797207752999824000.failed": {
+    "start": "2026-12-14T00:22:31.133196+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.nss_non_linear_spectro WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 503,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_non_linear_spectro+WHERE+source_id%3D660995883467817472",
+    "bytes": 1151,
+    "end": "2026-12-14T00:22:32.999738+00:00",
+    "failure": "503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_non_linear_spectro+WHERE+source_id%3D660995883467817472"
+  },
+  "esa/nss_two_body_orbit.csv.meta": {
+    "start": "2026-12-14T00:22:15.365287+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.nss_two_body_orbit WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_two_body_orbit+WHERE+source_id%3D660995883467817472",
+    "bytes": 2027,
+    "records": 0,
+    "end": "2026-12-14T00:22:22.736079+00:00",
+    "sha256": "bfa985df5c5ef24e0649f7894a885022a9fbd2d982307df31c96a2fbab669a4b"
+  },
+  "esa/nss_vim_fl.csv.meta": {
+    "start": "2026-12-14T00:22:33.008682+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.nss_vim_fl WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.nss_vim_fl+WHERE+source_id%3D660995883467817472",
+    "bytes": 442,
+    "records": 0,
+    "end": "2026-12-14T00:22:39.024792+00:00",
+    "sha256": "2b608ccbcba25c682948d3e6f943e8f1d32700e869a5f513ffd29e1bfc2abb3f"
+  },
+  "esa/rv.csv.meta.1797207655558038000.failed": {
+    "start": "2026-12-14T00:20:53.809970+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT source_id,radial_velocity,radial_velocity_error,radial_velocity_origin,rv_nb_transits,rv_assumed_sb2,rv_invalid_reason,rv_renormalised_gof,fraction_double_lined,rv_expected_sig_to_noise,rv_single_outlier_probability,has_systemic_rv,phot_variable_best_class FROM gaiadr4.gaia_source WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 503,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cradial_velocity%2Cradial_velocity_error%2Cradial_velocity_origin%2Crv_nb_transits%2Crv_assumed_sb2%2Crv_invalid_reason%2Crv_renormalised_gof%2Cfraction_double_lined%2Crv_expected_sig_to_noise%2Crv_single_outlier_probability%2Chas_systemic_rv%2Cphot_variable_best_class+FROM+gaiadr4.gaia_source+WHERE+source_id%3D660995883467817472",
+    "bytes": 1151,
+    "end": "2026-12-14T00:20:55.557951+00:00",
+    "failure": "503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cradial_velocity%2Cradial_velocity_error%2Cradial_velocity_origin%2Crv_nb_transits%2Crv_assumed_sb2%2Crv_invalid_reason%2Crv_renormalised_gof%2Cfraction_double_lined%2Crv_expected_sig_to_noise%2Crv_single_outlier_probability%2Chas_systemic_rv%2Cphot_var"
+  },
+  "esa/rv_combined_orbital_solutions.csv.meta": {
+    "start": "2026-12-14T00:22:54.032461+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.rv_combined_orbital_solutions WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.rv_combined_orbital_solutions+WHERE+source_id%3D660995883467817472",
+    "bytes": 1049,
+    "records": 0,
+    "end": "2026-12-14T00:23:01.601447+00:00",
+    "sha256": "e12bf360f930193da35fc10ebba2dc616b7ff8184dc52e471600bb53177f937e"
+  },
+  "esa/rvs_False_votable_false.zip.meta.1797207954285827000.failed": {
+    "start": "2026-12-14T00:25:43.214851+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/data-server/data",
+      {
+        "VALID_DATA": "false",
+        "ID": "660995883467817472",
+        "RELEASE": "Gaia DR4",
+        "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+        "FORMAT": "votable",
+        "RETRIEVAL_TYPE": "EPOCH_SPECTRUM_RVS",
+        "USE_ZIP_ALWAYS": "true"
+      },
+      false
+    ],
+    "end": "2026-12-14T00:25:54.285702+00:00",
+    "failure": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "esa/rvs_two_body_orbit.csv.meta": {
+    "start": "2026-12-14T00:22:45.206215+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.rvs_two_body_orbit WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.rvs_two_body_orbit+WHERE+source_id%3D660995883467817472",
+    "bytes": 403,
+    "records": 0,
+    "end": "2026-12-14T00:22:54.024026+00:00",
+    "sha256": "c8be18480e44fb79f80b9c2a4a49b8d876fb2eb6e20b2a80b24b45f98769c2d7"
+  },
+  "esa/tables.csv.meta": {
+    "start": "2026-12-14T00:20:55.566219+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT table_name FROM TAP_SCHEMA.tables WHERE schema_name='gaiadr4'"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables+WHERE+schema_name%3D%27gaiadr4%27",
+    "bytes": 3405,
+    "records": 120,
+    "end": "2026-12-14T00:21:05.213468+00:00",
+    "sha256": "475a69a90226839223ddea69904a802163a8f5e8fa194d7e8e86f4bdf3783c69"
+  },
+  "esa/vari_classifier_result.csv.meta": {
+    "start": "2026-12-14T00:23:43.383597+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.vari_classifier_result WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_classifier_result+WHERE+source_id%3D660995883467817472",
+    "bytes": 1242,
+    "records": 1,
+    "end": "2026-12-14T00:23:55.597047+00:00",
+    "sha256": "a6ae688d84e3f009f71330bca68e8f5a3c918565517b260295c125584ce42eb6"
+  },
+  "esa/vari_compact_companion.csv.meta.1797207735356882000.failed": {
+    "start": "2026-12-14T00:22:13.557272+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.vari_compact_companion WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 503,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_compact_companion+WHERE+source_id%3D660995883467817472",
+    "bytes": 1151,
+    "end": "2026-12-14T00:22:15.356794+00:00",
+    "failure": "503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_compact_companion+WHERE+source_id%3D660995883467817472"
+  },
+  "esa/vari_eclipsing_binary.csv.meta": {
+    "start": "2026-12-14T00:21:20.406201+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.vari_eclipsing_binary WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_eclipsing_binary+WHERE+source_id%3D660995883467817472",
+    "bytes": 1280,
+    "records": 0,
+    "end": "2026-12-14T00:21:35.405929+00:00",
+    "sha256": "0471eaeba0448e2377feeadaf3a6b922fe5483f8de34bc6cc52a47457536ea1f"
+  },
+  "esa/vari_flaring_star.csv.meta.1797207733549486000.failed": {
+    "start": "2026-12-14T00:22:11.445416+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.vari_flaring_star WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 503,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_flaring_star+WHERE+source_id%3D660995883467817472",
+    "bytes": 1151,
+    "end": "2026-12-14T00:22:13.549422+00:00",
+    "failure": "503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_flaring_star+WHERE+source_id%3D660995883467817472"
+  },
+  "esa/vari_planetary_transit.csv.meta": {
+    "start": "2026-12-14T00:21:13.033927+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.vari_planetary_transit WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_planetary_transit+WHERE+source_id%3D660995883467817472",
+    "bytes": 106,
+    "records": 0,
+    "end": "2026-12-14T00:21:20.400159+00:00",
+    "sha256": "fa1a9da5b1105b9a15583dafef280775b95be3532088b293d86212a38d842ba2"
+  },
+  "esa/vari_rotation_modulation.csv.meta": {
+    "start": "2026-12-14T00:21:35.410874+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.vari_rotation_modulation WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_rotation_modulation+WHERE+source_id%3D660995883467817472",
+    "bytes": 2859,
+    "records": 1,
+    "end": "2026-12-14T00:22:11.435254+00:00",
+    "sha256": "9f49ba9f701a88a29cc26e746ac29dd1635613bcd23a61d8ac559d68e1307150"
+  },
+  "esa/vari_summary.csv.meta.1797207901934393000.failed": {
+    "start": "2026-12-14T00:23:55.604933+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://gea.esac.esa.int/tap-server/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 400 * FROM gaiadr4.vari_summary WHERE source_id=660995883467817472"
+      },
+      false
+    ],
+    "status": 408,
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_summary+WHERE+source_id%3D660995883467817472",
+    "bytes": 276,
+    "end": "2026-12-14T00:25:01.934320+00:00",
+    "failure": "408 Client Error: 408 for url: https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+400+%2A+FROM+gaiadr4.vari_summary+WHERE+source_id%3D660995883467817472"
+  },
+  "eso/obscore.csv.meta": {
+    "start": "2026-12-14T00:21:02.444253+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://archive.eso.org/tap_obs/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 5000 obs_collection,instrument_name,target_name,dataproduct_type,s_ra,s_dec,t_min,t_max,dp_id,access_url FROM ivoa.ObsCore WHERE 1=CONTAINS(POINT('ICRS',s_ra,s_dec),CIRCLE('ICRS',130.14671082072243,18.796492301973693,0.015))"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5000+obs_collection%2Cinstrument_name%2Ctarget_name%2Cdataproduct_type%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Cdp_id%2Caccess_url+FROM+ivoa.ObsCore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C130.14671082072243%2C18.796492301973693%2C0.015%29%29",
+    "bytes": 100,
+    "records": 0,
+    "end": "2026-12-14T00:21:39.230137+00:00",
+    "sha256": "56cd0b6ee9133e775a6789891d1dab460d16adeb6c4f043035df7fff2b013780"
+  },
+  "eso/raw_box.csv.meta": {
+    "start": "2026-12-14T00:21:39.236120+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://archive.eso.org/tap_obs/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "csv",
+        "QUERY": "SELECT TOP 5000 dp_id,instrument,ra,dec,target,dp_tech,mjd_obs,prog_id FROM dbo.raw WHERE ra BETWEEN 130.12171082072243 AND 130.17171082072244 AND dec BETWEEN 18.771492301973694 AND 18.82149230197369"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5000+dp_id%2Cinstrument%2Cra%2Cdec%2Ctarget%2Cdp_tech%2Cmjd_obs%2Cprog_id+FROM+dbo.raw+WHERE+ra+BETWEEN+130.12171082072243+AND+130.17171082072244+AND+dec+BETWEEN+18.771492301973694+AND+18.82149230197369",
+    "bytes": 55,
+    "records": 0,
+    "end": "2026-12-14T00:21:40.197490+00:00",
+    "sha256": "4782e4ce4088ab9562bfe10b066fcd080f90c383627c8f083f59672d3eeca047"
+  },
+  "irsa/ztf.csv.meta": {
+    "start": "2026-12-14T00:20:53.808545+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves",
+      {
+        "POS": "CIRCLE 130.14671082072243 18.796492301973693 0.0014",
+        "FORMAT": "CSV"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+130.14671082072243+18.796492301973693+0.0014&FORMAT=CSV",
+    "bytes": 475093,
+    "records": 1854,
+    "end": "2026-12-14T00:21:02.437819+00:00",
+    "sha256": "61337911278a5e1d14c205b10ef18d89f7a8ca549135bb095b2b0d93949dccbf"
+  },
+  "lamost/627806052.fits.meta": {
+    "start": "2026-12-14T00:22:59.665225+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/spectrum/fits/627806052",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/spectrum/fits/627806052",
+    "bytes": 46066,
+    "decompressed_length": 109440,
+    "end": "2026-12-14T00:23:01.405473+00:00",
+    "sha256": "b06fc83a865d3b64739f817615d1249048121275bb2f642e41b6ba5fe06c2f27"
+  },
+  "lamost/714406052.fits.meta": {
+    "start": "2026-12-14T00:22:54.486832+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/spectrum/fits/714406052",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/spectrum/fits/714406052",
+    "bytes": 46099,
+    "decompressed_length": 109440,
+    "end": "2026-12-14T00:22:57.074937+00:00",
+    "sha256": "e77bde1bec188076fc800cbb5123cc61ed21eb7fa52a82427c1d8757dcef6bae"
+  },
+  "lamost/980002189.fits.meta": {
+    "start": "2026-12-14T00:23:01.416437+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/spectrum/fits/980002189",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/spectrum/fits/980002189",
+    "bytes": 46462,
+    "decompressed_length": 109440,
+    "end": "2026-12-14T00:23:03.466071+00:00",
+    "sha256": "6c0713d0a83a282f83f05349cae273b00aae692a8b2b7c8d483dafca290c8c24"
+  },
+  "lamost/995602189.fits.meta": {
+    "start": "2026-12-14T00:22:57.083580+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/spectrum/fits/995602189",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/spectrum/fits/995602189",
+    "bytes": 46285,
+    "decompressed_length": 109440,
+    "end": "2026-12-14T00:22:59.652784+00:00",
+    "sha256": "a32d7258969d3c831f11b3794dcf04b87a4756678f980736d752f34329039bda"
+  },
+  "lamost/catalogue.vot.meta": {
+    "start": "2026-12-14T00:25:41.857670+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/voservice/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable",
+        "QUERY": "SELECT TOP 500 * FROM \"public\".catalogue WHERE ra BETWEEN 130.14271082072244 AND 130.15071082072242 AND dec BETWEEN 18.79249230197369 AND 18.800492301973694"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/voservice/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+%2A+FROM+%22public%22.catalogue+WHERE+ra+BETWEEN+130.14271082072244+AND+130.15071082072242+AND+dec+BETWEEN+18.79249230197369+AND+18.800492301973694",
+    "bytes": 4803,
+    "end": "2026-12-14T00:25:56.327974+00:00",
+    "sha256": "33c978e521a416b4ae111a1a1632d9aa8067b0bda67f5875609a3fa6fe918c00"
+  },
+  "lamost/cone.vot.meta": {
+    "start": "2026-12-14T00:22:25.258935+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/voservice/conesearch",
+      {
+        "RA": 130.14671082072243,
+        "DEC": 18.796492301973693,
+        "SR": 0.0025
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/voservice/conesearch?RA=130.14671082072243&DEC=18.796492301973693&SR=0.0025",
+    "bytes": 53679,
+    "end": "2026-12-14T00:22:28.330896+00:00",
+    "sha256": "0be9296555303064fbfc1364566203d6837c1eda19f51c063f7e2c4e6031cc64"
+  },
+  "lamost/med_catalogue.vot.meta": {
+    "start": "2026-12-14T00:24:26.170575+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/voservice/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable",
+        "QUERY": "SELECT TOP 500 * FROM \"public\".med_catalogue WHERE ra BETWEEN 130.14271082072244 AND 130.15071082072242 AND dec BETWEEN 18.79249230197369 AND 18.800492301973694"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/voservice/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+%2A+FROM+%22public%22.med_catalogue+WHERE+ra+BETWEEN+130.14271082072244+AND+130.15071082072242+AND+dec+BETWEEN+18.79249230197369+AND+18.800492301973694",
+    "bytes": 3079,
+    "end": "2026-12-14T00:25:41.849106+00:00",
+    "sha256": "bfa3881e2d00b587282f829658e1f51e10d9330b22146ecfff787a253850dd50"
+  },
+  "lamost/med_combined.vot.meta.1797207866162646000.failed": {
+    "start": "2026-12-14T00:22:54.486928+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/voservice/tap/sync",
+      {
+        "REQUEST": "doQuery",
+        "LANG": "ADQL",
+        "FORMAT": "votable",
+        "QUERY": "SELECT TOP 500 * FROM \"public\".med_combined WHERE ra BETWEEN 130.14271082072244 AND 130.15071082072242 AND dec BETWEEN 18.79249230197369 AND 18.800492301973694"
+      },
+      false
+    ],
+    "end": "2026-12-14T00:24:26.162563+00:00",
+    "failure": "HTTPSConnectionPool(host='www.lamost.org', port=443): Read timed out. (read timeout=90)"
+  },
+  "lamost/tap.html.meta": {
+    "start": "2026-12-14T00:22:32.340304+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/voservice/tap",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/voservice/tap",
+    "bytes": 12860,
+    "end": "2026-12-14T00:22:33.672953+00:00",
+    "sha256": "a5f570175eb1230d3838ecb7754e26f5307a4c325d0beef252c7143b8a500bcc"
+  },
+  "lamost/tap.xml.meta": {
+    "start": "2026-12-14T00:22:28.341193+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/voservice/tap/tables",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/voservice/tap/tables",
+    "bytes": 193402,
+    "end": "2026-12-14T00:22:32.326496+00:00",
+    "sha256": "211ff5c20e385a0f881ba1af7abeb5ed9c4e280cec448bcec44a14e966d4454e"
+  },
+  "lamost/vos.html.meta.1797207756371649000.failed": {
+    "start": "2026-12-14T00:22:33.693093+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://www.lamost.org/dr12/v2.0/voservice/",
+      null,
+      false
+    ],
+    "status": 200,
+    "url": "https://www.lamost.org/dr12/v2.0/voservice/",
+    "bytes": 159,
+    "end": "2026-12-14T00:22:36.371577+00:00",
+    "failure": ""
+  },
+  "sdss/apogee.csv.meta": {
+    "start": "2026-12-14T00:22:29.606649+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+      {
+        "cmd": "SELECT TOP 500 * FROM apogeeStar WHERE ra BETWEEN 130.14371082072245 AND 130.14971082072242 AND dec BETWEEN 18.793492301973693 AND 18.799492301973693",
+        "format": "csv"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+TOP+500+%2A+FROM+apogeeStar+WHERE+ra+BETWEEN+130.14371082072245+AND+130.14971082072242+AND+dec+BETWEEN+18.793492301973693+AND+18.799492301973693&format=csv",
+    "bytes": 781,
+    "records": 1,
+    "end": "2026-12-14T00:22:35.185116+00:00",
+    "sha256": "4eb7340b7388e2bc92d65c45e86e36e2a030210016ae8d0d29ee8bd95028a749"
+  },
+  "sdss/near.csv.meta": {
+    "start": "2026-12-14T00:22:28.844969+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+      {
+        "cmd": "SELECT TOP 500 p.specObjID,p.ra,p.dec,p.survey,p.instrument,p.plate,p.mjd,p.fiberID,p.class,p.subclass,p.z,p.zErr,p.zWarning,p.snMedian FROM dbo.fGetNearbySpecObjEq(130.14671082072243,18.796492301973693,0.17) AS n JOIN SpecObjAll AS p ON p.specObjID=n.specObjID",
+        "format": "csv"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+TOP+500+p.specObjID%2Cp.ra%2Cp.dec%2Cp.survey%2Cp.instrument%2Cp.plate%2Cp.mjd%2Cp.fiberID%2Cp.class%2Cp.subclass%2Cp.z%2Cp.zErr%2Cp.zWarning%2Cp.snMedian+FROM+dbo.fGetNearbySpecObjEq%28130.14671082072243%2C18.796492301973693%2C0.17%29+AS+n+JOIN+SpecObjAll+AS+p+ON+p.specObjID%3Dn.specObjID&format=csv",
+    "bytes": 101,
+    "records": 1,
+    "end": "2026-12-14T00:22:29.598002+00:00",
+    "sha256": "ba7387d34fbe86110b57a28c85a103725b49a2f844e743f43e4cbc1f3b29edfe"
+  },
+  "sed/apass.vot.meta": {
+    "start": "2026-12-14T00:33:21.852515+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://vizier.cfa.harvard.edu/viz-bin/votable",
+      {
+        "-source": "II/336/apass9,II/336/apass9pos,II/349/ps1,II/363/unwise",
+        "-c": "130.14671082072243 18.796492301973693",
+        "-c.rs": "4",
+        "-out.max": "5",
+        "-out.all": ""
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=II%2F336%2Fapass9%2CII%2F336%2Fapass9pos%2CII%2F349%2Fps1%2CII%2F363%2Funwise&-c=130.14671082072243+18.796492301973693&-c.rs=4&-out.max=5&-out.all=",
+    "bytes": 23671,
+    "end": "2026-12-14T00:33:25.904022+00:00",
+    "sha256": "5ee4771693e111a7ab4e0fba6e6a1d2349d0b1cd583b9703a431c4be689a03b2"
+  },
+  "sed/sdss_r.vot.meta": {
+    "start": "2026-12-14T00:33:20.227384+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://svo2.cab.inta-csic.es/theory/fps/fps.php",
+      {
+        "ID": "SLOAN/SDSS.r"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=SLOAN%2FSDSS.r",
+    "bytes": 13446,
+    "end": "2026-12-14T00:33:21.845460+00:00",
+    "sha256": "570fae17c0ea52ffa9e6edff4761e6712e40c2bbbb9894cbb8575fc20b2eef3e"
+  },
+  "vizier/catalogues.vot.meta.1797207862044611000.failed": {
+    "start": "2026-12-14T00:22:25.279073+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://vizier.cfa.harvard.edu/viz-bin/votable",
+      {
+        "-c": "130.14671082072243 18.796492301973693",
+        "-c.rs": "5",
+        "-out.max": "100"
+      },
+      false
+    ],
+    "end": "2026-12-14T00:24:22.044532+00:00",
+    "failure": "Response ended prematurely"
+  },
+  "vizier/rv.vot.meta": {
+    "start": "2026-12-14T00:22:25.277866+00:00",
+    "forecast": "977becef89f9703ebfcff5c2f59d55ea78b50cd23628b2cdbe04e5ceaff534a3",
+    "request": [
+      "https://vizier.cfa.harvard.edu/viz-bin/votable",
+      {
+        "-source": "III/284,III/286,III/290,III/291,III/293,III/294,III/296,III/298,III/299,III/300,III/301,III/302,III/303,III/304,III/305,III/306,III/307,III/308,III/309,III/310,III/311,III/312,III/313,III/314,III/315,III/316,III/317,III/318,III/319,III/320",
+        "-c": "130.14671082072243 18.796492301973693",
+        "-c.rs": "8",
+        "-out.all": "",
+        "-out.max": "1000"
+      },
+      false
+    ],
+    "status": 200,
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=III%2F284%2CIII%2F286%2CIII%2F290%2CIII%2F291%2CIII%2F293%2CIII%2F294%2CIII%2F296%2CIII%2F298%2CIII%2F299%2CIII%2F300%2CIII%2F301%2CIII%2F302%2CIII%2F303%2CIII%2F304%2CIII%2F305%2CIII%2F306%2CIII%2F307%2CIII%2F308%2CIII%2F309%2CIII%2F310%2CIII%2F311%2CIII%2F312%2CIII%2F313%2CIII%2F314%2CIII%2F315%2CIII%2F316%2CIII%2F317%2CIII%2F318%2CIII%2F319%2CIII%2F320&-c=130.14671082072243+18.796492301973693&-c.rs=8&-out.all=&-out.max=1000",
+    "bytes": 75031,
+    "end": "2026-12-14T00:22:28.835945+00:00",
+    "sha256": "dc4656abbdb396a68641476276e3aca5b793bda9c7b7e0903a88090597a4394a"
+  }
+}

@@ -1,0 +1,65 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T00:08:46 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T00:08:46	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F246%2Fout&-c=130.146910000+%2B18.796130000&-c.rs=135.0&-out.add=_r&-out=2MASS%2CRAJ2000%2CDEJ2000%2CJmag%2Ce_Jmag%2CHmag%2Ce_Hmag%2CKmag%2Ce_Kmag%2CQflg%2CCflg%2CBflg&-out.max=3000&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=130.146910+18.796130,rs=135.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_2246
+#Name: II/246
+#Title: 2MASS All-Sky Catalog of Point Sources (Cutri+ 2003)
+#INFO	ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/246	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2003yCat.2246....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/246	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_246_out:
+#Name: II/246/out
+#Title: 2MASS Point Source Catalogue, output (on a total of 470,992,970 sources)
+#Column	_r	(F7.3)	Distance from center (130.146910+18.796130)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	2MASS	(a17)	(designation) Source designation (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	(ra) Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	(dec) Declination (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Jmag	(F6.3)	?(j_m) J selected default magnitude (2)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	?(j_msigcom) J total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	?(h_m) H selected default magnitude (2)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	?(h_msigcom) H total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	?(k_m) K selected default magnitude (2)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	?(k_msigcom) K total magnitude uncertainty (4)	[ucd=stat.error;phot.mag]
+#Column	Qflg	(A3)	(ph_qual) JHK Photometric quality flag (5)	[ucd=meta.code.qual;phot]
+#Column	Cflg	(A3)	(cc_flg) Artifact contamination, confusion (8)	[ucd=meta.code]
+#Column	Bflg	(A3)	(bl_flg) JHK components fit to source (7)	[ucd=meta.code]
+_r	2MASS	RAJ2000	DEJ2000	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	Qflg	Cflg	Bflg
+arcsec	 	deg	deg	mag	mag	mag	mag	mag	mag	 	 	
+-------	-----------------	----------	----------	------	------	------	------	------	------	---	---	---
+  3.394	08403514+1847490 	130.146458	+18.796970	12.038	 0.020	11.450	 0.020	11.249	 0.016	AAA	000	111
+ 14.352	08403565+1847328 	130.148572	+18.792467	16.155	 0.089	15.370	 0.102	15.902	 0.310	AAD	000	111
+ 52.724	08403826+1848169 	130.159442	+18.804718	13.435	 0.022	13.117	 0.023	13.063	 0.031	AAA	000	111
+ 61.764	08403156+1848186 	130.131520	+18.805191	16.672	 0.136	16.129	 0.189	15.492	      	BCU	c00	110
+ 64.766	08403514+1846413 	130.146433	+18.778145	13.971	 0.026	13.613	 0.027	13.512	 0.040	AAA	000	111
+ 73.025	08403150+1848359 	130.131266	+18.809992	11.768	 0.021	11.455	 0.021	11.361	 0.018	AAA	000	111
+ 80.329	08404087+1847553 	130.170323	+18.798708	15.319	 0.049	14.587	 0.056	14.590	 0.096	AAA	000	111
+ 85.358	08402924+1847474 	130.121867	+18.796509	14.207	 0.026	13.643	 0.040	13.389	 0.041	AAA	000	111
+ 92.194	08402973+1848346 	130.123913	+18.809618	14.895	 0.036	14.591	 0.054	14.451	 0.081	AAA	000	111
+ 94.927	08402869+1847280 	130.119560	+18.791138	16.433	 0.115	15.875	 0.159	15.576	 0.212	BCD	000	111
+100.150	08403952+1849057 	130.164699	+18.818274	11.759	 0.020	11.156	 0.021	11.004	 0.016	AAA	000	111
+112.591	08402884+1846399 	130.120167	+18.777769	14.826	 0.039	14.563	 0.055	14.338	 0.071	AAA	000	111
+118.430	08403291+1849397 	130.137163	+18.827707	16.461	 0.123	15.805	 0.149	14.962	 0.139	BBB	000	111
+127.755	08404286+1846378 	130.178610	+18.777191	15.565	 0.057	15.206	 0.089	15.202	 0.155	AAC	000	111
+128.391	08403924+1849412 	130.163527	+18.828138	16.139	 0.090	15.621	 0.123	15.157	 0.149	ABB	000	111
+129.174	08402730+1848488 	130.113791	+18.813583	16.785	 0.153	15.705	 0.153	15.771	      	CBU	000	110
+129.769	08403998+1849371 	130.166594	+18.826988	15.430	 0.052	14.856	 0.059	14.549	 0.086	AAA	000	111
+

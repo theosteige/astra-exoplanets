@@ -1,0 +1,85 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T00:08:45 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T00:08:45	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=130.146910000+%2B18.796130000&-c.rs=135.0&-out.add=_r&-out=Source%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CpmRA%2CpmDE%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CVarFlag%2CNSS%2CTeff%2CDist%2CA0&-out.max=3000&-sort=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=130.146910+18.796130,rs=135.	
+#Constraint -sort=_r
+
+#RESOURCE=yCat_1355
+#Name: I/355
+#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1355....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1355	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-12-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_355_gaiadr3:
+#Name: I/355/gaiadr3
+#Title: Gaia DR3 source catalog (1811709771 sources)
+#Column	_r	(F7.3)	Distance from center (130.14691000000+18.79613000000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source	(I19)	Unique source identifier (unique within a particular Data Release) (source_id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F9.4)	? Parallax (parallax)	[ucd=pos.parallax.trig]
+#Column	e_Plx	(F7.4)	? Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax.trig]
+#Column	pmRA	(F9.3)	? Proper motion in right ascension direction, pmRA*cosDE (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	? Proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	Gmag	(F9.6)	? G-band mean magnitude (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	BPmag	(F9.6)	? Integrated BP mean magnitude (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	RPmag	(F9.6)	? Integrated RP mean magnitude (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	RUWE	(F7.3)	? Renormalised unit weight error (ruwe)	[ucd=stat.error]
+#Column	IPDfmp	(I3)	[0/100] Percent of successful-IPD windows with more than one peak (ipd_frac_multi_peak)	[ucd=stat.value]
+#Column	VarFlag	(a13)	Photometric variability flag (phot_variable_flag)	[ucd=meta.code;src.var]
+#Column	NSS	(I1)	[0/7] Flag indicating the availability of additional information in the various Non-Single Star tables (non_single_star)	[ucd=meta.code.status]
+#Column	Teff	(F7.1)	? Effective temperature from GSP-Phot Aeneas best library using BP/RP spectra (teff_gspphot)	[ucd=phys.temperature.effective]
+#Column	Dist	(F10.4)	? Distance from GSP-Phot Aeneas best library using BP/RP spectra (distance_gspphot)	[ucd=pos.distance;pos.eq]
+#Column	A0	(F7.4)	? Monochromatic extinction A_0 at 547.7nm from GSP-Phot Aeneas best library using BP/RP spectra (azero_gspphot)	[ucd=phys.absorption;em.opt]
+_r	Source	RA_ICRS	DE_ICRS	Plx	e_Plx	pmRA	pmDE	Gmag	BPmag	RPmag	RUWE	IPDfmp	VarFlag	NSS	Teff	Dist	A0
+arcsec	 	deg	deg	mas	mas	mas/yr	mas/yr	mag	mag	mag	 	 	 	 	K	pc	mag
+-------	-------------------	---------------	---------------	---------	-------	---------	---------	---------	---------	---------	-------	---	-------------	-	-------	----------	-------
+  1.627	 660995883467817472	130.14668956606	+18.79653072647	  12.6494	 0.0310	   48.267	  -92.249	14.632038	15.903851	13.514343	  1.034	  0	NOT_AVAILABLE	0	       	          	
+ 14.615	 660995879171405952	130.14855776794	+18.79238181243	   0.5870	 0.1388	   -2.000	   -4.005	17.802746	18.396349	17.100428	  1.029	  0	NOT_AVAILABLE	0	 4508.9	 1377.3953	 0.0035
+ 48.512	 660995707372714624	130.16097079549	+18.79403050563	   0.8498	 0.6361	   -0.027	   -0.906	19.948347	20.327309	19.424292	  1.114	  0	NOT_AVAILABLE	0	       	          	
+ 52.618	 660995917827555584	130.15940744980	+18.80471282883	   0.6618	 0.0351	   -6.070	    0.430	14.461941	14.777445	13.982605	  1.152	  0	NOT_AVAILABLE	0	 5717.3	 1221.8839	 0.0014
+ 61.813	 660995947890908544	130.13151809455	+18.80521362492	   1.9371	 0.5729	   -1.707	  -13.173	19.979235	20.755201	18.736258	  1.015	  0	NOT_AVAILABLE	0	       	          	
+ 64.623	 660995677309460224	130.14641993967	+18.77818516152	   1.0954	 0.0404	    0.213	    6.807	15.069746	15.413271	14.558562	  1.008	  0	NOT_AVAILABLE	0	 5515.7	  805.0326	 0.0040
+ 66.729	 660995673013643520	130.15339235988	+18.77863960023	         	       	         	         	20.681469	20.938482	19.696370	       	  0	NOT_AVAILABLE	0	       	          	
+ 73.032	 660996708101538176	130.13124023134	+18.80996910580	   1.4340	 0.0221	   -3.593	   -6.538	12.893238	13.250106	12.376391	  0.972	  0	NOT_AVAILABLE	0	 5543.9	  664.2615	 0.0465
+ 80.231	 660995814748490752	130.17029506960	+18.79869914700	   1.2763	 0.1167	   -0.958	   -0.552	17.160130	17.887804	16.325918	  0.964	  0	NOT_AVAILABLE	0	 4408.9	  919.3199	 0.3328
+ 84.161	 659494672137191936	130.12628946795	+18.78326760807	         	       	         	         	20.570850	         	         	       	  0	NOT_AVAILABLE	0	       	          	
+ 85.245	 659494667842676864	130.12603376115	+18.78308771143	   0.6937	 0.8853	   -5.611	   -3.471	20.268963	20.875544	18.562141	  1.147	  0	NOT_AVAILABLE	0	       	          	
+ 86.385	 659494740858299264	130.12156290694	+18.79627114790	   5.5923	 0.1001	  -60.539	  -52.691	16.898820	18.294733	15.741501	  1.027	  0	NOT_AVAILABLE	0	 3454.8	  178.3132	 0.7909
+ 88.762	 660995707373388160	130.16992571368	+18.78459056976	   1.0014	 0.9109	    1.950	   -3.835	20.386238	20.631930	20.105950	  1.071	  0	NOT_AVAILABLE	0	       	          	
+ 89.257	 660995707372712448	130.17055756021	+18.78547433713	   0.3697	 0.5705	   -4.873	   -4.662	19.837261	20.745317	18.875090	  0.950	  0	NOT_AVAILABLE	0	       	          	
+ 92.210	 660996708101538560	130.12390490442	+18.80961420311	   0.4452	 0.0552	   -3.352	   -5.433	15.951144	16.297344	15.435947	  1.034	  0	NOT_AVAILABLE	0	 5588.1	 1504.4573	 0.0412
+ 95.143	 659494740858982912	130.11950581172	+18.79108827117	   1.6915	 0.3576	   -9.993	  -12.769	19.206430	20.548906	18.079512	  1.007	  0	NOT_AVAILABLE	0	       	          	
+ 98.656	 660995604293494784	130.16302012311	+18.77336205354	  -1.4516	 1.6678	   -3.982	   -0.828	20.808140	21.165720	20.256495	  1.084	  0	NOT_AVAILABLE	0	       	          	
+ 99.610	 660996020906770560	130.16450645666	+18.81822398459	   5.3960	 0.0229	  -35.825	  -11.802	13.641169	14.393329	12.797183	  1.047	  0	VARIABLE     	0	 4397.9	  179.6354	 0.4470
+103.539	 660996703805132800	130.12299531761	+18.81386961756	   1.1360	 0.9229	   -0.480	   -3.679	20.394606	21.178972	19.628838	  1.077	  0	NOT_AVAILABLE	0	       	          	
+103.841	 660996016610364416	130.17323399525	+18.81065776819	         	       	         	         	21.917910	20.095045	18.952925	       	  0	NOT_AVAILABLE	0	       	          	
+106.690	 660996738165527552	130.13058177736	+18.82141642576	         	       	         	         	21.171470	20.524130	19.694195	       	  0	NOT_AVAILABLE	0	       	          	
+112.801	 659494637779084416	130.12011583817	+18.77773645676	   0.5056	 0.0559	   -5.050	   -3.426	15.957641	16.330015	15.420103	  1.050	  0	NOT_AVAILABLE	0	 5488.3	 1242.8898	 0.0037
+115.164	 660995604294173440	130.17018513556	+18.77293934875	         	       	         	         	21.128078	21.473776	19.799805	       	  0	NOT_AVAILABLE	0	       	          	
+118.348	 660996845541608448	130.13717487322	+18.82768645246	         	       	         	         	20.766933	19.439250	17.859467	       	  2	NOT_AVAILABLE	0	       	          	
+127.814	 660995642949720576	130.17862139550	+18.77717740623	   0.5477	 0.1015	    4.084	   -7.641	16.848377	17.216087	16.313440	  1.006	  0	NOT_AVAILABLE	0	 5325.2	 1461.7749	 0.0065
+128.336	 660996123985985152	130.16352871569	+18.82812019721	   0.4356	 0.1947	   -1.539	   -1.297	18.198418	19.063690	17.266602	  1.006	  0	NOT_AVAILABLE	0	 3753.5	 1222.5542	 0.0257
+128.883	 659494702202414592	130.11507294459	+18.77681084027	   0.0343	 0.8180	   -1.699	   -7.345	20.373796	20.821083	19.326593	  1.021	  0	NOT_AVAILABLE	0	       	          	
+129.084	 660996772524609664	130.11380141331	+18.81354883146	   0.4037	 0.1600	    2.822	   -4.533	18.077110	18.627167	17.386341	  0.990	  0	NOT_AVAILABLE	0	 4589.9	 1728.9009	 0.0143
+129.463	 660996123985985024	130.16651893752	+18.82693147601	   0.7934	 0.1610	  -13.575	  -10.440	17.716448	18.686026	16.751068	  1.016	  2	NOT_AVAILABLE	0	 3566.1	  574.7094	 0.0795
+132.355	 660996772525262592	130.11220279127	+18.81263016351	   0.9780	 0.7349	   -1.635	   -9.218	20.279804	21.016443	19.144272	  1.027	  1	NOT_AVAILABLE	0	       	          	
+
