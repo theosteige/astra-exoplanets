@@ -1,0 +1,89 @@
+{
+ "source": "e3d89e7ff3d214b3ec56303d8b5a9338885e31c62345edb0e8137973bfbfda2a",
+ "scope": "Algorithm toy only. No astronomical data.",
+ "shifts": 131071,
+ "active": [
+  true,
+  true,
+  true,
+  false,
+  true,
+  true,
+  true
+ ],
+ "duplicate_bonferroni": 14,
+ "controls": 3,
+ "phase": {
+  "quarter_both": "a81268f121a920f15697ee08bc7c29a6de5b949227d14b8e304864c65b497834",
+  "quarter_dimming": "da90cdf7a9a0abf4c9463ab3c46d39c61de33be6e86a10d2c171aedff10668d1",
+  "quarter_brightening": "1fb0c0920ccb3895ae95630effb5a4ec6e763003c2980c9b6f34b03afe25d986",
+  "local_both": "a4a3266f67cdd0ecee67bb805fcfcaede54ef13dcd1d8d945f27db7ba607c19c",
+  "local_dimming": "cb1ce029ed073c585e325f9979233f82fa6891396f6e1fbfff7c6c9c7fe582cd",
+  "local_brightening": "8e266b4d2051303ee3cbcc9df801c6b8b63c3ed58dbc98e7d4c065d237b12652"
+ },
+ "flipped_exact": true,
+ "blocked": true,
+ "example": {
+  "strict": {
+   "p": 1.8793637380441345e-05,
+   "zcut": 4.459804481814007,
+   "passed": false,
+   "fail": [
+    "opportunity"
+   ]
+  },
+  "historical_numeric": {
+   "p": 2.867609969452084e-05,
+   "zcut": 4.549539502901599,
+   "passed": false,
+   "fail": [
+    "opportunity"
+   ]
+  },
+  "label": "dimming",
+  "z": 5.65685424949238,
+  "sap": 5.65685424949238,
+  "alt": 5.65685424949238,
+  "fixed": 5.65685424949238,
+  "omit_event": 4.0,
+  "omit_quarter": 4.0,
+  "max_event": 0.5,
+  "max_quarter": 0.5,
+  "bonferroni": 1.0792080530196014e-07,
+  "log_predictive_vs_zero": 16.0,
+  "phase": {
+   "quarter": {
+    "count": 1,
+    "draws": 131071,
+    "p": 1.52587890625e-05,
+    "lower": 3.8242950215509816e-08,
+    "upper": 5.6686431383990594e-05
+   },
+   "local": {
+    "count": 6,
+    "draws": 131071,
+    "p": 5.340576171875e-05,
+    "lower": 1.1725950997454244e-05,
+    "upper": 0.00011947034642074878
+   }
+  },
+  "one_sign_phase": {
+   "quarter": {
+    "count": 1,
+    "draws": 131071,
+    "p": 1.52587890625e-05,
+    "lower": 3.8242950215509816e-08,
+    "upper": 5.6686431383990594e-05
+   },
+   "local": {
+    "count": 6,
+    "draws": 131071,
+    "p": 5.340576171875e-05,
+    "lower": 1.1725950997454244e-05,
+    "upper": 0.00011947034642074878
+   }
+  },
+  "fail": [],
+  "passed": true
+ }
+}

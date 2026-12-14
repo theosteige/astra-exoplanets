@@ -1,0 +1,469 @@
+{
+ "objects/8482310.xml": {
+  "utc": "2026-12-14T13:44:07.356330+00:00",
+  "url": "https://stpubdata.s3.amazonaws.com/",
+  "params": {
+   "prefix": "kepler/public/lightcurves/0084/008482310/",
+   "list-type": "2"
+  },
+  "bytes": 5237,
+  "sha256": "a04ad53f5c27691b91c0f3e100640bd015b83c976a8c17187851299ff5c0b4de"
+ },
+ "objects/8482332.xml": {
+  "utc": "2026-12-14T13:44:05.882053+00:00",
+  "url": "https://stpubdata.s3.amazonaws.com/",
+  "params": {
+   "prefix": "kepler/public/lightcurves/0084/008482332/",
+   "list-type": "2"
+  },
+  "bytes": 5237,
+  "sha256": "a3edb369d8da9583896f56e55db0fbb985c58136ea257baff84aa9e59295da3d"
+ },
+ "objects/9492028.xml": {
+  "utc": "2026-12-14T13:44:09.903133+00:00",
+  "url": "https://stpubdata.s3.amazonaws.com/",
+  "params": {
+   "prefix": "kepler/public/lightcurves/0094/009492028/",
+   "list-type": "2"
+  },
+  "bytes": 5237,
+  "sha256": "8c143358ad3faca024123c0996701cc6437f08eb7de5b654b086cf6e26dc2f2d"
+ },
+ "objects/9492074.xml": {
+  "utc": "2026-12-14T13:44:08.604596+00:00",
+  "url": "https://stpubdata.s3.amazonaws.com/",
+  "params": {
+   "prefix": "kepler/public/lightcurves/0094/009492074/",
+   "list-type": "2"
+  },
+  "bytes": 6067,
+  "sha256": "263d42e0151d8ac1d62bf894f6500d596b57c696397decf96040469baff0bb05"
+ },
+ "static/corners.txt": {
+  "url": "https://archive.stsci.edu/missions/kepler/ffi_footprints/morc_2_ra_dec_4_seasons.txt",
+  "params": null,
+  "request": "https://archive.stsci.edu/missions/kepler/ffi_footprints/morc_2_ra_dec_4_seasons.txt",
+  "bytes": 95055,
+  "sha256": "a30cde059a037b542c08c41e638d1ff8c5705caec804eccc78794c49b8b80829",
+  "utc": "2026-12-14T06:57:43.860400+00:00"
+ },
+ "static/gavo_field0.csv": {
+  "url": "https://dc.g-vo.org/tap/sync",
+  "params": {
+   "REQUEST": "doQuery",
+   "LANG": "ADQL",
+   "FORMAT": "csv",
+   "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.28342,48.03167,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',283.28342,48.03167,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.25705,51.569092,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.25705,51.569092,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.36026,50.842331,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.36026,50.842331,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.00412,50.490292,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.00412,50.490292,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',296.30075,45.697418,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',296.30075,45.697418,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.71265,48.203678,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.71265,48.203678,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.81024,43.284031,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.81024,43.284031,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.35995,45.854141,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.35995,45.854141,0.07))))",
+   "MAXREC": "7500"
+  },
+  "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.28342%2C48.03167%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C283.28342%2C48.03167%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.25705%2C51.569092%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.25705%2C51.569092%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.36026%2C50.842331%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.36026%2C50.842331%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.00412%2C50.490292%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.00412%2C50.490292%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.30075%2C45.697418%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C296.30075%2C45.697418%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.71265%2C48.203678%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.71265%2C48.203678%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.81024%2C43.284031%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.81024%2C43.284031%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.35995%2C45.854141%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.35995%2C45.854141%2C0.07%29%29%29%29&MAXREC=7500",
+  "bytes": 351364,
+  "sha256": "19282aee6d3187cfe28b93973316eccb7bb8dcd936505d78d209b75085168c5d",
+  "utc": "2026-12-14T13:38:04.039434+00:00"
+ },
+ "static/gavo_field16.csv": {
+  "url": "https://dc.g-vo.org/tap/sync",
+  "params": {
+   "REQUEST": "doQuery",
+   "LANG": "ADQL",
+   "FORMAT": "csv",
+   "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',301.46222,44.866615,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',301.46222,44.866615,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.30408,48.422531,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.30408,48.422531,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',281.08521,42.851021,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',281.08521,42.851021,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',300.64011,46.00798,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',300.64011,46.00798,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.94565,38.91494,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.94565,38.91494,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.35544,51.12418,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.35544,51.12418,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.93103,39.48037,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.93103,39.48037,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.9874,48.267731,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.9874,48.267731,0.07))))",
+   "MAXREC": "7500"
+  },
+  "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C301.46222%2C44.866615%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C301.46222%2C44.866615%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.30408%2C48.422531%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.30408%2C48.422531%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.08521%2C42.851021%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.08521%2C42.851021%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C300.64011%2C46.00798%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C300.64011%2C46.00798%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.94565%2C38.91494%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.94565%2C38.91494%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.35544%2C51.12418%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.35544%2C51.12418%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.93103%2C39.48037%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.93103%2C39.48037%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.9874%2C48.267731%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.9874%2C48.267731%2C0.07%29%29%29%29&MAXREC=7500",
+  "bytes": 450813,
+  "sha256": "8d5bb28d1de34aa59323fb66fd9c0985cdcffccad73b0b499aff76e91d12e22b",
+  "utc": "2026-12-14T13:38:31.849479+00:00"
+ },
+ "static/gavo_field24.csv": {
+  "url": "https://dc.g-vo.org/tap/sync",
+  "params": {
+   "REQUEST": "doQuery",
+   "LANG": "ADQL",
+   "FORMAT": "csv",
+   "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.63593,48.514839,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.63593,48.514839,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.54132,43.64275,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.54132,43.64275,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.65771,39.911411,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.65771,39.911411,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.54889,50.495468,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.54889,50.495468,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.9227,47.45541,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.9227,47.45541,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.98102,39.387051,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.98102,39.387051,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.28204,45.36517,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.28204,45.36517,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.15823,45.949879,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.15823,45.949879,0.07))))",
+   "MAXREC": "7500"
+  },
+  "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.63593%2C48.514839%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.63593%2C48.514839%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.54132%2C43.64275%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.54132%2C43.64275%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.65771%2C39.911411%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.65771%2C39.911411%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.54889%2C50.495468%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.54889%2C50.495468%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.9227%2C47.45541%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.9227%2C47.45541%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.98102%2C39.387051%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.98102%2C39.387051%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.28204%2C45.36517%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.28204%2C45.36517%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.15823%2C45.949879%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.15823%2C45.949879%2C0.07%29%29%29%29&MAXREC=7500",
+  "bytes": 403961,
+  "sha256": "4fbd69323a7441ea71e58e90d3d78af21dbac33f5c54a219879083ef1dbc221c",
+  "utc": "2026-12-14T13:38:38.320124+00:00"
+ },
+ "static/gavo_field32.csv": {
+  "url": "https://dc.g-vo.org/tap/sync",
+  "params": {
+   "REQUEST": "doQuery",
+   "LANG": "ADQL",
+   "FORMAT": "csv",
+   "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.79437,42.276711,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',284.79437,42.276711,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',280.30222,43.776451,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',280.30222,43.776451,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.95532,41.42585,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.95532,41.42585,0.07))))",
+   "MAXREC": "7500"
+  },
+  "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.79437%2C42.276711%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C284.79437%2C42.276711%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C280.30222%2C43.776451%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C280.30222%2C43.776451%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.95532%2C41.42585%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.95532%2C41.42585%2C0.07%29%29%29%29&MAXREC=7500",
+  "bytes": 121835,
+  "sha256": "61d8048bc7f16eaa29682ac0d728e8c45f29c3b4129a5eae92315e75fbdfac36",
+  "utc": "2026-12-14T13:38:44.129894+00:00"
+ },
+ "static/gavo_field8.csv": {
+  "url": "https://dc.g-vo.org/tap/sync",
+  "params": {
+   "REQUEST": "doQuery",
+   "LANG": "ADQL",
+   "FORMAT": "csv",
+   "QUERY": "SELECT TOP 7000 source_id,ra,dec,parallax,parallax_error,pmra,pmdec,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,ruwe FROM gaia.dr3lite WHERE (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.63004,48.517921,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.63004,48.517921,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.95447,44.022621,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',291.95447,44.022621,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',282.44327,42.692081,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',282.44327,42.692081,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.01245,44.554771,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.01245,44.554771,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.27481,48.52858,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.27481,48.52858,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.41846,49.864182,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',297.41846,49.864182,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.16022,45.534,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',285.16022,45.534,0.07)))) OR (1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.61282,46.10603,0.055)) OR (phot_g_mean_mag<13 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.61282,46.10603,0.07))))",
+   "MAXREC": "7500"
+  },
+  "request": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+7000+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe+FROM+gaia.dr3lite+WHERE+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.63004%2C48.517921%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.63004%2C48.517921%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.95447%2C44.022621%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C291.95447%2C44.022621%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.44327%2C42.692081%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C282.44327%2C42.692081%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.01245%2C44.554771%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.01245%2C44.554771%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.27481%2C48.52858%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.27481%2C48.52858%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C297.41846%2C49.864182%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C297.41846%2C49.864182%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.16022%2C45.534%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C285.16022%2C45.534%2C0.07%29%29%29%29+OR+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.61282%2C46.10603%2C0.055%29%29+OR+%28phot_g_mean_mag%3C13+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.61282%2C46.10603%2C0.07%29%29%29%29&MAXREC=7500",
+  "bytes": 341812,
+  "sha256": "39323d7011c1464402bf96120f209a5b72828608907250eaf661636752192ae7",
+  "utc": "2026-12-14T13:38:15.277536+00:00"
+ },
+ "static/mast_tic_0.json": {
+  "url": "https://mast.stsci.edu/api/v0/invoke",
+  "params": {
+   "request": "{\"service\":\"Mast.Catalogs.Filtered.Tic\",\"params\":{\"columns\":\"ID,GAIA,TWOMASS,Teff,rad,mass,lum,plx,Tmag,e_Teff,e_rad,e_mass,e_lum,contratio\",\"filters\":[{\"paramName\":\"ID\",\"values\":[\"48304939\",\"298961552\",\"405716985\",\"298834526\",\"272275427\",\"399827124\",\"158556119\",\"271663574\",\"26417826\",\"63076193\",\"123453245\",\"158114541\",\"405719347\",\"28159309\",\"164882296\",\"159054917\",\"185285344\",\"406948422\",\"123231489\",\"240219623\",\"121457878\",\"406951504\",\"121019700\",\"48505564\",\"48449353\"]}]},\"format\":\"json\",\"pagesize\":75,\"page\":1}"
+  },
+  "request": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Filtered.Tic%22%2C%22params%22%3A%7B%22columns%22%3A%22ID%2CGAIA%2CTWOMASS%2CTeff%2Crad%2Cmass%2Clum%2Cplx%2CTmag%2Ce_Teff%2Ce_rad%2Ce_mass%2Ce_lum%2Ccontratio%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22ID%22%2C%22values%22%3A%5B%2248304939%22%2C%22298961552%22%2C%22405716985%22%2C%22298834526%22%2C%22272275427%22%2C%22399827124%22%2C%22158556119%22%2C%22271663574%22%2C%2226417826%22%2C%2263076193%22%2C%22123453245%22%2C%22158114541%22%2C%22405719347%22%2C%2228159309%22%2C%22164882296%22%2C%22159054917%22%2C%22185285344%22%2C%22406948422%22%2C%22123231489%22%2C%22240219623%22%2C%22121457878%22%2C%22406951504%22%2C%22121019700%22%2C%2248505564%22%2C%2248449353%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A75%2C%22page%22%3A1%7D",
+  "bytes": 59745,
+  "sha256": "bd39e6318cea3ccabcd5588262d02b2a443262145cabad09b196cdbb4b0697f5",
+  "utc": "2026-12-14T13:37:55.369412+00:00"
+ },
+ "static/mast_tic_25.json": {
+  "url": "https://mast.stsci.edu/api/v0/invoke",
+  "params": {
+   "request": "{\"service\":\"Mast.Catalogs.Filtered.Tic\",\"params\":{\"columns\":\"ID,GAIA,TWOMASS,Teff,rad,mass,lum,plx,Tmag,e_Teff,e_rad,e_mass,e_lum,contratio\",\"filters\":[{\"paramName\":\"ID\",\"values\":[\"159099505\",\"137691377\",\"290032991\",\"158323634\",\"120691609\",\"271544938\",\"158665198\",\"164827428\",\"351766449\",\"121796092\"]}]},\"format\":\"json\",\"pagesize\":75,\"page\":1}"
+  },
+  "request": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Catalogs.Filtered.Tic%22%2C%22params%22%3A%7B%22columns%22%3A%22ID%2CGAIA%2CTWOMASS%2CTeff%2Crad%2Cmass%2Clum%2Cplx%2CTmag%2Ce_Teff%2Ce_rad%2Ce_mass%2Ce_lum%2Ccontratio%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22ID%22%2C%22values%22%3A%5B%22159099505%22%2C%22137691377%22%2C%22290032991%22%2C%22158323634%22%2C%22120691609%22%2C%22271544938%22%2C%22158665198%22%2C%22164827428%22%2C%22351766449%22%2C%22121796092%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A75%2C%22page%22%3A1%7D",
+  "bytes": 26511,
+  "sha256": "91d528c3943346d9f99d7e08464b031651a12a4bb5684dd4dfea6b2bdac309a5",
+  "utc": "2026-12-14T13:37:57.306935+00:00"
+ },
+ "static/vzc_retry_0_3.tsv": {
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "params": {
+   "-source": "J/A+A/696/A243/tablea1",
+   "-out": "KIC,GaiaDR3,TIC,2MASS,plxc,e_plxc,Gmag,BP-RP,G0MAG,BP-RP0,e_G0MAG,e_BP-RP0,ExtA0,FlagCMD,ProbCMD,FlQualcuts,RUWE,FlRUWE,FlRVvar,FlNSS,FlEBKepler,FlEBGaia,FlGaiaVarBin,FlWDS,FlBinUnion,FlPhotVar,PhotVClass,_RA,_DE",
+   "-out.max": 250,
+   "KIC": "10713157,12553184,12200438,12006927,9230350,10850518,7596346,9351620,11029233,8166163,7093599,8482332,11019570,11725249,9141097,9521209,8720292,10972678,7255582,9492074,3839010,12355122,4350158,10847449,11016918,7884443,4838549,12011391,10328828,4244837,9031901,9396304,6758299,7936150,6114650"
+  },
+  "request": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F696%2FA243%2Ftablea1&-out=KIC%2CGaiaDR3%2CTIC%2C2MASS%2Cplxc%2Ce_plxc%2CGmag%2CBP-RP%2CG0MAG%2CBP-RP0%2Ce_G0MAG%2Ce_BP-RP0%2CExtA0%2CFlagCMD%2CProbCMD%2CFlQualcuts%2CRUWE%2CFlRUWE%2CFlRVvar%2CFlNSS%2CFlEBKepler%2CFlEBGaia%2CFlGaiaVarBin%2CFlWDS%2CFlBinUnion%2CFlPhotVar%2CPhotVClass%2C_RA%2C_DE&-out.max=250&KIC=10713157%2C12553184%2C12200438%2C12006927%2C9230350%2C10850518%2C7596346%2C9351620%2C11029233%2C8166163%2C7093599%2C8482332%2C11019570%2C11725249%2C9141097%2C9521209%2C8720292%2C10972678%2C7255582%2C9492074%2C3839010%2C12355122%2C4350158%2C10847449%2C11016918%2C7884443%2C4838549%2C12011391%2C10328828%2C4244837%2C9031901%2C9396304%2C6758299%2C7936150%2C6114650",
+  "bytes": 1333,
+  "sha256": "97f8933e0907c77f5eebae834bfde67aecb67b79f07e98b9c149b289a326baae",
+  "utc": "2026-12-14T13:36:29.229700+00:00"
+ },
+ "static/godoy.csv": {
+  "url": "https://zenodo.org/records/14774100",
+  "sha256": "ef532dbb7d0571fbb396ffa8c688ceb2e2d0f249df01d29c1f65c2d24535b1f5",
+  "bytes": 16695,
+  "subset": true
+ },
+ "gaia/NssTwoBodyOrbit_32130_001_001.json": {
+  "sha256": "f36d7c405ac2df3d19ff52e1bdcd1403ca3ea896b214eac173e47229044d113a",
+  "bytes": 4464,
+  "catalog": true
+ },
+ "gaia/NssTwoBodyOrbit_32132_001_001.json": {
+  "sha256": "e3d45c9641841d7fdb9dacf227e452e93c09b4aa9d4c175d18d3531c7b96aeef",
+  "bytes": 4544,
+  "catalog": true
+ },
+ "gaia/NssTwoBodyOrbit_3221_001_001.json": {
+  "sha256": "4073eab423d68b0b4a2ce65fc1969dd537b5f5bda07e481cf454d73568328db9",
+  "bytes": 4539,
+  "catalog": true
+ },
+ "gaia/VariEclipsingBinary_32130_001_001.json": {
+  "sha256": "7e97f605bc839d530f4765fd908d7ae94f4769e7c739873f43a9ce270f42e4a7",
+  "bytes": 3458,
+  "catalog": true
+ },
+ "gaia/VariEclipsingBinary_32132_001_001.json": {
+  "sha256": "72b08f0089af49cf927f335f1dc9fab45173d962b020e34a73ed066e5be9891b",
+  "bytes": 3375,
+  "catalog": true
+ },
+ "gaia/VariEclipsingBinary_3221_001_001.json": {
+  "sha256": "35c337e1697644d0a6cc0714f81131c299d3b855e822213e388c96def18daa30",
+  "bytes": 3372,
+  "catalog": true
+ },
+ "gaia/VariPlanetaryTransit_32130_001_001.json": {
+  "sha256": "403d8c4d80d82509ffc32b5cb05137b56d452c30b24e73a22e2adcb3844de625",
+  "bytes": 1981,
+  "catalog": true
+ },
+ "gaia/VariPlanetaryTransit_32132_001_001.json": {
+  "sha256": "a44fe680894acc6a51fd0544b3bd71979c366904958c0ce15377f5c365fbc9bb",
+  "bytes": 1981,
+  "catalog": true
+ },
+ "gaia/VariPlanetaryTransit_3221_001_001.json": {
+  "sha256": "e659f946643c255d418f2e74e3944f06d9fc6393f03351d137d8fb75c84dd37e",
+  "bytes": 1977,
+  "catalog": true
+ },
+ "gaia/eb_regions.json": {
+  "sha256": "1ffc6f6e559aeae0a0919b241001079dde13f90180dc5abb8afc88432afafb37",
+  "bytes": 48690,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Non-single_stars_NssTwoBodyOrbit_data_.json": {
+  "sha256": "8094028684eeadce8cdb08fa9df8cccae74b9c76c17817c0c6142e2eba0d86eb",
+  "bytes": 67751,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Non-single_stars_NssTwoBodyOrbit_data_region=32130_.json": {
+  "sha256": "69e02fd763028083bb83808aedea7c1b4be075e68a29b765155176f7178bdf20",
+  "bytes": 444,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Non-single_stars_NssTwoBodyOrbit_data_region=32130_sector_001_.json": {
+  "sha256": "88b0654e3a609759b1c7883a059c41f93bb222155ea38785ac49b2c6ea6a1d87",
+  "bytes": 553,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Non-single_stars_NssTwoBodyOrbit_data_region=32132_.json": {
+  "sha256": "852ec0112231756c3a3cf85304880ee883dd9dbeed291352da7c6e04d181a3a6",
+  "bytes": 444,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Non-single_stars_NssTwoBodyOrbit_data_region=32132_sector_001_.json": {
+  "sha256": "fb3580faf6e2e721d947339c33fad320391419c5c05cf32f79ad2f7e37a104f0",
+  "bytes": 553,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Non-single_stars_NssTwoBodyOrbit_data_region=3221_.json": {
+  "sha256": "41e897e9c298bd153acfb6b9cb0cbd617ae1966981f8cdbc1ad5b8081ac48768",
+  "bytes": 442,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Non-single_stars_NssTwoBodyOrbit_data_region=3221_sector_001_.json": {
+  "sha256": "0d5e9f516734e98ff50ba48d95b829d755bf170deee3285594b64540d6d88102",
+  "bytes": 550,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Performance_verification_GaiaExoplanetCandidates_data_.json": {
+  "sha256": "8922f1a1827ecf8278f54ca19954d23b6a5e1fc1f2ee89ea565ca7ffb4d12a64",
+  "bytes": 530,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_.json": {
+  "sha256": "e026071cb9cdeab4ae5211b81a9db1b4b58990224656e4a98affe06bb62daac3",
+  "bytes": 66750,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_region=32.json": {
+  "sha256": "78a0ff31c4b59c22e98358ce0765d2f17883c00e13ee12b3abd4bf7f2c034a2c",
+  "bytes": 4812,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_region=32130_.json": {
+  "sha256": "4eb89e46d3b1a49fb474928932e817f9653d7ebac6caea83be8fd94762c08aab",
+  "bytes": 442,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_region=32130_sector_001_.json": {
+  "sha256": "667774fb70b0469273a7b16ab95e707c90a9328455007c417b6ebe7ceeee1a8f",
+  "bytes": 554,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_region=32132_.json": {
+  "sha256": "384160f5ff1553450608afb77e02eaed95787acc05fb20f2c7473290a341020c",
+  "bytes": 442,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_region=32132_sector_001_.json": {
+  "sha256": "4b6b1be545c8bcfe27a4fa1ea37cd3e8284d720d6ff4e955067f9279eb8125f2",
+  "bytes": 554,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_region=3221_.json": {
+  "sha256": "97769ac56b82095222ba27b7337b5bd6ff1f9f0720d1ff0820c9e40e53f4694b",
+  "bytes": 440,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariEclipsingBinary_data_region=3221_sector_001_.json": {
+  "sha256": "b07cd26990fc03734cf6d9c4f4e3d01ee24e43d7ad3c3c86fb5e62e4f11d7e06",
+  "bytes": 551,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariPlanetaryTransit_data_.json": {
+  "sha256": "72fb3f4128fcb52adc7285c5b74ad307e51c151d74fd357904959b7ec623539f",
+  "bytes": 39284,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariPlanetaryTransit_data_region=32130_.json": {
+  "sha256": "7c45811559af04e4a96d084a5f9d31eb83fc01a671dd63224f54350c4e8582c2",
+  "bytes": 444,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariPlanetaryTransit_data_region=32130_sector_001_.json": {
+  "sha256": "61c362e1565f286dccbc8c357ac60d75813d5ca5cf38e56463f34ff3c26ebda4",
+  "bytes": 555,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariPlanetaryTransit_data_region=32132_.json": {
+  "sha256": "fa9edd89d8705993351ca9a7d50c60e2521e64c5b542e76ccde1ab2dd150b140",
+  "bytes": 444,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariPlanetaryTransit_data_region=32132_sector_001_.json": {
+  "sha256": "662fef72d6ead7c80b330091926872d63828458571bbfbb98a456c2161e095be",
+  "bytes": 555,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariPlanetaryTransit_data_region=3221_.json": {
+  "sha256": "38f00aa84741626b224f3cef071d4f5d66e5dd25fbd3fb2fcd659d4c0f1c9072",
+  "bytes": 442,
+  "catalog": true
+ },
+ "gaia/index_Gaia_gdr4_Variability_VariPlanetaryTransit_data_region=3221_sector_001_.json": {
+  "sha256": "8bd1413ddbe98a741d4bbe254445cc9006a4c2d13a158078e774762e2d91f3c7",
+  "bytes": 552,
+  "catalog": true
+ },
+ "gaia/known.json": {
+  "sha256": "54f206bd574daaffafd3d7dee6b2d1bd8902019674a39a9d51eec468ce633fb3",
+  "bytes": 3284,
+  "catalog": true
+ },
+ "gaia/orbits.json": {
+  "sha256": "632bf3b3db753d907d8798e55584d47137f2b694eddff132977331f450a31f98",
+  "bytes": 46540,
+  "catalog": true
+ },
+ "gaia/planet_regions.json": {
+  "sha256": "3f94793778c738b351d94c1b88c02c02e865fa0dc6b2e7b940e89b51396e00bd",
+  "bytes": 49204,
+  "catalog": true
+ },
+ "prior/8482332/confirmed.csv": {
+  "sha256": "513c6278b08c78827a544f6b3226ee5bcba55367e6eb4cf906a7f6ccc7cc9f57",
+  "bytes": 25,
+  "catalog": true
+ },
+ "prior/8482332/confirmed.csv.meta.json": {
+  "sha256": "debc822de0212483e7faf40af1658e4aab2fea4a532f1dcc42500d5df4c4a9b4",
+  "bytes": 370,
+  "catalog": true
+ },
+ "prior/8482332/datacite.json": {
+  "sha256": "10f1f560c7adfac393563a8cfd33356f0576e00bf1ad9c0260cfcaaacf1c45da",
+  "bytes": 307,
+  "catalog": true
+ },
+ "prior/8482332/datacite.json.meta.json": {
+  "sha256": "73074b421355d50be337940f8f526ca65bc88ad68ba97f2edd50b0a8be0a3545",
+  "bytes": 432,
+  "catalog": true
+ },
+ "prior/8482332/koi.csv": {
+  "sha256": "f0c4674b7773fed6dc1692657a84745eee1650fe9c240ce5bb269717e339a00c",
+  "bytes": 44,
+  "catalog": true
+ },
+ "prior/8482332/koi.csv.meta.json": {
+  "sha256": "df82d13dbe888792cee420f8d35b5b26e4822c97c1ecdf7a90e197f4d23a6b53",
+  "bytes": 365,
+  "catalog": true
+ },
+ "prior/8482332/screen.json": {
+  "sha256": "0320bcf71f817e9b231038531e504f1e18845ad2be5c97c41e4d0947a5f77bf6",
+  "bytes": 1259,
+  "catalog": true
+ },
+ "prior/8482332/target.html.meta.json": {
+  "sha256": "3dc25b9ea9e528a51166afaafe82d81c03e2a62986356ab2b189d15ff7e39061",
+  "bytes": 266,
+  "catalog": true
+ },
+ "prior/8482332/target.json.meta.json": {
+  "sha256": "b0508c998988ed670ef1bab682a511c47ebb0dc4dcc144138b100d6e10970c08",
+  "bytes": 270,
+  "catalog": true
+ },
+ "prior/8482332/toi.csv": {
+  "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8",
+  "bytes": 18,
+  "catalog": true
+ },
+ "prior/8482332/toi.csv.meta.json": {
+  "sha256": "cdcfc63552c18fd68adf9c352c55e52375bbbe2cf41b5f10bfe6d26dad59ea19",
+  "bytes": 330,
+  "catalog": true
+ },
+ "prior/8482332/zenodo.json": {
+  "sha256": "0ed1686de1db641179d3757f31e14406fa1582d2bd535e355e4f5f30d9377832",
+  "bytes": 594,
+  "catalog": true
+ },
+ "prior/8482332/zenodo.json.meta.json": {
+  "sha256": "906ebab34fc61a6c36aa52d3a4f35e4ca31f31e39873521caa1ba33317a590c5",
+  "bytes": 413,
+  "catalog": true
+ },
+ "prior/9492074/confirmed.csv": {
+  "sha256": "513c6278b08c78827a544f6b3226ee5bcba55367e6eb4cf906a7f6ccc7cc9f57",
+  "bytes": 25,
+  "catalog": true
+ },
+ "prior/9492074/confirmed.csv.meta.json": {
+  "sha256": "4542d6558c2096af8e6eca320ada29a465ce74990da6dcfacd2f413e9ce8e436",
+  "bytes": 370,
+  "catalog": true
+ },
+ "prior/9492074/datacite.json": {
+  "sha256": "33370499bcc7c2fe300d787fc57a9bad2f4f6ced72a75f6d6525f9157a9bcada",
+  "bytes": 307,
+  "catalog": true
+ },
+ "prior/9492074/datacite.json.meta.json": {
+  "sha256": "805be64ed347fd2db5cf9efb7e13faa912a86ffee69d9415db39b18991a51024",
+  "bytes": 432,
+  "catalog": true
+ },
+ "prior/9492074/koi.csv": {
+  "sha256": "f0c4674b7773fed6dc1692657a84745eee1650fe9c240ce5bb269717e339a00c",
+  "bytes": 44,
+  "catalog": true
+ },
+ "prior/9492074/koi.csv.meta.json": {
+  "sha256": "866c1378b1836d17d183ca85de6a52d4a2de5c0d3f72868f2587529935e8af96",
+  "bytes": 365,
+  "catalog": true
+ },
+ "prior/9492074/screen.json": {
+  "sha256": "50745097adb213b18db1237b6b5af6ba052699dbcd41f56964f401939876b980",
+  "bytes": 1229,
+  "catalog": true
+ },
+ "prior/9492074/target.html.meta.json": {
+  "sha256": "678d26fa59c899876939b0e486184a66981e4a0766fe28e59c8324ff8bc546e9",
+  "bytes": 266,
+  "catalog": true
+ },
+ "prior/9492074/target.json.meta.json": {
+  "sha256": "8853f3f95ebfd1f712864843c31bce4ca0fd4d01d87b0db4f926791880d38efc",
+  "bytes": 270,
+  "catalog": true
+ },
+ "prior/9492074/toi.csv": {
+  "sha256": "d5f90f8d2b47daaa4551d495a2b6b58ebeb859a0bc9e0143bbe1a33082c152f8",
+  "bytes": 18,
+  "catalog": true
+ },
+ "prior/9492074/toi.csv.meta.json": {
+  "sha256": "51312218daf3796e29ce918014754938629e6f9fbcac7ecd9bda0fa1dbba5c69",
+  "bytes": 330,
+  "catalog": true
+ },
+ "prior/9492074/zenodo.json": {
+  "sha256": "1abcd752d22e8d18f9217a3c75fde60b01c1956c671ee564d73c76a1ec6c0426",
+  "bytes": 594,
+  "catalog": true
+ },
+ "prior/9492074/zenodo.json.meta.json": {
+  "sha256": "48bdf63647b880274ebf892c349686d031de0859267eba5af4b8cf3de9f7e5ed",
+  "bytes": 413,
+  "catalog": true
+ }
+}

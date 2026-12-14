@@ -1,0 +1,266 @@
+{
+ "role": "calendar-only",
+ "panel": "assigned",
+ "assumptions": "One circular equator-to-limb non-grazing transiter profile, log-uniform P over catalog HZ intersection. CDPP, 0.86/0.68 visibility and timing-loss proxy. No system multiplicity, prior detections, intrinsic occurrence, contamination, full gate, or projection uncertainty modeled. The synthetic old SNR<10 stress weights low total SNR and is not calibrated.",
+ "reps": 16384,
+ "threshold": 3.540083799206145,
+ "benchmarks": [
+  {
+   "KIC": "9002278",
+   "name": "Kepler-62 e",
+   "period": 122.3858681,
+   "catalogue_Rp": 1.72,
+   "calendar": {
+    "D": [
+     [
+      1,
+      150.41158
+     ],
+     [
+      4,
+      395.1833162
+     ],
+     [
+      5,
+      517.5691843
+     ],
+     [
+      7,
+      639.9550524
+     ],
+     [
+      8,
+      762.3409204999999
+     ],
+     [
+      9,
+      884.7267886
+     ],
+     [
+      12,
+      1129.4985248
+     ],
+     [
+      13,
+      1251.8843929
+     ],
+     [
+      15,
+      1374.270261
+     ]
+    ],
+    "H": [
+     [
+      3,
+      272.7974481
+     ],
+     [
+      11,
+      1007.1126566999999
+     ],
+     [
+      16,
+      1496.6561290999998
+     ]
+    ]
+   },
+   "event_scaling": 23.15
+  },
+  {
+   "KIC": "4138008",
+   "name": "Kepler-442 b",
+   "period": 112.303136,
+   "catalogue_Rp": 1.3,
+   "calendar": {
+    "D": [
+     [
+      2,
+      230.4383
+     ],
+     [
+      3,
+      342.741436
+     ],
+     [
+      5,
+      455.044572
+     ],
+     [
+      7,
+      679.650844
+     ],
+     [
+      8,
+      791.95398
+     ],
+     [
+      11,
+      1016.560252
+     ],
+     [
+      13,
+      1241.166524
+     ],
+     [
+      14,
+      1353.46966
+     ],
+     [
+      15,
+      1465.772796
+     ],
+     [
+      17,
+      1578.075932
+     ]
+    ],
+    "H": [
+     [
+      6,
+      567.347708
+     ],
+     [
+      9,
+      904.257116
+     ],
+     [
+      12,
+      1128.863388
+     ]
+    ]
+   },
+   "event_scaling": 6.293036444539925
+  },
+  {
+   "KIC": "10604335",
+   "name": "Kepler-283 c",
+   "period": 92.7495777,
+   "catalogue_Rp": 1.87,
+   "calendar": {
+    "D": [
+     [
+      2,
+      173.27975
+     ],
+     [
+      3,
+      266.0293277
+     ],
+     [
+      5,
+      451.5284831
+     ],
+     [
+      6,
+      544.2780608
+     ],
+     [
+      7,
+      637.0276385000001
+     ],
+     [
+      10,
+      915.2763716000001
+     ],
+     [
+      12,
+      1100.775527
+     ],
+     [
+      13,
+      1193.5251047
+     ],
+     [
+      15,
+      1379.0242601
+     ],
+     [
+      17,
+      1564.5234155
+     ]
+    ],
+    "H": [
+     [
+      4,
+      358.7789054
+     ],
+     [
+      9,
+      822.5267939
+     ],
+     [
+      11,
+      1008.0259493000001
+     ],
+     [
+      14,
+      1286.2746823999998
+     ]
+    ]
+   },
+   "event_scaling": 9.621404708847278
+  }
+ ],
+ "summary": [
+  {
+   "case": "nominal",
+   "Rp": 1.0,
+   "hosts": 18,
+   "median_paired": 0.55316162109375,
+   "mean_if_transiting": 0.024237310024547473,
+   "sum_if_one_each": 0.004419914958339394,
+   "strict_if_one_each": 0.0021222290119328044,
+   "below10_stress": 0.0027300880198927535
+  },
+  {
+   "case": "nominal",
+   "Rp": 1.6,
+   "hosts": 18,
+   "median_paired": 0.55316162109375,
+   "mean_if_transiting": 0.4307668357193701,
+   "sum_if_one_each": 0.06610905989206341,
+   "strict_if_one_each": 0.04833538703889457,
+   "below10_stress": 0.005215201767708854
+  },
+  {
+   "case": "nominal",
+   "Rp": 2.45,
+   "hosts": 18,
+   "median_paired": 0.55316162109375,
+   "mean_if_transiting": 0.608185549748573,
+   "sum_if_one_each": 0.09010544784537972,
+   "strict_if_one_each": 0.06640931206265656,
+   "below10_stress": 0.00023803232011364908
+  },
+  {
+   "case": "stress",
+   "Rp": 1.0,
+   "hosts": 18,
+   "median_paired": 0.3770751953125,
+   "mean_if_transiting": 0.0004008108959201414,
+   "sum_if_one_each": 7.980244523181061e-05,
+   "strict_if_one_each": 1.559833899905877e-05,
+   "below10_stress": 7.780802165182536e-05
+  },
+  {
+   "case": "stress",
+   "Rp": 1.6,
+   "hosts": 18,
+   "median_paired": 0.3770751953125,
+   "mean_if_transiting": 0.1728873881351089,
+   "sum_if_one_each": 0.028407824212777398,
+   "strict_if_one_each": 0.01503573055805221,
+   "below10_stress": 0.0039020778260791095
+  },
+  {
+   "case": "stress",
+   "Rp": 2.45,
+   "hosts": 18,
+   "median_paired": 0.3770751953125,
+   "mean_if_transiting": 0.4375354735742556,
+   "sum_if_one_each": 0.06833318472332316,
+   "strict_if_one_each": 0.044736469162067034,
+   "below10_stress": 0.0006698102910111404
+  }
+ ]
+}
