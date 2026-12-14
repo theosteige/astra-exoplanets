@@ -1,0 +1,5 @@
+# Kepler positions 500 to 999
+
+The discovery screen read 500 receipts, of which 282 had local reductions available and 259 contributed fits passing preliminary cuts. The deterministic exploratory filter in temper_prior.py flagged eight stars in the dimming direction and four in the opposite direction. Each selected star supplies a dip and a brightening for the reserved test. Further restoration is allowed for discovery data and must preserve this registration.
+
+KIC 11395587 is [KOI-350](https://simbad.idia.ac.za/simbad/sim-id?Ident=KOI-350). Its ExoFOP record includes a 12.99065-day signal. That signal is masked. The new test is at about 299 days. The attachment descriptions are recorded in identities.json. No new photometry or timing attachments contributed. Exact-name checks of the 38,998-paper subset returned no direct match. Dynamic SciX queries are attempted separately. Missing or ambiguous search counts are unresolved, especially when known hosts fail to return. This is an early check only.
