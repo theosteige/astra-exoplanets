@@ -1,0 +1,115 @@
+{
+  "utc": "2026-12-14T04:39:47.459412+00:00",
+  "quarter_dates": [
+    "2009131105131",
+    "2009166043257",
+    "2009259160929",
+    "2009350155506",
+    "2010078095331",
+    "2010174085026",
+    "2010265121752",
+    "2010355172524",
+    "2011073133259",
+    "2011177032512",
+    "2011271113734",
+    "2012004120508",
+    "2012088054726",
+    "2012179063303",
+    "2012277125453",
+    "2013011073258",
+    "2013098041711",
+    "2013131215648"
+  ],
+  "files": {
+    "design.md": "a2f8c1329db8693697f0e8f70431f4d13fda9c8f6df33e57a4ff27d8a6fd2a51",
+    "published.csv.gz": "4b7b0c76efef7379f1ca8f38ef7f8cb5b3d49d3bf565014e76c3bed20ccfce77",
+    "roster.csv.gz": "487fd8ea2b4351078cf476e941f47a3bf49e997c7d2c03740a4465886884c265"
+  },
+  "masks": {
+    "kepler/roster.csv.gz": "260129b80d4048bbdba5b13d5d0d52567c3ef6b887b39534fa944b5e3355ab71",
+    "ttv/sample.csv": "47ce6ff95b43896e7c403d062441411061aaa9518b33793d0981853c25ac788c",
+    "ttv/bonus/roster.csv": "abe2ebfd0390208b2e43d5e1c2c27545b97b88d7a4995d2a923e1bcbfc13e9e1",
+    "ttv/side/roster.csv": "f5eaab2cf27eaa40b015dc8efea0d7377e08ab9a824cd8837ad746fd48534136",
+    "ttv/singles/roster.csv": "31cee6405346eedcdb5ee9f3fc367a04250a082eb6942a589c0d4c81c98a1455",
+    "ttv/frontier/roster.csv": "7aa8711d9ac8d1ca38b370a59b7435b3ff16e06ba6a26e660c6cebdd30f76560"
+  },
+  "software": {
+    "temper_design.py": "f81d1f4f65a6be94729e33e24966a1271622a6c1f2a8fbe532cc2fcd4dc473d1",
+    "temper_discovery.py": "d9d2a77e48da75343357f82065527f9d1fa6505cbc4a9f704b025c46a40ed097",
+    "kepler_design.py": "aa53b3db45c4b0aa1585cb719353bff9d1500f8a82455893bf24d0b803cceed6",
+    "kepler_catalogs.py": "eba8b221c90e79f2c36b3cea5868709f1223177e026fe9efcda914a1af98a07d",
+    "kepler_search.py": "f9b7fad86d267d196fe6d0d4d7995ed039f3af3c1e98c1d85082c05ec72cbdeb",
+    "kepler_get.py": "a7be1abb385daa02820612a64480c11fc248068a23bfe8b04ab565b2fa5a2edc",
+    "mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "select_stars.py": "3416fd6a3d9aaa0fbb7a86e0394e14b081987e97f8ac6596f737f6f793e2acd0",
+    "find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "sequences.cpp": "b850418f010031c13cba65f9fbf2a7622e883b476caa60e88b9dd63d5de5a28a"
+  },
+  "sources": {
+    "ks.csv.gz": {
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Cra%2Cdec%2Ckepmag%2Cteff%2Cradius%2Cmass%2Crrmscdpp01p5%2Crrmscdpp03p0%2Crrmscdpp06p0%2Crrmscdpp12p0%2Cdutycycle%2Cdataspan%2Cst_quarters%2Ctm_designation+from+q1_q17_dr25_ks+where+kepmag%3C18.8&format=csv",
+      "status": 200,
+      "time": "2026-12-13T22:56:43.685104+00:00",
+      "bytes": 29480050,
+      "sha256": "5483db7df3f27702590b4d022059972846858517b67fb94af15bea80e056ecc3"
+    },
+    "input.tsv.gz": {
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable1&-out=KIC%2Cgmag%2CKsmag%2Cplx%2Ce_plx%2CRUWE%2CNcomp%2C_RA%2C_DE&-out.max=250000",
+      "status": 200,
+      "time": "2026-12-13T22:55:43.661988+00:00",
+      "bytes": 14366854,
+      "sha256": "11821313e6bd4785131b1d2e5f79bdb89731b5270a287d56802ec5a6bd333ca8"
+    },
+    "koi.csv.gz": {
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_time0bk%2Ckoi_duration%2Ckoi_depth%2Ckoi_prad%2Ckoi_insol%2Ckoi_model_snr%2Ckoi_srad+from+cumulative&format=csv",
+      "status": 200,
+      "time": "2026-12-13T22:56:03.162000+00:00",
+      "bytes": 932430,
+      "sha256": "518a8c676115aeb163311b7d180f5a92321f21b5ec4ea06ea921e968505c880a"
+    },
+    "tempered.tsv.gz": {
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable2&-out=KIC%2CMass%2CE_Mass%2Ce_Mass%2CTeff%2CE_Teff%2Ce_Teff%2CRad%2CE_Rad%2Ce_Rad%2CLum%2CE_Lum%2Ce_Lum%2CGOF%2CDist&-out.max=250000&Teff=%3C6300&Rad=%3C1.3",
+      "status": 200,
+      "time": "2026-12-14T04:34:10.968050+00:00",
+      "bytes": 10347416,
+      "sha256": "33e9b6dc31c52cc2d6df95433000c9badcb34079e77cf3a33bb3f1e3645f21c6"
+    }
+  },
+  "sky_exclusion_arcsec": 120,
+  "control_hosts": [
+    9084569,
+    10593626,
+    8652997,
+    7416646,
+    6034834,
+    5888187,
+    10581308,
+    8311864,
+    6428794,
+    12007270,
+    10253977,
+    7631138,
+    9534832,
+    10007916,
+    8891684,
+    3629119,
+    8282846,
+    3559935,
+    9334027,
+    7429240,
+    11182213,
+    10844823,
+    8547537,
+    7008211,
+    11296205,
+    10487228,
+    10360722,
+    8555967
+  ],
+  "count": 13089,
+  "science": 13061,
+  "known": 405,
+  "train": 162818,
+  "reserved": 51879
+}
