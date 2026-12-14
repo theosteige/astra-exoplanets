@@ -1,0 +1,8 @@
+{
+  "nbytes": 376,
+  "output": "8d581b461b087e3b62ffd23c0e99fd4ef86cc609f82dcb4be7256f4985f9a92f",
+  "sha256": "f8a469b792083b61a7e315782ae0d46c63039f02c5a62641c137821bbbe8b790",
+  "status": 200,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+instrument%2Ctarget%2CAVG%28ra%29+AS+ra0%2C+AVG%28dec%29+AS+dec0%2C+MIN%28ra%29+AS+ramin%2C+MIN%28dec%29+AS+decmin%2C+MAX%28ra%29+AS+ramax%2C+MAX%28dec%29+AS+decmax%2C+count%28%2A%29+AS+n+FROM+dbo.raw+WHERE+release_date%3C%272026-12-13%27+AND+instrument+IN+%28%27SPECULOOS1%27%2C%27SPECULOOS2%27%2C%27SPECULOOS3%27%2C%27SPECULOOS4%27%2C%27TRAPPISTS%27%29+AND+dp_cat%3D%27SCIENCE%27+AND+ra+IS+NOT+NULL+AND+dec+IS+NOT+NULL+GROUP+BY+instrument%2Ctarget+HAVING+COUNT%28%2A%29%3E%3D10&MAXREC=110000",
+  "utc": "2026-12-14T06:49:19.890226+00:00"
+}
