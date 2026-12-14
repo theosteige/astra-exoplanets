@@ -1,0 +1,4175 @@
+{
+  "generated_utc": "2026-12-14T04:26:37.686479+00:00",
+  "policy": "Strictly C5/C6-only; -out.max=0 schema-gated server-side filtering; zero C16/17/18 rows transmitted",
+  "schema_gate": {
+    "Dattilo2019_AstroNetK2": {
+      "cat_root": "J/AJ/157/169",
+      "ok": true,
+      "cat_title": "Identifying exoplanets with deep learning in K2 (Dattilo+, 2019)",
+      "tables": [
+        {
+          "name": "J/AJ/157/169/table1",
+          "title": "New highly ranked threshold crossing events (TCEs) from Campaign 12",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "[245944045/246414947] EPIC identifier"
+            },
+            {
+              "col": "TCE",
+              "fmt": "(I1)",
+              "desc": "[2/6] TCE number"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F9.6)",
+              "desc": "[0.359275/28.8698] Period"
+            },
+            {
+              "col": "T0",
+              "fmt": "(F8.3)",
+              "desc": "[2905.72/2930.72] Epoch of TCE (BJD-2454833)"
+            },
+            {
+              "col": "Dur",
+              "fmt": "(F7.4)",
+              "desc": "[0.8636/6.2716] Duration of TCE"
+            },
+            {
+              "col": "(Rp/R*)2",
+              "fmt": "(F7.4)",
+              "desc": "[0.0119/0.0828] Square of the planet to stellar radii ratio (R_p_/R_*_)^2^"
+            },
+            {
+              "col": "IP",
+              "fmt": "(F8.5)",
+              "desc": "[0.0005/1.01823] Impact parameter"
+            },
+            {
+              "col": "Kpmag",
+              "fmt": "(F5.2)",
+              "desc": "[9.78/18.71] Kepler magnitude"
+            },
+            {
+              "col": "S/N",
+              "fmt": "(F5.2)",
+              "desc": "[9.04/52.32] Signal-to-noise ratio"
+            },
+            {
+              "col": "Pred",
+              "fmt": "(F7.4)",
+              "desc": "[0.3197/0.9839] Prediction score"
+            },
+            {
+              "col": "Note",
+              "fmt": "(a7)",
+              "desc": "Note(s) (1)"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/157/169/table3",
+          "title": "K2 planet candidate training/validation/test set",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "[200001049/251809648] EPIC identifier"
+            },
+            {
+              "col": "Num",
+              "fmt": "(I1)",
+              "desc": "[1] Planet number"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F12.9)",
+              "desc": "[0.100011287/63.83604465] Orbital period"
+            },
+            {
+              "col": "Time",
+              "fmt": "(F11.6)",
+              "desc": "[1977.263977/3338.518579] Time of transit (BJD-2454833)"
+            },
+            {
+              "col": "Dur",
+              "fmt": "(F13.9)",
+              "desc": "[0.058113981/131.6147502] Transit duration"
+            },
+            {
+              "col": "Label",
+              "fmt": "(A1)",
+              "desc": "Training label (1)"
+            },
+            {
+              "col": "Camp",
+              "fmt": "(I2)",
+              "desc": "[1/16] Campaign number"
+            },
+            {
+              "col": "Rp/R*",
+              "fmt": "(F13.9)",
+              "desc": "[0.003345256/101.8716318] Planet to stellar radii ratio"
+            },
+            {
+              "col": "IP",
+              "fmt": "(E11.4)",
+              "desc": "[1.18e-06/295.826] Impact parameter"
+            }
+          ]
+        }
+      ]
+    },
+    "Zink2021_ScalingK2_IV": {
+      "cat_root": "J/AJ/162/259",
+      "ok": true,
+      "cat_title": "Scaling K2. IV. Campaigns 1-8 & 10-18 planets sample (Zink+, 2021)",
+      "tables": [
+        {
+          "name": "J/AJ/162/259/table1",
+          "title": "The homogeneous catalog of K2 planet candidates and their associated planet and stellar parameters",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "EPIC Identifier"
+            },
+            {
+              "col": "CAMP",
+              "fmt": "(I2)",
+              "desc": "Campaign Identifier"
+            },
+            {
+              "col": "CAND",
+              "fmt": "(F12.2)",
+              "desc": "Candidate Identifier"
+            },
+            {
+              "col": "MUTI",
+              "fmt": "(I1)",
+              "desc": "[0/1] Found in Multiple Campaigns Flag"
+            },
+            {
+              "col": "Score",
+              "fmt": "(F5.2)",
+              "desc": "[0.51/0.98] Consistency Score"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F9.6)",
+              "desc": "[0.53/39.6] Orbital period"
+            },
+            {
+              "col": "Ratio",
+              "fmt": "(F7.4)",
+              "desc": "[0.009/0.28] Planetary to stellar radii ratio"
+            },
+            {
+              "col": "Rad",
+              "fmt": "(F7.3)",
+              "desc": "[0.45/198] Planet radius"
+            },
+            {
+              "col": "t0",
+              "fmt": "(F11.6)",
+              "desc": "[1977/3430] Transit ephemeris"
+            },
+            {
+              "col": "b",
+              "fmt": "(F6.3)",
+              "desc": "[0.02/1] Impact parameter"
+            },
+            {
+              "col": "MajAxis",
+              "fmt": "(F6.2)",
+              "desc": "[1.4/108] Semi-major axis to stellar radii ratio"
+            },
+            {
+              "col": "tDur",
+              "fmt": "(F6.3)",
+              "desc": "[0.004/1.3] Transit duration"
+            },
+            {
+              "col": "R*",
+              "fmt": "(F7.4)",
+              "desc": "[0.12/22.5] Stellar Radius"
+            },
+            {
+              "col": "M*",
+              "fmt": "(F6.3)",
+              "desc": "[0.09/19.6] Stellar Mass"
+            },
+            {
+              "col": "Teff",
+              "fmt": "(F6.1)",
+              "desc": "[3099/8104] Stellar Effective Temperature"
+            },
+            {
+              "col": "logg",
+              "fmt": "(F7.4)",
+              "desc": "[1.77/5.64] Stellar Surface gravity"
+            },
+            {
+              "col": "FeH",
+              "fmt": "(F6.3)",
+              "desc": "[-1.44/0.4] Stellar Metallicity"
+            },
+            {
+              "col": "SpT",
+              "fmt": "(A4)",
+              "desc": "Stellar Spectral Classification"
+            },
+            {
+              "col": "VFlag",
+              "fmt": "(A4)",
+              "desc": "Visual Inspection Classification"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/162/259/table2",
+          "title": "The CDPP measurements of each stellar target",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "EPIC identifier"
+            },
+            {
+              "col": "CAMP",
+              "fmt": "(I2)",
+              "desc": "Campaign identifier"
+            },
+            {
+              "col": "CDPP10",
+              "fmt": "(F12.3)",
+              "desc": "? CDPP RMS Value for Transit of 1.0hr"
+            },
+            {
+              "col": "CDPP30",
+              "fmt": "(F13.3)",
+              "desc": "? CDPP RMS Value for Transit of 3.0hr"
+            },
+            {
+              "col": "CDPP70",
+              "fmt": "(F13.3)",
+              "desc": "? CDPP RMS Value for Transit of 7.0hr"
+            },
+            {
+              "col": "CDPP100",
+              "fmt": "(F12.3)",
+              "desc": "? CDPP RMS Value for Transit of 10.0hr"
+            },
+            {
+              "col": "planet",
+              "fmt": "(A1)",
+              "desc": "Indicates that a planet has been detected"
+            }
+          ]
+        }
+      ]
+    },
+    "Christiansen2022_ScalingK2_V": {
+      "cat_root": "J/AJ/163/244",
+      "ok": false,
+      "error": "schema unavailable"
+    },
+    "HardegreeUllman2020_ScalingK2_I": {
+      "cat_root": "J/ApJS/247/28",
+      "ok": true,
+      "cat_title": "K2 star parameters from Gaia & LAMOST (Hardegree-Ullman+, 2020)",
+      "tables": [
+        {
+          "name": "J/ApJS/247/28/table1",
+          "title": "K2 stellar parameters",
+          "columns": [
+            {
+              "col": "Np",
+              "fmt": "(I3)",
+              "desc": "Number of planet measurements for this star (link to Table 3)"
+            },
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "[201048855/251411166] EPIC identifier"
+            },
+            {
+              "col": "Camp",
+              "fmt": "(I2)",
+              "desc": "[1/18] K2 Campaigns (1 to 18; from 2014 May to July 2018)"
+            },
+            {
+              "col": "PS",
+              "fmt": "(I18)",
+              "desc": "? Pan-STARRS objID"
+            },
+            {
+              "col": "Gaia",
+              "fmt": "(I19)",
+              "desc": "Gaia DR2 identifier"
+            },
+            {
+              "col": "LAMOST",
+              "fmt": "(I9)",
+              "desc": "? LAMOST ObsID"
+            },
+            {
+              "col": "gmag",
+              "fmt": "(F6.3)",
+              "desc": "[8/22] Apparent g band magnitude (1)"
+            },
+            {
+              "col": "rmag",
+              "fmt": "(F6.3)",
+              "desc": "[7.3/21] Apparent r band magnitude (1)"
+            },
+            {
+              "col": "imag",
+              "fmt": "(F6.3)",
+              "desc": "[6.4/19.1] Apparent i band magnitude (1)"
+            },
+            {
+              "col": "Jmag",
+              "fmt": "(F6.3)",
+              "desc": "[4.3/17.4] 2MASS J band magnitude"
+            },
+            {
+              "col": "Hmag",
+              "fmt": "(F6.3)",
+              "desc": "[3.4/16.8] 2MASS H band magnitude"
+            },
+            {
+              "col": "Ksmag",
+              "fmt": "(F6.3)",
+              "desc": "[3.1/16.4] 2MASS Ks band magnitude"
+            },
+            {
+              "col": "Kpmag",
+              "fmt": "(F6.3)",
+              "desc": "[7/20] Kepler band magnitude (2)"
+            },
+            {
+              "col": "Dist",
+              "fmt": "(F8.2)",
+              "desc": "[10.6/17713] Gaia DR2 based distance (3)"
+            },
+            {
+              "col": "Ag",
+              "fmt": "(F6.3)",
+              "desc": "[0.001/12.7] Reddening in the g band (4)"
+            },
+            {
+              "col": "Ar",
+              "fmt": "(F6.3)",
+              "desc": "[0.001/9.3] Reddening in the r band (4)"
+            },
+            {
+              "col": "Ai",
+              "fmt": "(F6.3)",
+              "desc": "[0.001/7] Reddening in the i band (4)"
+            },
+            {
+              "col": "AJ",
+              "fmt": "(F6.3)",
+              "desc": "[0/2.5] Reddening in the J band (4)"
+            },
+            {
+              "col": "AH",
+              "fmt": "(F6.3)",
+              "desc": "[0/1.3] Reddening in the H band (4)"
+            },
+            {
+              "col": "AKs",
+              "fmt": "(F6.3)",
+              "desc": "[0/0.7] Reddening in the Ks band (4)"
+            },
+            {
+              "col": "gMag",
+              "fmt": "(F6.3)",
+              "desc": "[-2.5/14.3] Absolute g band magnitude (5)"
+            },
+            {
+              "col": "rMag",
+              "fmt": "(F6.3)",
+              "desc": "[-2.4/13.3] Absolute r band magnitude (5)"
+            },
+            {
+              "col": "iMag",
+              "fmt": "(F6.3)",
+              "desc": "[-2.9/12.1] Absolute i band magnitude (5)"
+            },
+            {
+              "col": "JMag",
+              "fmt": "(F6.3)",
+              "desc": "[-4.6/10.8] Absolute J band magnitude (5)"
+            },
+            {
+              "col": "HMag",
+              "fmt": "(F6.3)",
+              "desc": "[-5.4/10.6] Absolute H band magnitude (5)"
+            },
+            {
+              "col": "KsMag",
+              "fmt": "(F6.3)",
+              "desc": "[-5.6/10.5] Absolute Ks band magnitude (5)"
+            },
+            {
+              "col": "SpT",
+              "fmt": "(a5)",
+              "desc": "Spectral Type (6)"
+            },
+            {
+              "col": "Teff",
+              "fmt": "(I4)",
+              "desc": "[3130/8498] Effective surface temperature (6)"
+            },
+            {
+              "col": "logg",
+              "fmt": "(F6.3)",
+              "desc": "[0.3/5.6] log of surface gravity (6)"
+            },
+            {
+              "col": "[Fe/H]",
+              "fmt": "(F6.3)",
+              "desc": "[-2.5/0.7] Metallicity (6)"
+            },
+            {
+              "col": "Rstar",
+              "fmt": "(F6.3)",
+              "desc": "[0.03/77] Stellar radius, solar units (7)"
+            },
+            {
+              "col": "Mstar",
+              "fmt": "(F7.3)",
+              "desc": "[-0.8/979] Stellar mass, solar units (7)"
+            },
+            {
+              "col": "2M",
+              "fmt": "(A2)",
+              "desc": "Display the 2MASS data (Cutri+ 2003, II/246) within 3\""
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Positions (J2000) from Gaia (I/345) (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Positions (J2000) from Gaia (I/345) (declination part)"
+            }
+          ]
+        },
+        {
+          "name": "J/ApJS/247/28/table3",
+          "title": "Refined K2 planet parameters",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "[201110617/247445728] EPIC ID"
+            },
+            {
+              "col": "ID",
+              "fmt": "(F12.2)",
+              "desc": "Planet candidate ID"
+            },
+            {
+              "col": "Planet",
+              "fmt": "(a16)",
+              "desc": "Confirmed Planet Name"
+            },
+            {
+              "col": "Rp/R*",
+              "fmt": "(F8.5)",
+              "desc": "[0.006/0.8] Ratio, Planet/Star radius"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F11.8)",
+              "desc": "[0.17/80] Period"
+            },
+            {
+              "col": "r_Per",
+              "fmt": "(I1)",
+              "desc": "[1/7] Reference for period and Rp/R* (1)"
+            },
+            {
+              "col": "SpT",
+              "fmt": "(A3)",
+              "desc": "Spectral Type"
+            },
+            {
+              "col": "Teff",
+              "fmt": "(I4)",
+              "desc": "[3360/8336] Surface effective temperature"
+            },
+            {
+              "col": "Rstar",
+              "fmt": "(F6.3)",
+              "desc": "[0.2/60.2] Stellar radius"
+            },
+            {
+              "col": "Mstar",
+              "fmt": "(F6.3)",
+              "desc": "[-0.05/16.7] Stellar mass"
+            },
+            {
+              "col": "Lstar",
+              "fmt": "(F7.3)",
+              "desc": "[0.01/833] Stellar luminosity"
+            },
+            {
+              "col": "a",
+              "fmt": "(F9.6)",
+              "desc": "[0.005/0.4] Planet, semi-major axis"
+            },
+            {
+              "col": "Fp",
+              "fmt": "(F11.3)",
+              "desc": "[0.7/3593074] Ratio of incident flux relative to Earth incident flux"
+            },
+            {
+              "col": "Rp",
+              "fmt": "(F7.3)",
+              "desc": "[0.6/823] Planet radius, Earth units"
+            },
+            {
+              "col": "PCat",
+              "fmt": "(I3)",
+              "desc": "Display data from Crossfield+, 2016, J/ApJS/226/7 ; Kruse+, 2019, J/ApJS/244/11 and Mayo+, 2018, J/AJ/155/136 within 3\""
+            },
+            {
+              "col": "Simbad",
+              "fmt": "(a6)",
+              "desc": "Simbad column added by the CDS"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Positions from EPIC stars in IV/34 (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Positions from EPIC stars in IV/34 (declination part)"
+            }
+          ]
+        }
+      ]
+    },
+    "HardegreeUllman2025_ScalingK2_VIII": {
+      "cat_root": "J/AJ/170/183",
+      "ok": true,
+      "cat_title": "Scaling K2. VIII. Sub-Neptunes & M dwarfs (Hardegree-Ullman+, 2025)",
+      "tables": [
+        {
+          "name": "J/AJ/170/183/table4",
+          "title": "Properties of Kepler Stars",
+          "columns": [
+            {
+              "col": "NEA",
+              "fmt": "(A3)",
+              "desc": "Link to NASA Exoplanet Archive for this star"
+            },
+            {
+              "col": "KIC",
+              "fmt": "(I8)",
+              "desc": "[757450/12984422] Kepler (V/133) ID"
+            },
+            {
+              "col": "GaiaDR3",
+              "fmt": "(I19)",
+              "desc": "Gaia DR3 (I/355) source ID"
+            },
+            {
+              "col": "2MASS",
+              "fmt": "(A16)",
+              "desc": "2MASS (II/249) designation (JHHMMSSss+DDMMSSs)"
+            },
+            {
+              "col": "RAJ2000",
+              "fmt": "(F10.6)",
+              "desc": "Right ascension (J2000)"
+            },
+            {
+              "col": "e_RAJ2000",
+              "fmt": "(F9.6)",
+              "desc": "Uncertainty in RAdeg"
+            },
+            {
+              "col": "DEJ2000",
+              "fmt": "(F10.6)",
+              "desc": "Declination (J2000)"
+            },
+            {
+              "col": "e_DEJ2000",
+              "fmt": "(F9.6)",
+              "desc": "Uncertainty in DEdeg"
+            },
+            {
+              "col": "Dist",
+              "fmt": "(F11.6)",
+              "desc": "[19.21/8123] Distance from Bailer-Jones+2021 (I/352)"
+            },
+            {
+              "col": "e_Dist",
+              "fmt": "(F11.6)",
+              "desc": "[6.83e-3/1234.1] Lower uncertainty on Dist"
+            },
+            {
+              "col": "E_Dist",
+              "fmt": "(F11.6)",
+              "desc": "[6.31e-3/1941.2] Upper uncertainty on Dist"
+            },
+            {
+              "col": "Teff",
+              "fmt": "(I4)",
+              "desc": "[3090/7298] Surface effective temperature"
+            },
+            {
+              "col": "e_Teff",
+              "fmt": "(I3)",
+              "desc": "[90/311] Uncertainty in Teff"
+            },
+            {
+              "col": "logg",
+              "fmt": "(F6.3)",
+              "desc": "[3.56/5.37] Log, surface gravity"
+            },
+            {
+              "col": "e_logg",
+              "fmt": "(F6.3)",
+              "desc": "[0.021/0.853] Uncertainty in logg"
+            },
+            {
+              "col": "[Fe/H]",
+              "fmt": "(F6.3)",
+              "desc": "[-1.8/0.53] Metallicity"
+            },
+            {
+              "col": "e_[Fe/H]",
+              "fmt": "(F6.3)",
+              "desc": "[0.217] Uncertainty in [Fe/H]"
+            },
+            {
+              "col": "Lstar",
+              "fmt": "(F9.6)",
+              "desc": "[2.17e-3/43.63] Stellar luminosity"
+            },
+            {
+              "col": "e_Lstar",
+              "fmt": "(F9.6)",
+              "desc": "[1.11e-4/9.53] Uncertainty in Lstar"
+            },
+            {
+              "col": "Rstar",
+              "fmt": "(F6.3)",
+              "desc": "[0.16/4.19] Stellar radius"
+            },
+            {
+              "col": "e_Rstar",
+              "fmt": "(F6.3)",
+              "desc": "[5e-3/0.982] Uncertainty in Rstar"
+            },
+            {
+              "col": "Mstar",
+              "fmt": "(F6.3)",
+              "desc": "[0.13/7.1] Stellar mass"
+            },
+            {
+              "col": "e_Mstar",
+              "fmt": "(F6.3)",
+              "desc": "[5e-3/3.72] Uncertainty in Mstar"
+            },
+            {
+              "col": "Np",
+              "fmt": "(I3)",
+              "desc": "Number of exoplanets for this star (link to Table 6)"
+            },
+            {
+              "col": "SimbadName",
+              "fmt": "(a28)",
+              "desc": "Simbad column added by the CDS"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/170/183/table5",
+          "title": "Properties of K2 Stars",
+          "columns": [
+            {
+              "col": "NEA",
+              "fmt": "(A3)",
+              "desc": "Link to NASA Exoplanet Archive for this star"
+            },
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "[201048855/251634367] EPIC (IV/34) K2 identifier"
+            },
+            {
+              "col": "Camp",
+              "fmt": "(I2)",
+              "desc": "[1/18] K2 Campaign (1)"
+            },
+            {
+              "col": "GaiaDR3",
+              "fmt": "(I19)",
+              "desc": "Gaia DR3 (I/355) source ID"
+            },
+            {
+              "col": "2MASS",
+              "fmt": "(A16)",
+              "desc": "2MASS (II/246) designation (JHHMMSSss+DDMMSSs)"
+            },
+            {
+              "col": "RAJ2000",
+              "fmt": "(F10.6)",
+              "desc": "Right ascension (J2000)"
+            },
+            {
+              "col": "e_RAJ2000",
+              "fmt": "(F9.6)",
+              "desc": "Uncertainty in RAdeg"
+            },
+            {
+              "col": "DEJ2000",
+              "fmt": "(F10.6)",
+              "desc": "Declination (J2000)"
+            },
+            {
+              "col": "e_DEJ2000",
+              "fmt": "(F9.6)",
+              "desc": "Uncertainty in DEdeg"
+            },
+            {
+              "col": "Dist",
+              "fmt": "(F12.6)",
+              "desc": "[20.41/11377] Distance from Bailer-Jones+2021 (I/352)"
+            },
+            {
+              "col": "e_Dist",
+              "fmt": "(F11.6)",
+              "desc": "[0.01/6354] Lower uncertainty on Dist"
+            },
+            {
+              "col": "E_Dist",
+              "fmt": "(F11.6)",
+              "desc": "[0.01/4058] Upper uncertainty on Dist"
+            },
+            {
+              "col": "Teff",
+              "fmt": "(I4)",
+              "desc": "[2992/7299] Surface effective temperature"
+            },
+            {
+              "col": "e_Teff",
+              "fmt": "(I3)",
+              "desc": "[88/356] Uncertainty in Teff"
+            },
+            {
+              "col": "logg",
+              "fmt": "(F6.3)",
+              "desc": "[3.57/5.44] Log, surface gravity"
+            },
+            {
+              "col": "e_logg",
+              "fmt": "(F6.3)",
+              "desc": "[0.021/1.02] Uncertainty in logg"
+            },
+            {
+              "col": "[Fe/H]",
+              "fmt": "(F6.3)",
+              "desc": "[-1.99/0.54] Metallicity"
+            },
+            {
+              "col": "e_[Fe/H]",
+              "fmt": "(F6.3)",
+              "desc": "[0.217] Uncertainty in [Fe/H]"
+            },
+            {
+              "col": "Lstar",
+              "fmt": "(F9.6)",
+              "desc": "[1.27e-3/42.87] Stellar luminosity"
+            },
+            {
+              "col": "e_Lstar",
+              "fmt": "(F9.6)",
+              "desc": "[4.6e-5/31.67] Uncertainty in Lstar"
+            },
+            {
+              "col": "Rstar",
+              "fmt": "(F6.3)",
+              "desc": "[0.13/4.22] Stellar radius"
+            },
+            {
+              "col": "e_Rstar",
+              "fmt": "(F6.3)",
+              "desc": "[4e-3/3.86] Uncertainty in Rstar"
+            },
+            {
+              "col": "Mstar",
+              "fmt": "(F6.3)",
+              "desc": "[0.018/7.39] Stellar mass"
+            },
+            {
+              "col": "e_Mstar",
+              "fmt": "(F6.3)",
+              "desc": "[3e-3/3.41] Uncertainty in Mstar"
+            },
+            {
+              "col": "Np",
+              "fmt": "(I3)",
+              "desc": "Number of exoplanets for this star (link to Table 7)"
+            },
+            {
+              "col": "SimbadName",
+              "fmt": "(a28)",
+              "desc": "Simbad column added by the CDS"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/170/183/table6",
+          "title": "Kepler Super-Earth and Sub-Neptune Exoplanet Parameters",
+          "columns": [
+            {
+              "col": "NEA",
+              "fmt": "(A3)",
+              "desc": "Link to NASA Exoplanet Archive for this planet"
+            },
+            {
+              "col": "KIC",
+              "fmt": "(I8)",
+              "desc": "[1026957/12834874] Kepler (V/133) ID"
+            },
+            {
+              "col": "KOI",
+              "fmt": "(F7.2)",
+              "desc": "[49.01/8082.01] Kepler Object of Interest"
+            },
+            {
+              "col": "Rp",
+              "fmt": "(F6.3)",
+              "desc": "[1/3.99] Planet Radius"
+            },
+            {
+              "col": "e_Rp",
+              "fmt": "(F6.3)",
+              "desc": "[0.056/2.48] Uncertainty in Rp"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F6.3)",
+              "desc": "[1/39.79] Planetary orbital period"
+            },
+            {
+              "col": "e_Per",
+              "fmt": "(F6.3)",
+              "desc": "[0.015/2.12] Uncertainty in Per"
+            },
+            {
+              "col": "Sp",
+              "fmt": "(F8.3)",
+              "desc": "[2.22/7791.52] Incident Flux, Earth units (Sgeo)"
+            },
+            {
+              "col": "e_Sp",
+              "fmt": "(F7.3)",
+              "desc": "[0.12/810.19] Uncertainty in Sp"
+            },
+            {
+              "col": "Simbad",
+              "fmt": "(a6)",
+              "desc": "Link to Simbad for this planet"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Planet position from Simbad (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Planet position from Simbad (declination part)"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/170/183/table7",
+          "title": "K2 Super-Earth and Sub-Neptune Exoplanet Parameters",
+          "columns": [
+            {
+              "col": "NEA",
+              "fmt": "(A3)",
+              "desc": "Link to NASA Exoplanet Archive for this planet"
+            },
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "[201155177/251584580] EPIC (IV/34) K2 identifier"
+            },
+            {
+              "col": "Camp",
+              "fmt": "(I2)",
+              "desc": "[1/18] K2 Campaign (1)"
+            },
+            {
+              "col": "Cand",
+              "fmt": "(F12.2)",
+              "desc": "K2 planet candidate identifier"
+            },
+            {
+              "col": "Rp",
+              "fmt": "(F6.3)",
+              "desc": "[1.07/3.95] Planet Radius"
+            },
+            {
+              "col": "e_Rp",
+              "fmt": "(F6.3)",
+              "desc": "[0.065/16.84] Uncertainty in Rp"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F9.6)",
+              "desc": "[1.13/35.95] Planetary orbital period"
+            },
+            {
+              "col": "e_Per",
+              "fmt": "(F9.6)",
+              "desc": "[3.4e-5/8.5e-3] Uncertainty in Per"
+            },
+            {
+              "col": "Sp",
+              "fmt": "(F8.3)",
+              "desc": "[1.47/3019.44] Incident Flux, Earth units (Sgeo)"
+            },
+            {
+              "col": "e_Sp",
+              "fmt": "(F7.3)",
+              "desc": "[0.049/668.71] Uncertainty in Sp"
+            },
+            {
+              "col": "Simbad",
+              "fmt": "(a6)",
+              "desc": "Link to Simbad for this star"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Star position from Simbad (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Star position from Simbad (declination part)"
+            }
+          ]
+        }
+      ]
+    },
+    "Incha2023_VSG_single": {
+      "cat_root": "J/MNRAS/523/3069",
+      "ok": true,
+      "cat_title": "HIP 9618 light and radial velocity curves (Osborn+, 2023)",
+      "tables": [
+        {
+          "name": "J/MNRAS/523/3069/cheops",
+          "title": "CHEOPS photometry and model fits",
+          "columns": [
+            {
+              "col": "Time",
+              "fmt": "(F18.13)",
+              "desc": "Time (BJD-2457000) (Time)"
+            },
+            {
+              "col": "Flux",
+              "fmt": "(D22.15)",
+              "desc": "Normalised Flux (normalised to zero with variation in ppt) (Flux_ppt)"
+            },
+            {
+              "col": "e_Flux",
+              "fmt": "(F20.17)",
+              "desc": "Normalised Flux Error (Flux_err_ppt)"
+            },
+            {
+              "col": "Rollangle",
+              "fmt": "(F18.14)",
+              "desc": "Telescope roll angle (Rollangle_deg)"
+            },
+            {
+              "col": "Filekey",
+              "fmt": "(A23)",
+              "desc": "CHEOPS unique visit file key (filekey)"
+            },
+            {
+              "col": "Normsinrollangle",
+              "fmt": "(F23.20)",
+              "desc": "Sin of roll angle normalised such that mu=0 & sigma=1 (Norm_sin_rollangle)"
+            },
+            {
+              "col": "Normcosrollangle",
+              "fmt": "(F22.19)",
+              "desc": "Cos of roll angle normalised such that mu=0 & sigma=1 (Norm_cos_rollangle)"
+            },
+            {
+              "col": "NormBGflux",
+              "fmt": "(D23.16)",
+              "desc": "Background flux normalised such that mu=0 & sigma=1 (Norm_BG_flux)"
+            },
+            {
+              "col": "FluxCorModel-2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma lower errors for decorrelation+polynomial (Flux_Cor_Model_-2sig)"
+            },
+            {
+              "col": "SplineCorModel-2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled bspline model 2-sigma lower errors (Spline_Cor_Model_-2sig)"
+            },
+            {
+              "col": "PlanetbModel-2sig",
+              "fmt": "(F4.1)",
+              "desc": "Modelled planet b transit model 2-sigma lower errors (Planet_b_Model_-2sig)"
+            },
+            {
+              "col": "PlanetcModel-2sig",
+              "fmt": "(F22.19)",
+              "desc": "Modelled planet c transit model 2-sigma lower errors (Planet_c_Model_-2sig)"
+            },
+            {
+              "col": "TotalModel-2sig",
+              "fmt": "(F20.17)",
+              "desc": "Combined model w decorrelation+spline+transits -2-sigma (Total_Model_-2sig)"
+            },
+            {
+              "col": "FluxCorModel-1sig",
+              "fmt": "(D23.16)",
+              "desc": "Modelled 1-sigma lower errors for decorrelation+polynomial (Flux_Cor_Model_-1sig)"
+            },
+            {
+              "col": "SplineCorModel-1sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled bspline model 1-sigma lower errors (Spline_Cor_Model_-1sig)"
+            },
+            {
+              "col": "PlanetbModel-1sig",
+              "fmt": "(F4.1)",
+              "desc": "Modelled planet b transit model 1-sigma lower errors (Planet_b_Model_-1sig)"
+            },
+            {
+              "col": "PlanetcModel-1sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled planet c transit model 1-sigma lower errors (Planet_c_Model_-1sig)"
+            },
+            {
+              "col": "TotalModel-1sig",
+              "fmt": "(F22.19)",
+              "desc": "Combined model w decorrelation+spline+transits -1-sigma (Total_Model_-1sig)"
+            },
+            {
+              "col": "FluxCorModelmed",
+              "fmt": "(D22.15)",
+              "desc": "Modelled median/best-fit for decorrelation+polynomial (Flux_Cor_Model_med)"
+            },
+            {
+              "col": "SplineCorModelmed",
+              "fmt": "(D22.15)",
+              "desc": "Modelled bspline model model median/best-fit (Spline_Cor_Model_med)"
+            },
+            {
+              "col": "PlanetbModelmed",
+              "fmt": "(F4.1)",
+              "desc": "Modelled planet b transit model model median/best-fit (Planet_b_Model_med)"
+            },
+            {
+              "col": "PlanetcModelmed",
+              "fmt": "(F22.19)",
+              "desc": "Modelled planet c transit model model median/best-fit (Planet_c_Model_med)"
+            },
+            {
+              "col": "TotalModelmed",
+              "fmt": "(D22.15)",
+              "desc": "Combined model w decorrelation+spline+transits model median (Total_Model_med)"
+            },
+            {
+              "col": "FluxCorModel+1sig",
+              "fmt": "(D22.15)",
+              "desc": "Modelled 1-sigma upper errors for decorrelation+polynomial (Flux_Cor_Model_+1sig)"
+            },
+            {
+              "col": "SplineCorModel+1sig",
+              "fmt": "(F23.20)",
+              "desc": "Modelled bspline model 1-sigma upper errors (Spline_Cor_Model_+1sig)"
+            },
+            {
+              "col": "PlanetbModel+1sig",
+              "fmt": "(F4.1)",
+              "desc": "Modelled planet b transit model 1-sigma upper errors (Planet_b_Model_+1sig)"
+            },
+            {
+              "col": "PlanetcModel+1sig",
+              "fmt": "(F22.19)",
+              "desc": "Modelled planet c transit model 1-sigma upper errors (Planet_c_Model_+1sig)"
+            },
+            {
+              "col": "TotalModel+1sig",
+              "fmt": "(D22.15)",
+              "desc": "Combined model w decorrelation+spline+transits +1-sigma (Total_Model_+1sig)"
+            },
+            {
+              "col": "FluxCorModel+2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma upper errors for decorrelation+polynomial (Flux_Cor_Model_+2sig)"
+            },
+            {
+              "col": "SplineCorModel+2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled bspline model 2-sigma upper errors (Spline_Cor_Model_+2sig)"
+            },
+            {
+              "col": "PlanetbModel+2sig",
+              "fmt": "(F4.1)",
+              "desc": "Modelled planet b transit model 2-sigma upper errors (Planet_b_Model_+2sig)"
+            },
+            {
+              "col": "PlanetcModel+2sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled planet c transit model 2-sigma upper errors (Planet_c_Model_+2sig)"
+            },
+            {
+              "col": "TotalModel+2sig",
+              "fmt": "(F22.19)",
+              "desc": "Combined model w decorrelation+spline+transits +2-sigma (Total_Model_+2sig)"
+            }
+          ]
+        },
+        {
+          "name": "J/MNRAS/523/3069/harpsnrv",
+          "title": "HARPS-N RV data and model fits",
+          "columns": [
+            {
+              "col": "Time",
+              "fmt": "(F18.12)",
+              "desc": "Time (BJD-2400000) (Time)"
+            },
+            {
+              "col": "RV",
+              "fmt": "(F20.13)",
+              "desc": "Radial Velocity (RV_ms)"
+            },
+            {
+              "col": "e_RV",
+              "fmt": "(F21.16)",
+              "desc": "Radial Velocity Uncertainty (eRV_ms)"
+            },
+            {
+              "col": "RVb-2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma lower errors for planet b (rv_b_-2sig)"
+            },
+            {
+              "col": "RVc-2sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 2-sigma lower errors for planet c (rv_c_-2sig)"
+            },
+            {
+              "col": "bkg-2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma lower errors for Background/trend model (bkg_-2sig)"
+            },
+            {
+              "col": "model-2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma lower errors for full model (pls+background) (model_-2sig)"
+            },
+            {
+              "col": "RVb-1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma lower error for planet b (rv_b_-1sig)"
+            },
+            {
+              "col": "RVc-1sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 1-sigma lower error for planet c (rv_c_-1sig)"
+            },
+            {
+              "col": "bkg-1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma lower error for Background/trend model (bkg_-1sig)"
+            },
+            {
+              "col": "model-1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma lower errors for full model (pls+background) (model_-1sig)"
+            },
+            {
+              "col": "RVbmed",
+              "fmt": "(F20.17)",
+              "desc": "Model median/best-fit for planet b (rv_b_med)"
+            },
+            {
+              "col": "RVcmed",
+              "fmt": "(F21.18)",
+              "desc": "Model median/best-fit for planet c (rv_c_med)"
+            },
+            {
+              "col": "bkgmed",
+              "fmt": "(F23.16)",
+              "desc": "Model median/best-fit for Background/trend model (bkg_med)"
+            },
+            {
+              "col": "modelmed",
+              "fmt": "(F23.16)",
+              "desc": "Model median/best-fit for full model (pls+background) (model_med)"
+            },
+            {
+              "col": "RVb+1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma upper errors for planet b (rv_b_+1sig)"
+            },
+            {
+              "col": "RVc+1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma upper errors for planet c (rv_c_+1sig)"
+            },
+            {
+              "col": "bkg+1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma upper errors for Background/trend model (bkg_+1sig)"
+            },
+            {
+              "col": "model+1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma upper errors for full model (pls+background) (model_+1sig)"
+            },
+            {
+              "col": "RVb+2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma upper errors for planet b (rv_b_+2sig)"
+            },
+            {
+              "col": "RVc+2sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 2-sigma upper errors for planet c (rv_c_+2sig)"
+            },
+            {
+              "col": "bkg+2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma upper errors for Background/trend model (bkg_+2sig)"
+            },
+            {
+              "col": "model+2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma upper errors for full model (pls+background) (model_+2sig)"
+            }
+          ]
+        },
+        {
+          "name": "J/MNRAS/523/3069/sophierv",
+          "title": "SOPHIE RV data and model fits",
+          "columns": [
+            {
+              "col": "Time",
+              "fmt": "(F18.12)",
+              "desc": "Time (BJD-2400000) (Time)"
+            },
+            {
+              "col": "RV",
+              "fmt": "(F20.13)",
+              "desc": "Radial Velocity (RV_ms)"
+            },
+            {
+              "col": "e_RV",
+              "fmt": "(F21.16)",
+              "desc": "Radial Velocity Uncertainty (eRV_ms)"
+            },
+            {
+              "col": "RVb-2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma lower errors for planet b (rv_b_-2sig)"
+            },
+            {
+              "col": "RVc-2sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 2-sigma lower errors for planet c (rv_c_-2sig)"
+            },
+            {
+              "col": "bkg-2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma lower errors for Background/trend model (bkg_-2sig)"
+            },
+            {
+              "col": "model-2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma lower errors for full model (pls+background) (model_-2sig)"
+            },
+            {
+              "col": "RVb-1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma lower error for planet b (rv_b_-1sig)"
+            },
+            {
+              "col": "RVc-1sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 1-sigma lower error for planet c (rv_c_-1sig)"
+            },
+            {
+              "col": "bkg-1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma lower error for Background/trend model (bkg_-1sig)"
+            },
+            {
+              "col": "model-1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma lower errors for full model (pls+background) (model_-1sig)"
+            },
+            {
+              "col": "RVbmed",
+              "fmt": "(F20.17)",
+              "desc": "Model median/best-fit for planet b (rv_b_med)"
+            },
+            {
+              "col": "RVcmed",
+              "fmt": "(F21.18)",
+              "desc": "Model median/best-fit for planet c (rv_c_med)"
+            },
+            {
+              "col": "bkgmed",
+              "fmt": "(F23.16)",
+              "desc": "Model median/best-fit for Background/trend model (bkg_med)"
+            },
+            {
+              "col": "modelmed",
+              "fmt": "(F23.16)",
+              "desc": "Model median/best-fit for full model (pls+background) (model_med)"
+            },
+            {
+              "col": "RVb+1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma upper errors for planet b (rv_b_+1sig)"
+            },
+            {
+              "col": "RVc+1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma upper errors for planet c (rv_c_+1sig)"
+            },
+            {
+              "col": "bkg+1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma upper errors for Background/trend model (bkg_+1sig)"
+            },
+            {
+              "col": "model+1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma upper errors for full model (pls+background) (model_+1sig)"
+            },
+            {
+              "col": "RVb+2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma upper errors for planet b (rv_b_+2sig)"
+            },
+            {
+              "col": "RVc+2sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 2-sigma upper errors for planet c (rv_c_+2sig)"
+            },
+            {
+              "col": "bkg+2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma upper errors for Background/trend model (bkg_+2sig)"
+            },
+            {
+              "col": "model+2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma upper errors for full model (pls+background) (model_+2sig)"
+            }
+          ]
+        },
+        {
+          "name": "J/MNRAS/523/3069/caferv",
+          "title": "CAFE RV data and model fits",
+          "columns": [
+            {
+              "col": "Time",
+              "fmt": "(F18.12)",
+              "desc": "Time (BJD-2400000) (Time)"
+            },
+            {
+              "col": "RV",
+              "fmt": "(F20.13)",
+              "desc": "Radial Velocity (RV_ms)"
+            },
+            {
+              "col": "e_RV",
+              "fmt": "(F21.16)",
+              "desc": "Radial Velocity Uncertainty (eRV_ms)"
+            },
+            {
+              "col": "RVb-2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma lower errors for planet b (rv_b_-2sig)"
+            },
+            {
+              "col": "RVc-2sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 2-sigma lower errors for planet c (rv_c_-2sig)"
+            },
+            {
+              "col": "bkg-2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma lower errors for Background/trend model (bkg_-2sig)"
+            },
+            {
+              "col": "model-2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma lower errors for full model (pls+background) (model_-2sig)"
+            },
+            {
+              "col": "RVb-1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma lower error for planet b (rv_b_-1sig)"
+            },
+            {
+              "col": "RVc-1sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 1-sigma lower error for planet c (rv_c_-1sig)"
+            },
+            {
+              "col": "bkg-1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma lower error for Background/trend model (bkg_-1sig)"
+            },
+            {
+              "col": "model-1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma lower errors for full model (pls+background) (model_-1sig)"
+            },
+            {
+              "col": "RVbmed",
+              "fmt": "(F20.17)",
+              "desc": "Model median/best-fit for planet b (rv_b_med)"
+            },
+            {
+              "col": "RVcmed",
+              "fmt": "(F21.18)",
+              "desc": "Model median/best-fit for planet c (rv_c_med)"
+            },
+            {
+              "col": "bkgmed",
+              "fmt": "(F23.16)",
+              "desc": "Model median/best-fit for Background/trend model (bkg_med)"
+            },
+            {
+              "col": "modelmed",
+              "fmt": "(F23.16)",
+              "desc": "Model median/best-fit for full model (pls+background) (model_med)"
+            },
+            {
+              "col": "RVb+1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma upper errors for planet b (rv_b_+1sig)"
+            },
+            {
+              "col": "RVc+1sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 1-sigma upper errors for planet c (rv_c_+1sig)"
+            },
+            {
+              "col": "bkg+1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma upper errors for Background/trend model (bkg_+1sig)"
+            },
+            {
+              "col": "model+1sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 1-sigma upper errors for full model (pls+background) (model_+1sig)"
+            },
+            {
+              "col": "RVb+2sig",
+              "fmt": "(F20.17)",
+              "desc": "Modelled 2-sigma upper errors for planet b (rv_b_+2sig)"
+            },
+            {
+              "col": "RVc+2sig",
+              "fmt": "(F21.18)",
+              "desc": "Modelled 2-sigma upper errors for planet c (rv_c_+2sig)"
+            },
+            {
+              "col": "bkg+2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma upper errors for Background/trend model (bkg_+2sig)"
+            },
+            {
+              "col": "model+2sig",
+              "fmt": "(F23.16)",
+              "desc": "Modelled 2-sigma upper errors for full model (pls+background) (model_+2sig)"
+            }
+          ]
+        },
+        {
+          "name": "J/MNRAS/523/3069/lco_mcd",
+          "title": "LCO ground-based photometry [McDonald 1-meter]",
+          "columns": [
+            {
+              "col": "Time",
+              "fmt": "(F18.12)",
+              "desc": "Heliocentric Time (BJD-2400000)"
+            },
+            {
+              "col": "RelFlux",
+              "fmt": "(F12.9)",
+              "desc": "Relative photometric flux (normalised to 1.0)"
+            },
+            {
+              "col": "e_RelFlux",
+              "fmt": "(F12.9)",
+              "desc": "Relative photometric flux error"
+            }
+          ]
+        },
+        {
+          "name": "J/MNRAS/523/3069/lco_ctio",
+          "title": "LCO ground-based photometry [CTIO 1-meter]",
+          "columns": [
+            {
+              "col": "Time",
+              "fmt": "(F18.12)",
+              "desc": "Heliocentric Time (BJD-2400000)"
+            },
+            {
+              "col": "RelFlux",
+              "fmt": "(F12.9)",
+              "desc": "Relative photometric flux (normalised to 1.0)"
+            },
+            {
+              "col": "e_RelFlux",
+              "fmt": "(F12.9)",
+              "desc": "Relative photometric flux error"
+            }
+          ]
+        },
+        {
+          "name": "J/MNRAS/523/3069/lco_saao",
+          "title": "LCO ground-based photometry [SAAO 1-meter]",
+          "columns": [
+            {
+              "col": "Time",
+              "fmt": "(F18.12)",
+              "desc": "Heliocentric Time (BJD-2400000)"
+            },
+            {
+              "col": "RelFlux",
+              "fmt": "(F12.9)",
+              "desc": "Relative photometric flux (normalised to 1.0)"
+            },
+            {
+              "col": "e_RelFlux",
+              "fmt": "(F12.9)",
+              "desc": "Relative photometric flux error"
+            }
+          ]
+        }
+      ]
+    },
+    "Dressing2019_K2_Mdwarf": {
+      "cat_root": "J/AJ/158/87",
+      "ok": true,
+      "cat_title": "86 cool dwarfs observed during K2 Campaigns 1-17 (Dressing+, 2019)",
+      "tables": [
+        {
+          "name": "J/AJ/158/87/table2",
+          "title": "Stellar classifications",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "Star name in the Ecliptic Plane Input Catalog (Cat. IV/34)"
+            },
+            {
+              "col": "f_EPIC",
+              "fmt": "(A1)",
+              "desc": "[fgh] Object flag (1)"
+            },
+            {
+              "col": "more",
+              "fmt": "(A1)",
+              "desc": "indicates data in Tables 3-7 for this star"
+            },
+            {
+              "col": "K2",
+              "fmt": "(A6)",
+              "desc": "K2 name (K2-NNN)"
+            },
+            {
+              "col": "SpType",
+              "fmt": "(A5)",
+              "desc": "Spectral type"
+            },
+            {
+              "col": "Camp",
+              "fmt": "(I2)",
+              "desc": "[0/16]? Campaign"
+            },
+            {
+              "col": "Kpmag",
+              "fmt": "(F6.3)",
+              "desc": "[9.087/16.733] Apparent magnitude in the Kepler bandpass"
+            },
+            {
+              "col": "Ksmag",
+              "fmt": "(F6.3)",
+              "desc": "[5.883/13.598]? Apparent 2MASS K_s_ magnitude"
+            },
+            {
+              "col": "Speckle",
+              "fmt": "(A1)",
+              "desc": "[y] ExoFOP reports that star has been observed using speckle imaging"
+            },
+            {
+              "col": "AO",
+              "fmt": "(A1)",
+              "desc": "[y] ExoFOP reports that star has been observed using adaptive optics imaging"
+            },
+            {
+              "col": "EB",
+              "fmt": "(A1)",
+              "desc": "[y] ExoFOP reports that the candidate is a likely eclipsing binary"
+            },
+            {
+              "col": "Nearby",
+              "fmt": "(A1)",
+              "desc": "[y] ExoFOP reports that there is another star near the target star"
+            },
+            {
+              "col": "Gaia",
+              "fmt": "(a5)",
+              "desc": "[y close] Assessment about whether the target has a match in Gaia DR2 (Cat. I/345)"
+            },
+            {
+              "col": "Source",
+              "fmt": "(I19)",
+              "desc": "? Designation of crossmatched star in Gaia DR2"
+            },
+            {
+              "col": "plx",
+              "fmt": "(F5.2)",
+              "desc": "[-1.15/35.78]? Gaia DR2 parallax"
+            },
+            {
+              "col": "Dist",
+              "fmt": "(I4)",
+              "desc": "[28/8546]? Stellar distance calculated by Bailer-Jones et al. (2018, Cat. I/347) based on the Gaia DR2 parallax"
+            },
+            {
+              "col": "AF",
+              "fmt": "(A1)",
+              "desc": "[y] Astrometric flag (G1)"
+            },
+            {
+              "col": "EF",
+              "fmt": "(A1)",
+              "desc": "[y] Excess flag (G2)"
+            },
+            {
+              "col": "VF",
+              "fmt": "(A1)",
+              "desc": "[y] Visibility flag (G3)"
+            },
+            {
+              "col": "VP",
+              "fmt": "(I2)",
+              "desc": "[4/14]? Number of visibility periods used in Gaia DR2"
+            },
+            {
+              "col": "Simbad",
+              "fmt": "(a6)",
+              "desc": "Simbad column added by the CDS"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Right Ascension (J2000) from SIMBAD (not part of the original data)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Declination (J2000) from SIMBAD (not part of the original data)"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/158/87/table3",
+          "title": "Spectral indices and Gaia crossmatches for targets classified as evolved stars",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "Star name in the Ecliptic Plane Input Catalog"
+            },
+            {
+              "col": "f_EPIC",
+              "fmt": "(A1)",
+              "desc": "[ab] Object flag (1)"
+            },
+            {
+              "col": "Kpmag",
+              "fmt": "(F6.3)",
+              "desc": "[9.178/15.605] Apparent magnitude in the Kepler bandpass"
+            },
+            {
+              "col": "Ksmag",
+              "fmt": "(F6.3)",
+              "desc": "[5.883/12.612] Apparent 2MASS K_s_ magnitude"
+            },
+            {
+              "col": "Source",
+              "fmt": "(I19)",
+              "desc": "Gaia DR2 designation"
+            },
+            {
+              "col": "pmRA",
+              "fmt": "(F10.6)",
+              "desc": "[-14.137402/7.634639]? Gaia DR2 proper motion in Right Ascension (pmRA*cosDE)"
+            },
+            {
+              "col": "pmDE",
+              "fmt": "(F10.6)",
+              "desc": "[-37.565546/3.770199]? Gaia DR2 proper motion in Declination"
+            },
+            {
+              "col": "plx",
+              "fmt": "(F9.6)",
+              "desc": "[-0.965834/2.928539]? Gaia DR2 parallax"
+            },
+            {
+              "col": "Dist",
+              "fmt": "(F11.6)",
+              "desc": "[338.334113/7127.918387]? Gaia DR2 distance"
+            },
+            {
+              "col": "Inst",
+              "fmt": "(A5)",
+              "desc": "Instrument used in this work (SpeX or TSPEC)"
+            },
+            {
+              "col": "EW-KI",
+              "fmt": "(F9.6)",
+              "desc": "[-0.43472/2.295561]? KI equivalent width from this work ({AA})"
+            },
+            {
+              "col": "EW-NaI",
+              "fmt": "(F9.6)",
+              "desc": "[-0.755824/1.497482]? NaI equivalent width from this work ({AA})"
+            },
+            {
+              "col": "EW-CaII",
+              "fmt": "(F9.6)",
+              "desc": "[5.11754/13.595743]? CaII equivalent width from this work ({AA})"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/158/87/table4",
+          "title": "Candidate stellar companions identified in Gaia DR2 (Cat. I/345)",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "Star name in the Ecliptic Plane Input Catalog"
+            },
+            {
+              "col": "RAdeg1",
+              "fmt": "(F10.6)",
+              "desc": "Primary Right Ascension in decimal degrees (ICRS)"
+            },
+            {
+              "col": "DEdeg1",
+              "fmt": "(F10.6)",
+              "desc": "Primary Declination in decimal degrees (ICRS)"
+            },
+            {
+              "col": "pmRA1",
+              "fmt": "(F7.2)",
+              "desc": "[-106.0/187.1]? Primary proper motion in Right Ascension (pmRA*cosDE)"
+            },
+            {
+              "col": "pmDE1",
+              "fmt": "(F7.2)",
+              "desc": "[-237.8/-1.49]? Primary proper motion in Declination"
+            },
+            {
+              "col": "plx1",
+              "fmt": "(F5.2)",
+              "desc": "[0.07/15.45]? Primary Gaia DR2 parallax"
+            },
+            {
+              "col": "RAdeg2",
+              "fmt": "(F10.6)",
+              "desc": "Secondary Right Ascension in decimal degrees (ICRS)"
+            },
+            {
+              "col": "DEdeg2",
+              "fmt": "(F10.6)",
+              "desc": "Secondary Declination in decimal degrees (ICRS)"
+            },
+            {
+              "col": "pmRA2",
+              "fmt": "(F6.2)",
+              "desc": "[-27.6/185.5]? Secondary proper motion in Right Ascension (pmRA*cosDE)"
+            },
+            {
+              "col": "pmDE2",
+              "fmt": "(F8.3)",
+              "desc": "[-208.9/0.62]? Secondary proper motion in Declination"
+            },
+            {
+              "col": "plx2",
+              "fmt": "(F5.2)",
+              "desc": "[-1.15/19.98]? Secondary Gaia DR2 parallax"
+            },
+            {
+              "col": "Sep",
+              "fmt": "(F5.2)",
+              "desc": "[0.46/6.22] Measured separation"
+            },
+            {
+              "col": "dpm",
+              "fmt": "(F6.2)",
+              "desc": "[0.38/272.96]? Separation in proper motion"
+            },
+            {
+              "col": "Cut",
+              "fmt": "(F10.5)",
+              "desc": "[1e-05/3169]? Proper motion cut limit"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/158/87/param",
+          "title": "Spectroscopic (table 5) and photometric (table 6) parameters for cool dwarfs",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "Star name in the Ecliptic Plane Input Catalog"
+            },
+            {
+              "col": "K2",
+              "fmt": "(A6)",
+              "desc": "Name of confirmed K2 planet host star (K2-NNN)"
+            },
+            {
+              "col": "SpType",
+              "fmt": "(A3)",
+              "desc": "Spectral type"
+            },
+            {
+              "col": "Teffsp",
+              "fmt": "(I4)",
+              "desc": "[3229/4712] Spectroscopic stellar effective temperature"
+            },
+            {
+              "col": "R*sp",
+              "fmt": "(F6.3)",
+              "desc": "[0.193/0.763] Spectroscopic stellar radius"
+            },
+            {
+              "col": "M*sp",
+              "fmt": "(F6.3)",
+              "desc": "[0.129/0.753] Spectroscopic stellar mass"
+            },
+            {
+              "col": "L*sp",
+              "fmt": "(F6.3)",
+              "desc": "[0.005/0.278] Spectroscopic stellar luminosity"
+            },
+            {
+              "col": "[Fe/H]",
+              "fmt": "(F6.3)",
+              "desc": "[-0.423/0.496] Iron abundance"
+            },
+            {
+              "col": "[M/H]",
+              "fmt": "(F6.3)",
+              "desc": "[-0.334/0.35] Metallicity"
+            },
+            {
+              "col": "f_EPIC",
+              "fmt": "(A1)",
+              "desc": "[b] Object flag (1)"
+            },
+            {
+              "col": "KsMag",
+              "fmt": "(F6.3)",
+              "desc": "[3.4/7.562]? Absolute K_s_ magnitude"
+            },
+            {
+              "col": "Teffph",
+              "fmt": "(I4)",
+              "desc": "[3223/4532]? Photometric stellar effective temperature"
+            },
+            {
+              "col": "R*ph",
+              "fmt": "(F6.3)",
+              "desc": "[0.248/0.723]? Photometric stellar radius"
+            },
+            {
+              "col": "f_R*ph",
+              "fmt": "(A1)",
+              "desc": "[y] Flag on photometric radius estimate (G4)"
+            },
+            {
+              "col": "M*ph",
+              "fmt": "(F6.3)",
+              "desc": "[0.22/0.752]? Photometric stellar mass"
+            },
+            {
+              "col": "L*ph",
+              "fmt": "(F6.3)",
+              "desc": "[0.007/0.275]? Photometric stellar luminosity"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/158/87/table7",
+          "title": "Derived and adopted parameters for cool dwarfs",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(I9)",
+              "desc": "Star name in the Ecliptic Plane Input Catalog"
+            },
+            {
+              "col": "SpType",
+              "fmt": "(A3)",
+              "desc": "Spectral type"
+            },
+            {
+              "col": "Camp",
+              "fmt": "(I2)",
+              "desc": "[0/16]? K2 Campaign in which target was observed"
+            },
+            {
+              "col": "Kpmag",
+              "fmt": "(F6.3)",
+              "desc": "[10.277/16.733] Apparent magnitude in the Kepler bandpass"
+            },
+            {
+              "col": "Ksmag",
+              "fmt": "(F6.3)",
+              "desc": "[7.193/13.598] Apparent K_s_ magnitude"
+            },
+            {
+              "col": "plx",
+              "fmt": "(F6.3)",
+              "desc": "[1.788/35.778]? Parallax reported in Gaia DR2"
+            },
+            {
+              "col": "Dist",
+              "fmt": "(F7.3)",
+              "desc": "[27.928/550.553]? Stellar distance calculated by Bailer-Jones et al. (2018, Cat. I/347) based on the Gaia DR2 parallax"
+            },
+            {
+              "col": "Teff",
+              "fmt": "(I4)",
+              "desc": "[3178/4532] Adopted stellar effective temperature"
+            },
+            {
+              "col": "R*",
+              "fmt": "(F6.3)",
+              "desc": "[0.248/0.743] Adopted stellar radius"
+            },
+            {
+              "col": "M*",
+              "fmt": "(F6.3)",
+              "desc": "[0.22/0.752] Adopted stellar mass"
+            },
+            {
+              "col": "L*",
+              "fmt": "(F6.3)",
+              "desc": "[0.005/0.278] Adopted stellar luminosity"
+            },
+            {
+              "col": "Teffph",
+              "fmt": "(F8.3)",
+              "desc": "[3222.941/4531.989]? Photometric stellar effective temperature"
+            },
+            {
+              "col": "Teffsp",
+              "fmt": "(I4)",
+              "desc": "[3229/4712] Spectroscopic stellar effective temperature"
+            },
+            {
+              "col": "[Fe/H]",
+              "fmt": "(F6.3)",
+              "desc": "[-0.423/0.496] Iron abundance"
+            },
+            {
+              "col": "[M/H]",
+              "fmt": "(F6.3)",
+              "desc": "[-0.334/0.35] Metallicity"
+            }
+          ]
+        }
+      ]
+    },
+    "Dressing2019_K2_Mdwarf_alt": {
+      "cat_root": "J/AJ/158/25",
+      "ok": true,
+      "cat_title": "Automated triage and vetting of TESS candidates (Yu+, 2019)",
+      "tables": [
+        {
+          "name": "J/AJ/158/25/table2",
+          "title": "New threshold-crossing events (TCEs) from Sector 6 with the highest likelihood of being planet candidates and manually assigned planet candidates (PC) labels",
+          "columns": [
+            {
+              "col": "TIC",
+              "fmt": "(I11)",
+              "desc": "[4616346/10001673159] TESS Input Catalog identifier"
+            },
+            {
+              "col": "Tmag",
+              "fmt": "(F6.3)",
+              "desc": "[6.781/11.995] TESS-band magnitude"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F9.6)",
+              "desc": "[0.259746/13.9862] Period"
+            },
+            {
+              "col": "T0",
+              "fmt": "(F11.6)",
+              "desc": "[1325.7/1481.82] Epoch of transit (BJD_TDB_-2457000)"
+            },
+            {
+              "col": "Dur",
+              "fmt": "(F5.2)",
+              "desc": "[0.74/11.43] Transit duration"
+            },
+            {
+              "col": "Depth",
+              "fmt": "(I5)",
+              "desc": "[190/38350] Transit depth"
+            },
+            {
+              "col": "Tri",
+              "fmt": "(F6.3)",
+              "desc": "[0.164/0.998] Triage prediction"
+            },
+            {
+              "col": "Vet",
+              "fmt": "(F6.3)",
+              "desc": "[0.1/0.935] Vetting prediction"
+            },
+            {
+              "col": "SimbadName",
+              "fmt": "(f)",
+              "desc": "Simbad column added by the CDS"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Positions from TESS Input Catalog v8 (IV/38) (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Positions from TESS Input Catalog v8 (IV/38) (declination part)"
+            }
+          ]
+        }
+      ]
+    },
+    "Adams2021_K2_USP": {
+      "cat_root": "J/PSJ/2/152",
+      "ok": false,
+      "error": "schema unavailable"
+    },
+    "Cloutier2020_K2_Mdwarf": {
+      "cat_root": "J/AJ/159/211",
+      "ok": true,
+      "cat_title": "Exoplanets parameters from Kepler and K2 (Cloutier+, 2020)",
+      "tables": [
+        {
+          "name": "J/AJ/159/211/table1",
+          "title": "Kepler confirmed planet parameters",
+          "columns": [
+            {
+              "col": "KIC",
+              "fmt": "(A9)",
+              "desc": "Kepler Input Catalog (KIC; V/133) star identifier"
+            },
+            {
+              "col": "ID",
+              "fmt": "(A13)",
+              "desc": "Planet identifier"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F8.5)",
+              "desc": "[0.58/92.8] Orbital period"
+            },
+            {
+              "col": "Flux",
+              "fmt": "(F5.1)",
+              "desc": "[0.4/950] Flux relative to the Earth"
+            },
+            {
+              "col": "E_Flux",
+              "fmt": "(F5.1)",
+              "desc": "[0/171] Upper limit in Flux"
+            },
+            {
+              "col": "e_Flux",
+              "fmt": "(F5.1)",
+              "desc": "[0/145] Lower limit in Flux"
+            },
+            {
+              "col": "Rp",
+              "fmt": "(F5.2)",
+              "desc": "[0.49/3.48] Planetary radius"
+            },
+            {
+              "col": "E_Rp",
+              "fmt": "(F5.2)",
+              "desc": "[0.03/0.76] Upper limit in Rp"
+            },
+            {
+              "col": "e_Rp",
+              "fmt": "(F5.2)",
+              "desc": "[0.03/0.62] Lower limit in Rp"
+            },
+            {
+              "col": "Simbad",
+              "fmt": "(a6)",
+              "desc": "Simbad column added by the CDS"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Position from Simbad (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Position from Simbad (declination part)"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/159/211/table2",
+          "title": "K2 confirmed planet parameters",
+          "columns": [
+            {
+              "col": "EPIC",
+              "fmt": "(A9)",
+              "desc": "Ecliptic Plane Input Catalog (EPIC; IV/34) star identifier"
+            },
+            {
+              "col": "ID",
+              "fmt": "(a13)",
+              "desc": "Planet identifier"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F8.5)",
+              "desc": "[0.68/44.6] Orbital period"
+            },
+            {
+              "col": "Flux",
+              "fmt": "(F5.1)",
+              "desc": "[1.1/870] Flux relative to the Earth"
+            },
+            {
+              "col": "E_Flux",
+              "fmt": "(F5.1)",
+              "desc": "[0.1/1679] Upper limit in Flux"
+            },
+            {
+              "col": "e_Flux",
+              "fmt": "(F5.1)",
+              "desc": "[0.1/153] Lower limit in Flux"
+            },
+            {
+              "col": "Rp",
+              "fmt": "(F5.2)",
+              "desc": "[0.92/4.51] Planetary radius"
+            },
+            {
+              "col": "E_Rp",
+              "fmt": "(F5.2)",
+              "desc": "[0.09/0.6] Upper limit in Rp"
+            },
+            {
+              "col": "e_Rp",
+              "fmt": "(F5.2)",
+              "desc": "[0.08/0.57] Lower limit in Rp"
+            },
+            {
+              "col": "Simbad",
+              "fmt": "(a6)",
+              "desc": "Simbad column added by the CDS"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Position from Simbad (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Position from Simbad (declination part)"
+            }
+          ]
+        },
+        {
+          "name": "J/AJ/159/211/table3",
+          "title": "Planets with >=3{sigma} bulk density measurements around low-mass stars",
+          "columns": [
+            {
+              "col": "ID",
+              "fmt": "(a11)",
+              "desc": "Planet identifier"
+            },
+            {
+              "col": "Per",
+              "fmt": "(F8.5)",
+              "desc": "[0.76/33] Orbital period"
+            },
+            {
+              "col": "Flux",
+              "fmt": "(F5.1)",
+              "desc": "[0.5/326.9] Flux relative to the Earth"
+            },
+            {
+              "col": "e_Flux",
+              "fmt": "(F4.1)",
+              "desc": "[0/21] Error on Flux"
+            },
+            {
+              "col": "Rp",
+              "fmt": "(F5.2)",
+              "desc": "[1.13/2.85] Planetary radius"
+            },
+            {
+              "col": "e_Rp",
+              "fmt": "(F5.2)",
+              "desc": "[0.02/0.2] Error on Rp"
+            },
+            {
+              "col": "Mp",
+              "fmt": "(F5.2)",
+              "desc": "[1.66/8.63] Planetary mass"
+            },
+            {
+              "col": "e_Mp",
+              "fmt": "(F5.2)",
+              "desc": "[0.18/1.65] Error on Mp"
+            },
+            {
+              "col": "rho",
+              "fmt": "(F5.2)",
+              "desc": "[1.5/10.5] Planetary bulk density"
+            },
+            {
+              "col": "e_rho",
+              "fmt": "(F5.2)",
+              "desc": "[-2.2/-0.3] Negative error on rho"
+            },
+            {
+              "col": "E_rho",
+              "fmt": "(F5.2)",
+              "desc": "[0.34/2.6] Positive error on rho"
+            },
+            {
+              "col": "Comp",
+              "fmt": "(a12)",
+              "desc": "Disposition; Rocky, Intermediate or Gaseous"
+            },
+            {
+              "col": "Ref",
+              "fmt": "(a5)",
+              "desc": "Reference(s) (1)"
+            },
+            {
+              "col": "Simbad",
+              "fmt": "(a6)",
+              "desc": "Simbad column added by the CDS"
+            },
+            {
+              "col": "_RA",
+              "fmt": "(F9.5)",
+              "desc": "Position from Simbad (right ascension part)"
+            },
+            {
+              "col": "_DE",
+              "fmt": "(F9.5)",
+              "desc": "Position from Simbad (declination part)"
+            }
+          ]
+        }
+      ]
+    },
+    "delSer2020_TFAW_I": {
+      "cat_root": "J/A+A/644/A55",
+      "ok": false,
+      "error": "schema unavailable"
+    },
+    "Heller2019_K2_TLS": {
+      "cat_root": "J/A+A/623/A104",
+      "ok": false,
+      "error": "schema unavailable"
+    },
+    "Villanueva2019_single": {
+      "cat_root": "J/AJ/157/84",
+      "ok": false,
+      "error": "schema unavailable"
+    }
+  },
+  "approved_tables": [
+    {
+      "label": "Dattilo2019_AstroNetK2",
+      "table": "J/AJ/157/169/table3",
+      "decision": "QUERY_FILTERED",
+      "camp_col": "Camp",
+      "epic_col": "EPIC",
+      "title": "K2 planet candidate training/validation/test set"
+    },
+    {
+      "label": "Zink2021_ScalingK2_IV",
+      "table": "J/AJ/162/259/table1",
+      "decision": "QUERY_FILTERED",
+      "camp_col": "CAMP",
+      "epic_col": "EPIC",
+      "title": "The homogeneous catalog of K2 planet candidates and their associated planet and stellar parameters"
+    },
+    {
+      "label": "HardegreeUllman2020_ScalingK2_I",
+      "table": "J/ApJS/247/28/table1",
+      "decision": "QUERY_FILTERED",
+      "camp_col": "Camp",
+      "epic_col": "EPIC",
+      "title": "K2 stellar parameters"
+    },
+    {
+      "label": "HardegreeUllman2025_ScalingK2_VIII",
+      "table": "J/AJ/170/183/table5",
+      "decision": "QUERY_FILTERED",
+      "camp_col": "Camp",
+      "epic_col": "EPIC",
+      "title": "Properties of K2 Stars"
+    },
+    {
+      "label": "HardegreeUllman2025_ScalingK2_VIII",
+      "table": "J/AJ/170/183/table7",
+      "decision": "QUERY_FILTERED",
+      "camp_col": "Camp",
+      "epic_col": "EPIC",
+      "title": "K2 Super-Earth and Sub-Neptune Exoplanet Parameters"
+    },
+    {
+      "label": "Dressing2019_K2_Mdwarf",
+      "table": "J/AJ/158/87/table2",
+      "decision": "QUERY_FILTERED",
+      "camp_col": "Camp",
+      "epic_col": "EPIC",
+      "title": "Stellar classifications"
+    },
+    {
+      "label": "Dressing2019_K2_Mdwarf",
+      "table": "J/AJ/158/87/table3",
+      "decision": "QUERY_SAFE",
+      "camp_col": null,
+      "epic_col": "EPIC",
+      "title": "Spectral indices and Gaia crossmatches for targets classified as evolved stars"
+    },
+    {
+      "label": "Dressing2019_K2_Mdwarf",
+      "table": "J/AJ/158/87/table4",
+      "decision": "QUERY_SAFE",
+      "camp_col": null,
+      "epic_col": "EPIC",
+      "title": "Candidate stellar companions identified in Gaia DR2 (Cat. I/345)"
+    },
+    {
+      "label": "Dressing2019_K2_Mdwarf",
+      "table": "J/AJ/158/87/param",
+      "decision": "QUERY_SAFE",
+      "camp_col": null,
+      "epic_col": "EPIC",
+      "title": "Spectroscopic (table 5) and photometric (table 6) parameters for cool dwarfs"
+    },
+    {
+      "label": "Dressing2019_K2_Mdwarf",
+      "table": "J/AJ/158/87/table7",
+      "decision": "QUERY_FILTERED",
+      "camp_col": "Camp",
+      "epic_col": "EPIC",
+      "title": "Derived and adopted parameters for cool dwarfs"
+    }
+  ],
+  "skipped_for_holdout_integrity": {
+    "J/AJ/157/169/table1": "Dattilo2019_AstroNetK2: Other-campaign table (New highly ranked threshold crossing events (TCEs) from Campaign 12)",
+    "J/AJ/162/259/table2": "Zink2021_ScalingK2_IV: Explicitly banned coverage table",
+    "J/AJ/163/244": "Christiansen2022_ScalingK2_V: schema unavailable",
+    "J/ApJS/247/28/table3": "HardegreeUllman2020_ScalingK2_I: Post-C16 multi-campaign/TESS table lacking server-side campaign column (Refined K2 planet parameters)",
+    "J/AJ/170/183/table4": "HardegreeUllman2025_ScalingK2_VIII: Post-C16 multi-campaign/TESS table lacking server-side campaign column (Properties of Kepler Stars)",
+    "J/AJ/170/183/table6": "HardegreeUllman2025_ScalingK2_VIII: Post-C16 multi-campaign/TESS table lacking server-side campaign column (Kepler Super-Earth and Sub-Neptune Exoplanet Parameters)",
+    "J/MNRAS/523/3069/cheops": "Incha2023_VSG_single: Post-C16 multi-campaign/TESS table lacking server-side campaign column (CHEOPS photometry and model fits)",
+    "J/MNRAS/523/3069/harpsnrv": "Incha2023_VSG_single: Post-C16 multi-campaign/TESS table lacking server-side campaign column (HARPS-N RV data and model fits)",
+    "J/MNRAS/523/3069/sophierv": "Incha2023_VSG_single: Post-C16 multi-campaign/TESS table lacking server-side campaign column (SOPHIE RV data and model fits)",
+    "J/MNRAS/523/3069/caferv": "Incha2023_VSG_single: Post-C16 multi-campaign/TESS table lacking server-side campaign column (CAFE RV data and model fits)",
+    "J/MNRAS/523/3069/lco_mcd": "Incha2023_VSG_single: Post-C16 multi-campaign/TESS table lacking server-side campaign column (LCO ground-based photometry [McDonald 1-meter])",
+    "J/MNRAS/523/3069/lco_ctio": "Incha2023_VSG_single: Post-C16 multi-campaign/TESS table lacking server-side campaign column (LCO ground-based photometry [CTIO 1-meter])",
+    "J/MNRAS/523/3069/lco_saao": "Incha2023_VSG_single: Post-C16 multi-campaign/TESS table lacking server-side campaign column (LCO ground-based photometry [SAAO 1-meter])",
+    "J/AJ/158/25/table2": "Dressing2019_K2_Mdwarf_alt: Post-C16 multi-campaign/TESS table lacking server-side campaign column (New threshold-crossing events (TCEs) from Sector 6 with the highest likelihood of being planet candidates and manually assigned planet candidates (PC) labels)",
+    "J/PSJ/2/152": "Adams2021_K2_USP: schema unavailable",
+    "J/AJ/159/211/table1": "Cloutier2020_K2_Mdwarf: Post-C16 multi-campaign/TESS table lacking server-side campaign column (Kepler confirmed planet parameters)",
+    "J/AJ/159/211/table2": "Cloutier2020_K2_Mdwarf: Post-C16 multi-campaign/TESS table lacking server-side campaign column (K2 confirmed planet parameters)",
+    "J/AJ/159/211/table3": "Cloutier2020_K2_Mdwarf: Post-C16 multi-campaign/TESS table lacking server-side campaign column (Planets with >=3{sigma} bulk density measurements around low-mass stars)",
+    "J/A+A/644/A55": "delSer2020_TFAW_I: schema unavailable",
+    "J/A+A/623/A104": "Heller2019_K2_TLS: schema unavailable",
+    "J/AJ/157/84": "Villanueva2019_single: schema unavailable"
+  },
+  "targets": {
+    "T1_211950843": {
+      "J/AJ/157/169/table3": {
+        "label": "Dattilo2019_AstroNetK2",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/162/259/table1": {
+        "label": "Zink2021_ScalingK2_IV",
+        "camp_col": "CAMP",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/ApJS/247/28/table1": {
+        "label": "HardegreeUllman2020_ScalingK2_I",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table5": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table7": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table2": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table3": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table4": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/param": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table7": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T2_211949497": {
+      "J/AJ/157/169/table3": {
+        "label": "Dattilo2019_AstroNetK2",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/162/259/table1": {
+        "label": "Zink2021_ScalingK2_IV",
+        "camp_col": "CAMP",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/ApJS/247/28/table1": {
+        "label": "HardegreeUllman2020_ScalingK2_I",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table5": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51700183",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "0.085",
+                  "NEA": "NEA",
+                  "EPIC": "211949497",
+                  "Camp": "5",
+                  "GaiaDR3": "661134662450932736",
+                  "2MASS": "08441192+1927544",
+                  "RAJ2000": "131.049700",
+                  "e_RAJ2000": "0.765825",
+                  "DEJ2000": "+19.465142",
+                  "e_DEJ2000": "0.624590",
+                  "Dist": "159.624527",
+                  "e_Dist": "1.039963",
+                  "E_Dist": "1.036758",
+                  "Teff": "3374",
+                  "e_Teff": "98",
+                  "logg": "4.776",
+                  "e_logg": "0.032",
+                  "[Fe/H]": "0.319",
+                  "e_[Fe/H]": "0.217",
+                  "Lstar": "0.026447",
+                  "e_Lstar": "0.000814",
+                  "Rstar": "0.452",
+                  "e_Rstar": "0.014",
+                  "Mstar": "0.446",
+                  "e_Mstar": "0.014",
+                  "Np": "0",
+                  "SimbadName": "Gaia DR3  661134662450932736"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51700183",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "NEA": "NEA",
+                  "EPIC": "211949497",
+                  "Camp": "5",
+                  "GaiaDR3": "661134662450932736",
+                  "2MASS": "08441192+1927544",
+                  "RAJ2000": "131.049700",
+                  "e_RAJ2000": "0.765825",
+                  "DEJ2000": "+19.465142",
+                  "e_DEJ2000": "0.624590",
+                  "Dist": "159.624527",
+                  "e_Dist": "1.039963",
+                  "E_Dist": "1.036758",
+                  "Teff": "3374",
+                  "e_Teff": "98",
+                  "logg": "4.776",
+                  "e_logg": "0.032",
+                  "[Fe/H]": "0.319",
+                  "e_[Fe/H]": "0.217",
+                  "Lstar": "0.026447",
+                  "e_Lstar": "0.000814",
+                  "Rstar": "0.452",
+                  "e_Rstar": "0.014",
+                  "Mstar": "0.446",
+                  "e_Mstar": "0.014",
+                  "Np": "0",
+                  "SimbadName": "Gaia DR3  661134662450932736"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "J/AJ/170/183/table7": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table2": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table3": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table4": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/param": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table7": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T3_212456147": {
+      "J/AJ/157/169/table3": {
+        "label": "Dattilo2019_AstroNetK2",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/162/259/table1": {
+        "label": "Zink2021_ScalingK2_IV",
+        "camp_col": "CAMP",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/ApJS/247/28/table1": {
+        "label": "HardegreeUllman2020_ScalingK2_I",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_22470028",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "79.07",
+                  "Np": "0",
+                  "EPIC": "212455144",
+                  "Camp": "6",
+                  "PS": "91572027011940227",
+                  "Gaia": "3609702656878987776",
+                  "LAMOST": "",
+                  "gmag": "15.023",
+                  "rmag": "14.349",
+                  "imag": "14.065",
+                  "Jmag": "12.860",
+                  "Hmag": "12.309",
+                  "Ksmag": "12.156",
+                  "Kpmag": "14.352",
+                  "Dist": "3302.14",
+                  "Ag": "0.177",
+                  "Ar": "0.130",
+                  "Ai": "0.096",
+                  "AJ": "0.034",
+                  "AH": "0.017",
+                  "AKs": "0.008",
+                  "gMag": "2.250",
+                  "rMag": "1.623",
+                  "iMag": "1.372",
+                  "JMag": "0.229",
+                  "HMag": "-0.305",
+                  "KsMag": "-0.451",
+                  "SpT": "G9",
+                  "Teff": "4845",
+                  "logg": "3.068",
+                  "[Fe/H]": "-0.361",
+                  "Rstar": "6.263",
+                  "Mstar": "1.679",
+                  "2M": "2M",
+                  "_RA": "202.70121",
+                  "_DE": "-13.69177"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table5": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table7": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table2": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table3": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table4": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/param": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table7": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T4_212552611": {
+      "J/AJ/157/169/table3": {
+        "label": "Dattilo2019_AstroNetK2",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/162/259/table1": {
+        "label": "Zink2021_ScalingK2_IV",
+        "camp_col": "CAMP",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/ApJS/247/28/table1": {
+        "label": "HardegreeUllman2020_ScalingK2_I",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 2,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_22470028",
+              "n_rows": 2,
+              "rows": [
+                {
+                  "_r": "107.05",
+                  "Np": "0",
+                  "EPIC": "212552520",
+                  "Camp": "6",
+                  "PS": "",
+                  "Gaia": "3611361407608481792",
+                  "LAMOST": "",
+                  "gmag": "14.498",
+                  "rmag": "13.769",
+                  "imag": "13.493",
+                  "Jmag": "12.450",
+                  "Hmag": "12.006",
+                  "Ksmag": "11.886",
+                  "Kpmag": "13.794",
+                  "Dist": "417.41",
+                  "Ag": "0.226",
+                  "Ar": "0.166",
+                  "Ai": "0.123",
+                  "AJ": "0.044",
+                  "AH": "0.022",
+                  "AKs": "0.011",
+                  "gMag": "6.168",
+                  "rMag": "5.500",
+                  "iMag": "5.267",
+                  "JMag": "4.304",
+                  "HMag": "3.882",
+                  "KsMag": "3.773",
+                  "SpT": "G9",
+                  "Teff": "5199",
+                  "logg": "4.589",
+                  "[Fe/H]": "0.171",
+                  "Rstar": "0.848",
+                  "Mstar": "1.028",
+                  "2M": "2M",
+                  "_RA": "202.93236",
+                  "_DE": "-11.61964"
+                },
+                {
+                  "_r": "77.07",
+                  "Np": "0",
+                  "EPIC": "212553371",
+                  "Camp": "6",
+                  "PS": "94072029785837208",
+                  "Gaia": "3611361510687699712",
+                  "LAMOST": "",
+                  "gmag": "15.174",
+                  "rmag": "14.518",
+                  "imag": "14.284",
+                  "Jmag": "13.149",
+                  "Hmag": "12.641",
+                  "Ksmag": "12.539",
+                  "Kpmag": "14.551",
+                  "Dist": "483.29",
+                  "Ag": "0.134",
+                  "Ar": "0.098",
+                  "Ai": "0.073",
+                  "AJ": "0.026",
+                  "AH": "0.013",
+                  "AKs": "0.006",
+                  "gMag": "6.619",
+                  "rMag": "5.998",
+                  "iMag": "5.790",
+                  "JMag": "4.702",
+                  "HMag": "4.206",
+                  "KsMag": "4.112",
+                  "SpT": "K0",
+                  "Teff": "4951",
+                  "logg": "4.660",
+                  "[Fe/H]": "-0.203",
+                  "Rstar": "0.751",
+                  "Mstar": "0.940",
+                  "2M": "2M",
+                  "_RA": "202.97858",
+                  "_DE": "-11.60261"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table5": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 2,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51700183",
+              "n_rows": 2,
+              "rows": [
+                {
+                  "_r": "107.054",
+                  "NEA": "NEA",
+                  "EPIC": "212552520",
+                  "Camp": "6",
+                  "GaiaDR3": "3611361407608481792",
+                  "2MASS": "13314376-1137107",
+                  "RAJ2000": "202.932362",
+                  "e_RAJ2000": "0.329962",
+                  "DEJ2000": "-11.619642",
+                  "e_DEJ2000": "0.226931",
+                  "Dist": "404.580994",
+                  "e_Dist": "2.855439",
+                  "E_Dist": "3.121612",
+                  "Teff": "5076",
+                  "e_Teff": "149",
+                  "logg": "4.493",
+                  "e_logg": "0.071",
+                  "[Fe/H]": "0.167",
+                  "e_[Fe/H]": "0.217",
+                  "Lstar": "0.421544",
+                  "e_Lstar": "0.031064",
+                  "Rstar": "0.835",
+                  "e_Rstar": "0.056",
+                  "Mstar": "0.795",
+                  "e_Mstar": "0.064",
+                  "Np": "0",
+                  "SimbadName": ""
+                },
+                {
+                  "_r": "77.076",
+                  "NEA": "NEA",
+                  "EPIC": "212553371",
+                  "Camp": "6",
+                  "GaiaDR3": "3611361510687699712",
+                  "2MASS": "13315485-1136094",
+                  "RAJ2000": "202.978582",
+                  "e_RAJ2000": "0.438233",
+                  "DEJ2000": "-11.602614",
+                  "e_DEJ2000": "0.259725",
+                  "Dist": "484.709290",
+                  "e_Dist": "5.260041",
+                  "E_Dist": "4.757751",
+                  "Teff": "4958",
+                  "e_Teff": "145",
+                  "logg": "4.564",
+                  "e_logg": "0.065",
+                  "[Fe/H]": "-0.064",
+                  "e_[Fe/H]": "0.217",
+                  "Lstar": "0.309793",
+                  "e_Lstar": "0.022299",
+                  "Rstar": "0.748",
+                  "e_Rstar": "0.051",
+                  "Mstar": "0.742",
+                  "e_Mstar": "0.060",
+                  "Np": "0",
+                  "SimbadName": ""
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table7": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table2": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table3": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table4": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/param": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table7": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T5_211894013": {
+      "J/AJ/157/169/table3": {
+        "label": "Dattilo2019_AstroNetK2",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/162/259/table1": {
+        "label": "Zink2021_ScalingK2_IV",
+        "camp_col": "CAMP",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/ApJS/247/28/table1": {
+        "label": "HardegreeUllman2020_ScalingK2_I",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table5": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table7": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table2": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table3": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table4": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/param": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table7": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T6_211597295": {
+      "J/AJ/157/169/table3": {
+        "label": "Dattilo2019_AstroNetK2",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/162/259/table1": {
+        "label": "Zink2021_ScalingK2_IV",
+        "camp_col": "CAMP",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/ApJS/247/28/table1": {
+        "label": "HardegreeUllman2020_ScalingK2_I",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 2,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_22470028",
+              "n_rows": 2,
+              "rows": [
+                {
+                  "_r": "82.42",
+                  "Np": "0",
+                  "EPIC": "211595648",
+                  "Camp": "5",
+                  "PS": "",
+                  "Gaia": "609484279102282112",
+                  "LAMOST": "",
+                  "gmag": "15.241",
+                  "rmag": "14.676",
+                  "imag": "13.919",
+                  "Jmag": "12.606",
+                  "Hmag": "12.008",
+                  "Ksmag": "11.889",
+                  "Kpmag": "14.316",
+                  "Dist": "282.52",
+                  "Ag": "0.090",
+                  "Ar": "0.066",
+                  "Ai": "0.049",
+                  "AJ": "0.017",
+                  "AH": "0.009",
+                  "AKs": "0.004",
+                  "gMag": "7.895",
+                  "rMag": "7.355",
+                  "iMag": "6.615",
+                  "JMag": "5.333",
+                  "HMag": "4.744",
+                  "KsMag": "4.629",
+                  "SpT": "K5",
+                  "Teff": "4368",
+                  "logg": "4.688",
+                  "[Fe/H]": "-0.490",
+                  "Rstar": "0.649",
+                  "Mstar": "0.745",
+                  "2M": "2M",
+                  "_RA": "129.70546",
+                  "_DE": "+14.48191"
+                },
+                {
+                  "_r": "110.55",
+                  "Np": "0",
+                  "EPIC": "211599252",
+                  "Camp": "5",
+                  "PS": "",
+                  "Gaia": "609491185409691264",
+                  "LAMOST": "",
+                  "gmag": "12.369",
+                  "rmag": "12.052",
+                  "imag": "11.219",
+                  "Jmag": "9.910",
+                  "Hmag": "9.338",
+                  "Ksmag": "9.211",
+                  "Kpmag": "11.564",
+                  "Dist": "1231.62",
+                  "Ag": "0.146",
+                  "Ar": "0.107",
+                  "Ai": "0.080",
+                  "AJ": "0.028",
+                  "AH": "0.014",
+                  "AKs": "0.007",
+                  "gMag": "1.771",
+                  "rMag": "1.493",
+                  "iMag": "0.687",
+                  "JMag": "-0.571",
+                  "HMag": "-1.129",
+                  "KsMag": "-1.248",
+                  "SpT": "G9",
+                  "Teff": "4635",
+                  "logg": "2.678",
+                  "[Fe/H]": "0.025",
+                  "Rstar": "9.235",
+                  "Mstar": "1.489",
+                  "2M": "2M",
+                  "_RA": "129.68201",
+                  "_DE": "+14.52966"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table5": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51700183",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "89.165",
+                  "NEA": "NEA",
+                  "EPIC": "211596648",
+                  "Camp": "5",
+                  "GaiaDR3": "609490154617540992",
+                  "2MASS": "08385362+1429423",
+                  "RAJ2000": "129.723396",
+                  "e_RAJ2000": "0.293037",
+                  "DEJ2000": "+14.495091",
+                  "e_DEJ2000": "0.217966",
+                  "Dist": "303.892670",
+                  "e_Dist": "1.513123",
+                  "E_Dist": "1.856933",
+                  "Teff": "5328",
+                  "e_Teff": "156",
+                  "logg": "4.489",
+                  "e_logg": "0.062",
+                  "[Fe/H]": "0.131",
+                  "e_[Fe/H]": "0.217",
+                  "Lstar": "0.555902",
+                  "e_Lstar": "0.042737",
+                  "Rstar": "0.875",
+                  "e_Rstar": "0.055",
+                  "Mstar": "0.854",
+                  "e_Mstar": "0.069",
+                  "Np": "0",
+                  "SimbadName": "Gaia DR3  609490154617540992"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table7": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table2": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table3": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table4": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/param": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table7": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T7_212694315": {
+      "J/AJ/157/169/table3": {
+        "label": "Dattilo2019_AstroNetK2",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/157/169/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/162/259/table1": {
+        "label": "Zink2021_ScalingK2_IV",
+        "camp_col": "CAMP",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/162/259/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/ApJS/247/28/table1": {
+        "label": "HardegreeUllman2020_ScalingK2_I",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 2,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_22470028",
+              "n_rows": 2,
+              "rows": [
+                {
+                  "_r": "104.11",
+                  "Np": "0",
+                  "EPIC": "212694797",
+                  "Camp": "6",
+                  "PS": "",
+                  "Gaia": "3618970852706406016",
+                  "LAMOST": "",
+                  "gmag": "13.437",
+                  "rmag": "13.122",
+                  "imag": "12.987",
+                  "Jmag": "12.176",
+                  "Hmag": "11.909",
+                  "Ksmag": "11.895",
+                  "Kpmag": "13.122",
+                  "Dist": "684.31",
+                  "Ag": "0.077",
+                  "Ar": "0.057",
+                  "Ai": "0.042",
+                  "AJ": "0.015",
+                  "AH": "0.007",
+                  "AKs": "0.004",
+                  "gMag": "4.184",
+                  "rMag": "3.889",
+                  "iMag": "3.770",
+                  "JMag": "2.985",
+                  "HMag": "2.725",
+                  "KsMag": "2.716",
+                  "SpT": "G0",
+                  "Teff": "6063",
+                  "logg": "4.213",
+                  "[Fe/H]": "-0.252",
+                  "Rstar": "1.273",
+                  "Mstar": "0.968",
+                  "2M": "2M",
+                  "_RA": "208.04440",
+                  "_DE": "-08.38883"
+                },
+                {
+                  "_r": "101.62",
+                  "Np": "0",
+                  "EPIC": "212695327",
+                  "Camp": "6",
+                  "PS": "97942080837069689",
+                  "Gaia": "3618970921425883008",
+                  "LAMOST": "",
+                  "gmag": "15.280",
+                  "rmag": "14.458",
+                  "imag": "14.116",
+                  "Jmag": "12.795",
+                  "Hmag": "12.252",
+                  "Ksmag": "12.110",
+                  "Kpmag": "14.465",
+                  "Dist": "447.47",
+                  "Ag": "0.069",
+                  "Ar": "0.051",
+                  "Ai": "0.038",
+                  "AJ": "0.013",
+                  "AH": "0.007",
+                  "AKs": "0.003",
+                  "gMag": "6.957",
+                  "rMag": "6.154",
+                  "iMag": "5.824",
+                  "JMag": "4.528",
+                  "HMag": "3.992",
+                  "KsMag": "3.853",
+                  "SpT": "K4",
+                  "Teff": "4627",
+                  "logg": "4.621",
+                  "[Fe/H]": "-0.282",
+                  "Rstar": "0.881",
+                  "Mstar": "1.191",
+                  "2M": "2M",
+                  "_RA": "208.08370",
+                  "_DE": "-08.37562"
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/ApJS/247/28/table1",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table5": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 2,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51700183",
+              "n_rows": 2,
+              "rows": [
+                {
+                  "_r": "104.113",
+                  "NEA": "NEA",
+                  "EPIC": "212694797",
+                  "Camp": "6",
+                  "GaiaDR3": "3618970852706406016",
+                  "2MASS": "13521065-0823197",
+                  "RAJ2000": "208.044400",
+                  "e_RAJ2000": "0.304689",
+                  "DEJ2000": "-08.388831",
+                  "e_DEJ2000": "0.232574",
+                  "Dist": "664.299316",
+                  "e_Dist": "7.623901",
+                  "E_Dist": "6.030091",
+                  "Teff": "6093",
+                  "e_Teff": "179",
+                  "logg": "4.329",
+                  "e_logg": "0.066",
+                  "[Fe/H]": "-0.321",
+                  "e_[Fe/H]": "0.217",
+                  "Lstar": "1.904228",
+                  "e_Lstar": "0.155703",
+                  "Rstar": "1.226",
+                  "e_Rstar": "0.088",
+                  "Mstar": "1.147",
+                  "e_Mstar": "0.093",
+                  "Np": "0",
+                  "SimbadName": ""
+                },
+                {
+                  "_r": "101.615",
+                  "NEA": "NEA",
+                  "EPIC": "212695327",
+                  "Camp": "6",
+                  "GaiaDR3": "3618970921425883008",
+                  "2MASS": "13522008-0822321",
+                  "RAJ2000": "208.083700",
+                  "e_RAJ2000": "0.608502",
+                  "DEJ2000": "-08.375621",
+                  "e_DEJ2000": "0.474960",
+                  "Dist": "445.043274",
+                  "e_Dist": "5.367493",
+                  "E_Dist": "6.364075",
+                  "Teff": "4551",
+                  "e_Teff": "133",
+                  "logg": "4.428",
+                  "e_logg": "0.070",
+                  "[Fe/H]": "-0.117",
+                  "e_[Fe/H]": "0.217",
+                  "Lstar": "0.298398",
+                  "e_Lstar": "0.023466",
+                  "Rstar": "0.871",
+                  "e_Rstar": "0.062",
+                  "Mstar": "0.734",
+                  "e_Mstar": "0.059",
+                  "Np": "0",
+                  "SimbadName": ""
+                }
+              ]
+            }
+          ]
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table5",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/170/183/table7": {
+        "label": "HardegreeUllman2025_ScalingK2_VIII",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/170/183/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table2": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table2",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table3": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table3",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table4": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table4",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/param": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": null,
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/param",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "J/AJ/158/87/table7": {
+        "label": "Dressing2019_K2_Mdwarf",
+        "camp_col": "Camp",
+        "epic_col": "EPIC",
+        "cone120": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "exact_epic": {
+          "ok": true,
+          "source": "J/AJ/158/87/table7",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    }
+  }
+}

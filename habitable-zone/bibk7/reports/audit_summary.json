@@ -1,0 +1,550 @@
+{
+  "generated_utc": "2026-12-14T04:43:37.099631+00:00",
+  "policy": {
+    "holdout_integrity": "Strictly C5/C6 historical metadata only; ZERO C16/C17/C18 coverage, mission times, data, or candidate reports opened; ZERO other-campaign timing tables; server-side campaign filtering applied to all multi-campaign VizieR surveys.",
+    "network_restrictions": "ZERO arxiv.org, MAST, ExoFOP, or ESA Gaia TAP calls; ZERO flux, photometry series, images/pixels, spectra, RV, or epoch products.",
+    "runtime": "Single-threaded, PYTHONDONTWRITEBYTECODE=1, python3 -B."
+  },
+  "overall_verdict": "ZERO direct C5/C6 planet, single-transit, EB, or citizen-science prior-art hits across all 7 targets (4 sparse + 3 periodic) in all audited public static catalogs and bibliographic indexes.",
+  "gaia_dr3_vpltrans_varisum_tbooc_hits": [],
+  "positive_controls": {
+    "planet_hunters_C5_DPH00019on_unique_epics": 525,
+    "planet_hunters_C6_DPH0001ff3_unique_epics": 817,
+    "zooniverse_exoplanet_explorers_positive_controls": {
+      "211913977": 2,
+      "211945201": 3,
+      "212587672": 2
+    },
+    "vizier_step2_verified_existing_catalogs": 13,
+    "vizier_step2b_schema_gated_tables": 10,
+    "vizier_step3_and_5c_verified_existing_tables": 39
+  },
+  "dismissed_non_astronomy_string_collisions": [
+    {
+      "channel": "Zenodo",
+      "target": "T6_211597295",
+      "query": "TIC 21276947",
+      "record": "zenodo:21276947",
+      "reason": "Unrelated agriculture paper ('Marketing and Transportation Challenges of Tapioca Farmers') whose Zenodo record ID happens to be 21276947."
+    },
+    {
+      "channel": "DataCite",
+      "target": "T7_212694315",
+      "query": "TIC 2558005",
+      "record": "Geoscience Australia Sample Number: 2558005",
+      "reason": "Unrelated geology sample ID."
+    },
+    {
+      "channel": "GitHub",
+      "target": "T2_211949497",
+      "query": "211949497",
+      "record": "mage-ai/mage-ai#1725",
+      "reason": "Unrelated software release PR ('[td] 0.7.63') containing numeric asset ID."
+    },
+    {
+      "channel": "Crossref",
+      "target": "All 7",
+      "query": "EPIC <id>",
+      "record": "Humanities literature titles containing the word 'Epic'",
+      "reason": "Fuzzy text matching on English word 'Epic'; zero matching EPIC numbers."
+    }
+  ],
+  "documented_gaps_vs_nulls": {
+    "vizier_unarchived_historical_papers": [
+      "Pope+2016 (2016MNRAS.461.3399P, K2 C5/C6 candidates & EBs \u2014 not archived in VizieR under J/MNRAS/461/3399)",
+      "Osborn+2016 (2016MNRAS.457.2273O, K2 single transits \u2014 not in VizieR)",
+      "LaCourse & Jacobs 2019 (2019RNAAS...3...29L, K2 single transits \u2014 RNAAS note, not in VizieR)",
+      "Incha+2023 (Visual Survey Group single/duo transits \u2014 not in VizieR)",
+      "Kristiansen+2022 (PASP Visual Survey Group \u2014 not in VizieR)",
+      "Christiansen+2022 (Scaling K2 V \u2014 not in VizieR)",
+      "Adams+2016 (J/AJ/152/47) & Adams+2021 (J/PSJ/2/152) \u2014 not in VizieR",
+      "Heller+2019, del Ser+2020, Mann+2017, Kawahara & Masuda 2019 \u2014 not in VizieR"
+    ],
+    "blocked_public_endpoint": "NASA Exoplanet Archive k2pandc TAP returned HTTP 403 (anti-bot/WAF block; not bypassed).",
+    "intentional_holdout_exclusions": [
+      "K2 C16/C17/C18 catalogs (Yu+2018 J/AJ/156/78, Crossfield+2018 J/ApJS/239/5, de Leon+2021 J/MNRAS/508/195, Zink+2021 table2 coverage, Zinn+2022 J/ApJ/926/191, Dholakia+2020 J/AJ/159/187, Castro-Gonzalez+2020/2022 K2-OjOS, Rampalli+2021, Santoni Zenodo 25024946)",
+      "Multi-campaign VizieR subtables lacking a server-side campaign filter column (J/ApJS/247/28/table3, J/AJ/159/211/table2, etc.)",
+      "TESS/other-mission TCE timing tables (ExoMiner++ J/AJ/170/287; Prsa+2022 queried strictly without BJD0/timing columns)",
+      "12 Planet Hunters Talk C16/C17/C18/overlap threads (incl. DPH0001l71, DPH0001ici, DPH0001l84, DPH0001ien) + 47 non-C5/C6 campaign threads"
+    ],
+    "parent_delegated_channels": "arxiv.org (rate limit), MAST, ExoFOP, ESA Gaia TAP (including Gaia DR4), plus unindexed private forums."
+  },
+  "targets": [
+    {
+      "key": "T1_211950843",
+      "group": "sparse",
+      "campaign": "C5",
+      "epic": "211950843",
+      "tic": "332025168",
+      "gaia_dr3": "660713652576989184",
+      "twomass": "2MASS J08494627+1929078",
+      "allwise": "AllWISE J084946.28+192907.2",
+      "ucac4": "UCAC4 548-046572",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "simbad_aliases": [],
+      "simbad_non_reserved_refs": [],
+      "ra_deg": 132.442913,
+      "dec_deg": 19.485248,
+      "signal": "C5 single BKJD 2309.1786911, D=3.08 h, P=73-92 d",
+      "gaia_dr3_static": {
+        "Gmag": "15.673533",
+        "BP_RP": "2.351032",
+        "Plx_mas": "7.2861",
+        "dist_pc_approx": 137.2,
+        "pmRA": "27.930",
+        "pmDE": "-65.716",
+        "RUWE": "1.061",
+        "IPDfmp": "0",
+        "VarFlag": "NOT_AVAILABLE",
+        "NSS": "0",
+        "Teff_gspphot": "3553.3"
+      },
+      "tic82": {
+        "Tmag": "14.539",
+        "Kmag": "12.302",
+        "Teff": "3522.0",
+        "Rad_Rsun": "0.353",
+        "Mass_Msun": "0.338",
+        "Rcont": "0.0114"
+      },
+      "neighbors_30arcsec": [
+        {
+          "source_id": "660713652576988672",
+          "sep_arcsec": 10.53,
+          "Gmag": 18.71,
+          "dG": 3.04,
+          "Plx": 0.99,
+          "dPlx": 6.3,
+          "dPM_masyr": 63.25,
+          "RUWE": "0.940",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        }
+      ],
+      "comoving_60arcsec": [],
+      "direct_prior_art_conflict": false,
+      "explicit_k2_null_receipts": [
+        "Zink+2020 (C5): Np=0, CDPP10=749.527 ppm"
+      ],
+      "rotation_and_variability_notes": [],
+      "cluster_membership": "Field M-dwarf (0 hits in Cantat-Gaudin+18/20, Hunt & Reffert 2023, Rebull+17, Douglas+17/19)",
+      "multiplicity_flags": "None (RUWE <= 1.09, IPDfmp=0, NSS=0, 0 hits in El-Badry+21/Kervella+22/WDS/Ziegler+18/Matson+18/Stauffer+18, 0 co-moving Gaia companions <=60\")"
+    },
+    {
+      "key": "T2_211949497",
+      "group": "sparse",
+      "campaign": "C5",
+      "epic": "211949497",
+      "tic": "184896289",
+      "gaia_dr3": "661134662450932736",
+      "twomass": "2MASS J08441192+1927544",
+      "allwise": "AllWISE J084411.92+192754.5",
+      "ucac4": "UCAC4 548-046337",
+      "simbad_main_id": "UCAC4 548-046337",
+      "simbad_otype": "*",
+      "simbad_aliases": [
+        "2MASS J08441192+1927544",
+        "AP J08441192+1927544",
+        "Gaia DR3 661134662450932736",
+        "UCAC4 548-046337"
+      ],
+      "simbad_non_reserved_refs": [
+        {
+          "bibcode": "2022ApJS..259...35A",
+          "title": "The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar, and APOGEE-2 Data."
+        },
+        {
+          "bibcode": "2022AJ....163..152S",
+          "title": "APOGEE Net: An Expanded Spectral Model of Both Low-mass and High-mass Stars."
+        }
+      ],
+      "ra_deg": 131.049682,
+      "dec_deg": 19.465125,
+      "signal": "C5 duo BKJD 2308.7767449 & 2364.7031797, P=55.92643476 d",
+      "gaia_dr3_static": {
+        "Gmag": "15.590894",
+        "BP_RP": "2.570437",
+        "Plx_mas": "6.2027",
+        "dist_pc_approx": 161.2,
+        "pmRA": "-3.785",
+        "pmDE": "-3.858",
+        "RUWE": "1.086",
+        "IPDfmp": "0",
+        "VarFlag": "NOT_AVAILABLE",
+        "NSS": "0",
+        "Teff_gspphot": "3557.6"
+      },
+      "tic82": {
+        "Tmag": "14.382",
+        "Kmag": "12.000",
+        "Teff": "3396.0",
+        "Rad_Rsun": "0.446",
+        "Mass_Msun": "0.442",
+        "Rcont": "0.0872"
+      },
+      "neighbors_30arcsec": [
+        {
+          "source_id": "661134662450932992",
+          "sep_arcsec": 19.13,
+          "Gmag": 15.42,
+          "dG": -0.17,
+          "Plx": 0.93,
+          "dPlx": 5.27,
+          "dPM_masyr": 10.53,
+          "RUWE": "1.044",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        }
+      ],
+      "comoving_60arcsec": [],
+      "direct_prior_art_conflict": false,
+      "explicit_k2_null_receipts": [
+        "Zink+2020 (C5): Np=0, CDPP10=495.980 ppm",
+        "Hardegree-Ullman+2025 (C5): Np=0, Teff=3374 K, Rstar=0.452 Rsun, Mstar=0.446 Msun"
+      ],
+      "rotation_and_variability_notes": [],
+      "cluster_membership": "Field M-dwarf (0 hits in Cantat-Gaudin+18/20, Hunt & Reffert 2023, Rebull+17, Douglas+17/19)",
+      "multiplicity_flags": "None (RUWE <= 1.09, IPDfmp=0, NSS=0, 0 hits in El-Badry+21/Kervella+22/WDS/Ziegler+18/Matson+18/Stauffer+18, 0 co-moving Gaia companions <=60\")"
+    },
+    {
+      "key": "T3_212456147",
+      "group": "sparse",
+      "campaign": "C6",
+      "epic": "212456147",
+      "tic": "422287868",
+      "gaia_dr3": "3609749626641339008",
+      "twomass": "2MASS J13304840-1340100",
+      "allwise": "AllWISE J133048.41-134010.9",
+      "ucac4": null,
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "simbad_aliases": [],
+      "simbad_non_reserved_refs": [],
+      "ra_deg": 202.701732,
+      "dec_deg": -13.669814,
+      "signal": "C6 duo BKJD 2387.5078960 & 2450.4838814, P=31.48799268 d or 62.97598536 d",
+      "gaia_dr3_static": {
+        "Gmag": "16.646160",
+        "BP_RP": "2.604168",
+        "Plx_mas": "8.9004",
+        "dist_pc_approx": 112.4,
+        "pmRA": "-0.501",
+        "pmDE": "-68.470",
+        "RUWE": "1.036",
+        "IPDfmp": "0",
+        "VarFlag": "NOT_AVAILABLE",
+        "NSS": "0",
+        "Teff_gspphot": "3315.3"
+      },
+      "tic82": {
+        "Tmag": "15.437",
+        "Kmag": "13.031",
+        "Teff": "3374.0",
+        "Rad_Rsun": "0.233",
+        "Mass_Msun": "0.203",
+        "Rcont": "0.0085"
+      },
+      "neighbors_30arcsec": [
+        {
+          "source_id": "3609749656705902976",
+          "sep_arcsec": 28.01,
+          "Gmag": 20.2,
+          "dG": 3.56,
+          "Plx": -0.83,
+          "dPlx": 9.73,
+          "dPM_masyr": 67.0,
+          "RUWE": "0.944",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        }
+      ],
+      "comoving_60arcsec": [],
+      "direct_prior_art_conflict": false,
+      "explicit_k2_null_receipts": [],
+      "rotation_and_variability_notes": [],
+      "cluster_membership": "Field M-dwarf (0 hits in Cantat-Gaudin+18/20, Hunt & Reffert 2023, Rebull+17, Douglas+17/19)",
+      "multiplicity_flags": "None (RUWE <= 1.09, IPDfmp=0, NSS=0, 0 hits in El-Badry+21/Kervella+22/WDS/Ziegler+18/Matson+18/Stauffer+18, 0 co-moving Gaia companions <=60\")"
+    },
+    {
+      "key": "T4_212552611",
+      "group": "sparse",
+      "campaign": "C6",
+      "epic": "212552611",
+      "tic": "196686913",
+      "gaia_dr3": "3611361476327255168",
+      "twomass": "2MASS J13315109-1137029",
+      "allwise": "AllWISE J133151.05-113702.3",
+      "ucac4": null,
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "simbad_aliases": [],
+      "simbad_non_reserved_refs": [],
+      "ra_deg": 202.962622,
+      "dec_deg": -11.617243,
+      "signal": "C6 duo BKJD 2408.7518899 & 2461.7222813, P=52.97039132 d",
+      "gaia_dr3_static": {
+        "Gmag": "16.182947",
+        "BP_RP": "2.360374",
+        "Plx_mas": "6.5194",
+        "dist_pc_approx": 153.4,
+        "pmRA": "-62.969",
+        "pmDE": "53.167",
+        "RUWE": "1.000",
+        "IPDfmp": "0",
+        "VarFlag": "NOT_AVAILABLE",
+        "NSS": "0",
+        "Teff_gspphot": "3547.3"
+      },
+      "tic82": {
+        "Tmag": "15.059",
+        "Kmag": "12.802",
+        "Teff": "3520.0",
+        "Rad_Rsun": "0.326",
+        "Mass_Msun": "0.306",
+        "Rcont": "0.0370"
+      },
+      "neighbors_30arcsec": [
+        {
+          "source_id": "3610610853483481984",
+          "sep_arcsec": 24.51,
+          "Gmag": 17.85,
+          "dG": 1.67,
+          "Plx": 2.26,
+          "dPlx": 4.26,
+          "dPM_masyr": 75.89,
+          "RUWE": "0.976",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        }
+      ],
+      "comoving_60arcsec": [],
+      "direct_prior_art_conflict": false,
+      "explicit_k2_null_receipts": [],
+      "rotation_and_variability_notes": [],
+      "cluster_membership": "Field M-dwarf (0 hits in Cantat-Gaudin+18/20, Hunt & Reffert 2023, Rebull+17, Douglas+17/19)",
+      "multiplicity_flags": "None (RUWE <= 1.09, IPDfmp=0, NSS=0, 0 hits in El-Badry+21/Kervella+22/WDS/Ziegler+18/Matson+18/Stauffer+18, 0 co-moving Gaia companions <=60\")"
+    },
+    {
+      "key": "T5_211894013",
+      "group": "periodic",
+      "campaign": "C5",
+      "epic": "211894013",
+      "tic": "178246688",
+      "gaia_dr3": "662620102661084032",
+      "twomass": "2MASS J08314103+1838190",
+      "allwise": "AllWISE J083140.99+183818.1",
+      "ucac4": null,
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "simbad_aliases": [],
+      "simbad_non_reserved_refs": [],
+      "ra_deg": 127.920746,
+      "dec_deg": 18.638243,
+      "signal": "C5 periodic P=24.10626504 d, T0=2318.993827 (alt P=24.74630987 d, T0=2307.875742)",
+      "gaia_dr3_static": {
+        "Gmag": "15.950627",
+        "BP_RP": "2.718044",
+        "Plx_mas": "6.4358",
+        "dist_pc_approx": 155.4,
+        "pmRA": "-46.764",
+        "pmDE": "-86.047",
+        "RUWE": "1.012",
+        "IPDfmp": "0",
+        "VarFlag": "NOT_AVAILABLE",
+        "NSS": "0",
+        "Teff_gspphot": "3478.6"
+      },
+      "tic82": {
+        "Tmag": "14.691",
+        "Kmag": "12.178",
+        "Teff": "3321.0",
+        "Rad_Rsun": "0.413",
+        "Mass_Msun": "0.406",
+        "Rcont": "0.0552"
+      },
+      "neighbors_30arcsec": [
+        {
+          "source_id": "662620102661083264",
+          "sep_arcsec": 21.27,
+          "Gmag": 16.14,
+          "dG": 0.19,
+          "Plx": 0.45,
+          "dPlx": 5.99,
+          "dPM_masyr": 92.37,
+          "RUWE": "0.986",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        },
+        {
+          "source_id": "662620098363809280",
+          "sep_arcsec": 26.28,
+          "Gmag": 20.62,
+          "dG": 4.67,
+          "Plx": 0.21,
+          "dPlx": 6.23,
+          "dPM_masyr": 93.05,
+          "RUWE": "0.998",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        },
+        {
+          "source_id": "662620098363812608",
+          "sep_arcsec": 27.35,
+          "Gmag": 18.5,
+          "dG": 2.55,
+          "Plx": 0.03,
+          "dPlx": 6.41,
+          "dPM_masyr": 89.41,
+          "RUWE": "1.104",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        }
+      ],
+      "comoving_60arcsec": [],
+      "direct_prior_art_conflict": false,
+      "explicit_k2_null_receipts": [
+        "Zink+2020 (C5): Np=0, CDPP10=727.381 ppm"
+      ],
+      "rotation_and_variability_notes": [],
+      "cluster_membership": "Field M-dwarf (0 hits in Cantat-Gaudin+18/20, Hunt & Reffert 2023, Rebull+17, Douglas+17/19)",
+      "multiplicity_flags": "None (RUWE <= 1.09, IPDfmp=0, NSS=0, 0 hits in El-Badry+21/Kervella+22/WDS/Ziegler+18/Matson+18/Stauffer+18, 0 co-moving Gaia companions <=60\")"
+    },
+    {
+      "key": "T6_211597295",
+      "group": "periodic",
+      "campaign": "C5",
+      "epic": "211597295",
+      "tic": "21276947",
+      "gaia_dr3": "609490360775971712",
+      "twomass": "2MASS J08384795+1430136",
+      "allwise": "AllWISE J083847.91+143014.3",
+      "ucac4": "UCAC4 523-048977",
+      "simbad_main_id": "UCAC4 523-048977",
+      "simbad_otype": "PM*",
+      "simbad_aliases": [
+        "2MASS J08384795+1430136",
+        "AP J08384795+1430136",
+        "Gaia DR3 609490360775971712",
+        "UCAC4 523-048977",
+        "WISE J083847.91+143014.4"
+      ],
+      "simbad_non_reserved_refs": [
+        {
+          "bibcode": "2022ApJS..259...35A",
+          "title": "The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar, and APOGEE-2 Data."
+        },
+        {
+          "bibcode": "2022AJ....163..152S",
+          "title": "APOGEE Net: An Expanded Spectral Model of Both Low-mass and High-mass Stars."
+        }
+      ],
+      "ra_deg": 129.699556,
+      "dec_deg": 14.504077,
+      "signal": "C5 periodic P=29.44992943 d, T0=2322.002102",
+      "gaia_dr3_static": {
+        "Gmag": "15.533673",
+        "BP_RP": "2.339619",
+        "Plx_mas": "8.6687",
+        "dist_pc_approx": 115.4,
+        "pmRA": "-48.317",
+        "pmDE": "53.045",
+        "RUWE": "1.052",
+        "IPDfmp": "0",
+        "VarFlag": "NOT_AVAILABLE",
+        "NSS": "0",
+        "Teff_gspphot": "3596.9"
+      },
+      "tic82": {
+        "Tmag": "14.417",
+        "Kmag": "12.171",
+        "Teff": "3535.0",
+        "Rad_Rsun": "0.331",
+        "Mass_Msun": "0.312",
+        "Rcont": "0.0009"
+      },
+      "neighbors_30arcsec": [],
+      "comoving_60arcsec": [],
+      "direct_prior_art_conflict": false,
+      "explicit_k2_null_receipts": [
+        "Zink+2020 (C5): Np=0, CDPP10=516.427 ppm"
+      ],
+      "rotation_and_variability_notes": [],
+      "cluster_membership": "Field M-dwarf (0 hits in Cantat-Gaudin+18/20, Hunt & Reffert 2023, Rebull+17, Douglas+17/19)",
+      "multiplicity_flags": "None (RUWE <= 1.09, IPDfmp=0, NSS=0, 0 hits in El-Badry+21/Kervella+22/WDS/Ziegler+18/Matson+18/Stauffer+18, 0 co-moving Gaia companions <=60\")"
+    },
+    {
+      "key": "T7_212694315",
+      "group": "periodic",
+      "campaign": "C6",
+      "epic": "212694315",
+      "tic": "2558005",
+      "gaia_dr3": "3618970577828498048",
+      "twomass": "2MASS J13521709-0824026",
+      "allwise": "AllWISE J135217.05-082403.0",
+      "ucac4": "UCAC4 408-059090",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "simbad_aliases": [],
+      "simbad_non_reserved_refs": [],
+      "ra_deg": 208.070974,
+      "dec_deg": -8.400884,
+      "signal": "C6 periodic P=36.50392363 d, T0=2389.913510",
+      "gaia_dr3_static": {
+        "Gmag": "15.812145",
+        "BP_RP": "2.547543",
+        "Plx_mas": "6.9484",
+        "dist_pc_approx": 143.9,
+        "pmRA": "-54.502",
+        "pmDE": "-26.732",
+        "RUWE": "1.050",
+        "IPDfmp": "0",
+        "VarFlag": "NOT_AVAILABLE",
+        "NSS": "0",
+        "Teff_gspphot": ""
+      },
+      "tic82": {
+        "Tmag": "14.605",
+        "Kmag": "12.217",
+        "Teff": "3402.0",
+        "Rad_Rsun": "0.379",
+        "Mass_Msun": "0.367",
+        "Rcont": "0.0091"
+      },
+      "neighbors_30arcsec": [
+        {
+          "source_id": "3618970577828498176",
+          "sep_arcsec": 8.89,
+          "Gmag": 18.81,
+          "dG": 2.99,
+          "Plx": 0.79,
+          "dPlx": 6.16,
+          "dPM_masyr": 56.68,
+          "RUWE": "1.001",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        },
+        {
+          "source_id": "3618970783986293632",
+          "sep_arcsec": 26.02,
+          "Gmag": 20.09,
+          "dG": 4.28,
+          "Plx": 0.64,
+          "dPlx": 6.31,
+          "dPM_masyr": 49.24,
+          "RUWE": "1.086",
+          "VarFlag": "NOT_AVAILABLE",
+          "NSS": "0"
+        }
+      ],
+      "comoving_60arcsec": [],
+      "direct_prior_art_conflict": false,
+      "explicit_k2_null_receipts": [],
+      "rotation_and_variability_notes": [
+        "Reinhold & Hekker (2020) C6: Prot=22.59+/-2.80 d, HPeak=0.40, Rvar=0.66%"
+      ],
+      "cluster_membership": "Field M-dwarf (0 hits in Cantat-Gaudin+18/20, Hunt & Reffert 2023, Rebull+17, Douglas+17/19)",
+      "multiplicity_flags": "None (RUWE <= 1.09, IPDfmp=0, NSS=0, 0 hits in El-Badry+21/Kervella+22/WDS/Ziegler+18/Matson+18/Stauffer+18, 0 co-moving Gaia companions <=60\")"
+    }
+  ]
+}

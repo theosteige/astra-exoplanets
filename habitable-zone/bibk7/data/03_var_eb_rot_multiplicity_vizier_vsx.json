@@ -1,0 +1,1920 @@
+{
+  "generated_utc": "2026-12-14T04:30:22.131680+00:00",
+  "policy": "Strictly C5/C6-only holdout-blind; zero ESA Gaia TAP, zero RV/spectra/epochs; server-side campaign filtering",
+  "readme_gate": {
+    "Ilin2021_K2flares": {
+      "root": "J/A+A/645/A42",
+      "source": "J/A+A/645/A42/flares",
+      "ok": true,
+      "tables": [
+        "J/A+A/645/A42",
+        "J/A+A/645/A42/stars",
+        "J/A+A/645/A42/flares",
+        "J/A+A/645/A42/ffds"
+      ],
+      "mentions_c16_18": false,
+      "camp_cols": [
+        [
+          "Campaign",
+          "K2 observing campaign"
+        ]
+      ]
+    },
+    "Douglas2019_Praesepe": {
+      "root": "J/ApJ/879/100",
+      "source": "J/ApJ/879/100",
+      "ok": true,
+      "tables": [
+        "J/ApJ/879/100",
+        "J/ApJ/879/100/table3",
+        "J/ApJ/879/100/table2",
+        "J/ApJ/879/100/table4"
+      ],
+      "mentions_c16_18": false,
+      "camp_cols": []
+    },
+    "GodoyRivera2021_OC": {
+      "root": "J/ApJS/257/46",
+      "source": "J/ApJS/257/46",
+      "ok": true,
+      "tables": [
+        "J/ApJS/257/46",
+        "J/ApJS/257/46/tablec1",
+        "J/ApJS/257/46/tablef1",
+        "J/ApJS/257/46/tableg1"
+      ],
+      "mentions_c16_18": false,
+      "camp_cols": []
+    },
+    "Long2023_rot": {
+      "root": "J/ApJS/268/30",
+      "source": "J/ApJS/268/30",
+      "ok": true,
+      "tables": [
+        "J/ApJS/268/30",
+        "J/ApJS/268/30/clusters",
+        "J/ApJS/268/30/table5"
+      ],
+      "mentions_c16_18": false,
+      "camp_cols": []
+    },
+    "HardegreeUllman2023_bin": {
+      "root": "J/AJ/165/267",
+      "source": "J/AJ/165/267/table1",
+      "ok": true,
+      "tables": [
+        "J/AJ/165/267",
+        "J/AJ/165/267/table1",
+        "J/AJ/165/267/table2",
+        "J/AJ/165/267/table3",
+        "J/AJ/165/267/table4",
+        "J/AJ/165/267/table5",
+        "J/AJ/165/267/table6"
+      ],
+      "mentions_c16_18": false,
+      "camp_cols": []
+    },
+    "Pancino2026_binMS": {
+      "root": "J/A+A/711/A67",
+      "source": "J/A+A/711/A67",
+      "ok": true,
+      "tables": [
+        "J/A+A/711/A67",
+        "J/A+A/711/A67/table1",
+        "J/A+A/711/A67/table2",
+        "J/A+A/711/A67/tabled1",
+        "J/A+A/711/A67/tabled2"
+      ],
+      "mentions_c16_18": false,
+      "camp_cols": []
+    }
+  },
+  "skipped_for_holdout_integrity": {},
+  "targets": {
+    "T1_211950843": {
+      "aavso_vsx_live_300arcsec": {
+        "ok": true,
+        "n_objects": 2,
+        "objects": [
+          {
+            "Name": "Gaia DR3 660716504435273984",
+            "OID": "3905744",
+            "VariabilityType": "ROT",
+            "Period": "2.43951",
+            "MaxMag": "18.57 G",
+            "MinMag": "18.73 G",
+            "RA2000": "132.39777",
+            "Declination2000": "19.51218"
+          },
+          {
+            "Name": "Gaia DR3 660710796422386304",
+            "OID": "3905806",
+            "VariabilityType": "ROT",
+            "Period": null,
+            "MaxMag": "16.43 G",
+            "MinMag": "16.46 G",
+            "RA2000": "132.40146",
+            "Declination2000": "19.42432"
+          }
+        ]
+      },
+      "vizier_var_eb_gaia_rot_mult": {
+        "VSX_vizier": {
+          "ok": true,
+          "source": "B/vsx/vsx",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GCVS": {
+          "ok": true,
+          "source": "B/gcvs/gcvs_cat",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ASASSN_var": {
+          "ok": true,
+          "source": "II/366/catv2021",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Chen2020": {
+          "ok": true,
+          "source": "J/ApJS/249/18/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ATLAS_Heinze2018": {
+          "ok": true,
+          "source": "J/AJ/156/241/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CRTS_var": {
+          "ok": true,
+          "source": "J/ApJS/213/9/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Arevalo2026": {
+          "ok": true,
+          "source": "J/A+A/705/A247",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_EB_I358": {
+          "ok": true,
+          "source": "I/358/veb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_VarClass_I358": {
+          "ok": true,
+          "source": "I/358/vclassre",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_RotMod_I358": {
+          "ok": true,
+          "source": "I/358/vrm",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_PlanTrans_I358": {
+          "ok": true,
+          "source": "I/358/vpt",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_ShortTime_I358": {
+          "ok": true,
+          "source": "I/358/vst",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_astro_I357": {
+          "ok": true,
+          "source": "I/357/tboastro",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_eb_I357": {
+          "ok": true,
+          "source": "I/357/tboeb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc7_I357": {
+          "ok": true,
+          "source": "I/357/acc7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc9_I357": {
+          "ok": true,
+          "source": "I/357/acc9",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_vimfl_I357": {
+          "ok": true,
+          "source": "I/357/vimfl",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Prsa2022_TESS_EB_notiming": {
+          "ok": true,
+          "source": "J/ApJS/258/16/tess-ebs",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2015_K2var": {
+          "ok": true,
+          "source": "J/A+A/579/A19",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2016_K2var": {
+          "ok": true,
+          "source": "J/MNRAS/456/2260",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ReinholdHekker2020_C5": {
+          "ok": true,
+          "source": "J/A+A/635/A43/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2018_OC": {
+          "ok": true,
+          "source": "J/A+A/618/A93",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2020_OC": {
+          "ok": true,
+          "source": "J/A+A/640/A1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HuntReffert2023_OC": {
+          "ok": true,
+          "source": "J/A+A/673/A114",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ElBadry2021_widebin": {
+          "ok": true,
+          "source": "J/MNRAS/506/2269",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kervella2022_CPM": {
+          "ok": true,
+          "source": "J/A+A/657/A7/tablea3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "WDS_doubles": {
+          "ok": true,
+          "source": "B/wds/wds",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ziegler2018_RoboAO_K2": {
+          "ok": true,
+          "source": "J/AJ/156/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Matson2018_Speckle_K2": {
+          "ok": true,
+          "source": "J/AJ/155/161",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rebull2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/839/92",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/842/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Stauffer2018_young_bin_M": {
+          "ok": true,
+          "source": "J/AJ/156/275",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ilin2021_K2flares": {
+          "ok": true,
+          "source": "J/A+A/645/A42/flares",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2019_Praesepe": {
+          "ok": true,
+          "source": "J/ApJ/879/100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GodoyRivera2021_OC": {
+          "ok": true,
+          "source": "J/ApJS/257/46",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Long2023_rot": {
+          "ok": true,
+          "source": "J/ApJS/268/30",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HardegreeUllman2023_bin": {
+          "ok": true,
+          "source": "J/AJ/165/267/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Pancino2026_binMS": {
+          "ok": true,
+          "source": "J/A+A/711/A67",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T2_211949497": {
+      "aavso_vsx_live_300arcsec": {
+        "ok": true,
+        "n_objects": 1,
+        "objects": [
+          {
+            "Name": "NSV 4222",
+            "OID": "42846",
+            "VariabilityType": "S",
+            "Period": null,
+            "MaxMag": "11.2 p",
+            "MinMag": "11.8 p",
+            "RA2000": "131.12400",
+            "Declination2000": "19.46761"
+          }
+        ]
+      },
+      "vizier_var_eb_gaia_rot_mult": {
+        "VSX_vizier": {
+          "ok": true,
+          "source": "B/vsx/vsx",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_102027",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "252.38",
+                  "OID": "42846",
+                  "Name": "NSV 4222",
+                  "V": "1",
+                  "RAJ2000": "131.12399",
+                  "DEJ2000": "19.46761",
+                  "Type": "S",
+                  "l_max": "",
+                  "max": "11.200",
+                  "u_max": "",
+                  "n_max": "pg",
+                  "f_min": "",
+                  "l_min": "",
+                  "min": "11.800",
+                  "u_min": "",
+                  "n_min": "pg",
+                  "l_Period": "",
+                  "Period": "",
+                  "u_Period": "",
+                  "Sp": "F"
+                }
+              ]
+            }
+          ]
+        },
+        "GCVS": {
+          "ok": true,
+          "source": "B/gcvs/gcvs_cat",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ASASSN_var": {
+          "ok": true,
+          "source": "II/366/catv2021",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Chen2020": {
+          "ok": true,
+          "source": "J/ApJS/249/18/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ATLAS_Heinze2018": {
+          "ok": true,
+          "source": "J/AJ/156/241/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CRTS_var": {
+          "ok": true,
+          "source": "J/ApJS/213/9/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Arevalo2026": {
+          "ok": true,
+          "source": "J/A+A/705/A247",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_EB_I358": {
+          "ok": true,
+          "source": "I/358/veb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_VarClass_I358": {
+          "ok": true,
+          "source": "I/358/vclassre",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_RotMod_I358": {
+          "ok": true,
+          "source": "I/358/vrm",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_PlanTrans_I358": {
+          "ok": true,
+          "source": "I/358/vpt",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_ShortTime_I358": {
+          "ok": true,
+          "source": "I/358/vst",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_astro_I357": {
+          "ok": true,
+          "source": "I/357/tboastro",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_eb_I357": {
+          "ok": true,
+          "source": "I/357/tboeb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc7_I357": {
+          "ok": true,
+          "source": "I/357/acc7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc9_I357": {
+          "ok": true,
+          "source": "I/357/acc9",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_vimfl_I357": {
+          "ok": true,
+          "source": "I/357/vimfl",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Prsa2022_TESS_EB_notiming": {
+          "ok": true,
+          "source": "J/ApJS/258/16/tess-ebs",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2015_K2var": {
+          "ok": true,
+          "source": "J/A+A/579/A19",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2016_K2var": {
+          "ok": true,
+          "source": "J/MNRAS/456/2260",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ReinholdHekker2020_C5": {
+          "ok": true,
+          "source": "J/A+A/635/A43/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2018_OC": {
+          "ok": true,
+          "source": "J/A+A/618/A93",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2020_OC": {
+          "ok": true,
+          "source": "J/A+A/640/A1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HuntReffert2023_OC": {
+          "ok": true,
+          "source": "J/A+A/673/A114",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ElBadry2021_widebin": {
+          "ok": true,
+          "source": "J/MNRAS/506/2269",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kervella2022_CPM": {
+          "ok": true,
+          "source": "J/A+A/657/A7/tablea3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "WDS_doubles": {
+          "ok": true,
+          "source": "B/wds/wds",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ziegler2018_RoboAO_K2": {
+          "ok": true,
+          "source": "J/AJ/156/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Matson2018_Speckle_K2": {
+          "ok": true,
+          "source": "J/AJ/155/161",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rebull2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/839/92",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/842/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Stauffer2018_young_bin_M": {
+          "ok": true,
+          "source": "J/AJ/156/275",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ilin2021_K2flares": {
+          "ok": true,
+          "source": "J/A+A/645/A42/flares",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2019_Praesepe": {
+          "ok": true,
+          "source": "J/ApJ/879/100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GodoyRivera2021_OC": {
+          "ok": true,
+          "source": "J/ApJS/257/46",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Long2023_rot": {
+          "ok": true,
+          "source": "J/ApJS/268/30",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HardegreeUllman2023_bin": {
+          "ok": true,
+          "source": "J/AJ/165/267/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Pancino2026_binMS": {
+          "ok": true,
+          "source": "J/A+A/711/A67",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T3_212456147": {
+      "aavso_vsx_live_300arcsec": {
+        "ok": true,
+        "n_objects": 0,
+        "objects": []
+      },
+      "vizier_var_eb_gaia_rot_mult": {
+        "VSX_vizier": {
+          "ok": true,
+          "source": "B/vsx/vsx",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GCVS": {
+          "ok": true,
+          "source": "B/gcvs/gcvs_cat",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ASASSN_var": {
+          "ok": true,
+          "source": "II/366/catv2021",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Chen2020": {
+          "ok": true,
+          "source": "J/ApJS/249/18/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ATLAS_Heinze2018": {
+          "ok": true,
+          "source": "J/AJ/156/241/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CRTS_var": {
+          "ok": true,
+          "source": "J/ApJS/213/9/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Arevalo2026": {
+          "ok": true,
+          "source": "J/A+A/705/A247",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_EB_I358": {
+          "ok": true,
+          "source": "I/358/veb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_VarClass_I358": {
+          "ok": true,
+          "source": "I/358/vclassre",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_RotMod_I358": {
+          "ok": true,
+          "source": "I/358/vrm",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_PlanTrans_I358": {
+          "ok": true,
+          "source": "I/358/vpt",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_ShortTime_I358": {
+          "ok": true,
+          "source": "I/358/vst",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_astro_I357": {
+          "ok": true,
+          "source": "I/357/tboastro",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_eb_I357": {
+          "ok": true,
+          "source": "I/357/tboeb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc7_I357": {
+          "ok": true,
+          "source": "I/357/acc7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc9_I357": {
+          "ok": true,
+          "source": "I/357/acc9",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_vimfl_I357": {
+          "ok": true,
+          "source": "I/357/vimfl",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Prsa2022_TESS_EB_notiming": {
+          "ok": true,
+          "source": "J/ApJS/258/16/tess-ebs",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2015_K2var": {
+          "ok": true,
+          "source": "J/A+A/579/A19",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2016_K2var": {
+          "ok": true,
+          "source": "J/MNRAS/456/2260",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ReinholdHekker2020_C6": {
+          "ok": true,
+          "source": "J/A+A/635/A43/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2018_OC": {
+          "ok": true,
+          "source": "J/A+A/618/A93",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2020_OC": {
+          "ok": true,
+          "source": "J/A+A/640/A1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HuntReffert2023_OC": {
+          "ok": true,
+          "source": "J/A+A/673/A114",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ElBadry2021_widebin": {
+          "ok": true,
+          "source": "J/MNRAS/506/2269",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kervella2022_CPM": {
+          "ok": true,
+          "source": "J/A+A/657/A7/tablea3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "WDS_doubles": {
+          "ok": true,
+          "source": "B/wds/wds",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ziegler2018_RoboAO_K2": {
+          "ok": true,
+          "source": "J/AJ/156/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Matson2018_Speckle_K2": {
+          "ok": true,
+          "source": "J/AJ/155/161",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ilin2021_K2flares": {
+          "ok": true,
+          "source": "J/A+A/645/A42/flares",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2019_Praesepe": {
+          "ok": true,
+          "source": "J/ApJ/879/100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GodoyRivera2021_OC": {
+          "ok": true,
+          "source": "J/ApJS/257/46",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Long2023_rot": {
+          "ok": true,
+          "source": "J/ApJS/268/30",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HardegreeUllman2023_bin": {
+          "ok": true,
+          "source": "J/AJ/165/267/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Pancino2026_binMS": {
+          "ok": true,
+          "source": "J/A+A/711/A67",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T4_212552611": {
+      "aavso_vsx_live_300arcsec": {
+        "ok": true,
+        "n_objects": 0,
+        "objects": []
+      },
+      "vizier_var_eb_gaia_rot_mult": {
+        "VSX_vizier": {
+          "ok": true,
+          "source": "B/vsx/vsx",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GCVS": {
+          "ok": true,
+          "source": "B/gcvs/gcvs_cat",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ASASSN_var": {
+          "ok": true,
+          "source": "II/366/catv2021",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Chen2020": {
+          "ok": true,
+          "source": "J/ApJS/249/18/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ATLAS_Heinze2018": {
+          "ok": true,
+          "source": "J/AJ/156/241/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CRTS_var": {
+          "ok": true,
+          "source": "J/ApJS/213/9/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Arevalo2026": {
+          "ok": true,
+          "source": "J/A+A/705/A247",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_EB_I358": {
+          "ok": true,
+          "source": "I/358/veb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_VarClass_I358": {
+          "ok": true,
+          "source": "I/358/vclassre",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_RotMod_I358": {
+          "ok": true,
+          "source": "I/358/vrm",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_PlanTrans_I358": {
+          "ok": true,
+          "source": "I/358/vpt",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_ShortTime_I358": {
+          "ok": true,
+          "source": "I/358/vst",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_astro_I357": {
+          "ok": true,
+          "source": "I/357/tboastro",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_eb_I357": {
+          "ok": true,
+          "source": "I/357/tboeb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc7_I357": {
+          "ok": true,
+          "source": "I/357/acc7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc9_I357": {
+          "ok": true,
+          "source": "I/357/acc9",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_vimfl_I357": {
+          "ok": true,
+          "source": "I/357/vimfl",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Prsa2022_TESS_EB_notiming": {
+          "ok": true,
+          "source": "J/ApJS/258/16/tess-ebs",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2015_K2var": {
+          "ok": true,
+          "source": "J/A+A/579/A19",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2016_K2var": {
+          "ok": true,
+          "source": "J/MNRAS/456/2260",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ReinholdHekker2020_C6": {
+          "ok": true,
+          "source": "J/A+A/635/A43/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2018_OC": {
+          "ok": true,
+          "source": "J/A+A/618/A93",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2020_OC": {
+          "ok": true,
+          "source": "J/A+A/640/A1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HuntReffert2023_OC": {
+          "ok": true,
+          "source": "J/A+A/673/A114",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ElBadry2021_widebin": {
+          "ok": true,
+          "source": "J/MNRAS/506/2269",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kervella2022_CPM": {
+          "ok": true,
+          "source": "J/A+A/657/A7/tablea3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "WDS_doubles": {
+          "ok": true,
+          "source": "B/wds/wds",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ziegler2018_RoboAO_K2": {
+          "ok": true,
+          "source": "J/AJ/156/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Matson2018_Speckle_K2": {
+          "ok": true,
+          "source": "J/AJ/155/161",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ilin2021_K2flares": {
+          "ok": true,
+          "source": "J/A+A/645/A42/flares",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2019_Praesepe": {
+          "ok": true,
+          "source": "J/ApJ/879/100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GodoyRivera2021_OC": {
+          "ok": true,
+          "source": "J/ApJS/257/46",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Long2023_rot": {
+          "ok": true,
+          "source": "J/ApJS/268/30",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HardegreeUllman2023_bin": {
+          "ok": true,
+          "source": "J/AJ/165/267/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Pancino2026_binMS": {
+          "ok": true,
+          "source": "J/A+A/711/A67",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T5_211894013": {
+      "aavso_vsx_live_300arcsec": {
+        "ok": true,
+        "n_objects": 3,
+        "objects": [
+          {
+            "Name": "Gaia DR3 662624157110655104",
+            "OID": "8376048",
+            "VariabilityType": "L",
+            "Period": null,
+            "MaxMag": "17.58 G",
+            "MinMag": "18.32 G",
+            "RA2000": "127.86192",
+            "Declination2000": "18.68234"
+          },
+          {
+            "Name": "Gaia DR3 662623126318059776",
+            "OID": "3826584",
+            "VariabilityType": "ROT",
+            "Period": null,
+            "MaxMag": "10.91 G",
+            "MinMag": "10.95 G",
+            "RA2000": "127.90280",
+            "Declination2000": "18.65733"
+          },
+          {
+            "Name": "Gaia DR3 662625153542616576",
+            "OID": "3827701",
+            "VariabilityType": "ROT",
+            "Period": null,
+            "MaxMag": "12.72 G",
+            "MinMag": "12.76 G",
+            "RA2000": "127.96220",
+            "Declination2000": "18.69644"
+          }
+        ]
+      },
+      "vizier_var_eb_gaia_rot_mult": {
+        "VSX_vizier": {
+          "ok": true,
+          "source": "B/vsx/vsx",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GCVS": {
+          "ok": true,
+          "source": "B/gcvs/gcvs_cat",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ASASSN_var": {
+          "ok": true,
+          "source": "II/366/catv2021",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Chen2020": {
+          "ok": true,
+          "source": "J/ApJS/249/18/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ATLAS_Heinze2018": {
+          "ok": true,
+          "source": "J/AJ/156/241/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CRTS_var": {
+          "ok": true,
+          "source": "J/ApJS/213/9/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Arevalo2026": {
+          "ok": true,
+          "source": "J/A+A/705/A247",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_EB_I358": {
+          "ok": true,
+          "source": "I/358/veb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_VarClass_I358": {
+          "ok": true,
+          "source": "I/358/vclassre",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_RotMod_I358": {
+          "ok": true,
+          "source": "I/358/vrm",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_PlanTrans_I358": {
+          "ok": true,
+          "source": "I/358/vpt",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_ShortTime_I358": {
+          "ok": true,
+          "source": "I/358/vst",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_astro_I357": {
+          "ok": true,
+          "source": "I/357/tboastro",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_eb_I357": {
+          "ok": true,
+          "source": "I/357/tboeb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc7_I357": {
+          "ok": true,
+          "source": "I/357/acc7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc9_I357": {
+          "ok": true,
+          "source": "I/357/acc9",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_vimfl_I357": {
+          "ok": true,
+          "source": "I/357/vimfl",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Prsa2022_TESS_EB_notiming": {
+          "ok": true,
+          "source": "J/ApJS/258/16/tess-ebs",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2015_K2var": {
+          "ok": true,
+          "source": "J/A+A/579/A19",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2016_K2var": {
+          "ok": true,
+          "source": "J/MNRAS/456/2260",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ReinholdHekker2020_C5": {
+          "ok": true,
+          "source": "J/A+A/635/A43/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2018_OC": {
+          "ok": true,
+          "source": "J/A+A/618/A93",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2020_OC": {
+          "ok": true,
+          "source": "J/A+A/640/A1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HuntReffert2023_OC": {
+          "ok": true,
+          "source": "J/A+A/673/A114",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ElBadry2021_widebin": {
+          "ok": true,
+          "source": "J/MNRAS/506/2269",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kervella2022_CPM": {
+          "ok": true,
+          "source": "J/A+A/657/A7/tablea3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "WDS_doubles": {
+          "ok": true,
+          "source": "B/wds/wds",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ziegler2018_RoboAO_K2": {
+          "ok": true,
+          "source": "J/AJ/156/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Matson2018_Speckle_K2": {
+          "ok": true,
+          "source": "J/AJ/155/161",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rebull2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/839/92",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/842/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Stauffer2018_young_bin_M": {
+          "ok": true,
+          "source": "J/AJ/156/275",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ilin2021_K2flares": {
+          "ok": true,
+          "source": "J/A+A/645/A42/flares",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2019_Praesepe": {
+          "ok": true,
+          "source": "J/ApJ/879/100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GodoyRivera2021_OC": {
+          "ok": true,
+          "source": "J/ApJS/257/46",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Long2023_rot": {
+          "ok": true,
+          "source": "J/ApJS/268/30",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HardegreeUllman2023_bin": {
+          "ok": true,
+          "source": "J/AJ/165/267/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Pancino2026_binMS": {
+          "ok": true,
+          "source": "J/A+A/711/A67",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T6_211597295": {
+      "aavso_vsx_live_300arcsec": {
+        "ok": true,
+        "n_objects": 1,
+        "objects": [
+          {
+            "Name": "Gaia DR3 609491529007011072",
+            "OID": "3858170",
+            "VariabilityType": "ROT",
+            "Period": null,
+            "MaxMag": "15.47 G",
+            "MinMag": "15.50 G",
+            "RA2000": "129.64130",
+            "Declination2000": "14.55534"
+          }
+        ]
+      },
+      "vizier_var_eb_gaia_rot_mult": {
+        "VSX_vizier": {
+          "ok": true,
+          "source": "B/vsx/vsx",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_102027",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "274.37",
+                  "OID": "3858170",
+                  "Name": "Gaia DR3 609491529007011072",
+                  "V": "0",
+                  "RAJ2000": "129.64130",
+                  "DEJ2000": "14.55534",
+                  "Type": "ROT",
+                  "l_max": "",
+                  "max": "15.470",
+                  "u_max": "",
+                  "n_max": "G",
+                  "f_min": "",
+                  "l_min": "",
+                  "min": "15.500",
+                  "u_min": "",
+                  "n_min": "G",
+                  "l_Period": "",
+                  "Period": "",
+                  "u_Period": "",
+                  "Sp": "K"
+                }
+              ]
+            }
+          ]
+        },
+        "GCVS": {
+          "ok": true,
+          "source": "B/gcvs/gcvs_cat",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ASASSN_var": {
+          "ok": true,
+          "source": "II/366/catv2021",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Chen2020": {
+          "ok": true,
+          "source": "J/ApJS/249/18/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ATLAS_Heinze2018": {
+          "ok": true,
+          "source": "J/AJ/156/241/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CRTS_var": {
+          "ok": true,
+          "source": "J/ApJS/213/9/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Arevalo2026": {
+          "ok": true,
+          "source": "J/A+A/705/A247",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_37050247",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "58.852",
+                  "OID": "196_000517_zg_c14_q4",
+                  "RAJ2000": "129.71602600567",
+                  "DEJ2000": "+14.50768416930",
+                  "magMean": "15.66",
+                  "nEpochs": "156",
+                  "TimeRange": "1492.98",
+                  "Pvar": "1.11224e-04",
+                  "Std": "0.012",
+                  "GPDRWtau": "2.14473e+03",
+                  "predInitClass": "nonvar-star",
+                  "predInitClassProb": "0.997",
+                  "predVarClass": "None",
+                  "predVarClassProb": "",
+                  "predClass": "nonvar-star",
+                  "predClassProb": "0.997",
+                  "CleanAgnCand": "0"
+                }
+              ]
+            }
+          ]
+        },
+        "GaiaDR3_EB_I358": {
+          "ok": true,
+          "source": "I/358/veb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_VarClass_I358": {
+          "ok": true,
+          "source": "I/358/vclassre",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_RotMod_I358": {
+          "ok": true,
+          "source": "I/358/vrm",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_PlanTrans_I358": {
+          "ok": true,
+          "source": "I/358/vpt",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_ShortTime_I358": {
+          "ok": true,
+          "source": "I/358/vst",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_astro_I357": {
+          "ok": true,
+          "source": "I/357/tboastro",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_eb_I357": {
+          "ok": true,
+          "source": "I/357/tboeb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc7_I357": {
+          "ok": true,
+          "source": "I/357/acc7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc9_I357": {
+          "ok": true,
+          "source": "I/357/acc9",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_vimfl_I357": {
+          "ok": true,
+          "source": "I/357/vimfl",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Prsa2022_TESS_EB_notiming": {
+          "ok": true,
+          "source": "J/ApJS/258/16/tess-ebs",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2015_K2var": {
+          "ok": true,
+          "source": "J/A+A/579/A19",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2016_K2var": {
+          "ok": true,
+          "source": "J/MNRAS/456/2260",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ReinholdHekker2020_C5": {
+          "ok": true,
+          "source": "J/A+A/635/A43/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2018_OC": {
+          "ok": true,
+          "source": "J/A+A/618/A93",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2020_OC": {
+          "ok": true,
+          "source": "J/A+A/640/A1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HuntReffert2023_OC": {
+          "ok": true,
+          "source": "J/A+A/673/A114",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ElBadry2021_widebin": {
+          "ok": true,
+          "source": "J/MNRAS/506/2269",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kervella2022_CPM": {
+          "ok": true,
+          "source": "J/A+A/657/A7/tablea3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "WDS_doubles": {
+          "ok": true,
+          "source": "B/wds/wds",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ziegler2018_RoboAO_K2": {
+          "ok": true,
+          "source": "J/AJ/156/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Matson2018_Speckle_K2": {
+          "ok": true,
+          "source": "J/AJ/155/161",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rebull2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/839/92",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/ApJ/842/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Stauffer2018_young_bin_M": {
+          "ok": true,
+          "source": "J/AJ/156/275",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ilin2021_K2flares": {
+          "ok": true,
+          "source": "J/A+A/645/A42/flares",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2019_Praesepe": {
+          "ok": true,
+          "source": "J/ApJ/879/100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GodoyRivera2021_OC": {
+          "ok": true,
+          "source": "J/ApJS/257/46",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Long2023_rot": {
+          "ok": true,
+          "source": "J/ApJS/268/30",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HardegreeUllman2023_bin": {
+          "ok": true,
+          "source": "J/AJ/165/267/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Pancino2026_binMS": {
+          "ok": true,
+          "source": "J/A+A/711/A67",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T7_212694315": {
+      "aavso_vsx_live_300arcsec": {
+        "ok": true,
+        "n_objects": 1,
+        "objects": [
+          {
+            "Name": "Gaia DR3 3618780808993495552",
+            "OID": "5218053",
+            "VariabilityType": "RS",
+            "Period": null,
+            "MaxMag": "15.04 G",
+            "MinMag": "15.12 G",
+            "RA2000": "208.04240",
+            "Declination2000": "-8.46984"
+          }
+        ]
+      },
+      "vizier_var_eb_gaia_rot_mult": {
+        "VSX_vizier": {
+          "ok": true,
+          "source": "B/vsx/vsx",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_102027",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "268.28",
+                  "OID": "5218053",
+                  "Name": "Gaia DR3 3618780808993495552",
+                  "V": "0",
+                  "RAJ2000": "208.04240",
+                  "DEJ2000": "-8.46984",
+                  "Type": "RS",
+                  "l_max": "",
+                  "max": "15.040",
+                  "u_max": "",
+                  "n_max": "G",
+                  "f_min": "",
+                  "l_min": "",
+                  "min": "15.120",
+                  "u_min": "",
+                  "n_min": "G",
+                  "l_Period": "",
+                  "Period": "",
+                  "u_Period": "",
+                  "Sp": "K"
+                }
+              ]
+            }
+          ]
+        },
+        "GCVS": {
+          "ok": true,
+          "source": "B/gcvs/gcvs_cat",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ASASSN_var": {
+          "ok": true,
+          "source": "II/366/catv2021",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Chen2020": {
+          "ok": true,
+          "source": "J/ApJS/249/18/table2",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ATLAS_Heinze2018": {
+          "ok": true,
+          "source": "J/AJ/156/241/table4",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CRTS_var": {
+          "ok": true,
+          "source": "J/ApJS/213/9/table3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ZTF_Arevalo2026": {
+          "ok": true,
+          "source": "J/A+A/705/A247",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_EB_I358": {
+          "ok": true,
+          "source": "I/358/veb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_VarClass_I358": {
+          "ok": true,
+          "source": "I/358/vclassre",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_RotMod_I358": {
+          "ok": true,
+          "source": "I/358/vrm",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_PlanTrans_I358": {
+          "ok": true,
+          "source": "I/358/vpt",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_ShortTime_I358": {
+          "ok": true,
+          "source": "I/358/vst",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_astro_I357": {
+          "ok": true,
+          "source": "I/357/tboastro",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_eb_I357": {
+          "ok": true,
+          "source": "I/357/tboeb",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc7_I357": {
+          "ok": true,
+          "source": "I/357/acc7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_acc9_I357": {
+          "ok": true,
+          "source": "I/357/acc9",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GaiaDR3_NSS_vimfl_I357": {
+          "ok": true,
+          "source": "I/357/vimfl",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Prsa2022_TESS_EB_notiming": {
+          "ok": true,
+          "source": "J/ApJS/258/16/tess-ebs",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2015_K2var": {
+          "ok": true,
+          "source": "J/A+A/579/A19",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Armstrong2016_K2var": {
+          "ok": true,
+          "source": "J/MNRAS/456/2260",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ReinholdHekker2020_C6": {
+          "ok": true,
+          "source": "J/A+A/635/A43/table2",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_36350043",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "1.09",
+                  "EPIC": "212694315",
+                  "Campaign": "6",
+                  "Teff": "3672",
+                  "logg": "4.98",
+                  "Prot": "22.59",
+                  "e_Prot": "2.80",
+                  "HPeak": "0.40",
+                  "Rvar": "0.66",
+                  "Kpmag": "15.40",
+                  "GMAG": "10.03",
+                  "_RA": "208.07126",
+                  "_DE": "-08.40077"
+                }
+              ]
+            }
+          ]
+        },
+        "CantatGaudin2018_OC": {
+          "ok": true,
+          "source": "J/A+A/618/A93",
+          "n_rows": 0,
+          "tables": []
+        },
+        "CantatGaudin2020_OC": {
+          "ok": true,
+          "source": "J/A+A/640/A1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HuntReffert2023_OC": {
+          "ok": true,
+          "source": "J/A+A/673/A114",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ElBadry2021_widebin": {
+          "ok": true,
+          "source": "J/MNRAS/506/2269",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kervella2022_CPM": {
+          "ok": true,
+          "source": "J/A+A/657/A7/tablea3",
+          "n_rows": 0,
+          "tables": []
+        },
+        "WDS_doubles": {
+          "ok": true,
+          "source": "B/wds/wds",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ziegler2018_RoboAO_K2": {
+          "ok": true,
+          "source": "J/AJ/156/83",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Matson2018_Speckle_K2": {
+          "ok": true,
+          "source": "J/AJ/155/161",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Ilin2021_K2flares": {
+          "ok": true,
+          "source": "J/A+A/645/A42/flares",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Douglas2019_Praesepe": {
+          "ok": true,
+          "source": "J/ApJ/879/100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "GodoyRivera2021_OC": {
+          "ok": true,
+          "source": "J/ApJS/257/46",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Long2023_rot": {
+          "ok": true,
+          "source": "J/ApJS/268/30",
+          "n_rows": 0,
+          "tables": []
+        },
+        "HardegreeUllman2023_bin": {
+          "ok": true,
+          "source": "J/AJ/165/267/table1",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Pancino2026_binMS": {
+          "ok": true,
+          "source": "J/A+A/711/A67",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    }
+  }
+}

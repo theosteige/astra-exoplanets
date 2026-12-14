@@ -1,0 +1,2665 @@
+{
+  "generated_utc": "2026-12-14T04:24:35.775503+00:00",
+  "policy": "Strictly C5/C6-only holdout-blind; ReadMe-gated server-side filtering; zero C16/17/18",
+  "readme_gate": {
+    "Dattilo2019_t1": {
+      "root": "J/AJ/157/169",
+      "source": "J/AJ/157/169/table1",
+      "desc": "AstroNet-K2 training/test set",
+      "found_readme": false
+    },
+    "Dattilo2019_t3": {
+      "root": "J/AJ/157/169",
+      "source": "J/AJ/157/169/table3",
+      "desc": "AstroNet-K2 new candidates",
+      "found_readme": false
+    },
+    "Zink2021_ScalingK2_IV_PCs": {
+      "root": "J/AJ/162/259",
+      "source": "J/AJ/162/259/table1",
+      "desc": "Scaling K2 IV planet candidates",
+      "found_readme": false
+    },
+    "Christiansen2022_ScalingK2_V": {
+      "root": "J/AJ/163/244",
+      "source": "J/AJ/163/244/table2",
+      "desc": "Scaling K2 V planet candidates",
+      "found_readme": false
+    },
+    "HardegreeUllman2020_K2": {
+      "root": "J/ApJS/247/28",
+      "source": "J/ApJS/247/28/table2",
+      "desc": "Scaling K2 I stellar params & Np",
+      "found_readme": false
+    },
+    "HardegreeUllman2025_K2": {
+      "root": "J/AJ/170/183",
+      "source": "J/AJ/170/183/table1",
+      "desc": "Scaling K2 VIII stellar params & Np",
+      "found_readme": false
+    },
+    "Incha2023_VSG_single": {
+      "root": "J/MNRAS/523/3069",
+      "source": "J/MNRAS/523/3069/table1",
+      "desc": "Visual Survey Group K2 single/duo transits",
+      "found_readme": false
+    },
+    "Incha2023_VSG_t2": {
+      "root": "J/MNRAS/523/3069",
+      "source": "J/MNRAS/523/3069/table2",
+      "desc": "Visual Survey Group K2 single/duo transits t2",
+      "found_readme": false
+    },
+    "Dressing2019_K2_Mdwarf": {
+      "root": "J/AJ/158/87",
+      "source": "J/AJ/158/87/table1",
+      "desc": "Dressing+2019 K2 M-dwarfs",
+      "found_readme": false
+    },
+    "Adams2021_K2_USP": {
+      "root": "J/PSJ/2/152",
+      "source": "J/PSJ/2/152/table1",
+      "desc": "Adams+2021 K2 USP candidates",
+      "found_readme": false
+    },
+    "Cloutier2020_K2_Mdwarf": {
+      "root": "J/AJ/159/211",
+      "source": "J/AJ/159/211/table1",
+      "desc": "Cloutier & Menou 2020 K2 M-dwarfs",
+      "found_readme": false
+    },
+    "delSer2020_TFAW_I": {
+      "root": "J/A+A/644/A55",
+      "source": "J/A+A/644/A55/tablea1",
+      "desc": "del Ser+2020 TFAW Survey",
+      "found_readme": false
+    },
+    "Heller2019_K2_TLS": {
+      "root": "J/A+A/623/A104",
+      "source": "J/A+A/623/A104/table1",
+      "desc": "Heller+2019 K2 TLS",
+      "found_readme": false
+    }
+  },
+  "skipped_for_holdout_integrity": {
+    "J/AJ/156/78": "Yu+2018 K2 C16 candidates (reserved campaign C16)",
+    "J/ApJS/239/5": "Crossfield+2018 K2 C17 candidates/EBs/vars (reserved campaign C17)",
+    "J/MNRAS/508/195": "de Leon+2021 K2 C18 candidates (reserved campaign C18)",
+    "J/AJ/162/259/table2": "Zink+2021 Scaling K2 IV per-campaign coverage list (leaks C16/17/18 coverage)",
+    "J/ApJ/926/191": "Zinn+2022 K2 GAP DR3 (leaks C16/17/18 coverage)",
+    "J/AJ/159/187": "Dholakia+2020 non-consecutive multi-campaign K2 transits (links C5 to C16/C18)",
+    "J/MNRAS/509/1075": "Castro-Gonzalez+2022 K2-OjOS (C12-C18 reserved campaigns)",
+    "J/A+A/642/A121": "Castro-Gonzalez+2020 K2 (C12-C18 reserved campaigns)",
+    "J/ApJ/921/167": "Rampalli+2021 Praesepe rotation (merges C5+C16+C18)",
+    "J/AJ/170/287": "Valizadegan+2025 ExoMiner++ TESS SPOC TCE timing table (other-mission timing table)",
+    "J/AJ/157/169/table1": "AstroNet-K2 training/test set: ReadMe unavailable \u2014 skipped conservatively",
+    "J/AJ/157/169/table3": "AstroNet-K2 new candidates: ReadMe unavailable \u2014 skipped conservatively",
+    "J/AJ/162/259/table1": "Scaling K2 IV planet candidates: ReadMe unavailable \u2014 skipped conservatively",
+    "J/AJ/163/244/table2": "Scaling K2 V planet candidates: ReadMe unavailable \u2014 skipped conservatively",
+    "J/ApJS/247/28/table2": "Scaling K2 I stellar params & Np: ReadMe unavailable \u2014 skipped conservatively",
+    "J/AJ/170/183/table1": "Scaling K2 VIII stellar params & Np: ReadMe unavailable \u2014 skipped conservatively",
+    "J/MNRAS/523/3069/table1": "Visual Survey Group K2 single/duo transits: ReadMe unavailable \u2014 skipped conservatively",
+    "J/MNRAS/523/3069/table2": "Visual Survey Group K2 single/duo transits t2: ReadMe unavailable \u2014 skipped conservatively",
+    "J/AJ/158/87/table1": "Dressing+2019 K2 M-dwarfs: ReadMe unavailable \u2014 skipped conservatively",
+    "J/PSJ/2/152/table1": "Adams+2021 K2 USP candidates: ReadMe unavailable \u2014 skipped conservatively",
+    "J/AJ/159/211/table1": "Cloutier & Menou 2020 K2 M-dwarfs: ReadMe unavailable \u2014 skipped conservatively",
+    "J/A+A/644/A55/tablea1": "del Ser+2020 TFAW Survey: ReadMe unavailable \u2014 skipped conservatively",
+    "J/A+A/623/A104/table1": "Heller+2019 K2 TLS: ReadMe unavailable \u2014 skipped conservatively"
+  },
+  "vizier_k2_surveys": {
+    "T1_211950843": {
+      "historical_cone120": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Vanderburg2016_K2": {
+          "ok": true,
+          "source": "J/ApJS/222/14",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Crossfield2016_C0_C4": {
+          "ok": true,
+          "source": "J/ApJS/226/7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 2,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 2,
+              "rows": [
+                {
+                  "_r": "89.63",
+                  "EPIC": "211949165",
+                  "Np": "0",
+                  "CDPP10": "364.763",
+                  "f_CDPP10": "",
+                  "CDPP15": "311.211",
+                  "f_CDPP15": "",
+                  "CDPP20": "278.429",
+                  "CDPP25": "241.856",
+                  "CDPP30": "230.300",
+                  "f_CDPP30": "",
+                  "CDPP40": "200.032",
+                  "f_CDPP40": "",
+                  "CDPP50": "184.311",
+                  "f_CDPP50": "",
+                  "CDPP60": "163.745",
+                  "f_CDPP60": "",
+                  "CDPP70": "160.051",
+                  "f_CDPP70": "",
+                  "CDPP80": "143.485",
+                  "f_CDPP80": "",
+                  "CDPP90": "134.260",
+                  "f_CDPP90": "",
+                  "CDPP100": "128.280",
+                  "_RA": "132.44329",
+                  "_DE": "+19.46035"
+                },
+                {
+                  "_r": "1.01",
+                  "EPIC": "211950843",
+                  "Np": "0",
+                  "CDPP10": "749.527",
+                  "f_CDPP10": "",
+                  "CDPP15": "642.434",
+                  "f_CDPP15": "",
+                  "CDPP20": "583.118",
+                  "CDPP25": "564.811",
+                  "CDPP30": "487.958",
+                  "f_CDPP30": "",
+                  "CDPP40": "449.515",
+                  "f_CDPP40": "",
+                  "CDPP50": "390.944",
+                  "f_CDPP50": "",
+                  "CDPP60": "338.246",
+                  "f_CDPP60": "",
+                  "CDPP70": "322.066",
+                  "f_CDPP70": "",
+                  "CDPP80": "291.546",
+                  "f_CDPP80": "",
+                  "CDPP90": "268.904",
+                  "f_CDPP90": "",
+                  "CDPP100": "260.747",
+                  "_RA": "132.44281",
+                  "_DE": "+19.48551"
+                }
+              ]
+            }
+          ]
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Osborn2016_K2_single": {
+          "ok": true,
+          "source": "J/MNRAS/457/2273",
+          "n_rows": 0,
+          "tables": []
+        },
+        "LaCourse2015_K2_EB": {
+          "ok": true,
+          "source": "J/MNRAS/452/3561",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ForemanMackey2016_single": {
+          "ok": true,
+          "source": "J/ApJ/831/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "KawaharaMasuda2019_single": {
+          "ok": true,
+          "source": "J/AJ/157/248",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "multicamp_server_filtered_cone120": {},
+      "exact_epic": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 42,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "EPIC": "211950843",
+                  "Np": "0",
+                  "CDPP10": "749.527",
+                  "f_CDPP10": "",
+                  "CDPP15": "642.434",
+                  "f_CDPP15": "",
+                  "CDPP20": "583.118",
+                  "CDPP25": "564.811",
+                  "CDPP30": "487.958",
+                  "f_CDPP30": "",
+                  "CDPP40": "449.515",
+                  "f_CDPP40": "",
+                  "CDPP50": "390.944",
+                  "f_CDPP50": "",
+                  "CDPP60": "338.246",
+                  "f_CDPP60": "",
+                  "CDPP70": "322.066",
+                  "f_CDPP70": "",
+                  "CDPP80": "291.546",
+                  "f_CDPP80": "",
+                  "CDPP90": "268.904",
+                  "f_CDPP90": "",
+                  "CDPP100": "260.747",
+                  "_RA": "132.44281",
+                  "_DE": "+19.48551"
+                }
+              ]
+            },
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "EPIC": "211950843",
+                  "d180": "1.0000",
+                  "d190": "1.0000",
+                  "d200": "0.9938",
+                  "d210": "1.0000",
+                  "d220": "0.9875",
+                  "d230": "0.9875",
+                  "d240": "1.0000",
+                  "d250": "0.9812",
+                  "d260": "0.8313",
+                  "d270": "0.7750",
+                  "d280": "0.6937",
+                  "d290": "0.6188",
+                  "d300": "0.4625",
+                  "d310": "0.4000",
+                  "d320": "0.3750",
+                  "d330": "0.2500",
+                  "d340": "0.1938",
+                  "d350": "0.1062",
+                  "d360": "0.0750",
+                  "d370": "0.0250",
+                  "Plot": "Plot"
+                }
+              ]
+            },
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 40,
+              "rows": [
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.2",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.3",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.8",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "19.9",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.0",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.3",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.4",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.5",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.8",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "20.9",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.2",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.3",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.6",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.8",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "21.9",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.0",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.1",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.2",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.3",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.5",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.7",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.8",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211950843",
+                  "Per": "22.9",
+                  "Prob": "1.0000"
+                }
+              ]
+            }
+          ]
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T2_211949497": {
+      "historical_cone120": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Vanderburg2016_K2": {
+          "ok": true,
+          "source": "J/ApJS/222/14",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Crossfield2016_C0_C4": {
+          "ok": true,
+          "source": "J/ApJS/226/7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 1,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "_r": "0.06",
+                  "EPIC": "211949497",
+                  "Np": "0",
+                  "CDPP10": "495.980",
+                  "f_CDPP10": "",
+                  "CDPP15": "431.788",
+                  "f_CDPP15": "",
+                  "CDPP20": "387.184",
+                  "CDPP25": "323.581",
+                  "CDPP30": "331.776",
+                  "f_CDPP30": "",
+                  "CDPP40": "279.659",
+                  "f_CDPP40": "",
+                  "CDPP50": "270.189",
+                  "f_CDPP50": "",
+                  "CDPP60": "259.372",
+                  "f_CDPP60": "",
+                  "CDPP70": "246.875",
+                  "f_CDPP70": "",
+                  "CDPP80": "235.725",
+                  "f_CDPP80": "",
+                  "CDPP90": "227.305",
+                  "f_CDPP90": "",
+                  "CDPP100": "222.823",
+                  "_RA": "131.04967",
+                  "_DE": "+19.46511"
+                }
+              ]
+            }
+          ]
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Osborn2016_K2_single": {
+          "ok": true,
+          "source": "J/MNRAS/457/2273",
+          "n_rows": 0,
+          "tables": []
+        },
+        "LaCourse2015_K2_EB": {
+          "ok": true,
+          "source": "J/MNRAS/452/3561",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ForemanMackey2016_single": {
+          "ok": true,
+          "source": "J/ApJ/831/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "KawaharaMasuda2019_single": {
+          "ok": true,
+          "source": "J/AJ/157/248",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 6,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_74631780",
+              "n_rows": 6,
+              "rows": [
+                {
+                  "_r": "114.104",
+                  "RAJ2000": "131.01782",
+                  "DEJ2000": "+19.475234",
+                  "Nmag": "-8.4510",
+                  "Bmag": "",
+                  "Rmag": "",
+                  "Imag": "",
+                  "Jmag": "-99.9990",
+                  "Hmag": "-99.9990",
+                  "Kmag": "-99.9990",
+                  "pmRA": "-1.50",
+                  "pmDE": "-14.20",
+                  "Kpmag": "-5.7057",
+                  "ID": "00284",
+                  "K2ch": "45"
+                },
+                {
+                  "_r": "102.588",
+                  "RAJ2000": "131.02114",
+                  "DEJ2000": "+19.474500",
+                  "Nmag": "-8.6749",
+                  "Bmag": "",
+                  "Rmag": "",
+                  "Imag": "",
+                  "Jmag": "14.9340",
+                  "Hmag": "15.1920",
+                  "Kmag": "14.0190",
+                  "pmRA": "5.20",
+                  "pmDE": "2.40",
+                  "Kpmag": "-5.9296",
+                  "ID": "00253",
+                  "K2ch": "45"
+                },
+                {
+                  "_r": "36.369",
+                  "RAJ2000": "131.04030",
+                  "DEJ2000": "+19.460246",
+                  "Nmag": "-7.3736",
+                  "Bmag": "",
+                  "Rmag": "",
+                  "Imag": "",
+                  "Jmag": "-99.9990",
+                  "Hmag": "-99.9990",
+                  "Kmag": "-99.9990",
+                  "pmRA": "0.40",
+                  "pmDE": "-9.80",
+                  "Kpmag": "-4.6283",
+                  "ID": "00118",
+                  "K2ch": "45"
+                },
+                {
+                  "_r": "59.549",
+                  "RAJ2000": "131.04237",
+                  "DEJ2000": "+19.480161",
+                  "Nmag": "-11.5266",
+                  "Bmag": "",
+                  "Rmag": "15.3085",
+                  "Imag": "15.7617",
+                  "Jmag": "14.9680",
+                  "Hmag": "14.4420",
+                  "Kmag": "14.2760",
+                  "pmRA": "-4.40",
+                  "pmDE": "0.10",
+                  "Kpmag": "-8.7813",
+                  "ID": "00102",
+                  "K2ch": "45"
+                },
+                {
+                  "_r": "2.544",
+                  "RAJ2000": "131.04894",
+                  "DEJ2000": "+19.465222",
+                  "Nmag": "-12.2610",
+                  "Bmag": "",
+                  "Rmag": "14.6954",
+                  "Imag": "14.1823",
+                  "Jmag": "12.8680",
+                  "Hmag": "12.1930",
+                  "Kmag": "12.0000",
+                  "pmRA": "-0.70",
+                  "pmDE": "-7.60",
+                  "Kpmag": "-9.5157",
+                  "ID": "00059",
+                  "K2ch": "45"
+                },
+                {
+                  "_r": "41.468",
+                  "RAJ2000": "131.05374",
+                  "DEJ2000": "+19.454260",
+                  "Nmag": "-11.4315",
+                  "Bmag": "",
+                  "Rmag": "15.4406",
+                  "Imag": "15.3068",
+                  "Jmag": "14.2710",
+                  "Hmag": "13.5600",
+                  "Kmag": "13.3090",
+                  "pmRA": "-3.40",
+                  "pmDE": "-13.80",
+                  "Kpmag": "-8.6862",
+                  "ID": "00036",
+                  "K2ch": "45"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "multicamp_server_filtered_cone120": {},
+      "exact_epic": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 42,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "EPIC": "211949497",
+                  "Np": "0",
+                  "CDPP10": "495.980",
+                  "f_CDPP10": "",
+                  "CDPP15": "431.788",
+                  "f_CDPP15": "",
+                  "CDPP20": "387.184",
+                  "CDPP25": "323.581",
+                  "CDPP30": "331.776",
+                  "f_CDPP30": "",
+                  "CDPP40": "279.659",
+                  "f_CDPP40": "",
+                  "CDPP50": "270.189",
+                  "f_CDPP50": "",
+                  "CDPP60": "259.372",
+                  "f_CDPP60": "",
+                  "CDPP70": "246.875",
+                  "f_CDPP70": "",
+                  "CDPP80": "235.725",
+                  "f_CDPP80": "",
+                  "CDPP90": "227.305",
+                  "f_CDPP90": "",
+                  "CDPP100": "222.823",
+                  "_RA": "131.04967",
+                  "_DE": "+19.46511"
+                }
+              ]
+            },
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "EPIC": "211949497",
+                  "d180": "1.0000",
+                  "d190": "1.0000",
+                  "d200": "1.0000",
+                  "d210": "1.0000",
+                  "d220": "0.9938",
+                  "d230": "0.9875",
+                  "d240": "0.9812",
+                  "d250": "0.9750",
+                  "d260": "0.8187",
+                  "d270": "0.8250",
+                  "d280": "0.6875",
+                  "d290": "0.5750",
+                  "d300": "0.5938",
+                  "d310": "0.3875",
+                  "d320": "0.3250",
+                  "d330": "0.2500",
+                  "d340": "0.1688",
+                  "d350": "0.1625",
+                  "d360": "0.0688",
+                  "d370": "0.0437",
+                  "Plot": "Plot"
+                }
+              ]
+            },
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 40,
+              "rows": [
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.2",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.3",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.6",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.8",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "19.9",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.1",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.3",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.4",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.5",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.8",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "20.9",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.3",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.4",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.6",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.8",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "21.9",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.0",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.3",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.5",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.7",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.8",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211949497",
+                  "Per": "22.9",
+                  "Prob": "1.0000"
+                }
+              ]
+            }
+          ]
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T3_212456147": {
+      "historical_cone120": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Vanderburg2016_K2": {
+          "ok": true,
+          "source": "J/ApJS/222/14",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Crossfield2016_C0_C4": {
+          "ok": true,
+          "source": "J/ApJS/226/7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Osborn2016_K2_single": {
+          "ok": true,
+          "source": "J/MNRAS/457/2273",
+          "n_rows": 0,
+          "tables": []
+        },
+        "LaCourse2015_K2_EB": {
+          "ok": true,
+          "source": "J/MNRAS/452/3561",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ForemanMackey2016_single": {
+          "ok": true,
+          "source": "J/ApJ/831/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "KawaharaMasuda2019_single": {
+          "ok": true,
+          "source": "J/AJ/157/248",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "multicamp_server_filtered_cone120": {},
+      "exact_epic": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T4_212552611": {
+      "historical_cone120": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Vanderburg2016_K2": {
+          "ok": true,
+          "source": "J/ApJS/222/14",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Crossfield2016_C0_C4": {
+          "ok": true,
+          "source": "J/ApJS/226/7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Osborn2016_K2_single": {
+          "ok": true,
+          "source": "J/MNRAS/457/2273",
+          "n_rows": 0,
+          "tables": []
+        },
+        "LaCourse2015_K2_EB": {
+          "ok": true,
+          "source": "J/MNRAS/452/3561",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ForemanMackey2016_single": {
+          "ok": true,
+          "source": "J/ApJ/831/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "KawaharaMasuda2019_single": {
+          "ok": true,
+          "source": "J/AJ/157/248",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "multicamp_server_filtered_cone120": {},
+      "exact_epic": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T5_211894013": {
+      "historical_cone120": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Vanderburg2016_K2": {
+          "ok": true,
+          "source": "J/ApJS/222/14",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Crossfield2016_C0_C4": {
+          "ok": true,
+          "source": "J/ApJS/226/7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Osborn2016_K2_single": {
+          "ok": true,
+          "source": "J/MNRAS/457/2273",
+          "n_rows": 0,
+          "tables": []
+        },
+        "LaCourse2015_K2_EB": {
+          "ok": true,
+          "source": "J/MNRAS/452/3561",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ForemanMackey2016_single": {
+          "ok": true,
+          "source": "J/ApJ/831/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "KawaharaMasuda2019_single": {
+          "ok": true,
+          "source": "J/AJ/157/248",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "multicamp_server_filtered_cone120": {},
+      "exact_epic": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 41,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "EPIC": "211894013",
+                  "d180": "1.0000",
+                  "d190": "0.9938",
+                  "d200": "1.0000",
+                  "d210": "1.0000",
+                  "d220": "0.9938",
+                  "d230": "0.9875",
+                  "d240": "0.9812",
+                  "d250": "0.9875",
+                  "d260": "0.8500",
+                  "d270": "0.7937",
+                  "d280": "0.6188",
+                  "d290": "0.5500",
+                  "d300": "0.5250",
+                  "d310": "0.4688",
+                  "d320": "0.3500",
+                  "d330": "0.2687",
+                  "d340": "0.2562",
+                  "d350": "0.1875",
+                  "d360": "0.0813",
+                  "d370": "0.0437",
+                  "Plot": "Plot"
+                }
+              ]
+            },
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 40,
+              "rows": [
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.0",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.3",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.8",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "19.9",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.1",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.3",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.7",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.8",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "20.9",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.3",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.4",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.6",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.7",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.8",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "21.9",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.0",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.1",
+                  "Prob": "0.9688"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.2",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.3",
+                  "Prob": "0.9750"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.5",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.6",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.8",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211894013",
+                  "Per": "22.9",
+                  "Prob": "0.9938"
+                }
+              ]
+            }
+          ]
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T6_211597295": {
+      "historical_cone120": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Vanderburg2016_K2": {
+          "ok": true,
+          "source": "J/ApJS/222/14",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Crossfield2016_C0_C4": {
+          "ok": true,
+          "source": "J/ApJS/226/7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 3,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 3,
+              "rows": [
+                {
+                  "_r": "82.45",
+                  "EPIC": "211595648",
+                  "Np": "0",
+                  "CDPP10": "226.369",
+                  "f_CDPP10": "",
+                  "CDPP15": "194.295",
+                  "f_CDPP15": "",
+                  "CDPP20": "179.474",
+                  "CDPP25": "144.782",
+                  "CDPP30": "145.648",
+                  "f_CDPP30": "",
+                  "CDPP40": "132.394",
+                  "f_CDPP40": "",
+                  "CDPP50": "122.833",
+                  "f_CDPP50": "",
+                  "CDPP60": "113.444",
+                  "f_CDPP60": "",
+                  "CDPP70": "107.565",
+                  "f_CDPP70": "",
+                  "CDPP80": "99.431",
+                  "f_CDPP80": "",
+                  "CDPP90": "100.311",
+                  "f_CDPP90": "",
+                  "CDPP100": "98.325",
+                  "_RA": "129.70545",
+                  "_DE": "+14.48189"
+                },
+                {
+                  "_r": "1.39",
+                  "EPIC": "211597295",
+                  "Np": "0",
+                  "CDPP10": "516.427",
+                  "f_CDPP10": "",
+                  "CDPP15": "425.978",
+                  "f_CDPP15": "",
+                  "CDPP20": "362.271",
+                  "CDPP25": "358.864",
+                  "CDPP30": "341.099",
+                  "f_CDPP30": "",
+                  "CDPP40": "310.054",
+                  "f_CDPP40": "",
+                  "CDPP50": "287.572",
+                  "f_CDPP50": "",
+                  "CDPP60": "265.106",
+                  "f_CDPP60": "",
+                  "CDPP70": "260.633",
+                  "f_CDPP70": "",
+                  "CDPP80": "278.543",
+                  "f_CDPP80": "",
+                  "CDPP90": "262.084",
+                  "f_CDPP90": "",
+                  "CDPP100": "254.126",
+                  "_RA": "129.69982",
+                  "_DE": "+14.50379"
+                },
+                {
+                  "_r": "110.52",
+                  "EPIC": "211599252",
+                  "Np": "0",
+                  "CDPP10": "515.926",
+                  "f_CDPP10": "",
+                  "CDPP15": "542.266",
+                  "f_CDPP15": "",
+                  "CDPP20": "511.617",
+                  "CDPP25": "459.370",
+                  "CDPP30": "430.278",
+                  "f_CDPP30": "",
+                  "CDPP40": "410.128",
+                  "f_CDPP40": "",
+                  "CDPP50": "366.681",
+                  "f_CDPP50": "",
+                  "CDPP60": "359.360",
+                  "f_CDPP60": "",
+                  "CDPP70": "341.197",
+                  "f_CDPP70": "",
+                  "CDPP80": "318.230",
+                  "f_CDPP80": "",
+                  "CDPP90": "301.534",
+                  "f_CDPP90": "",
+                  "CDPP100": "280.500",
+                  "_RA": "129.68196",
+                  "_DE": "+14.52962"
+                }
+              ]
+            }
+          ]
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Osborn2016_K2_single": {
+          "ok": true,
+          "source": "J/MNRAS/457/2273",
+          "n_rows": 0,
+          "tables": []
+        },
+        "LaCourse2015_K2_EB": {
+          "ok": true,
+          "source": "J/MNRAS/452/3561",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ForemanMackey2016_single": {
+          "ok": true,
+          "source": "J/ApJ/831/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "KawaharaMasuda2019_single": {
+          "ok": true,
+          "source": "J/AJ/157/248",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "multicamp_server_filtered_cone120": {},
+      "exact_epic": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Zink2020_C5_only": {
+          "ok": true,
+          "source": "J/AJ/159/154",
+          "n_rows": 42,
+          "tables": [
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "EPIC": "211597295",
+                  "Np": "0",
+                  "CDPP10": "516.427",
+                  "f_CDPP10": "",
+                  "CDPP15": "425.978",
+                  "f_CDPP15": "",
+                  "CDPP20": "362.271",
+                  "CDPP25": "358.864",
+                  "CDPP30": "341.099",
+                  "f_CDPP30": "",
+                  "CDPP40": "310.054",
+                  "f_CDPP40": "",
+                  "CDPP50": "287.572",
+                  "f_CDPP50": "",
+                  "CDPP60": "265.106",
+                  "f_CDPP60": "",
+                  "CDPP70": "260.633",
+                  "f_CDPP70": "",
+                  "CDPP80": "278.543",
+                  "f_CDPP80": "",
+                  "CDPP90": "262.084",
+                  "f_CDPP90": "",
+                  "CDPP100": "254.126",
+                  "_RA": "129.69982",
+                  "_DE": "+14.50379"
+                }
+              ]
+            },
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 1,
+              "rows": [
+                {
+                  "EPIC": "211597295",
+                  "d180": "1.0000",
+                  "d190": "1.0000",
+                  "d200": "1.0000",
+                  "d210": "0.9938",
+                  "d220": "0.9812",
+                  "d230": "1.0000",
+                  "d240": "0.9938",
+                  "d250": "0.9812",
+                  "d260": "0.8750",
+                  "d270": "0.7812",
+                  "d280": "0.6438",
+                  "d290": "0.5312",
+                  "d300": "0.4500",
+                  "d310": "0.3875",
+                  "d320": "0.3438",
+                  "d330": "0.2938",
+                  "d340": "0.1750",
+                  "d350": "0.1313",
+                  "d360": "0.0813",
+                  "d370": "0.0250",
+                  "Plot": "Plot"
+                }
+              ]
+            },
+            {
+              "table": "#RESOURCE=yCat_51590154",
+              "n_rows": 40,
+              "rows": [
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.2",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.3",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.4",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.5",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.6",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.8",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "19.9",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.0",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.1",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.2",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.3",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.5",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.6",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.7",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.8",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "20.9",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.0",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.2",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.3",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.4",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.5",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.6",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.7",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.8",
+                  "Prob": "0.9750"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "21.9",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.0",
+                  "Prob": "0.9812"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.1",
+                  "Prob": "1.0000"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.2",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.3",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.4",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.5",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.6",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.7",
+                  "Prob": "0.9938"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.8",
+                  "Prob": "0.9875"
+                },
+                {
+                  "EPIC": "211597295",
+                  "Per": "22.9",
+                  "Prob": "0.9875"
+                }
+              ]
+            }
+          ]
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mann2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/153/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Rizzuto2017_Praesepe_C5": {
+          "ok": true,
+          "source": "J/AJ/154/224",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Libralato2016_M44_C5": {
+          "ok": true,
+          "source": "J/MNRAS/463/1780",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    },
+    "T7_212694315": {
+      "historical_cone120": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Vanderburg2016_K2": {
+          "ok": true,
+          "source": "J/ApJS/222/14",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Crossfield2016_C0_C4": {
+          "ok": true,
+          "source": "J/ApJS/226/7",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Osborn2016_K2_single": {
+          "ok": true,
+          "source": "J/MNRAS/457/2273",
+          "n_rows": 0,
+          "tables": []
+        },
+        "LaCourse2015_K2_EB": {
+          "ok": true,
+          "source": "J/MNRAS/452/3561",
+          "n_rows": 0,
+          "tables": []
+        },
+        "ForemanMackey2016_single": {
+          "ok": true,
+          "source": "J/ApJ/831/64",
+          "n_rows": 0,
+          "tables": []
+        },
+        "KawaharaMasuda2019_single": {
+          "ok": true,
+          "source": "J/AJ/157/248",
+          "n_rows": 0,
+          "tables": []
+        }
+      },
+      "multicamp_server_filtered_cone120": {},
+      "exact_epic": {
+        "Pope2016_C5_C6": {
+          "ok": true,
+          "source": "J/MNRAS/461/3399",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Barros2016_C1_C6": {
+          "ok": true,
+          "source": "J/A+A/594/A100",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Petigura2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/155/21",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Mayo2018_C0_C10": {
+          "ok": true,
+          "source": "J/AJ/155/136",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Livingston2018_C5_C8": {
+          "ok": true,
+          "source": "J/AJ/156/277",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Kruse2019_C0_C8": {
+          "ok": true,
+          "source": "J/ApJS/244/11",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Dressing2017_C1_C8_M": {
+          "ok": true,
+          "source": "J/AJ/154/207",
+          "n_rows": 0,
+          "tables": []
+        },
+        "Adams2016_C0_C5_USP": {
+          "ok": true,
+          "source": "J/AJ/152/47",
+          "n_rows": 0,
+          "tables": []
+        }
+      }
+    }
+  },
+  "nea_k2pandc_c5c6_filtered": {
+    "exact_epic": {
+      "ok": false,
+      "status": 403,
+      "error": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "cone_120arcsec_by_target": {
+      "T1_211950843": {
+        "ok": false,
+        "status": 400,
+        "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'K2C_REFLINK': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n"
+      },
+      "T2_211949497": {
+        "ok": false,
+        "status": 400,
+        "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'K2C_REFLINK': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n"
+      },
+      "T3_212456147": {
+        "ok": false,
+        "status": 400,
+        "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'K2C_REFLINK': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n"
+      },
+      "T4_212552611": {
+        "ok": false,
+        "status": 400,
+        "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'K2C_REFLINK': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n"
+      },
+      "T5_211894013": {
+        "ok": false,
+        "status": 400,
+        "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'K2C_REFLINK': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n"
+      },
+      "T6_211597295": {
+        "ok": false,
+        "status": 400,
+        "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'K2C_REFLINK': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n"
+      },
+      "T7_212694315": {
+        "ok": false,
+        "status": 400,
+        "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\">\n<RESOURCE type=\"results\">\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">\nORA-00904: 'K2C_REFLINK': invalid identifier\n</INFO>\n</RESOURCE>\n</VOTABLE>\n"
+      }
+    }
+  }
+}
