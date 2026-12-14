@@ -1,0 +1,599 @@
+{
+  "bounds": 24576,
+  "inputs": {
+    "acquire.py": "f86574aa8c40344b0714b5fb09edca3bab35c6381096936f11653dc34524e47b",
+    "compacts_headers.py": "db70506dc12cb696a18f6f337caa94700ae1ce190c4b32d219c50eaf979175da",
+    "design/everest/receipts.csv": "c3f198cf12d792ca15c1c93b3949eee39cecc219052d8738f7f4ca3d09920135",
+    "design/everest/sample.csv": "331b649da34565c79fd3b0fc024d66b6478a46c4588a4f1ff612b6a7227ccd0e",
+    "design/everest/split.json": "4b77dea45c5b3fc1bf0c3f0fa79f8d06ab0ae54927c0c5dc130d8b3686906ef8",
+    "design/everest2/receipts.csv": "b4775e7decb08176377b1ac7a485e2676468c5b6aeb21b08ec59b2a98043e403",
+    "design/everest2/sample.csv": "249745164ccdee9ecb80ae4150773547a80ddbac8b4c0b6fba35c6b6b4ac9eb0",
+    "design/everest2/split.json": "232dc3f6bc6178d61d3690a8d74a06e48736a08991d42450922e53a15ddbe24c",
+    "design/inputs.csv": "eb60ef00d6054bf3d612e82d04ba648e108f2baa8deb3809190b35b6d22e1a80",
+    "design/interlock/footprints/amplitudes.csv": "b8155f70ee569f070a2996dcf45a13856333b1aa3274de98b4cda5bb2298b79f",
+    "design/interlock/footprints/comparison.csv": "9f6bf6cc4d7e42208e1b773c7d7fa4fa546e07eb154d8815afe12e72f23f04ef",
+    "design/interlock/footprints/field.csv": "389d934bdab344f38f4489d492cf9a6ad635bea687129d1d666a7d97bba4fafe",
+    "design/interlock/footprints/members.csv": "8393ddcfcc7511c2b034ea0affa3e9942c26f3cc0f55e495a633270681ee2e72",
+    "design/interlock/footprints/nominees.csv": "e8c21dc56f4abca815ca2846d6a808dd1b5153c8807335b0f437eb56b04bd0ec",
+    "design/interlock/footprints/storage.json": "eb3ce0e8b4dd1b4d18f2fc30d1a6e9f739b736945909096fc4fa2281c393fec8",
+    "design/interlock/history.csv": "f921b2d3c5af8f9c10856856725de7076d748f33820259b4889b2fd487b0ac9d",
+    "design/interlock/history.json.gz": "fbfaedce66a1e47eb3db0e232550f321665b209e4d250779d44ab892a35c36fc",
+    "design/sample.csv": "ed249eaec98a2b32fa7f82760beaf0bbb5dae885d72f9810c75e1b26cc862694",
+    "design/split.json": "f6e8aa2b691fd69bbeb1df431d11111230fcf3826b5e1e9e338a6f5b4258346e",
+    "interlock_field.py": "f921d454cec73fab992b79943d01f87c549a9513ec61ddcb6bf8975de53f3b5d",
+    "interlock_headers.py": "60ae64733d526e7c98af22e42d142748da31389707de1f2d5691d56441856abb",
+    "interlock_history.py": "eda7394ae304eb18b97755b11dc60221d8e71e2a85b65022af71f10f26b63834"
+  },
+  "rule": "Only C5 and C6 visits previously used in discovery. Use primary URL, mirror, then original URL. One worker, at least 2 seconds apart. Transfer at most 24576 compressed bytes. Stop inflation exactly at the second FITS header. No table or stamp data decoded. Preserve failures. No return or external observations.",
+  "storage_floor_bytes": 10737418240,
+  "synthetic": {
+    "bad_envelopes_rejected": 2,
+    "body_returned": 0,
+    "identical_headers": true,
+    "input_shapes": 3
+  },
+  "targets": [
+    {
+      "campaign": 5,
+      "center": 211519237,
+      "epic": 211519237,
+      "original_utc": "2026-12-13T22:24:51.777796+00:00",
+      "sha256_D": "ea76a4db34f077d92e3463f2639386d4970da9de98799a5cc9b0096a5b51dddd",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211500000/19000/ktwo211519237-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211500000/19000/ktwo211519237-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211532351,
+      "epic": 211532351,
+      "original_utc": "2026-12-13T22:25:10.424766+00:00",
+      "sha256_D": "9523f49b27c14d271e2cd4ed1a293b900e0deb4f880bd68476dcd5f8edc6fe44",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211500000/32000/ktwo211532351-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211500000/32000/ktwo211532351-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211604848,
+      "epic": 211604848,
+      "original_utc": "2026-12-13T22:27:34.008926+00:00",
+      "sha256_D": "8b4cd735f52c41a34e184e9a9fa9a00eee8f5e75d91ba4f80644d27705da8691",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211600000/04000/ktwo211604848-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211600000/04000/ktwo211604848-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211636079,
+      "epic": 211636079,
+      "original_utc": "2026-12-13T22:29:14.541181+00:00",
+      "sha256_D": "15d138ce9266bbedde7183addc0e505f0c912517bf99176c8dc9d37c9683fd64",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211600000/36000/ktwo211636079-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211600000/36000/ktwo211636079-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211637449,
+      "epic": 211636445,
+      "original_utc": "2026-12-13T22:30:42.978582+00:00",
+      "sha256_D": "4d6f555af9802fc3f5b6cd95edf5a6d53867c0549ea714ac119239056bdc2bba",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211600000/36000/ktwo211636445-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211600000/36000/ktwo211636445-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211637449,
+      "epic": 211637449,
+      "original_utc": "2026-12-13T22:24:21.375676+00:00",
+      "sha256_D": "95608b8edd0e72f270ef49e3d833da0f8a703b1eb18154de722f50096806ef37",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211600000/37000/ktwo211637449-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211600000/37000/ktwo211637449-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211646273,
+      "epic": 211646273,
+      "original_utc": "2026-12-13T22:26:45.291035+00:00",
+      "sha256_D": "30d9474e3dc7921e6ae23c62dcea2ff6f9475146d21f6fa943fd0ba9b2f895db",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211600000/46000/ktwo211646273-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211600000/46000/ktwo211646273-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211690049,
+      "epic": 211686541,
+      "original_utc": "2026-12-13T22:34:55.010078+00:00",
+      "sha256_D": "89fd156c8bdc942e63a91117483d7b72878d24fb236557a0123d62a1835a590c",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211600000/86000/ktwo211686541-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211600000/86000/ktwo211686541-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211690049,
+      "epic": 211690049,
+      "original_utc": "2026-12-13T22:24:06.509349+00:00",
+      "sha256_D": "fffae256a354900e4c34a5c1664b2f75a70abbdda3d4c48eb9b7098fccda4c8a",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211600000/90000/ktwo211690049-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211600000/90000/ktwo211690049-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211703196,
+      "epic": 211703196,
+      "original_utc": "2026-12-13T22:24:08.284491+00:00",
+      "sha256_D": "f25d4ee7208bbef508aae1cda54867934a2bab0f0bb50dc047b28cee78602875",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/03000/ktwo211703196-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/03000/ktwo211703196-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211717321,
+      "epic": 211717321,
+      "original_utc": "2026-12-13T22:27:36.311478+00:00",
+      "sha256_D": "b5ce11dda4db62872e2beb20b966a35061ab0211aca4348bccee3175a2731b8a",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/17000/ktwo211717321-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/17000/ktwo211717321-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211753041,
+      "epic": 211746360,
+      "original_utc": "2026-12-13T22:27:38.027745+00:00",
+      "sha256_D": "5400b47a4704d92e377a371abd785c1934f0e6c39f937d2d03dc5f79d47dcc68",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/46000/ktwo211746360-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/46000/ktwo211746360-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211753041,
+      "epic": 211749927,
+      "original_utc": "2026-12-13T22:33:24.737642+00:00",
+      "sha256_D": "91ea36f3b6bae32d85eae0009d5fa38bbdcaeb37026c82dde6f4867bc76f8666",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/49000/ktwo211749927-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/49000/ktwo211749927-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211753041,
+      "epic": 211753041,
+      "original_utc": "2026-12-13T22:24:13.145337+00:00",
+      "sha256_D": "97e19d55bc00ac9fee10b619bead53f891b0e124a620c6bd800469f3cca092ae",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/53000/ktwo211753041-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/53000/ktwo211753041-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211753041,
+      "epic": 211755964,
+      "original_utc": "2026-12-13T22:28:16.438642+00:00",
+      "sha256_D": "cd019c21a820908d18eebd41a5f8ea313be511f75d48f5e6e4fefcd477948364",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/55000/ktwo211755964-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/55000/ktwo211755964-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211775440,
+      "epic": 211775440,
+      "original_utc": "2026-12-13T22:25:47.183474+00:00",
+      "sha256_D": "1004c46b99b7293032d0f0ada1d6611644eef8668f46bed868f2ebb3b417aa01",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/75000/ktwo211775440-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/75000/ktwo211775440-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211792422,
+      "epic": 211792422,
+      "original_utc": "2026-12-13T22:24:13.542154+00:00",
+      "sha256_D": "59d750e2ebba0bf50923b9b53abcca3437a217c31cc643e54efb85e64403a9d8",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/92000/ktwo211792422-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/92000/ktwo211792422-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211792422,
+      "epic": 211796220,
+      "original_utc": "2026-12-13T22:24:22.611454+00:00",
+      "sha256_D": "60afd66fd7100facd8d97d82849a211b6b38976e326e91a6cc125436afcbe578",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211700000/96000/ktwo211796220-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211700000/96000/ktwo211796220-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211812859,
+      "epic": 211812859,
+      "original_utc": "2026-12-13T22:24:48.420979+00:00",
+      "sha256_D": "6cfe95e60675c7915590cf5f792c0100e6439d8c9408fc7eaee11adfb2627e2d",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211800000/12000/ktwo211812859-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211800000/12000/ktwo211812859-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211827487,
+      "epic": 211827487,
+      "original_utc": "2026-12-13T22:26:57.145515+00:00",
+      "sha256_D": "fa7e82eec2ba9944f35230cc99fd67747d503cdecd40f044c0207051c984e825",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211800000/27000/ktwo211827487-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211800000/27000/ktwo211827487-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211915571,
+      "epic": 211907874,
+      "original_utc": "2026-12-13T22:31:58.991629+00:00",
+      "sha256_D": "546c81021f985d7fb1496f10623649eb7d4ce9453988b1073667c2c9a21ea383",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/07000/ktwo211907874-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/07000/ktwo211907874-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211915571,
+      "epic": 211910604,
+      "original_utc": "2026-12-13T22:28:17.432741+00:00",
+      "sha256_D": "dd3e51da8805e2793baae9d2e55f797eaf1775d21341387b66e9f07a9da2bcd0",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/10000/ktwo211910604-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/10000/ktwo211910604-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211915571,
+      "epic": 211915571,
+      "original_utc": "2026-12-13T22:24:31.069228+00:00",
+      "sha256_D": "6b8df184e8efdb859a2b71d66d372648a5564c17f1c5c05973ae572978a6afa4",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/15000/ktwo211915571-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/15000/ktwo211915571-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211944621,
+      "epic": 211944621,
+      "original_utc": "2026-12-13T22:24:32.089111+00:00",
+      "sha256_D": "57547597ba05fc75e39c5563e051e392aeeddc0e9852f5d37511e96edc496c2c",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/44000/ktwo211944621-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/44000/ktwo211944621-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211964199,
+      "epic": 211964199,
+      "original_utc": "2026-12-13T22:24:37.711732+00:00",
+      "sha256_D": "6f0ce55704aa64349bb0b408c153ca2a7a6ba1096847aeedaf1a3f5d45de4216",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/64000/ktwo211964199-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/64000/ktwo211964199-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211965881,
+      "epic": 211965881,
+      "original_utc": "2026-12-13T22:27:06.176626+00:00",
+      "sha256_D": "561933fad0482ce4719c0ca564ec5f61cd7da0689dbccb684caea5ca2d0ce1da",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/65000/ktwo211965881-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/65000/ktwo211965881-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211977786,
+      "epic": 211971819,
+      "original_utc": "2026-12-13T22:30:56.086484+00:00",
+      "sha256_D": "9cc19d160aac04f0783c84f68516ddc3461f6915ae01abca4b64ac51425d9e23",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/71000/ktwo211971819-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/71000/ktwo211971819-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211977786,
+      "epic": 211977786,
+      "original_utc": "2026-12-13T22:27:55.049387+00:00",
+      "sha256_D": "9a0cfcfedcbe2f76fe8e73274fbc7109a9e4a0b604e3f3b0e26cab65ec512d6a",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/77000/ktwo211977786-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/77000/ktwo211977786-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211980971,
+      "epic": 211980971,
+      "original_utc": "2026-12-13T22:23:45.097493+00:00",
+      "sha256_D": "fb13fa9671db6aaaa5ecf322c9b3d709718ffe515d741001ff22666f0e55a577",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/80000/ktwo211980971-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/80000/ktwo211980971-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 211982452,
+      "epic": 211982452,
+      "original_utc": "2026-12-13T22:25:15.154141+00:00",
+      "sha256_D": "9b21b27ce78bff1c5aa3844427dbe5aa581c9b756ba3aa0e16b5d8e1eecd7018",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/211900000/82000/ktwo211982452-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/211900000/82000/ktwo211982452-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 212092607,
+      "epic": 212092607,
+      "original_utc": "2026-12-13T22:24:31.879292+00:00",
+      "sha256_D": "ed4f6c41902687a5cd212d79e54666ce59266b1355a6ac83ad401e5eae19de86",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/212000000/92000/ktwo212092607-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/212000000/92000/ktwo212092607-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 212092607,
+      "epic": 212093394,
+      "original_utc": "2026-12-13T22:35:21.104706+00:00",
+      "sha256_D": "4fde1ab2626c8558069ff99a90018efa88ee5b51825a4072a4aabb7b91b8835c",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/212000000/93000/ktwo212093394-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/212000000/93000/ktwo212093394-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 212144340,
+      "epic": 212144340,
+      "original_utc": "2026-12-13T22:25:32.484999+00:00",
+      "sha256_D": "3ec1a2d82158de7aa107ef4432ff497894c41077e5901b3390ef6524a9222f31",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/212100000/44000/ktwo212144340-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/212100000/44000/ktwo212144340-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 5,
+      "center": 212151928,
+      "epic": 212151928,
+      "original_utc": "2026-12-13T22:28:17.125742+00:00",
+      "sha256_D": "4242d0e4907b3b5610c2aaa1e160e13567719fe32e89e2d0234a2c24a60fd2da",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c5/212100000/51000/ktwo212151928-c05_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c5/212100000/51000/ktwo212151928-c05_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212439664,
+      "epic": 212439664,
+      "original_utc": "2026-12-13T22:24:34.273680+00:00",
+      "sha256_D": "5c13fb779e201f23ba5adcd96a5fa8d578041e6e268bfa6058e39df27b2a93d2",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212400000/39000/ktwo212439664-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212400000/39000/ktwo212439664-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212450966,
+      "epic": 212450966,
+      "original_utc": "2026-12-13T22:26:49.407548+00:00",
+      "sha256_D": "0f0f05b22d5327d0d1d400c22992d516e54a0a293bc7222f1c44daf0def5e4ad",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212400000/50000/ktwo212450966-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212400000/50000/ktwo212450966-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212467016,
+      "epic": 212467016,
+      "original_utc": "2026-12-13T22:26:29.508244+00:00",
+      "sha256_D": "773229c1f3d1f6e5d978569560ca8efdec88aed12d48d63f4c1db416e59dcc2b",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212400000/67000/ktwo212467016-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212400000/67000/ktwo212467016-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212623576,
+      "epic": 212619309,
+      "original_utc": "2026-12-13T22:31:44.474024+00:00",
+      "sha256_D": "de283a53d7b6b9b31b9715eb53ea5821a8ed05aa5b0ba2898db8d27d03796739",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212600000/19000/ktwo212619309-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212600000/19000/ktwo212619309-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212623576,
+      "epic": 212623576,
+      "original_utc": "2026-12-13T22:28:36.281621+00:00",
+      "sha256_D": "c0702381d609852c2f012e6dea823a06fc66bedbe28a776c152b71835791e1b3",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212600000/23000/ktwo212623576-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212600000/23000/ktwo212623576-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212664287,
+      "epic": 212664287,
+      "original_utc": "2026-12-13T22:28:53.769617+00:00",
+      "sha256_D": "aac0a9f15f9474e8e7a44af5ef06dc49287778316f17232fa2b68569aad07ba2",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212600000/64000/ktwo212664287-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212600000/64000/ktwo212664287-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212702463,
+      "epic": 212702463,
+      "original_utc": "2026-12-13T22:27:45.736981+00:00",
+      "sha256_D": "7347260184639af12c552de637d1053533a0df48abe137d5943b68fa39258eff",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212700000/02000/ktwo212702463-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212700000/02000/ktwo212702463-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212742983,
+      "epic": 212742983,
+      "original_utc": "2026-12-13T22:27:33.281844+00:00",
+      "sha256_D": "540c1845aa49e3c9d8848089a4c9503516529af46dc3175fa5ccb767b5be4133",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212700000/42000/ktwo212742983-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212700000/42000/ktwo212742983-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212747529,
+      "epic": 212747529,
+      "original_utc": "2026-12-13T22:26:05.771252+00:00",
+      "sha256_D": "a1ef4b463c530c63506f1ffaba762f7a14a226eb20ecb663e3c0cb438b3aeaf7",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212700000/47000/ktwo212747529-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212700000/47000/ktwo212747529-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212748291,
+      "epic": 212748291,
+      "original_utc": "2026-12-13T22:24:44.866197+00:00",
+      "sha256_D": "db96d0bf219be9da91497a9f8e7a6d8cd6eb7a2d16d57a4bbc1d59a9dc25043e",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212700000/48000/ktwo212748291-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212700000/48000/ktwo212748291-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212748291,
+      "epic": 212749205,
+      "original_utc": "2026-12-13T22:27:07.552135+00:00",
+      "sha256_D": "45191293183f4794c0038eb94f0f6bdf01aaef81b62d53b763a97768adbd9805",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212700000/49000/ktwo212749205-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212700000/49000/ktwo212749205-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212748291,
+      "epic": 212750400,
+      "original_utc": "2026-12-13T22:24:43.859212+00:00",
+      "sha256_D": "a97a9285705785a27ec0ed53a53f0d6c91cd043b0264bf28431e7533946c10c6",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212700000/50000/ktwo212750400-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212700000/50000/ktwo212750400-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212755780,
+      "epic": 212755780,
+      "original_utc": "2026-12-13T22:26:41.505775+00:00",
+      "sha256_D": "82a5e516ee35fe04cc0847fb802e783a5ea1cd63d0c071a463e3776667ef8688",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212700000/55000/ktwo212755780-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212700000/55000/ktwo212755780-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212816266,
+      "epic": 212816266,
+      "original_utc": "2026-12-13T22:24:08.168204+00:00",
+      "sha256_D": "961ce486d1a2018d4f529ab2dc2f34cb70cf6d372e99dafcccab43b9d3f7859c",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212800000/16000/ktwo212816266-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212800000/16000/ktwo212816266-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212838212,
+      "epic": 212838212,
+      "original_utc": "2026-12-13T22:25:33.640493+00:00",
+      "sha256_D": "795a36db61813915f30ee70685e7e0965911ccc7150ba232eed12857cce5ecac",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212800000/38000/ktwo212838212-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212800000/38000/ktwo212838212-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212838212,
+      "epic": 212838269,
+      "original_utc": "2026-12-13T22:35:10.037299+00:00",
+      "sha256_D": "01d98aeee0e02f4d2d88656d2a3b81a88ae4b4570bd9896e03c0097d155e1df6",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212800000/38000/ktwo212838269-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212800000/38000/ktwo212838269-c06_lpd-targ.fits.gz"
+      ]
+    },
+    {
+      "campaign": 6,
+      "center": 212838212,
+      "epic": 212838844,
+      "original_utc": "2026-12-13T22:30:25.277511+00:00",
+      "sha256_D": "e882c106236eaa634e5a1812fbf6040ddcca5b84db0bd4aff4a388701f91f840",
+      "urls": [
+        "https://archive.stsci.edu/missions/k2/target_pixel_files/c6/212800000/38000/ktwo212838844-c06_lpd-targ.fits.gz",
+        "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:K2/target_pixel_files/c6/212800000/38000/ktwo212838844-c06_lpd-targ.fits.gz"
+      ]
+    }
+  ],
+  "utc": "2026-12-14T12:51:51.406617+00:00"
+}

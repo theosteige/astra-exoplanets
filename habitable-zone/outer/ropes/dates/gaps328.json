@@ -1,0 +1,58 @@
+{
+  "code": "03c3c557d4d5a96cc35b50443f65750a3299fee0b789c7d3e428c4cd8d70da8a",
+  "detail": null,
+  "error": "ValueError",
+  "http": [
+    {
+      "nbytes": 1326,
+      "noncomments": 3,
+      "sha256": "33c7ea54f239d4e651d5b6c64b5b901c321138a8b68ee4e04f8e35a799054e88",
+      "status": 200,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F677%2FA122%2Fmjump&recno=1..130&-out=recno%2CTarget%2CBJD&-out.max=131&-out.form=TSV",
+      "utc": "2026-12-14T12:59:15.872985+00:00"
+    },
+    {
+      "nbytes": 4245,
+      "sha256": "10b6025426e910d150fa54bee993054e3198ce86a769bc77f7b692d68ce002a1",
+      "status": 404,
+      "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FA%2BA%2F677%2FA122%2Fmjump&recno=1..130&-out=recno%2CTarget%2CBJD&-out.max=131&-out.form=TSV",
+      "utc": "2026-12-14T12:59:45.015587+00:00"
+    },
+    {
+      "nbytes": 4245,
+      "sha256": "10b6025426e910d150fa54bee993054e3198ce86a769bc77f7b692d68ce002a1",
+      "status": 404,
+      "url": "https://vizier.u-strasbg.fr/viz-bin/asu-tsv?-source=J%2FA%2BA%2F677%2FA122%2Fmjump&recno=1..130&-out=recno%2CTarget%2CBJD&-out.max=131&-out.form=TSV",
+      "utc": "2026-12-14T13:00:06.206976+00:00"
+    }
+  ],
+  "scope": {
+    "columns": [
+      "recno",
+      "Target",
+      "BJD"
+    ],
+    "filters": {
+      "Target": [
+        "GJ328"
+      ]
+    },
+    "id": "gaps328",
+    "n": 130,
+    "offset": 2400000.0,
+    "params": {
+      "-out": "recno,Target,BJD",
+      "-out.form": "TSV",
+      "-out.max": "131",
+      "-source": "J/A+A/677/A122/mjump",
+      "recno": "1..130"
+    },
+    "sites": [
+      "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "https://vizier.cds.unistra.fr/viz-bin/asu-tsv",
+      "https://vizier.u-strasbg.fr/viz-bin/asu-tsv"
+    ],
+    "time": "BJD"
+  },
+  "utc": "2026-12-14T12:59:15.872641+00:00"
+}

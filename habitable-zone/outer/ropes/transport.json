@@ -1,0 +1,107 @@
+{
+  "files": {
+    "gp_calendar.py": "b5aa2bbc05bba1321822e0cc98ad47a1139498c008b67270136650f79caa9a6e",
+    "harpn649/late.json": "88db6038551ceee9678c8de33d671d133ecb58fca23d4aaed127d69ad4d8795c",
+    "ro_cross.py": "37245f29e7e850b37180c2c36c8ba26ade424878d72f4bf537b9d7b4ffe9c90a",
+    "ro_transport.py": "99698f24747a4b56df4138984dac2d5ca6a3e701c4afbe61f7efdaa8aae77978",
+    "ropes/dates/bank.csv.gz": "7e98e79e02cd579b8b060e580118a3f2313cd4e54c1bbec1a97be297b752a9c4",
+    "ropes/dates/bank.json": "2fe3767caf517e06d2d3369a5ff5513eb64d889d23f66e5008374f9542c596e3",
+    "ropes/dates/dace.csv.gz": "83905455c66483dd583238d926da886fa47446e67629246ffe574ce3db674ae4",
+    "ropes/dates/dace.json": "837a5a0a411173cca2b81eb96bc30bd1280231298fbbc5a2fb60ee181349ee53",
+    "ropes/dates/eso.csv.gz": "90b6c8ef0ba6d051c5f81fbdca665c5624946bbefee6fdd4874ea852b35f74bf",
+    "ropes/dates/eso.json": "4e269dee4af32131b538aa6132ef8957050554e453c83f5252d7bfe271a0c286",
+    "ropes/dates/eso328.csv.gz": "9ee3fc2d9db63bc64a4d545583a5fa0717f012ad668042b067d9ce71942c238c",
+    "ropes/dates/eso328.json": "a5387a11ae32e6661b718df4ddac10bc9820beb3127d82d19ed0175be27f13c2",
+    "ropes/dates/forecast.csv.gz": "3046c96b5eefda35e6df58dcaa96a64b3377ff2b00505b96e92887283cba50e9",
+    "ropes/dates/forecast.json": "f4cd2432fe531c46b344a7e60bf2a25650d8d672d5d6d86ae4c816390c98c4e4",
+    "ropes/dates/gaps328.json": "8f79cd4fca11b02582b69ae2d1051661d2e6997733cfc46a54e9be089ac1e577",
+    "ropes/dates/harps.csv.gz": "113c13df0e6466c8e522396125174baccd0af32c7a11cf35a35a28d07b91e2e8",
+    "ropes/dates/harps.json": "e4dcf2be1a1a88f2acfe035e2d2255aaf00b09b47a1af3e5d1f4f3b1856709d9",
+    "ropes/dates/native.csv.gz": "60d4c32fabd07c55451c61ec1204c131575402c26c2568a4dc089162594214a6",
+    "ropes/dates/native.json": "db35564d482ad41a6cc288b1ba039fa05378b20a51abd07a5141deaf89d5ebf3",
+    "ropes/dates/nights_DACE.csv.gz": "5e4daf135148221732dd8c287c20921ddc756471558aaf75d67ab018138a9736",
+    "ropes/dates/nights_DACE.json": "bc1b1cead7be321ad5373488d77a8705d389759bc1e8ecfc2e91f6358b656af8",
+    "ropes/dates/nights_DACEonly.csv.gz": "2a88a2e95011a2ca98aad44368a04c6530f3932008eb97de0b32564747973068",
+    "ropes/dates/nights_DACEonly.json": "3b2ce678243dde2577ed8c9897bd1c3fcf665b7a4b5761bdfed86433eb778fae",
+    "ropes/dates/nights_ESO.csv.gz": "d9cb8c9c4aa00dfd122e20dc9cfcb831c1edf1ae5490a00e78ef54d5468ab88e",
+    "ropes/dates/nights_ESO.json": "26cc88be515b32d82a22295eceaea5eb944c1ced7607fc79839d560ea826eb7a",
+    "ropes/dates/nights_ESOonly.csv.gz": "2aa56fff12b77f7c4b7795b4d3333a60bc2a81b1684b76a05a34e7c4172a86ca",
+    "ropes/dates/nights_ESOonly.json": "3b54184ff6d7bd1dd66484095990738dd0c06cffc751c3372ae801efb9e62e5b",
+    "ropes/dates/prior_targets.csv.gz": "bd7863c53ad826b4f7c9118f1b1ebb6fb9dc3e21e53fb21642c164d5cfcbe289",
+    "ropes/dates/prior_targets.json": "341261f3605d328a81ca86f7d4f830cf50ab36b609bf5e6e6364da5af97960f5",
+    "ropes/time_lock.json": "03c3c557d4d5a96cc35b50443f65750a3299fee0b789c7d3e428c4cd8d70da8a"
+  },
+  "scope": {
+    "attempts": [
+      {
+        "method": "asu",
+        "params": {
+          "-out": "recno,Target,BJD",
+          "-out.form": "TSV",
+          "-out.max": "131",
+          "-source": "J/A+A/677/A122/mjump",
+          "recno": "1..130"
+        },
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      },
+      {
+        "method": "tap",
+        "params": {
+          "FORMAT": "csv",
+          "LANG": "ADQL",
+          "MAXREC": 131,
+          "QUERY": "SELECT recno,Target,BJD FROM \"J/A+A/677/A122/mjump\" WHERE recno BETWEEN 1 AND 130 AND Target='GJ328' ORDER BY recno",
+          "REQUEST": "doQuery"
+        },
+        "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync"
+      },
+      {
+        "method": "asu",
+        "params": {
+          "-out": "recno,Target,BJD",
+          "-out.form": "TSV",
+          "-out.max": "131",
+          "-source": "J/A+A/677/A122/mjump",
+          "recno": "1..130"
+        },
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      }
+    ],
+    "fields": [
+      "recno",
+      "Target",
+      "BJD"
+    ],
+    "meta": {
+      "columns": [
+        "recno",
+        "Target",
+        "BJD"
+      ],
+      "filters": {
+        "Target": [
+          "GJ328"
+        ]
+      },
+      "id": "gaps328",
+      "n": 130,
+      "offset": 2400000.0,
+      "params": {
+        "-out": "recno,Target,BJD",
+        "-out.form": "TSV",
+        "-out.max": "131",
+        "-source": "J/A+A/677/A122/mjump",
+        "recno": "1..130"
+      },
+      "sites": [
+        "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "https://vizier.cds.unistra.fr/viz-bin/asu-tsv",
+        "https://vizier.u-strasbg.fr/viz-bin/asu-tsv"
+      ],
+      "time": "BJD"
+    },
+    "original": "03c3c557d4d5a96cc35b50443f65750a3299fee0b789c7d3e428c4cd8d70da8a",
+    "policy": "Same exact 130 IDs, Target and BJD. Up to three requests 25 seconds apart, respecting 403 and 429. Stop on unexpected table or identifier mismatch."
+  },
+  "utc": "2026-12-14T13:00:44.179978+00:00"
+}
