@@ -1,0 +1,3 @@
+# Kepler positions 4000 through 4699
+
+Of 700 allocated stars, 431 supplied 1,587 fitted signals. Eleven dimmings and twenty-two inverted selections passed the filter. The ratio warns of correlated excursions. This is a forecasting test only. Each new dimming selection receives both signs. The direct archive and ExoFOP screens found no target planet rows or uploaded files. Local exact identifier checks found no candidate or paper matches. KIC 9834307 has a Wikidata stellar identifier. The three grouped SciX result views displayed zero. Coverage remains incomplete and any survivor needs independent bibliographic and source checks.
