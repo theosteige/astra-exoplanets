@@ -1,0 +1,453 @@
+{
+  "aliases": [
+    "406941612",
+    "178351350",
+    "LTT6063",
+    "L 20-1",
+    "TOI-912",
+    "GJ 160.2",
+    "GJ 9144",
+    "BD-21 784",
+    "LHS 1628",
+    "HIP19165",
+    "NLTT12573",
+    "CPD-21 472"
+  ],
+  "bulk_source": [
+    {
+      "sha256": "aaff7ea82e6276ffa0a4309000c0e692b8d75bc41fa8f24aa0f006de344c8c1e",
+      "size": 109931678,
+      "url": "https://archive.eso.org/tap_cat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=310000&QUERY=SELECT%20adp_dpid%2Cprogid%2Cins_mode%2Ctel_object%2Ctel_targ_alpha%2Ctel_targ_delta%2Cmjd_obs%2Cexptime%2Cdrs_bjd%2Cdrs_version_number%2Cdrs_snr%2Cdrs_berv%2Cdrs_mask%2Cdrs_ccf_rvc%2Cdrs_dvrms%2Cdrs_ccf_contrast%2Cdrs_ccf_fwhm%2Cdrs_ccf_noise%2Cdrs_bis_span%2Cdrs_drift_noise%2Cdrs_drift_rv_used%2Cmain_id_simbad%2Csp_type_simbad%2Cmain_type_simbad%2Cra_simbad%2Cdec_simbad%2Cplx_simbad%2Cpmra_simbad%2Cpmdec_simbad%2CVmag_simbad%2CKmag_simbad%20FROM%20safcat.HARPS_RVCAT_V1"
+    },
+    {
+      "sha256": "992784bf94c49ceb172f48e4346ca2e4b8154c1c9bc63e73d2fe279dd62bec50",
+      "size": 10055734,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJS/255/8/table6&-out.max=unlimited&-out.all"
+    }
+  ],
+  "hits": [
+    [
+      "../rv_coord/reports/dace_espresso_coord_inventory.csv",
+      [
+        "L 20-1"
+      ]
+    ],
+    [
+      "../rv_coord/reports/eso_p3_espresso_inventory.csv",
+      [
+        "L 20-1"
+      ]
+    ],
+    [
+      "../rv_coord/locks/prongA_pool_lock.json",
+      [
+        "L 20-1"
+      ]
+    ],
+    [
+      "../rv_neon/reports/prong2_harps_hz_peaks.csv",
+      [
+        "L 20-1"
+      ]
+    ]
+  ],
+  "inputs": {
+    "clsmeta": {
+      "columns": [
+        "Name",
+        "ra",
+        "dec",
+        "Nobs"
+      ],
+      "path": "data/talor19_hires_stars_meta.parquet",
+      "sha256": "ebd8080f494af061386d02d28d4e4a7f2786ef41aec93d39810effa1c5bd8309"
+    },
+    "dace": {
+      "columns": [
+        "target_name",
+        "ra_deg",
+        "dec_deg",
+        "obs_start_mjd",
+        "spectrum_id",
+        "file_rootname"
+      ],
+      "path": "data/dace_espresso_all_meta.parquet",
+      "sha256": "f9af5f40b14ea1cb1de9e3775a351582b53dfe9361ef940b88bbeaca61fe417b"
+    },
+    "esp": {
+      "columns": [
+        "target_name",
+        "s_ra",
+        "s_dec",
+        "t_min",
+        "t_exptime",
+        "obs_publisher_did"
+      ],
+      "path": "data/eso_p3_espresso_meta.parquet",
+      "sha256": "93648f82aab99835243cdc652974ba4c35daf0ac4381a4462bc909a9d5153ec5"
+    },
+    "h_old": {
+      "columns": [
+        "main_id_simbad",
+        "ra_simbad",
+        "dec_simbad",
+        "drs_bjd",
+        "mjd_obs",
+        "adp_dpid",
+        "drs_mask"
+      ],
+      "path": "harps.parquet",
+      "sha256": "f7a6d4f1167555e8db2f2183192c7eefa77689f5adf29e9593a89b8d585a12e2"
+    },
+    "hires": {
+      "columns": [
+        "CPS",
+        "BJD",
+        "Inst",
+        "ObID"
+      ],
+      "path": "cls6.parquet",
+      "sha256": "e4ca90a151a1d3ed0c873178cd1aa633d3a3368a4d280b4295fd3f3ac971c46d"
+    },
+    "hp": {
+      "columns": [
+        "target_name",
+        "s_ra",
+        "s_dec",
+        "t_min",
+        "t_exptime",
+        "obs_publisher_did"
+      ],
+      "path": "data/eso_p3_harps_post2017_meta.parquet",
+      "sha256": "1f1af626407682f7b0a86a500a8d122b5e172ee355bb8a16fcf88222de67fe42"
+    },
+    "stars": {
+      "columns": [
+        "name",
+        "ra",
+        "dec",
+        "survey",
+        "CPS",
+        "nrv"
+      ],
+      "path": "stars.parquet",
+      "sha256": "6476d331085be0eadf9a163904d0b31bace03dbb4b464a4bb8ea0cdd0a5afe90"
+    }
+  },
+  "rule": "All 24 DACE rows match an ESO ESPRESSO time exactly. The 22 older HARPS TOI-912 rows were already searched and cannot support a blind claim. GJ 160.2 HARPS/CLS were in previously downloaded bulk tables and are conservatively supplementary only.",
+  "scanned": [
+    [
+      "../rv_coord/predictions/frozen_predictions_prongA.json",
+      "6d196994d3c96fb5be525e73d944c1a744f148baad385fa03d68b2623c825f4b"
+    ],
+    [
+      "../rv_coord/predictions/frozen_predictions_prongB.json",
+      "3f1888b73258dac84b6ef14083a4101e7539d5c2a7ee43390b58e23c59b78148"
+    ],
+    [
+      "../rv_coord/predictions/frozen_predictions_prongC.json",
+      "512921858fe13f2578e56ef6305d13adf07652eb8d6cefa73c4987059875a30e"
+    ],
+    [
+      "../rv_coord/predictions/frozen_predictions_prongD.json",
+      "159079cdb26e1f2d3968429a3931b3abfe1931ecbadfc4c1cabdb0ade65fc7f7"
+    ],
+    [
+      "../rv_coord/predictions/frozen_predictions_prongF.json",
+      "72f94b18017aaf78faf8348520ae85c054b035824bd39419cdc553404b952a1a"
+    ],
+    [
+      "../rv_coord/predictions/frozen_predictions_prongG.json",
+      "768eaf25207a2f9b8e8ec7b364c30ff70fd4def4dee2ae62ff155e690dbfdf62"
+    ],
+    [
+      "../rv_coord/predictions/seal_prongA.json",
+      "64393c0ef1dbba255bdda67ac1a331ebca166fce9417ef0e2d6211712c3ded53"
+    ],
+    [
+      "../rv_coord/predictions/seal_prongB.json",
+      "f8ed870f8d1e7c79197702761b42d05ca1797952d4dfbce7fd4e66ba21846539"
+    ],
+    [
+      "../rv_coord/predictions/seal_prongC.json",
+      "ed52e98171d13faee73102a369d52d94998382b348578a9c8af6c38f2d8ee93c"
+    ],
+    [
+      "../rv_coord/predictions/seal_prongD.json",
+      "89e025a94bdafbe40296c87d1e3dcaf6380ac86ee80d409ec996c07cf95422a9"
+    ],
+    [
+      "../rv_coord/predictions/seal_prongF.json",
+      "cb7e6e8052d9e242cb57edd86189a4213c1279efabc3f62ae12f2fce64253651"
+    ],
+    [
+      "../rv_coord/predictions/seal_prongG.json",
+      "ad18cba1d8dd9a18ca11810160f218064d1c166deae1bec9ee89c39257107b17"
+    ],
+    [
+      "../rv_coord/reports/dace_espresso_coord_inventory.csv",
+      "1be8b747127d2ef308ef82008e7331462ccf3c73f7ba304e1208d35e8eafbdb3"
+    ],
+    [
+      "../rv_coord/reports/dace_harpn_inventory.csv",
+      "d832e89104fe3ebb86c5ee5064193effb871b38ee3fd503ffbd910ce6326e7ef"
+    ],
+    [
+      "../rv_coord/reports/eso_p3_espresso_inventory.csv",
+      "cf19ea51268de6efe03869458ca858fce755dd6bffefb05a00c33701539a4528"
+    ],
+    [
+      "../rv_coord/reports/hades_harpn_overlap.csv",
+      "a17108b625a94d414d1b2ad3d2462f6539876c7ae160eb2931fce2e12143b929"
+    ],
+    [
+      "../rv_coord/reports/master_blind_summary.csv",
+      "54b81e1c7fb8e6cc6f396f757b47b62490911f8be956581ef6367c051f6d876e"
+    ],
+    [
+      "../rv_coord/reports/northern_carmenes_archive_coverage.csv",
+      "57360508932cfe6d59f75bb7ad5fce6387767ca9db03d4fbb86f965e0e7fa9bb"
+    ],
+    [
+      "../rv_coord/reports/prongA_blind_holdout_results.csv",
+      "e8e226df428f54d8861ab50a097034b13ab5ed358af3806944f9386b6b37000b"
+    ],
+    [
+      "../rv_coord/reports/prongA_discovery_peaks.csv",
+      "f91dcd3e714cd7e93262fd8f1499c6935bf75b01c1af7bad3d8fa23c106cde33"
+    ],
+    [
+      "../rv_coord/reports/prongB_blind_holdout_results.csv",
+      "6771411b8e975c8454d9036a9540d5270f72c90bd6a9f42ad0e76b20826652ad"
+    ],
+    [
+      "../rv_coord/reports/prongB_espresso_ep1_peaks.csv",
+      "cc4dee12dd75d7a90251bce9c101375b120efcd2aabb650b0dd380b7712a4081"
+    ],
+    [
+      "../rv_coord/reports/prongC1_carmenes_gp_peaks.csv",
+      "7011bc14aac2ecd58acfc201bc414aa7a1c27fe6c2865ccc5de0559faefa5168"
+    ],
+    [
+      "../rv_coord/reports/prongC2_harpn_ep1_peaks.csv",
+      "5fb0f3f0c38ebe7eab67d101ad7758fa42f84b4840810c5c82a51d9aa5af3d36"
+    ],
+    [
+      "../rv_coord/reports/prongC_blind_holdout_results.csv",
+      "2e63dc275c711e576117575e3cef3dcfc561945f3393feb32191b5728376a915"
+    ],
+    [
+      "../rv_coord/reports/prongD_blind_holdout_results.csv",
+      "5231423535e5e108381d5d38c386e4bed791a22b3d60502132e9340b623593a2"
+    ],
+    [
+      "../rv_coord/reports/prongD_hades_ep1_peaks.csv",
+      "1be8c56c8f9908c76562bca9b7b734d2d036feb734a06507352ead5f70fbf566"
+    ],
+    [
+      "../rv_coord/reports/prongE_espresso_ext_ep1_peaks.csv",
+      "0446509f2c397cc08de88fb283e14e0375838ae4b82846a7ab1130c3ac9778a7"
+    ],
+    [
+      "../rv_coord/reports/prongF_blind_holdout_results.csv",
+      "385b0c6e37f6d5186964b146e617fe5f02db3e24174ebc90b6d0c19fc0715bf7"
+    ],
+    [
+      "../rv_coord/reports/prongF_cls_ep1_peaks.csv",
+      "9c539e7bf27869d6ddf41ada4abbda0e185fd9732b8b55e3e58659bd8796772d"
+    ],
+    [
+      "../rv_coord/reports/prongG_blind_holdout_results.csv",
+      "dd3b46bbbd65a44edc4e62f722d203cdc56dd05b96962a94731d01534b9a8f91"
+    ],
+    [
+      "../rv_coord/reports/prongG_harps_ep1_peaks.csv",
+      "37354cbec47c9812cac900ebdbbec5ba0651b7b2b868ecdbdc8cc65de3cf873b"
+    ],
+    [
+      "../rv_coord/reports/seal_manifest.csv",
+      "3ce11564e4172a4790cfc18ea4557fee86e644fb8acd38e76763a38b115a383b"
+    ],
+    [
+      "../rv_coord/locks/prongA_pool_lock.json",
+      "3230f982d14dd267688c797e6d8d791ce35f1c18a583a865706ba42f8edc24e7"
+    ],
+    [
+      "../rv_coord/locks/prongB_temporal_lock.json",
+      "c2c8cc40fef44424635610692343a878c2c00d3815e4bb0691b098cf7da5c083"
+    ],
+    [
+      "../rv_coord/locks/prongC2_harpn_temporal_lock.json",
+      "bc87c99842441b0c75b8bf83264cd8710562bec66b937241808091db9a95d328"
+    ],
+    [
+      "../rv_coord/locks/prongD_hades_lock.json",
+      "69d9caace1c7cc079e2318c4271562250e621551ce9d4ce2eddf6a2eea970999"
+    ],
+    [
+      "../rv_coord/locks/prongE_espresso_ext_lock.json",
+      "212577c97659ea4e04bf00b2f2570b01f5212464670670c1dd0848be3027baab"
+    ],
+    [
+      "../rv_coord/locks/prongF_cls_northern_lock.json",
+      "47669a526b5ff0ab60f42ffdbc4b06a1a0f57e295ba6ed49c4bfa35b9d981749"
+    ],
+    [
+      "../rv_coord/locks/prongG_harps_temporal_lock.json",
+      "0ad18ea33d61310640a18cbbcb8cbe13d377feb23a4b102bce6a147d2d6ad924"
+    ],
+    [
+      "../rv_neon/predictions/frozen_predictions.json",
+      "614943c29ba24108bafbd622b775667831ac645ffbb3f7fc8489f1b3844059f2"
+    ],
+    [
+      "../rv_neon/predictions/frozen_predictions_cls.json",
+      "fc250bfcda12ea30aa6eeed5f7d00a99f673d59a34d91c450526d77da1353049"
+    ],
+    [
+      "../rv_neon/predictions/frozen_predictions_prong2.json",
+      "60d0fab4286187299f3330dc36530fc768b5f0029374047204a22150c58e9cc9"
+    ],
+    [
+      "../rv_neon/predictions/seal.json",
+      "ec3ba327cb9ec26e55d3bbb25a6a5e59369ec37fc4d0e0f6ef3dead3d812623e"
+    ],
+    [
+      "../rv_neon/predictions/seal_cls.json",
+      "ad671e7262c7073392f053dfbe257c24fed8afed295dbba7e62c2d29871ea030"
+    ],
+    [
+      "../rv_neon/predictions/seal_prong2.json",
+      "da1e452a7f30333772ecd85fa118f74497870d5bc5bc60f2362408828be367f6"
+    ],
+    [
+      "../rv_neon/reports/blind_holdout_cls_results.csv",
+      "358223f13397569ff0284727ea731c0be020b391d1610ab092ed23affdea54b5"
+    ],
+    [
+      "../rv_neon/reports/blind_holdout_nirps_results.csv",
+      "6690d4b19eb7c63da82dea0913ec991b3cbdbcc3f37cdfdde2bca468edac53c9"
+    ],
+    [
+      "../rv_neon/reports/blind_holdout_results.csv",
+      "b97ef4bc151867d007e9febd9fae525aadd2635a7c4e2e3acddc68782959d201"
+    ],
+    [
+      "../rv_neon/reports/carmenes_chromatic_vet.csv",
+      "0e671f4933e4c4fe60a3ee8e7159ef316580234a251f4ed183d0c27488fa6314"
+    ],
+    [
+      "../rv_neon/reports/carmenes_hz_candidates_all.csv",
+      "850b300c2f3d4075ce10fb7ed8eb0a5c09d58094926a285781d1cbb0ee9cdc8d"
+    ],
+    [
+      "../rv_neon/reports/carmenes_hz_candidates_vetted.csv",
+      "fb62330878c0456f198fa1ce28eed75e06bfbe92a324c8611de5cbdd2018fc1f"
+    ],
+    [
+      "../rv_neon/reports/dace_espresso_mdwarf_inventory.csv",
+      "c8c129264186a63720a3e490206d756365fb9c219208b8a8b9141b1894432695"
+    ],
+    [
+      "../rv_neon/reports/disjoint_metadata_coverage.csv",
+      "7b6c6c423aa1b4c7521fd54c22212bd40e776511dca2d551d273b14ee96f53dc"
+    ],
+    [
+      "../rv_neon/reports/positive_controls.csv",
+      "ef7f095ca37eb6333dacc64b5cc1a89c6e59583fe14b747106aa9db2fd190709"
+    ],
+    [
+      "../rv_neon/reports/prong2_espresso_holdout_results.csv",
+      "30aee3f6dacfdb442c602191389a626afeb431e819c27207fd5e32345dd1d051"
+    ],
+    [
+      "../rv_neon/reports/prong2_harps_hz_peaks.csv",
+      "965f0f164220301cbdff777c252e27816d7781fc099d3db08c4cd41f53e6d0a5"
+    ],
+    [
+      "results/rv_targets.csv",
+      "6982f71827137cf251d75dc2a538dac93caddb5baff067848e0a212218574dbb"
+    ],
+    [
+      "results/rv_search/later_eso.csv",
+      "dde999a950d7f5c189687922e53baec75d6d897a3b8d726a72c11ab17ce0337d"
+    ],
+    [
+      "results/rv_search/bank_map.csv",
+      "8541a0dad0a11038544f51845174bdd6e924428f5854234d60df43544e3b799c"
+    ],
+    [
+      "results/rv_search/coverage.csv",
+      "8fcc0c519817eb27e228e394a6615bbccdef9f88d695b54f34efe9f8e52966cf"
+    ]
+  ],
+  "seen": [
+    {
+      "dataset": "esp",
+      "n": 33,
+      "names": [
+        "L  20-1"
+      ],
+      "tic": 406941612
+    },
+    {
+      "dataset": "hp",
+      "n": 27,
+      "names": [
+        "LTT6063",
+        "TOI-912"
+      ],
+      "tic": 406941612
+    },
+    {
+      "dataset": "dace",
+      "n": 24,
+      "names": [
+        "L 20-1"
+      ],
+      "tic": 406941612
+    },
+    {
+      "dataset": "clsmeta",
+      "n": 1,
+      "names": [
+        "HIP19165      "
+      ],
+      "tic": 178351350
+    },
+    {
+      "dataset": "stars",
+      "n": 1,
+      "names": [
+        "L   20-1"
+      ],
+      "tic": 406941612
+    },
+    {
+      "dataset": "stars",
+      "n": 2,
+      "names": [
+        "BD-21   784",
+        "HIP19165"
+      ],
+      "tic": 178351350
+    },
+    {
+      "dataset": "h_old",
+      "n": 22,
+      "names": [
+        "L   20-1"
+      ],
+      "tic": 406941612
+    },
+    {
+      "dataset": "h_old",
+      "n": 44,
+      "names": [
+        "BD-21   784"
+      ],
+      "tic": 178351350
+    }
+  ],
+  "utc": "2026-12-14T00:08:52.080560+00:00"
+}
