@@ -1,0 +1,266 @@
+{
+  "files": {
+    "yields/dates/cab.csv.gz": "3d7097971e3a0394e9acdd63a6a83bbeaf7389c635ee6e1b909b139fc5a38bda",
+    "yields/dates/cab.json": "78568b8e70a19ce03ab59ef6da66b4add4331337a94a45c386bcb5b8dcf1c40c",
+    "yields/dates/dr1.csv.gz": "b008e4adffc1d9e6cb5830bafa3c52ce17d2a8c2961fff2e991ce5dd6e38c0e8",
+    "yields/dates/dr1.json": "1fcdd2b7e65ba0acd04e0669161a5bd4faa13060ae9a1432bbab6bc5513043ec",
+    "yields/dates/hades.csv.gz": "c2771bab153c2e983de9c5a63a8dfe22609af2bc955007f48a37c1f8651825b2",
+    "yields/dates/hades.json": "b9367981ad782d21dd6e9b4c877db84d72419f3bb05e1fe794efbaa758d178d4",
+    "yields/time_lock.json": "9949ed5925165e6b2b4b1b80767df0b44956458c88209cbca5859d5c51c11e0c",
+    "yr_meta_count.py": "23eb05914acf25e0f5e91ca63dddc73bf526414de72d0c8fe169c3469dc5cc8a"
+  },
+  "local": [
+    {
+      "count": 477,
+      "fields": [
+        "object",
+        "bjd"
+      ],
+      "id": "dr1",
+      "match": {
+        "object": [
+          "J16254+543",
+          "J10564+070",
+          "J16167+672S",
+          "J10185-117",
+          "J04343+430",
+          "J01066+192"
+        ]
+      },
+      "path": "rv_neon/data/carmenes_rvs.parquet"
+    },
+    {
+      "count": 191,
+      "fields": [
+        "BJD"
+      ],
+      "id": "cab",
+      "match": {},
+      "path": "rv_neon/data/cab_vet/J16167+672S.parquet"
+    },
+    {
+      "count": 164,
+      "fields": [
+        "Target",
+        "BJD"
+      ],
+      "id": "hades",
+      "match": {
+        "Target": [
+          "GJ625"
+        ]
+      },
+      "path": "rv_coord/data/hades_bjd_meta_only.parquet"
+    },
+    {
+      "count": 80,
+      "fields": [
+        "bjd"
+      ],
+      "id": "had1",
+      "match": {},
+      "path": "rv_coord/data/prongD_hades_ep1_only/GJ625_hades_ep1.csv"
+    },
+    {
+      "count": 84,
+      "fields": [
+        "bjd"
+      ],
+      "id": "had2",
+      "match": {},
+      "path": "rv_coord/data/holdout_prongD_hades_ep2/GJ625_hades_ep2.csv"
+    },
+    {
+      "count": 182,
+      "fields": [
+        "CPS",
+        "Inst",
+        "ObID",
+        "BJD",
+        "recno"
+      ],
+      "id": "cls",
+      "match": {
+        "CPS": [
+          "gl625",
+          "147379a",
+          "147379b"
+        ]
+      },
+      "path": "legacy/data/rv/cls6.parquet"
+    },
+    {
+      "count": 79,
+      "fields": [
+        "main_id_simbad",
+        "adp_dpid",
+        "drs_bjd",
+        "mjd_obs"
+      ],
+      "id": "har",
+      "match": {
+        "main_id_simbad": [
+          "Wolf  359"
+        ]
+      },
+      "path": "legacy/data/rv/harps.parquet"
+    },
+    {
+      "count": 79,
+      "fields": [
+        "Target",
+        "recno",
+        "BJD"
+      ],
+      "id": "bank",
+      "match": {
+        "Target": [
+          "GJ406"
+        ]
+      },
+      "path": "legacy/data/rv/rvbank2/table4.parquet"
+    },
+    {
+      "count": 104,
+      "fields": [
+        "target_name",
+        "s_ra",
+        "s_dec",
+        "t_min",
+        "t_exptime",
+        "obs_publisher_did"
+      ],
+      "id": "p3har",
+      "match": {
+        "target_name": [
+          "GJ406",
+          "Gl406",
+          "Wolf359",
+          "TOI-732"
+        ]
+      },
+      "path": "rv_coord/data/eso_p3_harps_post2017_meta.parquet"
+    },
+    {
+      "count": 28,
+      "fields": [
+        "target_name",
+        "s_ra",
+        "s_dec",
+        "t_min",
+        "t_exptime",
+        "obs_publisher_did"
+      ],
+      "id": "p3es",
+      "match": {
+        "target_name": [
+          "G 162-44",
+          "TOI-1468",
+          "TOI-521"
+        ]
+      },
+      "path": "rv_coord/data/eso_p3_espresso_meta.parquet"
+    },
+    {
+      "count": 6,
+      "fields": [
+        "spectrum_id",
+        "target_name",
+        "obs_start_mjd",
+        "ra_deg",
+        "dec_deg"
+      ],
+      "id": "dace",
+      "match": {
+        "target_name": [
+          "G 162-44",
+          "LSPM J0106+1913"
+        ]
+      },
+      "path": "rv_coord/data/dace_espresso_all_meta.parquet"
+    },
+    {
+      "count": 20,
+      "fields": [
+        "dp_id",
+        "bjd"
+      ],
+      "id": "J01048-181",
+      "match": {},
+      "path": "rv_neon/data/holdout_nirps/J01048-181_nirps.csv"
+    },
+    {
+      "count": 18,
+      "fields": [
+        "dp_id",
+        "bjd"
+      ],
+      "id": "J14342-125",
+      "match": {},
+      "path": "rv_neon/data/holdout_nirps/J14342-125_nirps.csv"
+    },
+    {
+      "count": 47,
+      "fields": [
+        "dp_id",
+        "bjd"
+      ],
+      "id": "J16554-083N",
+      "match": {},
+      "path": "rv_neon/data/holdout_nirps/J16554-083N_nirps.csv"
+    },
+    {
+      "count": 28,
+      "fields": [
+        "cntr",
+        "cluster_id"
+      ],
+      "id": "clusters",
+      "match": {
+        "cluster_id": [
+          723,
+          48
+        ]
+      },
+      "path": "rv_neid/catalog/neidl2_cluster_map.parquet"
+    },
+    {
+      "count": 28,
+      "fields": [
+        "cntr",
+        "expid",
+        "l2filename",
+        "obsmjd",
+        "exptime",
+        "qrad",
+        "qdecd"
+      ],
+      "id": "neid",
+      "match": {
+        "cntr": "clusters.cntr"
+      },
+      "path": "rv_neid/catalog/neidl2_public_sci_meta.parquet"
+    },
+    {
+      "count": 2418,
+      "fields": [
+        "dp_id",
+        "night",
+        "t_min"
+      ],
+      "id": "south",
+      "match": {
+        "ep1_dp_ids": [
+          "NIRPS"
+        ],
+        "ep2_dp_ids": [
+          "NIRPS"
+        ]
+      },
+      "path": "rv_south/protocol/protocol_and_split_lock.json"
+    }
+  ],
+  "registration": "9949ed5925165e6b2b4b1b80767df0b44956458c88209cbca5859d5c51c11e0c",
+  "scope": "Same dates, labels, bjd-only selectors, all GJ625 HADES rows. No velocity, quality or activity fields. Source summaries n_ep1_meta and n_ep2_meta were 78 each. Initial had1 bjd-only projection raised ValueError: local count had1 80 before output. Header-inclusive file line counts are 81 and 85, implying 80+84 measurements consistent with the 164-record schedule. Retain both as previously spent. No new data type or target.",
+  "utc": "2026-12-14T10:04:13.973958+00:00"
+}
