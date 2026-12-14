@@ -1,0 +1,77 @@
+{
+  "attempts": [
+    {
+      "nbytes": 8491,
+      "sha256": "5a8a27bdd6502b633d48b0c720e877cd8b42fa40d8d11b51e226fda6cd4674bb",
+      "status": 200,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F639%2FA50%2Ftable1&-out=recno%2CBJD&-out.max=315&-out.form=TSV",
+      "utc": "2026-12-14T13:24:27.450699+00:00"
+    }
+  ],
+  "lock": "8c8d162665ed2192c43ff980ee8d4764fa708bba9ce7df5db6882720a92c643c",
+  "offset": 2450000.0,
+  "query": {
+    "choices": [
+      0.0,
+      2400000.0,
+      2450000.0,
+      24500000.0
+    ],
+    "columns": [
+      "recno",
+      "BJD"
+    ],
+    "filters": {},
+    "id": "hn164",
+    "n": 314,
+    "path": "J/A+A/639/A50/table1",
+    "requests": [
+      {
+        "params": {
+          "-out": "recno,BJD",
+          "-out.form": "TSV",
+          "-out.max": "315",
+          "-source": "J/A+A/639/A50/table1"
+        },
+        "service": "asu",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      },
+      {
+        "params": {
+          "-out": "recno,BJD",
+          "-out.form": "TSV",
+          "-out.max": "315",
+          "-source": "J/A+A/639/A50/table1"
+        },
+        "service": "asu",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      },
+      {
+        "params": {
+          "FORMAT": "csv",
+          "LANG": "ADQL",
+          "MAXREC": 315,
+          "QUERY": "SELECT \"recno\",\"BJD\" FROM \"J/A+A/639/A50/table1\"  ORDER BY recno",
+          "REQUEST": "doQuery"
+        },
+        "service": "tap",
+        "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync"
+      },
+      {
+        "params": {
+          "-out": "recno,BJD",
+          "-out.form": "TSV",
+          "-out.max": "315",
+          "-source": "J/A+A/639/A50/table1"
+        },
+        "service": "asu",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      }
+    ],
+    "since": 2456270.0,
+    "time": "BJD",
+    "until": 2458490.0
+  },
+  "sha": "d7c38cc330a05132b61a7a06801e8f15789cf2cf6f65f3473421b0843f978d05",
+  "utc": "2026-12-14T13:24:27.444878+00:00"
+}

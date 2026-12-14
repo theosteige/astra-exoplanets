@@ -1,0 +1,74 @@
+{
+  "attempts": [
+    {
+      "nbytes": 5631,
+      "sha256": "755a9fe18b0c5c9cc2dac902c953e6b80ca2dfb1012aff3d851bb7ac987f7e34",
+      "status": 200,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F678%2FA90%2Fhd99492&-out=recno%2CBJD&-out.max=177&-out.form=TSV",
+      "utc": "2026-12-14T13:24:38.305185+00:00"
+    }
+  ],
+  "lock": "8c8d162665ed2192c43ff980ee8d4764fa708bba9ce7df5db6882720a92c643c",
+  "offset": 2400000.0,
+  "query": {
+    "choices": [
+      2400000.0
+    ],
+    "columns": [
+      "recno",
+      "BJD"
+    ],
+    "filters": {},
+    "id": "hn994",
+    "n": 176,
+    "path": "J/A+A/678/A90/hd99492",
+    "requests": [
+      {
+        "params": {
+          "-out": "recno,BJD",
+          "-out.form": "TSV",
+          "-out.max": "177",
+          "-source": "J/A+A/678/A90/hd99492"
+        },
+        "service": "asu",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      },
+      {
+        "params": {
+          "-out": "recno,BJD",
+          "-out.form": "TSV",
+          "-out.max": "177",
+          "-source": "J/A+A/678/A90/hd99492"
+        },
+        "service": "asu",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      },
+      {
+        "params": {
+          "FORMAT": "csv",
+          "LANG": "ADQL",
+          "MAXREC": 177,
+          "QUERY": "SELECT \"recno\",\"BJD\" FROM \"J/A+A/678/A90/hd99492\"  ORDER BY recno",
+          "REQUEST": "doQuery"
+        },
+        "service": "tap",
+        "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync"
+      },
+      {
+        "params": {
+          "-out": "recno,BJD",
+          "-out.form": "TSV",
+          "-out.max": "177",
+          "-source": "J/A+A/678/A90/hd99492"
+        },
+        "service": "asu",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+      }
+    ],
+    "since": 2456000.0,
+    "time": "BJD",
+    "until": 2460600.0
+  },
+  "sha": "eed9b1b42f721fd8305596a17e0bd8ea17f99cda5b747c0f99d4f735ee3dbf54",
+  "utc": "2026-12-14T13:24:38.290073+00:00"
+}
