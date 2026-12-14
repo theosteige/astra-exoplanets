@@ -1,0 +1,9 @@
+# TIC 61981742, discovery decision
+
+Test only the period of 23.678611125983142 days. The three individual dimmings fall in separate sectors, one per visit. Their adjusted score is 7.08, declining to 5.20 after the strongest event is removed. The paired-event brightening rank of 5.35 is retained as a separate warning control. Parity and half-period comparisons are weak, as are the additional phases of period divisors.
+
+The survey model gives a radius proxy of 2.43 Earth radii. Three input sets span approximately 1.07 to 1.22 Earth irradiances, all in the modeled optimistic zone. The small catalog contamination estimate and absence of a Gaia neighbor inside about 33 arcseconds are favorable. The free spatial fit peaks on the target at score 2.93, with a simultaneous source fit score of 5.41. The fixed and integrated trial extraction applied to the discovery pixels gives about 5.17 and 5.20. These scores are discovery checks only. The same-exposure TARS reduction is weaker at 3.32. The sector 28 event has an elevated camera-wide statistic of 4.46 with median 0.55, below the pre-existing joint warning threshold. That may indicate an instrumental event.
+
+A focused Gaia check of five IDs, including sources within 42 arcseconds and flagged variables, shows no catalogued transit, eclipse or exoplanet. The target has a catalogued rotation period of 12.768 days. Activity and correlated noise remain possible. The broader rotation query timed out and individual source queries succeeded.
+
+Only the assigned sectors 95 and 106 may be tested. The extrapolated timing uncertainty is approximately 75 minutes. With just two assigned visits an event in a data gap could make this trial inconclusive. The brightening and both tests are fixed. No revised period can substitute after opening these visits. Physical size, stellar properties and the transit source would still need independent validation.

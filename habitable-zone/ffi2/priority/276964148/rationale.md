@@ -1,0 +1,9 @@
+# TIC 276964148, discovery decision
+
+The 42.48725438663306-day mode of the deeper signed search is the sole prediction. Its five discovery events across five visits are all positive. The weakest individual score is 2.51. The initial score is 6.74 and becomes 5.27 after dropping the strongest event. No camera-wide excursion tripped the warning threshold. The alternative reduction using TARS in all discovery sectors gives 6.16 on the same exposures. The strongest event in sector 67 is also used by rival 29.99- and 61.79-day clocks. Several comparable modes and the unpenalized period search weaken the inference. No rival will be used to recover a failed test.
+
+The target-centered spatial model is weak at 2.17 compared with free peak 2.33 six arcseconds south. A simultaneous neighbor regression gives 3.94. The 22.7-arcsecond neighbor could mimic a small dip. The fixed and timing-integrated Gaussian scores on discovery exposures are 4.21 and 4.17, compared with a brightening of 4.19. Neither an eclipse nor contamination is ruled out.
+
+Three stellar scales put the trial in the conservative zone at roughly 0.76 to 0.83 Earth irradiances. A radius proxy near 2.35 Earth radii and catalog contamination ratio of 0.114 leave little margin. The host is a Gaia rotation variable at 10.84234 days. Independent catalog checks of eleven nearby or variable sources found no eclipsing binary, transit or exoplanet flags. Initial wide Gaia requests experienced service failures. The receipts preserve those failures and matching retries.
+
+Only sectors 94, 100, 101 and 102 belong to the held-out test. A coverage failure is possible given the period. Use both fixed and joint predictions and the signed brightening rule. Even a successful prediction will still need strict binary, neighbor and activity tests, host localization and physical validation.

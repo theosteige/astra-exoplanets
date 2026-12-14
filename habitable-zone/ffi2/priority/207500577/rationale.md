@@ -1,0 +1,7 @@
+# Prospective timing test for TIC 207500577
+
+The seed came from the signed supplemental search using the opposite half of the discovery cohort to model detector trends. It was refitted on the original combined discovery curves. The 13.00579 day period spans 15 TGLC sectors with 28 usable windows in that fit. The discovery pixel extraction gives 5.50 at the nominal ephemeris and 5.17 after averaging over its uncertainty. Leaving out the strongest sector still gives 5.01 and 4.55. The rival brightening scores 2.54 in the discovery pixels. These are repeated uses of the same measurements.
+
+The depth implies about 2.45 Earth radii before a dilution or chord correction. The three luminosity estimates give 0.81 to 0.95 Earth irradiances and agree only on the optimistic zone. The TIC contamination ratio is 0.013. The strongest free pixel fit lies 3 arcseconds west and 9 north of the target with a chi-squared improvement of 2.41. The target difference score is only 2.75 and the deblended estimate is 5.18. A neighbor about 30 arcseconds away could produce the signal. These measurements do not establish which star faded. The separate TARS extraction is weaker. No mass measurement or statistical validation has been attempted.
+
+The later sectors are used jointly exactly once, with the signed control and fixed and integrated time predictions. They were reserved before retrieval of discovery light curves. Any successful recovery would still require a much stronger position and dilution analysis and independent validation.

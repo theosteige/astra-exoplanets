@@ -1,0 +1,54 @@
+Confirmed Planet(s):
+Planet parameters
+Download 0 Files:
+tar &middot;
+zip &middot;
+csv &middot;
+pipe
+NASA Exoplanet Archive:
+select Overview: TIC 79104787 Inventory search
+href="https://astro.swarthmore.edu/transits/aladin.html?name=TIC+79104787">Swarthmore Finding Chart
+CTOIs 0
+Planet Params 0
+Files 0
+field: "ctoi",
+'&nbsp; \nEB = eclipsing binary \nIS = instrument noise \nKP = known planet \nO = other \nPC = planet candidate \nV = stellar variability">' +
+'&nbsp; \nCP = confirmed planet \nFA = false alarm \nFP = false positive \nKP = known planet \nPC = planetary candidate">' +
+Community Planet Candidates 0
+<button class="myButt5 "onClick="window.open('candidate_help.php','newctoihelp',
+return false;"> Submitting Published Planet Candidate Guidelines
+headerName: "Candidate TIC ID",
+field: "ctoi",
+headerName: "Candidate Name",
+headerName: "Initial Community Disposition",
+'&nbsp; \nFP = false positive \nPC = planetary candidate">' +
+'&nbsp; \nCP = confirmed planet \nFA = false alarm \nFP = false positive \nKP = known planet \nPC = planetary candidate">' +
+field: "editctoidisp",
+cellRenderer: 'CtoiDispCellRender'
+field: "ctoi_created",
+//cellRenderer: 'CtoiTagCellRender'
+' No Candidates ',
+components: {'CtoiPriCellRender': CtoiPriCellRenderer, 'CtoiDispCellRender': CtoiDispCellRenderer},
+function CtoiPriCellRenderer() {}
+CtoiPriCellRenderer.prototype.init = function(params) {
+var text = "<a class=\"over2\" href=\"#\" onClick=\"window.open('edit_ctoipriorities.php?ctoi=" +
+params.value.slice(4) + "','editctoipriorities','width=800,height=900,status=yes," +
+CtoiPriCellRenderer.prototype.getGui = function() {
+function CtoiDispCellRenderer() {}
+CtoiDispCellRenderer.prototype.init = function(params) {
+CtoiDispCellRenderer.prototype.getGui = function() {
+Planet Parameters 0
+<button class="myButt5" onClick="window.open('add_new.php?id=79104787&param=newplanetparams','newplanetparams',
+headerName: "Candidate Name",
+'&nbsp; \nFP = false positive \nKP = known planet \nPC = planetary candidate">' +
+//cellRenderer: 'PlanetUserCellRender',
+field: "planet_id",
+'&nbsp; ' +
+cellRendererParams: {edit_type: "planetparams", edit_id: "planet_id", edit_user: "puser",
+//cellRenderer: 'PlanetTagCellRender'
+' No Planet Parameters ',
+return ['confirmed','toi','ctoi','planets','kic_planets','epic_planets'].indexOf(data.prov) >= 0;
+headerName: "Transit Coverage",
+Files 0
+' No Files ',
+//suppressColumnVirtualisation: true, /* don't need for files table */
