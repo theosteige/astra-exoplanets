@@ -1,0 +1,287 @@
+{
+  "catalogs": {
+    "aliases": "TIC 21247885, 2MASS J08375155+1608202, EPIC 211716629, Gaia DR2 657976452739135616, Gaia DR3 657976452739135616, Gaia DR4 657976452739135616, SDSS DR9 1237667292648243433, WISE J083751.49+160820.7",
+    "files": [
+      {
+        "fdesc": "Uncalibrated K2 photometry; Extracted EPIC211716629 from ExoFOP-K2 on 2021-09-08",
+        "fid": "750780",
+        "fname": "211716629L-ly20180321.csv",
+        "ftag": "182772",
+        "ftype": "Light_Curve"
+      },
+      {
+        "fdesc": "Uncalibrated K2 pixel-level image; Extracted EPIC211716629 from ExoFOP-K2 on 2021-09-08",
+        "fid": "767251",
+        "fname": "211716629I-ly20180321.fits",
+        "ftag": "182772",
+        "ftype": "Image"
+      },
+      {
+        "fdesc": "UKIRT WFCAM K-band image (typically 2x2 arcmin) - the red circle marks the expected position of the EPIC target; Extracted EPIC211716629 from ExoFOP-K2 on 2021-09-08",
+        "fid": "687170",
+        "fname": "211716629I-kc20160122.fits",
+        "ftag": "139494",
+        "ftype": "Image"
+      },
+      {
+        "fdesc": "UKIRT WFCAM K-band image (typically 2x2 arcmin) - the red circle marks the expected position of the EPIC target; Extracted EPIC211716629 from ExoFOP-K2 on 2021-09-08",
+        "fid": "687196",
+        "fname": "211716629I-kc20160122.png",
+        "ftag": "139494",
+        "ftype": "Image"
+      },
+      {
+        "fdesc": "Photometry from k2phot v1.0; Extracted EPIC211716629 from ExoFOP-K2 on 2021-09-08",
+        "fid": "414063",
+        "fname": "211716629P-ep20160806.csv",
+        "ftag": "114190",
+        "ftype": "Photometry"
+      },
+      {
+        "fdesc": "Photometry diagnostic plots from k2phot v1.0; Extracted EPIC211716629 from ExoFOP-K2 on 2021-09-08",
+        "fid": "378633",
+        "fname": "211716629P-ep20160806.pdf",
+        "ftag": "114191",
+        "ftype": "Photometry"
+      }
+    ],
+    "sources": {
+      "fop.raw": {
+        "sha256": "c80dfefbf281a8f2e4866e72eb0583d1bdbdebfdffc7461e65d05c7ee089765e",
+        "size": 15190,
+        "time": "2026-12-14T00:51:14.454988+00:00",
+        "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=21247885&json"
+      },
+      "fop_page.raw": {
+        "sha256": "da4ddf69494c0319fc598d37e60c51f77f31c3e234f4686660a21b16b4adbddc",
+        "size": 91456,
+        "time": "2026-12-14T00:51:17.234892+00:00",
+        "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=21247885"
+      },
+      "k2.raw": {
+        "sha256": "d08375f2ea0d71f0a24e7defba71613c26ca314971438f2628724452d2598739",
+        "size": 32,
+        "time": "2026-12-14T00:51:11.270494+00:00",
+        "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cepic_hostname%2Cpl_orbper+from+k2pandc+where+epic_hostname%3D%27EPIC+211716629%27&format=csv"
+      },
+      "ps.raw": {
+        "sha256": "513c6278b08c78827a544f6b3226ee5bcba55367e6eb4cf906a7f6ccc7cc9f57",
+        "size": 25,
+        "time": "2026-12-14T00:51:09.241573+00:00",
+        "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_orbper%2Ctic_id+from+ps+where+tic_id%3D%27TIC+21247885%27&format=csv"
+      },
+      "toi.raw": {
+        "sha256": "2707584854b0396dc4c6d91c72685efe499444f2804744577e645c442b026e38",
+        "size": 29,
+        "time": "2026-12-14T00:51:07.410074+00:00",
+        "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper%2Cpl_tranmid+from+toi+where+tid%3D21247885&format=csv"
+      }
+    }
+  },
+  "cycles": [
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "epic": 211716629,
+  "inputs": {
+    "acquire.py": "f86574aa8c40344b0714b5fb09edca3bab35c6381096936f11653dc34524e47b",
+    "c16_pair.py": "594c3c8b82c2c0fdca79f8ba24460ed9e8db44561e27f6895ae0920e1ce30832",
+    "c16_score.py": "e344c9a48cb5fc6af916ec1d8444af5ebfaa9eefdc2ad77237e40f1b99ce7429",
+    "c5_resilience.py": "2b90f07af4c3670785736cd36c9bfe57a63bb85d250a57de436d93d30cc15c5d",
+    "c5_sensitivity.py": "b02ed1972fa85b207a232622714cf59e18acef1dc8fea9846efec6df80a1dd51",
+    "check_products.py": "b56ad7b28ae718ac0ce4472d43e0c3b8b93e22d125145a7ee347ecbbd0826202",
+    "clean_search.py": "b1eb7cbbbf33e28cdfc2734b97ce4ae67fd70732c12f3f05d61ae6dca1c4a317",
+    "compare.py": "3459d43d526e98f074e687fdbcae79961f260b860f866b7ca68891f1944ddbb2",
+    "continuation_fetch.py": "02744dabe9ff5756d4f1b62ff2c1e7a160464f488efecf5fdfdad7ff1a928585",
+    "continuation_plan.py": "fa391e37c37ce0812a3007191d1b3d3ddaeebcb3ca25a2685b6a1ebca46bd7b5",
+    "continuation_search.py": "ef7a6ab5bc2192402eb1e78a18b7d0b2adbf8098d23ed4043b0f3fea97b76f20",
+    "control_protocol.md": "91531ab0703b7d66a502a3e00f9c795976cbdca5fd569f661cae279d19e8ed14",
+    "depth_stress.py": "c5eb4cd6149f7e41e68e38bdb1c049ccfeda4629cbeadb09ac7d17de67e417ea",
+    "design/everest/sample.csv": "331b649da34565c79fd3b0fc024d66b6478a46c4588a4f1ff612b6a7227ccd0e",
+    "design/everest/split.json": "4b77dea45c5b3fc1bf0c3f0fa79f8d06ab0ae54927c0c5dc130d8b3686906ef8",
+    "design/everest2/exclusions.csv": "4d7cbf5ce46d6c5aa1a0fe492178b6832d89117ed7d520661e034d4d8cfa30bc",
+    "design/everest2/receipts.csv": "b4775e7decb08176377b1ac7a485e2676468c5b6aeb21b08ec59b2a98043e403",
+    "design/everest2/sample.csv": "249745164ccdee9ecb80ae4150773547a80ddbac8b4c0b6fba35c6b6b4ac9eb0",
+    "design/everest2/split.json": "232dc3f6bc6178d61d3690a8d74a06e48736a08991d42450922e53a15ddbe24c",
+    "design/history.csv": "8d933d78db35c724354530cd574d43657ed9c45a037cdfccc4cb1ec5041dfeb4",
+    "design/inputs.csv": "eb60ef00d6054bf3d612e82d04ba648e108f2baa8deb3809190b35b6d22e1a80",
+    "design/inputs.json": "6fdc8aa222ff3bc7dc732b15d9dd71df45e74617b1b2d23c0432e43e7a3e17c7",
+    "design/pdc.json": "b7d217b0278d435f2edab04c81c34ee1bd097e1185d2e799d2d3ba173e08ca4d",
+    "design/pdc_inputs.csv": "bd99b5144f6348f85edac8d150040055f5927dac0354cfb6ec65c3f7597da6b5",
+    "design/sample.csv": "ed249eaec98a2b32fa7f82760beaf0bbb5dae885d72f9810c75e1b26cc862694",
+    "design/split.json": "f6e8aa2b691fd69bbeb1df431d11111230fcf3826b5e1e9e338a6f5b4258346e",
+    "design/stellar.csv": "92bedcd1f79822109ade9603118dc6403f1aab0409132cab33a99af8bfe751e3",
+    "design/stellar_context.json": "6b71e9a879d55174c31a20bd3c29f16832f9f76962d2c9b32ba6f74cef7e1b25",
+    "ensemble.py": "be2e0aad7b79b8537c5e31aafe1a1c649d88a76130b0aecf46aa0e300cbadffd",
+    "everest_fetch.py": "f30a52704918324a5ac36565b6db33ad61764c8192d2e92f7243ff57c99458b0",
+    "everest_plan.py": "cfcabee22e7ed67536d4467922e494dd3d54d6a2b2da5b28bf0da65ff1e98898",
+    "everest_prefix.py": "f74fee1efecf4efe963113b7559246772845802092c2d4ce2492446fbc2118da",
+    "findings/c16_pair/211693763_draws.csv": "1cf6c28e2f439a3dea4dd8af890f0da9cdb9495dbd62e0950df7967beecc0c45",
+    "findings/c16_pair/211840179_draws.csv": "41d31544ab54d1df573265a2737759b350240ab20a5095975e5d648a7fb1a6e2",
+    "findings/c16_pair/integer_aliases.csv": "7230425b1e0f3a2fbae7e6a5ac16efecf053de02db754846b153efbc0eb98217",
+    "findings/c16_pair/protocol.md": "269d521083a8e9ee7d72e2b3b2faeb88862ab8993542dd67497b97a630159a4d",
+    "findings/c5_resilience/events.csv": "b42d2f36dd12af79835a871b28349d3509447c912d9c517cccadfda921bd1abf",
+    "findings/c5_resilience/harmonics.csv": "77ad45d8978597cb69228cd425668443769e8897c82784c562a0b134aa66f65a",
+    "findings/c5_resilience/known_host.json": "01a8da6f64cb86c62d131416320e19eaa1357883fa14f941baf953d482f10c79",
+    "findings/c5_resilience/rotation.csv": "4f5625d60f1051ff9089838cce2f0722a63d00cf1c9a153165e309c55fc6961f",
+    "findings/c5_resilience/sideband_events.csv": "9d515e1c705153eee6ebe1042d64efa970a54322a088d03eb8b6cf1cc64ccb87",
+    "findings/c5_resilience/sidebands.csv": "569e82382f7eeedd46bbef48824d611f0c7607c4ca09060af2bd19337abf8693",
+    "findings/c5_resilience/sources.csv": "dcbf8824a63ce37c4fe34d9f2a38e2dad44cb171d39f0914b29511c938fdac71",
+    "findings/c5_resilience/summary.csv": "50fe202c901a0d5ea1dd36438811f8851026f5cb247570615842da80f47974a9",
+    "findings/c5_resilience/tests.csv": "f07a931cb2e6e7f2591e14a5b3910458f2d41abc2a1b800af8b7041050d9bdd9",
+    "findings/controls/211331236_004.csv": "fd1c0d1340ac902871e63037c01c2a89732f171ca98bc0ee8c1a0a73a3b46799",
+    "findings/controls/211579112_003.csv": "8af2786f95f8f4e01f8745626c3c6e71bf8d62848acaebd51a7d71723c21aff5",
+    "findings/controls/211916756_005.csv": "b316fa9207edd054e33b09112230f954d20d585402debdc143390db439fbeba9",
+    "findings/controls/212072539_001.csv": "fe9219f9c0d2b9c4fed43f2411d055821408f71c0f3305f2f4a93a5e8b72d110",
+    "findings/controls/212072539_002.csv": "e3f2ae96a80fe6179fc41412b5e1ae22c88e56616a9fe54c1785de9907bde234",
+    "findings/controls/212154564_000.csv": "b002f19b5dd18ca023d325f1887e097fb5aa8897dd1719daf41829426855801b",
+    "findings/controls/predictions.json": "d2d4af6a4340192da2a0805a438b6464dd29a1a9b32a79f219f6975f96cfb0fe",
+    "findings/controls/results.json": "68559c96eb4384691b958371d39e9fb995a4907bacc75bb65c4feacb60586a33",
+    "findings/controls/seal.json": "f5b4039694300182c19a4ceefe1901ea9a2f402750e516b98340c4475d56f66d",
+    "findings/everest2/controls.csv": "9af106054b7bc3901f2ff97a3e3cf3e1d9c147b2ca88d29f2c44cff46fbf7b91",
+    "findings/everest2/cross_events.csv": "bd51b466aebd6c2c2a1b4314f1fb341cd020cc74cf1893e47a40bcc21e239d2c",
+    "findings/everest2/cross_reductions.csv": "a4173996b41631285e9c57b89f9378bdf8b5a311d429156a871050026449c350",
+    "findings/everest2/diagnostics/baselines.csv": "b108d8d6db7157cd0a392482ac032bffccfacf0f40c74be7ec4fa474ff0bc77e",
+    "findings/everest2/diagnostics/ephemerides.csv": "3b08af51b379737ca816ae0b9c57e831dedf973eb51441ca2f4d5dd0c31aec56",
+    "findings/everest2/diagnostics/events.csv": "5bb029dddd42802bc6419e508a440b7d61b562b03c4d51cb131098bf138ed649",
+    "findings/everest2/diagnostics/fixed_phase.csv": "2250dc6e8cd09bf9ba0b09af1b7e511984e18b6fdbcdee88a243917127dd7443",
+    "findings/everest2/diagnostics/harmonics.csv": "862862d4709b9938e94c4dcd3a803a6a622e91cece10d5155d20e6005b58c472",
+    "findings/everest2/diagnostics/rotation.csv": "4ab380bb1b3b8c659a54ef96ef174178cd5b59fe1f9d7cbe0ee74eab462955ca",
+    "findings/everest2/diagnostics/sources.csv": "a8b258a08723909a594f07d8148062a3ead40bb8563e4559d583f5abb169393a",
+    "findings/everest2/inventory.csv": "6f42673a2ae0b29abf1c96f487a0e462e13f0a7f6b075773ad773baad5298a8f",
+    "findings/everest2/reset.csv": "d01d865d61bb7a449fbdb6a4e0c526ece09e61df17d3c01542b82ee9b39c969e",
+    "findings/everest2/reset_events.csv": "381e6e435b3f8ff5edb14f26dada5d1b881b7bf85680064de7b0c7cbc7e4793e",
+    "findings/everest2/trials.csv": "a3ec8b8778be3bcff25cccff27d9366ae7a33f5b67b950fc8ba1e1da90e9e265",
+    "findings/identifier_hits.csv": "a259175719a554178f46c5cc046ab7f88e28ccfcb913d58cce78199bc2d4e08d",
+    "findings/pairs.csv": "3ccd5b7d50c306930b05c4f587526f1d14e4040af7ac12433ce37df937c9f341",
+    "findings/pdc_triage/events.csv": "ded314384b054e32a5132e01ef79c59fbfe0a1889eac0b57dd0f118da6cdd5f6",
+    "findings/pdc_triage/everest.csv": "1deba71dae4b4fb3d211069e93e8ff0eab7b4956dd1ae9d69d8c033183663375",
+    "findings/pdc_triage/reduction.csv": "626c30f73871cc351543d0b11baa71298f6eb7875c8a188a6a13a62ccb38e9ac",
+    "findings/pdc_triage/trials.json": "9b53c5041b47315360b725f495bf98f6befdd7bc5e0ba2a294b3c1c8aaa1d4c3",
+    "findings/positive.csv": "870ccc715634967978a4a69d37989d78b904f0b6525d0a9684bea9c00e4d0569",
+    "findings/secondary/211716629/c16/draws.csv": "6b222fc6abfed2de7e0a4e4dd5ffc1f68fd6f6f26c3372cd7bb22698cdb48360",
+    "findings/secondary/211716629/c16/forecast.json": "6d18234fa8aa051263e7e1d854682578d627dcdb3a42a7baab0f98df21b3577a",
+    "findings/secondary/211716629/c16/injections.csv": "253c4cad7411b8c23f86876a1682e85812309741fe633d8384bb2cc360f97bef",
+    "findings/secondary/211716629/c16/protocol.md": "18647d771acd5cf00f2b3cf31778679e15108bc786fb2d7310fe02a37c9ca756",
+    "forecast_211716629.py": "696759294f75da849f9ab76d6713e9298d9ffc88ac14630a2ef5e083f80e2ad1",
+    "heldout.py": "eb5f279db5fa2b13e776d22fb930fd040eacb3d35ba8318621d2f93868b04bc1",
+    "joint.py": "1440c0ae3a37360be289315869c00a264a749abb6e28bd18acb74413d25d4610",
+    "pdc.py": "b7ba318e874a111cfc47d9eeec172601d562e7d4d4477051a554b7756d178969",
+    "pdc_everest.py": "ffbf343bfe71213991de727f42957a96d05ef55ed46b2b7db8b6540071acca62",
+    "pdc_plan.py": "36f5d035abc9b3f5a8bbcbe18904c11077a41d5dd5d2a81bd224108d15e6ad5b",
+    "pdc_triage.py": "ed785b10e220f804ab3470ba21e8c2e7e2359b05c5ab44929a58de31286f5800",
+    "prep.py": "562e31090528f6bf05245d1c3b7add561cf38e0eca89890bad2a6049040b9550",
+    "rank_k2.py": "9fa5d5ac047e8bb01d8d7593ee12be36aa50091fe080e184cc65c56cdd42e660",
+    "register_211716629.py": "53740aec1fb49d578616ae9cd10e99da55e09decf9bcb62e23c81f809e79e32f",
+    "register_c16_pair.py": "e5b93d5ff3ac68edc3c4c664387eebd05bb0f95b7bc7f61f790e7fedd2066fde",
+    "repeat_diagnostics.py": "65a0ea625fa525c971748c2637c22b5720b6667a1579abfef7260e228a450f40",
+    "requirements_212609826.txt": "e63058d59ee6a02e97b1e642095203fc47858e00b41af9f4fbe62188735b4430",
+    "rescued_compare.py": "d8ae4bc18cb0f42e17d5fe90101af3f82c94cab7e023dc7f1dad8a98623edada",
+    "rescued_scan.py": "e58f4e49d8693c22642aa8ddb0f1f23487bcfb2c857c83e496f2ae4530c4802f",
+    "reset_guard.py": "34e940cf548bc6252274b10b04cad1fa28c5ae31657e281413a358f3bcb151ba",
+    "scan_pdc.py": "b5e62883a2455607899d66a2fa4cc380f6a4d64eaef311f388ee823db22f13a9",
+    "seal.py": "071d7fd456627e07b268a9f8610c1eaeef35bc36f9266a553fd99768af2a71af",
+    "search.py": "c8a4cebeb75cf2b6adcf3cc0fb34e8d6d9109a6436513fd01f8971faddc55152",
+    "sequence_k2.cpp": "ecc30c02d957b70f14265db663a63b2e671bee0e09986ea396416829825df025",
+    "shortlist.py": "f43346e6c46948098ed0858ab0bf296437eb3a82c51259aeec9f65df3b6a7a56",
+    "verify_211716629.py": "d3cb2ace100aebd3c35121f679f4a2a26c13443c33adb0be22b7e38135e6ff79",
+    "verify_c16_pair.py": "4acb32ad84a68e01b45264338090e31905bea4f98cf3f5036d7683d6bdbef45f",
+    "verify_controls.py": "8c698e73cff776a95a49a5620d42588a7619687826752c77594659648c6142e1"
+  },
+  "pdc": "https://archive.stsci.edu/missions/k2/lightcurves/c16/211700000/16000/ktwo211716629-c16_llc.fits",
+  "predictions": {
+    "53": [
+      3261.3758948666145,
+      3261.3798481363365,
+      3261.386229353887,
+      3261.3923351513104,
+      3261.3971865461253,
+      3261.401462502942,
+      3261.405715584706
+    ],
+    "54": [
+      3279.2143564983157,
+      3279.2183862424963,
+      3279.2249276363536,
+      3279.231130713146,
+      3279.2360552309756,
+      3279.2404923088397,
+      3279.244852513623
+    ],
+    "55": [
+      3297.052818130016,
+      3297.0569250315793,
+      3297.0636097994325,
+      3297.0699229283055,
+      3297.0749508456415,
+      3297.079516108004,
+      3297.0839894425408
+    ],
+    "56": [
+      3314.8912797617177,
+      3314.8954955900335,
+      3314.9022794201287,
+      3314.908745628138,
+      3314.9138650656323,
+      3314.9185399071685,
+      3314.923126371458
+    ],
+    "57": [
+      3332.7297413934184,
+      3332.7340784171342,
+      3332.740964015195,
+      3332.7475250959596,
+      3332.7526984389806,
+      3332.757535469096,
+      3332.7622633003757
+    ]
+  },
+  "previous_controls": [
+    {
+      "epic": 212154564,
+      "label": "K2-124 b",
+      "opposite_z": -34.70113418718119,
+      "phase_rank": 0.0006734006734006734,
+      "sha256": "3167ff7d13d400b06427c938fb57dd341ba52da000a6744562361a48ee28a083",
+      "z": 34.70113418718119
+    },
+    {
+      "epic": 212072539,
+      "label": "K2-343 b",
+      "opposite_z": -6.957953855584074,
+      "phase_rank": 0.0016207455429497568,
+      "sha256": "dc4d7f85b2db58c750aca4a9d3f18eae5aba36d7e51dda04690fc0f0fd91a922",
+      "z": 6.957953855584074
+    },
+    {
+      "epic": 212072539,
+      "label": "K2-343 c",
+      "opposite_z": -11.480539155094755,
+      "phase_rank": 0.0005640157924421884,
+      "sha256": "dc4d7f85b2db58c750aca4a9d3f18eae5aba36d7e51dda04690fc0f0fd91a922",
+      "z": 11.480539155094755
+    }
+  ],
+  "primary": "https://archive.stsci.edu/hlsps/everest/v2/c16/211700000/16629/hlsp_everest_k2_llc_211716629-c16_kepler_v2.0_lc.fits",
+  "probabilities": [
+    0.005,
+    0.025,
+    0.16,
+    0.5,
+    0.84,
+    0.975,
+    0.995
+  ],
+  "selection": "232dc3f6bc6178d61d3690a8d74a06e48736a08991d42450922e53a15ddbe24c",
+  "sff": "https://archive.stsci.edu/hlsps/k2sff/c16/211700000/16629/hlsp_k2sff_k2_lightcurve_211716629-c16_kepler_v1_llc-default-aper.txt",
+  "split": "f6e8aa2b691fd69bbeb1df431d11111230fcf3826b5e1e9e338a6f5b4258346e",
+  "test": 16,
+  "tic": 21247885,
+  "train": [
+    5,
+    18
+  ]
+}
