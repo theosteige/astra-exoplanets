@@ -1,0 +1,62 @@
+{
+ "ps.csv.gz": {
+  "sha256": "d0c37fa3394d277fe29f09aa2ce467425ce5fc33304223b83aeaaf804da868a1",
+  "meta": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Ctic_id%2Cgaia_dr3_id%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandur%2Cpl_rade%2Cpl_insol+from+ps+where+default_flag%3D1&format=csv",
+   "status": 200,
+   "time": "2026-12-13T22:56:05.088426+00:00",
+   "bytes": 884386,
+   "sha256": "fb9c8eea424f5c5d23dbf298e77dddf38d9ad5b1c189f5d90fab50e56825ddf9"
+  }
+ },
+ "koi.csv.gz": {
+  "sha256": "a43383d103767cd02664b01736d2505c571b0d71baf703ea333b44b388eb8e54",
+  "meta": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_period%2Ckoi_time0bk%2Ckoi_duration%2Ckoi_depth%2Ckoi_prad%2Ckoi_insol%2Ckoi_model_snr%2Ckoi_srad+from+cumulative&format=csv",
+   "status": 200,
+   "time": "2026-12-13T22:56:03.162000+00:00",
+   "bytes": 932430,
+   "sha256": "518a8c676115aeb163311b7d180f5a92321f21b5ec4ea06ea921e968505c880a"
+  }
+ },
+ "tce.csv.gz": {
+  "sha256": "716508bec3fdc1a70a2a1c63d22a0a1122f2b79f288210e413404d3a8f4ada62",
+  "meta": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ctce_plnt_num%2Ctce_period%2Ctce_time0bk%2Ctce_duration%2Ctce_depth%2Ctce_prad%2Ctce_max_mult_ev%2Ctce_model_snr+from+q1_q17_dr25_tce&format=csv",
+   "status": 200,
+   "time": "2026-12-13T22:56:01.395176+00:00",
+   "bytes": 1886744,
+   "sha256": "09a3e52558298ab0ef7f12370bdf091c2d4ba4f472bae00f4c5e68a39b386826"
+  }
+ },
+ "ks.csv.gz": {
+  "sha256": "79cc7255929bdd6c0da38c898adf1079e8c54f3503e6177a3320b5c83e962b37",
+  "meta": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Cra%2Cdec%2Ckepmag%2Cteff%2Cradius%2Cmass%2Crrmscdpp01p5%2Crrmscdpp03p0%2Crrmscdpp06p0%2Crrmscdpp12p0%2Cdutycycle%2Cdataspan%2Cst_quarters%2Ctm_designation+from+q1_q17_dr25_ks+where+kepmag%3C18.8&format=csv",
+   "status": 200,
+   "time": "2026-12-13T22:56:43.685104+00:00",
+   "bytes": 29480050,
+   "sha256": "5483db7df3f27702590b4d022059972846858517b67fb94af15bea80e056ecc3"
+  }
+ },
+ "input.tsv.gz": {
+  "sha256": "fe81aca7db8cfabaaf0c21f4bfc7f114a0e3f6d47b8cdd08082c7b0f01af6acf",
+  "meta": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable1&-out=KIC%2Cgmag%2CKsmag%2Cplx%2Ce_plx%2CRUWE%2CNcomp%2C_RA%2C_DE&-out.max=250000",
+   "status": 200,
+   "time": "2026-12-13T22:55:43.661988+00:00",
+   "bytes": 14366854,
+   "sha256": "11821313e6bd4785131b1d2e5f79bdb89731b5270a287d56802ec5a6bd333ca8"
+  }
+ },
+ "tempered.tsv.gz": {
+  "sha256": "af97b8fe0043852c27fd5dfd9bfd58bfcb884a2b17301dbfcdd92ac04d92a4a5",
+  "meta": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F280%2Ftable2&-out=KIC%2CMass%2CE_Mass%2Ce_Mass%2CTeff%2CE_Teff%2Ce_Teff%2CRad%2CE_Rad%2Ce_Rad%2CLum%2CE_Lum%2Ce_Lum%2CGOF%2CDist&-out.max=250000&Teff=%3C6300&Rad=%3C1.3",
+   "status": 200,
+   "time": "2026-12-14T04:34:10.968050+00:00",
+   "bytes": 10347416,
+   "sha256": "33e9b6dc31c52cc2d6df95433000c9badcb34079e77cf3a33bb3f1e3645f21c6"
+  }
+ }
+}

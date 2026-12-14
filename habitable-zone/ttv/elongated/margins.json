@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "params": {
+   "REQUEST": "doQuery",
+   "LANG": "ADQL",
+   "FORMAT": "csv",
+   "QUERY": "SELECT TOP 900 source_id,ref_epoch,ra,dec,pmra,pmdec,phot_g_mean_mag FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.59113,47.594341,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.09363,41.69289,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.1575,45.028809,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.10373,45.11845,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',287.76941,48.005539,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.81656,49.638779,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.85855,45.439999,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',295.15549,45.06683,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.15729,45.007679,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.49762,45.33041,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.31097,44.570889,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',290.30994,42.933479,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',289.56186,43.58091,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',288.90634,48.48653,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',294.0224,44.019932,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',286.9252,40.414951,0.002)) OR 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',292.12381,43.804989,0.002))"
+  },
+  "request": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+900+source_id%2Cref_epoch%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaiadr4.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.59113%2C47.594341%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.09363%2C41.69289%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.1575%2C45.028809%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.10373%2C45.11845%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C287.76941%2C48.005539%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.81656%2C49.638779%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.85855%2C45.439999%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C295.15549%2C45.06683%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.15729%2C45.007679%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.49762%2C45.33041%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.31097%2C44.570889%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C290.30994%2C42.933479%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C289.56186%2C43.58091%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C288.90634%2C48.48653%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C294.0224%2C44.019932%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C286.9252%2C40.414951%2C0.002%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C292.12381%2C43.804989%2C0.002%29%29",
+  "bytes": 2807,
+  "sha256": "08626790a29da4ccc78067fb9116b533b327cbf9e5e2062c5bf0bf6d7810b7c2",
+  "utc": "2026-12-14T08:00:41.046564+00:00"
+ },
+ "result": [
+  {
+   "KIC": "8819825",
+   "other": "8819704",
+   "reference": {
+    "ra": "292.15729",
+    "dec": "45.007679"
+   },
+   "source": "2126593343690555648",
+   "offset": 0.049130106797570086,
+   "min_sep": 124.93950674332503,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "11023993",
+   "other": "10969877",
+   "reference": {
+    "ra": "288.90634",
+    "dec": "48.48653"
+   },
+   "source": "2132473909831143552",
+   "offset": 0.028502155479225265,
+   "min_sep": 127.89834250102837,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "9091419",
+   "other": "9091535",
+   "reference": {
+    "ra": "292.85855",
+    "dec": "45.439999"
+   },
+   "source": "2126532664393590912",
+   "offset": 0.0691382155475155,
+   "min_sep": 131.06861930913007,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "7357997",
+   "other": "7357898",
+   "reference": {
+    "ra": "290.30994",
+    "dec": "42.933479"
+   },
+   "source": "2102039015660563712",
+   "offset": 0.04782237274827087,
+   "min_sep": 131.1132176192572,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "8172100",
+   "other": "8172108",
+   "reference": {
+    "ra": "294.0224",
+    "dec": "44.019932"
+   },
+   "source": "2078346258069026560",
+   "offset": 0.086941476046381,
+   "min_sep": 131.75950376216406,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "8490993",
+   "other": "8491136",
+   "reference": {
+    "ra": "290.31097",
+    "dec": "44.570889"
+   },
+   "source": "2126986625254958592",
+   "offset": 0.13069353260715005,
+   "min_sep": 132.78926721007363,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "8880849",
+   "other": "8880819",
+   "reference": {
+    "ra": "290.10373",
+    "dec": "45.11845"
+   },
+   "source": "2127075651337792896",
+   "offset": 0.08614874294157225,
+   "min_sep": 134.85722971027516,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "7815675",
+   "other": "7815722",
+   "reference": {
+    "ra": "289.56186",
+    "dec": "43.58091"
+   },
+   "source": "2102867703829828992",
+   "offset": 0.021845448430970072,
+   "min_sep": 136.19931361664766,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "7960999",
+   "other": "8029626",
+   "reference": {
+    "ra": "292.12381",
+    "dec": "43.804989"
+   },
+   "source": "2125968026513389312",
+   "offset": 0.13399124661399547,
+   "min_sep": 138.51885513320713,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "10460758",
+   "other": "10395358",
+   "reference": {
+    "ra": "287.59113",
+    "dec": "47.594341"
+   },
+   "source": "2130869206970910080",
+   "offset": 0.01962603398649008,
+   "min_sep": 140.66673925948746,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "5260595",
+   "other": "5260476",
+   "reference": {
+    "ra": "286.9252",
+    "dec": "40.414951"
+   },
+   "source": "2100791894594876928",
+   "offset": 0.11221719395506502,
+   "min_sep": 141.66058801509504,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "8827931",
+   "other": "8827784",
+   "reference": {
+    "ra": "295.1575",
+    "dec": "45.028809"
+   },
+   "source": "2079868600637617536",
+   "offset": 0.08175869256168301,
+   "min_sep": 142.4655014670611,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "9015667",
+   "other": "9015726",
+   "reference": {
+    "ra": "289.49762",
+    "dec": "45.33041"
+   },
+   "source": "2127257689230568320",
+   "offset": 0.08545052237922836,
+   "min_sep": 147.0906800622858,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "8827931",
+   "other": "8827779",
+   "reference": {
+    "ra": "295.15549",
+    "dec": "45.06683"
+   },
+   "source": "2079880763985021696",
+   "offset": 0.04226033821917323,
+   "min_sep": 148.12190274448466,
+   "release": "DR3",
+   "has_motion": true
+  },
+  {
+   "KIC": "6364924",
+   "other": "6285918",
+   "reference": {
+    "ra": "292.09363",
+    "dec": "41.69289"
+   },
+   "source": "2101675867585888256",
+   "offset": 0.048624221831467244,
+   "min_sep": 149.4621797537188,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "10656018",
+   "other": "10721527",
+   "reference": {
+    "ra": "287.76941",
+    "dec": "48.005539"
+   },
+   "source": "2130904528782145024",
+   "offset": 0.04150801620217212,
+   "min_sep": 150.46593277154457,
+   "release": "DR4",
+   "has_motion": true
+  },
+  {
+   "KIC": "11619365",
+   "other": "11619236",
+   "reference": {
+    "ra": "295.81656",
+    "dec": "49.638779"
+   },
+   "source": "2134881565420602496",
+   "offset": 0.02176951352187989,
+   "min_sep": 150.57635701755763,
+   "release": "DR4",
+   "has_motion": true
+  }
+ ]
+}
