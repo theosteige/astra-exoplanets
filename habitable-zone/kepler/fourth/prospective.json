@@ -1,0 +1,829 @@
+{
+  "utc": "2026-12-14T00:37:33.192288+00:00",
+  "times": "BKJD = BJD_TDB - 2454833. The btjd key is a generic day field.",
+  "files": {
+    "src/kepler_catalogs.py": "eba8b221c90e79f2c36b3cea5868709f1223177e026fe9efcda914a1af98a07d",
+    "src/kepler_design.py": "aa53b3db45c4b0aa1585cb719353bff9d1500f8a82455893bf24d0b803cceed6",
+    "src/kepler_get.py": "a7be1abb385daa02820612a64480c11fc248068a23bfe8b04ab565b2fa5a2edc",
+    "src/kepler_search.py": "f9b7fad86d267d196fe6d0d4d7995ed039f3af3c1e98c1d85082c05ec72cbdeb",
+    "src/kepler_review.py": "950c39d321456348dcbaab4f9dc9d560ca733866a087699f4f133bb95d6b14f0",
+    "src/kepler_test.py": "7bd9f13b0658a25897fffe2f1521fcc447917e4b5a30dce97e83833063349db7",
+    "src/mixed_review.py": "b9072c79a1f720ce6f9ff011ba88bb70cb1c8ad2d8cd84ed924146ec602cb669",
+    "src/cut_compare.py": "aedb93b4f41a271b0f21410b3ef1b5a798941caed2936f5822351023a264fa7f",
+    "src/profile_events.py": "2fda66fde0cb27c09866cb474bf91959a428190b67e1787797debec74a39e64e",
+    "src/local_clock.py": "1e3722ffd0753b1286a8cc5c76b25113dd52fb0ca18dddd2f0de31efc169cc49",
+    "src/find.py": "9feff390e8fe6e24ec2d74a9f3d4e8cf96981b5a1f26839ebecf227f7430d6f6",
+    "src/get_lc.py": "b7128bf70d841a52a3a00c61356c8989a62b5afa7c7fa1eddecd7070508cf4c2",
+    "src/mixed_search.py": "602940925432faff27d3c016832db776146d224a535d7c542b9b7df78098172c",
+    "src/sequences.cpp": "b850418f010031c13cba65f9fbf2a7622e883b476caa60e88b9dd63d5de5a28a",
+    "kepler/allocation.json": "40fc23d0ea178ca199bd585d90603ee3c7f44977c52fb6ad6ba4a376177d75f8",
+    "kepler/test.md": "3a3ed9d8194cc39e8d6162b36a0b79105bbda73a821bd233cb3fb4be05acf6b9",
+    "kepler/fourth/5300023/dip/input.json": "b2f37d9cd7b9e8dfa49d127bebcf38936899c96c85de947fc9ba733f12907f33",
+    "kepler/fourth/5300023/dip/primary.json": "34dd9e440c9cb39236631f8d071b14a9996accaa52e247a0840233006749fe02",
+    "kepler/fourth/5300023/dip/sap.json": "13b3ef38853526f1a65c814451686a8562b0bfb87541763691ee050499058a71",
+    "kepler/fourth/5300023/dip/short.json": "7ef76e84f3bc1446c2711d3f5a1a63de6a70b0fb10f7bb48b09f1034beac9b91",
+    "kepler/fourth/5300023/dip/draws.csv": "826ba3b35be748b308776ef9ae8779d0eecb4b761a319b42ccbfc6ac871b3c0c",
+    "kepler/fourth/5300023/dip/events.csv": "e31b273d1802d52de1f5e4b35fc2a0491c0d61bb2374415c368a036f97cf4251",
+    "kepler/fourth/5300023/bright/input.json": "c2fcced625f3489793123f3468b7de5c7c5b0202a5d646a7f922228f035cb1e6",
+    "kepler/fourth/5300023/bright/primary.json": "86db9b76c97ad23e54d17ab5b8835c76123b7db6da608d4df558784fa3326310",
+    "kepler/fourth/5300023/bright/draws.csv": "882b48c9c73577cbe46f3236d46fae838f66d2080ff78f4d3c51116658bab7d2",
+    "kepler/fourth/5300023/bright/events.csv": "b4ccb41156b9c5f3ac2d5cdfa03ce0996d8eac936fdf8792c3e80dfa3230d6f1",
+    "kepler/fourth/10268999/dip/input.json": "f0fbc971e1d306c9210fe43881de7fa50d4b3d9c568e944097526d234d218245",
+    "kepler/fourth/10268999/dip/primary.json": "4b5f540e5f41008680740a7b40d093bb81be5dad8c3bfecef455f4bd6923844d",
+    "kepler/fourth/10268999/dip/sap.json": "61944b401fc01c62ca38785570fdc5ec8b577aeac3787283d70179ac2db29aab",
+    "kepler/fourth/10268999/dip/short.json": "90db6a6daff50c9d7ddc288ba0de99597cc39d1464ade131c3fd4ca555c00e33",
+    "kepler/fourth/10268999/dip/draws.csv": "4d71acf70276dc8791f47ef556e3bd34743443d8e40586691fd41e9e29e469a9",
+    "kepler/fourth/10268999/dip/events.csv": "56c9df8c80ac996cf8b772234d777d97ee2a6929ea27b28f5512bfc8f7a5c486",
+    "kepler/fourth/10268999/bright/input.json": "7afa69e59f70ce36d05493d06baff025ab2f84f4906bccd31aa6b9e0a49d2d9a",
+    "kepler/fourth/10268999/bright/primary.json": "baa7abecc6326454b71c5dccc98f67cc3e88485fd9e376d93b09fa9aca3a9499",
+    "kepler/fourth/10268999/bright/draws.csv": "3c62919438ef7137be9d34e2f21a00a9a48919c3f98f5870bcaa20627fa2c13a",
+    "kepler/fourth/10268999/bright/events.csv": "cf5b8325cf90d0ed5af88e4c287be8649027ccd22022547a6ef328cb678d6e9f",
+    "kepler/fourth/5164701/dip/input.json": "e1a061b85b6e355873c89ca4698800a458f26b4b843fa097da15292e13cf856d",
+    "kepler/fourth/5164701/dip/primary.json": "f9bedeaeb5ea71f863d9d8c063efa667bc496cbfa0aaf9bc3a4f936b74cd34b4",
+    "kepler/fourth/5164701/dip/sap.json": "768254f9e8a9ad2dcba3ab3805a0f021b6d2ee4f2ff6461f33175157915074f5",
+    "kepler/fourth/5164701/dip/short.json": "3443175716aab0d7743ed250315020bd23a903187d2b8c800592d7e3757b42d2",
+    "kepler/fourth/5164701/dip/draws.csv": "4a2624646929881e511d1b35c9ebfd21b13269267535f2823ec0441617c71382",
+    "kepler/fourth/5164701/dip/events.csv": "7f94817c638a8a0b6854863345d9f8358a4bb72cd4fad0b7889359540daf780c",
+    "kepler/fourth/5164701/bright/input.json": "3b74485445f798818365718b09779a9cdeebc2253f7ba71c78a064dc88070a6f",
+    "kepler/fourth/5164701/bright/primary.json": "d3ccba96aec8c06dcb39732d641887c1ad72561a53190d90ca5beef3480ba289",
+    "kepler/fourth/5164701/bright/draws.csv": "99d0b274ffdfbc2c6ad96a6fd38b050c160c899ff7daf8b6654215cf114a3178",
+    "kepler/fourth/5164701/bright/events.csv": "44fdf37b05185bc47bc79f0348b34add17a78a5e450a3fc01dac1dd18293d89f",
+    "kepler/fourth/6127433/dip/input.json": "664bc6766f1329eea55d031da5059b8ad023a957abaf12079541e45cb5ac0e75",
+    "kepler/fourth/6127433/dip/primary.json": "6aeb0e1cf49b582bab524366965429c8494b9b2cbc5c2f5e1700e92e69aa676b",
+    "kepler/fourth/6127433/dip/sap.json": "4ac0ea41b3257ee38ccff11076d6d49ee46463e51756dde4d24a8a8a4a4d5de2",
+    "kepler/fourth/6127433/dip/short.json": "2cf663b185c27b664242e5029fd9cbdc7bda9ec4a921a64b5ed86350271d0afc",
+    "kepler/fourth/6127433/dip/draws.csv": "0827f404bed4eb10941508db2357f5c9922173aed6a5ed1453c51798ab14bbae",
+    "kepler/fourth/6127433/dip/events.csv": "533cbb468c8a3927adeec6c43156f39bdb56d1154401f9aabd393601cce6a3df",
+    "kepler/fourth/6127433/bright/input.json": "8990654090d32be2eec25552a17f5ceae10515e5a03afe28e6169c258ee523d7",
+    "kepler/fourth/6127433/bright/primary.json": "4e190d17f97652a23655815034814a715abb33a0c27aac71300c621e7b712c9d",
+    "kepler/fourth/6127433/bright/draws.csv": "4b98f2df998a5ea0d76ec225838892ceaaa6036d93e8a141c0075ce24beefc9a",
+    "kepler/fourth/6127433/bright/events.csv": "992415bfb38ade5f629ad1be4d032b76ea89572cfba3b4e73344265a73eb64ea",
+    "kepler/fourth/5439433/dip/input.json": "dd64696ecb4452d9c096d90e9d87e508fe2af77c502ffb03bbb58fc9f191c937",
+    "kepler/fourth/5439433/dip/primary.json": "7535c9bf343ce7bf14a4e3790fddaab6c3fbcf5241e062710cbae20105f93607",
+    "kepler/fourth/5439433/dip/sap.json": "721998dbcbc0858922000ec57c978ddd76d2003eb52d59f9db7012c97258965d",
+    "kepler/fourth/5439433/dip/short.json": "434f9fa667c314cec333569350e529b478900f3c2983958675cf508ce835977a",
+    "kepler/fourth/5439433/dip/draws.csv": "8f636023dd0d497240c6441c9a4f2e400f2e650dad793486f29a82ae8bbd21ea",
+    "kepler/fourth/5439433/dip/events.csv": "b03fff0f89971f263bc68740faef1203d2c95f25a02eb11024ef0e274a0e2984",
+    "kepler/fourth/5439433/bright/input.json": "25929588a0331f951b358f347a6c962a91555d752bcdc12815f7edd7ff350916",
+    "kepler/fourth/5439433/bright/primary.json": "76249ef051ca2b0c1428b043756f5191595d710af87299756971e93f0435b614",
+    "kepler/fourth/5439433/bright/draws.csv": "e177600aa75b4a4d65ad9c36c91e13895b33b79cb86eae6d1097d1bc6070fbd9",
+    "kepler/fourth/5439433/bright/events.csv": "62893c7a2a1da7b1e3f40b964427d6b9c82396fbc47ba065cc2a568ff423ee8d",
+    "kepler/fourth/5780123/dip/input.json": "444016f51ba5f2f9f1d933e92495f8325ee7000878dbe6e3cf26a6717e01b63c",
+    "kepler/fourth/5780123/dip/primary.json": "8acfc944a421b6172f4e83857c3f79e69a2d2e8ad2470a41aac88245e776f59b",
+    "kepler/fourth/5780123/dip/sap.json": "b065d26c33b1f141b7c73c3e825059de5cce512a8dd5f59d87533e26becf704f",
+    "kepler/fourth/5780123/dip/short.json": "9726a6ddb4f4743b90ffd380b72cff6a65dc7849a747c2d4e7b98a2c676ea741",
+    "kepler/fourth/5780123/dip/draws.csv": "5bb8c4d5e360adda8844ca889801e15eae3d3a3dfa677999a0b391d1c75ef762",
+    "kepler/fourth/5780123/dip/events.csv": "b80b367f2c5460bed6b33b5644155a295f9059a877866d25f3facf4b9830f033",
+    "kepler/fourth/5780123/bright/input.json": "5bd93231183cd65b462b2881a0b2f67fb84f5a9a26f44b3310b353065631626a",
+    "kepler/fourth/5780123/bright/primary.json": "fbffb368634244e54f042464fc27bda091e3d69ad15391371655ba1b3a5174d9",
+    "kepler/fourth/5780123/bright/draws.csv": "9afccd18a188d4c60941cbc02b583cb69b73e0c7965fb183236dc8314e4e2687",
+    "kepler/fourth/5780123/bright/events.csv": "ed5e60b587fdfcc23d41b667f7cc3d4a1b6d9226f303e1ca5ad4c69e42802ce0",
+    "kepler/fourth/5955846/dip/input.json": "180418cbf8138ea9ef07f81ba37f000f4830cdb96528a6c83429fe958795b0b1",
+    "kepler/fourth/5955846/dip/primary.json": "a20b6fb396d6529be7076eeb5cd960d0ac9bfdcf73834f33f082faeac5e663c3",
+    "kepler/fourth/5955846/dip/sap.json": "ceaebef3f3fc1f50311a0cdd3430b37129371d4eb7f0ebd667dedbdbf1e07776",
+    "kepler/fourth/5955846/dip/short.json": "cd719818ad06be0bacc0daaf09905728517517ce590142aacc6642804d7f620c",
+    "kepler/fourth/5955846/dip/draws.csv": "311fe5d535cb672ed7225ec19f3d43131163ec0546347be9df34f9c64e7b8349",
+    "kepler/fourth/5955846/dip/events.csv": "8ded262d8252eafbd8afcd5d0d5de7682e371aa9274882ac3e71e6b58d03e05a",
+    "kepler/fourth/5955846/bright/input.json": "bed407387dc07333a0346a920bd8a32e0d9f58427953fa55bbce05c208d8c142",
+    "kepler/fourth/5955846/bright/primary.json": "2dc336b7524f13670b00dec010b48a377d47237a79fa01d30228c50ae2386cc3",
+    "kepler/fourth/5955846/bright/draws.csv": "21d471d61d619c7e69a1aed6ccd3e440a254ba7af94936da7b726a8e67816a5a",
+    "kepler/fourth/5955846/bright/events.csv": "4b77a399f4b56e2e8c15751c17f7208220b6b4f627d3f22de65b5ac97f9dddac",
+    "kepler/fourth/8289390/dip/input.json": "3a18e1832f83512e319fd0f627521aa8f4b14a175c122dc2240ba8986b959a34",
+    "kepler/fourth/8289390/dip/primary.json": "017653110572fe6166b10da351cff82eb05e5736a2b8f32127451c0908daa730",
+    "kepler/fourth/8289390/dip/sap.json": "19807410c85c642da88d244da9a175545cf4bd4a33e837be76634df704a0937e",
+    "kepler/fourth/8289390/dip/short.json": "55a5f25ba893ab11de548bbf6c274cc51db6d4c2e9942cfd47fb987bc473d7a4",
+    "kepler/fourth/8289390/dip/draws.csv": "4534aed1e391eb985f3dc058549a7e5670d58c22656beed4051f32add308f8ce",
+    "kepler/fourth/8289390/dip/events.csv": "eb893158a309ba24dff44d4c85fe6ec00d13b0d74eb12510a8424575b8ccaf21",
+    "kepler/fourth/8289390/bright/input.json": "d89f68ae39925984fd67af7493eb655edc96e85de670fee6437db87f80021136",
+    "kepler/fourth/8289390/bright/primary.json": "052d448717b2b5f463ec345bba6d601bb0a6c009737b6f5abfd93770e574f134",
+    "kepler/fourth/8289390/bright/draws.csv": "a924a6b6a9848e8c74c6948cbe63cca955cd5a925b21a1cbc1081f55e760ca50",
+    "kepler/fourth/8289390/bright/events.csv": "2ad73eaf571943d80a542a03b79c9d47748222c32cae474975b83d21d6391a29",
+    "kepler/fourth/10617259/dip/input.json": "b14441265af04562104f546523f60907560c2da257ec6ce86c0f5732d684b51f",
+    "kepler/fourth/10617259/dip/primary.json": "f389ec3e59a865350fa70b5446e7b96ab3daf8f5e0a2f1fbc5c2e322e160d96b",
+    "kepler/fourth/10617259/dip/sap.json": "c17760e4bf45fc0f7ece88f2c06e916c9daa8f819d8d189f823200c4877d19d8",
+    "kepler/fourth/10617259/dip/short.json": "239a3801d82c403d3ebf6b7d0fb26d71225d47f3192214a2cd94dbd32373411d",
+    "kepler/fourth/10617259/dip/draws.csv": "3b610dadaaaf8aed0de3eb13c22ce5ee1656b1d67f15aeba6cd0e76560721ba7",
+    "kepler/fourth/10617259/dip/events.csv": "78d777aa3ea54144520ad438473bda693009762cf87f5e3f2b2e614df4fa4253",
+    "kepler/fourth/10617259/bright/input.json": "b4c06c12c2b1a4776427228e220606a02712dabd1a268aca44cc01be27b22728",
+    "kepler/fourth/10617259/bright/primary.json": "680ba0a945e6947e7be130b7850005df5274e6422a71e7eddc19e782e7230158",
+    "kepler/fourth/10617259/bright/draws.csv": "d54d68651b029bae6fb96e57b75819da456f32a2bdad9f07fd16a0544d367b12",
+    "kepler/fourth/10617259/bright/events.csv": "ce5b752f75a36f580900b04918dfeff4dbba426af10e1d2de8bd9b57a72800cd",
+    "kepler/fourth/7809035/dip/input.json": "3634a085780f3cfdb43ca3689408269ceeb6fc6333cf8e4ba539107bdf88822d",
+    "kepler/fourth/7809035/dip/primary.json": "12650ee166c3eaa4eb5a7a105abc18e464b0e9786b7b30ce3bc1c7eab38505a8",
+    "kepler/fourth/7809035/dip/sap.json": "cc5c52d2634d5940c4170fe7365db540a1d4a5d3c4539c7f88587aad4745655a",
+    "kepler/fourth/7809035/dip/short.json": "65a6fcfce8cf90d171a7bdd044277760cd747027b1ffbc256811947fa4abc7e7",
+    "kepler/fourth/7809035/dip/draws.csv": "c458f0102f056523e62198f776c8259524b0fb6a7dbde66306186fb6686237ed",
+    "kepler/fourth/7809035/dip/events.csv": "68b51499f74307d14cb1f5bc6746cef2ffd88a9408fad518e9b046c913ae8b9f",
+    "kepler/fourth/7809035/bright/input.json": "3efe55e832a479f42b956fb9549030b22dd336d0591c32bd57420a184cf1316e",
+    "kepler/fourth/7809035/bright/primary.json": "3d3c3d12cb5e7d09c5247781908c3bce31575268c8ac81b5f4b8da4f654f521d",
+    "kepler/fourth/7809035/bright/draws.csv": "6a00243178d87bda77471dbd09d6d3fb00c90f543e5bf6a74009675390ffb25f",
+    "kepler/fourth/7809035/bright/events.csv": "98c5f4eb626a4c0c9ab4247cfb652c29dbb3f6e2b23642ba41be20c12c37f84e",
+    "kepler/fourth/5990918/dip/input.json": "0ec12ad531c6b22dc6fa3fce72ee6b6b7488b0eace942474b51539f74761b061",
+    "kepler/fourth/5990918/dip/primary.json": "73a753c0d461f4c847ad74f85cfb644d251a7fc0112336afc3cb5195e8d70d34",
+    "kepler/fourth/5990918/dip/sap.json": "207a28827f2b0141c649d67559d24367c9d15f008bcbc2414c1cc1b3edf817de",
+    "kepler/fourth/5990918/dip/short.json": "05fa51450b21388ebff2265a553e253e213ba826478a9325b157a45c294cfab8",
+    "kepler/fourth/5990918/dip/draws.csv": "1847892de73ddc6b587175e0a852af5b95c7a0bc7cee47254c1b1a9bf3b17186",
+    "kepler/fourth/5990918/dip/events.csv": "c93b23c8ee7398e0de9b0635164a33c1148a16e2116ea7835e3b0fc3c36068e8",
+    "kepler/fourth/5990918/bright/input.json": "00c38f8ebdec31f1bf56f63d2135fc9e43206cb695a938ece757969703c81f2b",
+    "kepler/fourth/5990918/bright/primary.json": "3042362f4578ac6c1a392f507735ba560275f5390a895dff2b1200df11d6e652",
+    "kepler/fourth/5990918/bright/draws.csv": "2228b8351fb5d215d25b11447f00abf53bf8d79a8433986f99de649c4f084906",
+    "kepler/fourth/5990918/bright/events.csv": "c9fe5aba5bf5a4175a505d37342a33651dab01ba64e3266dd928f476680964dd",
+    "kepler/fourth/11859791/dip/input.json": "06a727fd622250c83c5ef44a13680b1e5e5dbc38b0aeadefaab7e6128ecdbf68",
+    "kepler/fourth/11859791/dip/primary.json": "25652340342ec5b782def876717f449ccdb563d48de306916ef84ddc45512ae8",
+    "kepler/fourth/11859791/dip/sap.json": "4d09cf0a9ae65cd15b051b29903b9541d7f29b0ed3656dd84ffa40a0573dbbe7",
+    "kepler/fourth/11859791/dip/short.json": "de41ece371478d26ae9425f6dfdf27519b6bfcd5e45d5e0943b158ffbf71dad6",
+    "kepler/fourth/11859791/dip/draws.csv": "3f0b02c568aaf9698294b18a80809c8840280e1014c08664909d175d71b74a4e",
+    "kepler/fourth/11859791/dip/events.csv": "85457790edc236e869ceaceafc5308883ea3f5f2f29632ae387bd40e7c322fae",
+    "kepler/fourth/11859791/bright/input.json": "001c4978ad053ff52a9c332f7e5c5fed6bab7fdddd53df07f1ab5018ddf7f05a",
+    "kepler/fourth/11859791/bright/primary.json": "5c22fe646f24d7b1ee8a0df02df83bc2102f041f84fbff0c29e7c7b5f5a5168d",
+    "kepler/fourth/11859791/bright/draws.csv": "4262ae00ed794a6be134dc842f707c9f76d3a278a79834f3cccd242eb49a992a",
+    "kepler/fourth/11859791/bright/events.csv": "d4d97c9a4ad305d0582536c6bbdfed4c98a7fcb1a47f2a532356bfff6b43658c",
+    "kepler/fourth/10591574/dip/input.json": "cf4b53ed19260fd19985000a0be99102118132a9b3884ff5f2829de5c3721062",
+    "kepler/fourth/10591574/dip/primary.json": "7b4a2c5bee3550050efee291f90a9d4ff8e5f4b1019c62b84ab1a12ab4bf8ce3",
+    "kepler/fourth/10591574/dip/sap.json": "c0683148ac11249f6b9366a11820622353721a76669f5bd0cac52db7440f47b8",
+    "kepler/fourth/10591574/dip/short.json": "2a7556135996bc369e5cc3c1a02f9c9e250681c9a4c275bdf9edebc0819b3bba",
+    "kepler/fourth/10591574/dip/draws.csv": "856014bc82529f162ef34f7da6ada70e49df1004b3895624a9ec073ccacf9676",
+    "kepler/fourth/10591574/dip/events.csv": "16aafeaff24c659f21e6bc6fbf0a8e7c04e26ef4e9a7314e5e4a65917f50a242",
+    "kepler/fourth/10591574/bright/input.json": "ce38fa3edc12aad9c4e2519d0fc5da698c459c8ad5e463a6e5d63d769787148f",
+    "kepler/fourth/10591574/bright/primary.json": "1811bb7930cd69627f6454f924295120287b722ff92098f63e95665925648643",
+    "kepler/fourth/10591574/bright/draws.csv": "5c5b100b23ba244ca3c3ccfe576fa026d860a37b19107e92673092875bac6504",
+    "kepler/fourth/10591574/bright/events.csv": "bad48e41ae4d62cc1b17e836c999d8479452c0264a64cb457666e4b43a924db6",
+    "kepler/fourth/9812023/dip/input.json": "f41838027c80816161dbf2106304346b0293fb9019a21c2d620ac672cd1f21cb",
+    "kepler/fourth/9812023/dip/primary.json": "687cf214bb20ddd6048658bd3ca569fbedb030ad4408879e4d2958144279953d",
+    "kepler/fourth/9812023/dip/sap.json": "dfaa69cb34aa95842799deb19d7ab209c6649e0a137d052f882d964c51cf451f",
+    "kepler/fourth/9812023/dip/short.json": "b488f2b0c63b7b471fd37f9c68ac4bb9fe7cd72827695858729bc4c1b2e0dcb0",
+    "kepler/fourth/9812023/dip/draws.csv": "ea7c9416719efe6e262da1631ab2c94a17acb327645d4454fb5cb509dba90a30",
+    "kepler/fourth/9812023/dip/events.csv": "cc2cc4728047b2b30a16b567a3ec8cbf3bab6c94cf17eb2c1cc9b36831c1f027",
+    "kepler/fourth/9812023/bright/input.json": "53de85f94db38dc98df422c904d238a50cde936b9d9b97323664a2d29a33af4a",
+    "kepler/fourth/9812023/bright/primary.json": "e8e534ab4c20b0817bcc998131ea1084844ca9ea4be28f60dd89b4f8dda16323",
+    "kepler/fourth/9812023/bright/draws.csv": "70046243633f1febcb580b4f6e4938314cf8760dd131387b9d950bc6389d1921",
+    "kepler/fourth/9812023/bright/events.csv": "7548401074c7e28c1903e0ac74dfe78a77b98cbcce2310f4df8885bd341ad254"
+  },
+  "targets": [
+    {
+      "KIC": 5300023,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        7,
+        10,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 393.60256246252817,
+          "period": 148.89195681393622,
+          "hours": 6.320100893644879,
+          "ingress": 0.1934498506461005,
+          "depth_ppm": 468.80605499585613,
+          "draws": "kepler/fourth/5300023/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 275.07062218438494,
+          "period": 130.22514071706206,
+          "hours": 3.3733646249450353,
+          "ingress": 0.18931297728714225,
+          "depth_ppm": -400.2985223049826,
+          "draws": "kepler/fourth/5300023/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10268999,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        10,
+        13,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 700.3439218827316,
+          "period": 107.93689118737821,
+          "hours": 9.234198917960727,
+          "ingress": 0.14792468302897238,
+          "depth_ppm": 335.51504510574233,
+          "draws": "kepler/fourth/10268999/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 1348.133349403564,
+          "period": 160.42063549590526,
+          "hours": 3.542226576799849,
+          "ingress": 0.19390245329090267,
+          "depth_ppm": -591.388637147243,
+          "draws": "kepler/fourth/10268999/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 5164701,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        10,
+        12,
+        14,
+        15,
+        16
+      ],
+      "test": [
+        6,
+        8,
+        11
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 245.20749733556312,
+          "period": 151.7566306004175,
+          "hours": 7.510957998199891,
+          "ingress": 0.208579563382123,
+          "depth_ppm": 952.7594766220839,
+          "draws": "kepler/fourth/5164701/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 256.4743805584026,
+          "period": 83.65968666659852,
+          "hours": 6.4047812496372485,
+          "ingress": 0.16495673862100635,
+          "depth_ppm": -588.0678692561332,
+          "draws": "kepler/fourth/5164701/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 6127433,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        3,
+        8,
+        10,
+        13
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 214.47813056191546,
+          "period": 110.75042562613002,
+          "hours": 5.168341354891772,
+          "ingress": 0.15800453148882818,
+          "depth_ppm": 540.176725231967,
+          "draws": "kepler/fourth/6127433/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 234.98006633009615,
+          "period": 177.7657908965187,
+          "hours": 3.570776606242079,
+          "ingress": 0.1798815248776857,
+          "depth_ppm": -646.3279752428992,
+          "draws": "kepler/fourth/6127433/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 5439433,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        5,
+        8,
+        10,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 1241.3504133325666,
+          "period": 149.12864731745975,
+          "hours": 4.258572492900029,
+          "ingress": 0.19592705956230885,
+          "depth_ppm": 666.12975893292,
+          "draws": "kepler/fourth/5439433/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 428.70793772435684,
+          "period": 243.93839311689868,
+          "hours": 5.83214582429648,
+          "ingress": 0.154366705111402,
+          "depth_ppm": -780.7923756317024,
+          "draws": "kepler/fourth/5439433/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 5780123,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        7,
+        10,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 841.0615404345847,
+          "period": 152.13552240528276,
+          "hours": 3.442098155798565,
+          "ingress": 0.18070889284164735,
+          "depth_ppm": 682.5997897769512,
+          "draws": "kepler/fourth/5780123/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 542.2472716954611,
+          "period": 69.74984475651291,
+          "hours": 3.223402950625381,
+          "ingress": 0.1907080031454104,
+          "depth_ppm": -470.39468023204654,
+          "draws": "kepler/fourth/5780123/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 5955846,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        10,
+        13,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 749.5825061037655,
+          "period": 119.3326416128705,
+          "hours": 5.523567216416839,
+          "ingress": 0.15477901614819956,
+          "depth_ppm": 584.1730073239142,
+          "draws": "kepler/fourth/5955846/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 180.08002510854809,
+          "period": 108.39019965570932,
+          "hours": 4.915518070965419,
+          "ingress": 0.20691916399157773,
+          "depth_ppm": -495.20218487473835,
+          "draws": "kepler/fourth/5955846/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 8289390,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17
+      ],
+      "test": [
+        3,
+        7,
+        10,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 153.24274182885807,
+          "period": 258.59531012579197,
+          "hours": 4.548374170366711,
+          "ingress": 0.1772234134693111,
+          "depth_ppm": 433.61612092829455,
+          "draws": "kepler/fourth/8289390/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 1067.2780518533366,
+          "period": 162.57121058299123,
+          "hours": 2.203872311277203,
+          "ingress": 0.16122411558492167,
+          "depth_ppm": -388.7470392440571,
+          "draws": "kepler/fourth/8289390/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10617259,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        10,
+        13,
+        16,
+        17
+      ],
+      "test": [
+        3,
+        9,
+        12,
+        14
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 421.2753335922942,
+          "period": 127.5688667507699,
+          "hours": 9.237839289096573,
+          "ingress": 0.21499657802495284,
+          "depth_ppm": 242.9885639008066,
+          "draws": "kepler/fourth/10617259/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 159.40291319043197,
+          "period": 131.0922385465101,
+          "hours": 3.871137228929488,
+          "ingress": 0.2315398844057374,
+          "depth_ppm": -292.67368546394624,
+          "draws": "kepler/fourth/10617259/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 7809035,
+      "train": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        8,
+        13,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 525.279383443018,
+          "period": 120.85086811413504,
+          "hours": 5.860823509355439,
+          "ingress": 0.22994220482833763,
+          "depth_ppm": 762.8049786668846,
+          "draws": "kepler/fourth/7809035/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 138.91781592392988,
+          "period": 323.7430260669125,
+          "hours": 5.335485008018826,
+          "ingress": 0.1907505385917244,
+          "depth_ppm": -475.8239150984919,
+          "draws": "kepler/fourth/7809035/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 5990918,
+      "train": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "test": [
+        3,
+        6,
+        8,
+        13
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 131.65015933002513,
+          "period": 182.28814968527783,
+          "hours": 4.8909532441182,
+          "ingress": 0.18596575877315488,
+          "depth_ppm": 512.1254668310212,
+          "draws": "kepler/fourth/5990918/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 464.0329927448061,
+          "period": 68.98631466065386,
+          "hours": 3.7180611612409455,
+          "ingress": 0.18225901077821927,
+          "depth_ppm": -333.72639764270275,
+          "draws": "kepler/fourth/5990918/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 11859791,
+      "train": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        4,
+        6,
+        9,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 232.4871089706465,
+          "period": 166.47714355178755,
+          "hours": 3.972647318634816,
+          "ingress": 0.18966074750235906,
+          "depth_ppm": 712.0732151035731,
+          "draws": "kepler/fourth/11859791/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 673.2624802177501,
+          "period": 349.5902613502553,
+          "hours": 4.562299869592665,
+          "ingress": 0.16982121562599822,
+          "depth_ppm": -615.2601151315633,
+          "draws": "kepler/fourth/11859791/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 10591574,
+      "train": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "test": [
+        2,
+        4,
+        9,
+        15
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 970.2866720623865,
+          "period": 133.48242862978324,
+          "hours": 4.752403739078194,
+          "ingress": 0.17798438753986132,
+          "depth_ppm": 490.48064032313476,
+          "draws": "kepler/fourth/10591574/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 572.5768895623219,
+          "period": 185.28140136545085,
+          "hours": 4.562082191899619,
+          "ingress": 0.1945202882552469,
+          "depth_ppm": -493.02968200726025,
+          "draws": "kepler/fourth/10591574/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    },
+    {
+      "KIC": 9812023,
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        17
+      ],
+      "test": [
+        5,
+        11,
+        14,
+        16
+      ],
+      "trials": [
+        {
+          "tag": "dip",
+          "sign": 1,
+          "btjd": 329.292191939343,
+          "period": 167.66677102401863,
+          "hours": 7.950862886599217,
+          "ingress": 0.18724724219330613,
+          "depth_ppm": 568.69381188687,
+          "draws": "kepler/fourth/9812023/dip/draws.csv",
+          "mask_koi": true
+        },
+        {
+          "tag": "bright",
+          "sign": -1,
+          "btjd": 207.8170827859979,
+          "period": 102.55937729959668,
+          "hours": 2.176560623078985,
+          "ingress": 0.20224964130281545,
+          "depth_ppm": -612.4842567963407,
+          "draws": "kepler/fourth/9812023/bright/draws.csv",
+          "mask_koi": true
+        }
+      ]
+    }
+  ]
+}
