@@ -1,0 +1,64 @@
+{
+  "epic": 246281094,
+  "tic": "250082055",
+  "source": "2640240371082829696",
+  "train": 12,
+  "tm": "2MASS J23314527-0326274",
+  "rotation": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F635%2FA43%2Ftable2&-out.max=80&-out=EPIC%2CCampaign%2CProt%2Ce_Prot%2CHPeak%2CRvar&EPIC=246281094&Campaign=12",
+    "sha256": "2fbd45507a4e5c50a7715377b4ba21dc9dfa2aa30df23010d7376f82964717a2",
+    "utc": "2026-12-14T10:31:07.777439+00:00",
+    "valid": true,
+    "rows": []
+  },
+  "dr3": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-out.max=80&-out=Source%2CRA_ICRS%2CDE_ICRS%2CPlx%2CpmRA%2CpmDE%2CGmag%2CBP-RP%2CRUWE%2CIPDfmp%2CNSS%2CVarFlag&-c=352.93935042938+-3.4428931179&-c.rs=45",
+    "sha256": "48e69c96244dc96d13587cd9c4d21e641efd804bb15231525831b5e46a200177",
+    "utc": "2026-12-14T10:31:11.933367+00:00",
+    "valid": true,
+    "rows": [
+      {
+        "Source": "2640240371082829696",
+        "RA_ICRS": "352.93935043612",
+        "DE_ICRS": "-03.44289310644",
+        "Plx": "22.6482",
+        "pmRA": "157.910",
+        "pmDE": "-403.205",
+        "Gmag": "15.239803",
+        "BP-RP": "2.990317",
+        "RUWE": "1.026",
+        "IPDfmp": "0",
+        "NSS": "0",
+        "VarFlag": "NOT_AVAILABLE"
+      },
+      {
+        "Source": "2640240371082829824",
+        "RA_ICRS": "352.94169949333",
+        "DE_ICRS": "-03.44283956820",
+        "Plx": "0.2165",
+        "pmRA": "15.748",
+        "pmDE": "-6.488",
+        "Gmag": "17.866785",
+        "BP-RP": "0.734573",
+        "RUWE": "1.050",
+        "IPDfmp": "2",
+        "NSS": "0",
+        "VarFlag": "NOT_AVAILABLE"
+      }
+    ]
+  },
+  "vsx": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-out.max=80&-out=Name%2CType%2CPeriod&-c=352.93935042938+-3.4428931179&-c.rs=45",
+    "sha256": "475b4e78e7fae5ecebc69289ad9f8d183a911e38fd5742af4e5054747f92abee",
+    "utc": "2026-12-14T10:31:12.999449+00:00",
+    "valid": true,
+    "rows": []
+  },
+  "simbad": {
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+b.main_id%2C+b.otype%2C+b.nbref%2C+i.ids+FROM+basic+AS+b+JOIN+ids+AS+i+ON+i.oidref%3Db.oid+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C+b.ra%2Cb.dec%29%2CCIRCLE%28%27ICRS%27%2C352.93935042938%2C-3.4428931178568%2C0.0014%29%29%3D1",
+    "sha256": "0fa0b6c6ed955e034491933f53d8b9bc2d93fb196bf0ed80f0baacb4e60d7200",
+    "utc": "2026-12-14T10:32:10.667255+00:00",
+    "valid": true,
+    "rows": []
+  }
+}
