@@ -1,0 +1,18 @@
+# Frozen red-star audit for the Gaia companion experiment
+
+This is a calibration of instrumental sensitivity. It cannot constitute fresh evidence of a transit. The host and the earlier false-positive calculations have already been examined. The [pre-data allocation](plan.md) separated 156 learning stars and 87 audit stars. This audit uses their Gaia AF and Sky Mapper image products only. All XP audit spectra remain unexamined and outside the test. The later analysis commitment, program sources, imaging inputs, learning results and run settings are separately hashed.
+
+## Calibration and decision
+
+Use the previously trained full color-dependent profile as delivered. Each standard AF grid is sampled at 10 degree steps. Measure the largest and smallest score of each star, its median and residual scatter. Retain untrimmed tails, including possible undiscovered doubles. Analyze stars with at least 25 good visits. Flag concern if fewer than 90% qualify, or more than 5% have an AF minimum at or below −24. The smallest learning-set minimum was −19.26. The positive count is descriptive because genuine companions and color-dependent broadening can affect it.
+
+Use 32 seeded angular trajectories per eligible star. The two sets of 16 strata use four radii and four magnitude intervals in the old orbital experiment, retaining its mass, passband and projection assumptions. These are biased draws for measuring sensitivity. The stellar survey denominator and orbital occurrence calculations must stay separate. Displace the injected orientation by 2.5 degrees from the evaluated trajectory. Reverse the complete perturbation as a stress test. In both the primary and the fainter altered-profile case, subtract the score of the untouched image at the same position. Keep the smaller of the sign-corrected changes, separately for the entire baseline and the first and last halves.
+
+Require a response of at least 30 for the whole series and 5 on each half in both variants. Evaluate 24 and 45 as separate sensitivities. For each sign count a miss when either injected image has a raw signed score below 12 or either signed half is below 2. Report the missed fraction per star, its unweighted mean, and a one-sided 95% binomial upper limit for stars with one or more misses. Require at least 80% of all assigned stars to have a qualifying injection and a mean missed fraction of at most 2% for each sign at the primary threshold. A failure prevents any adjustment to the old sensitivity based on this test. Success admits a sensitivity comparison only. This is a conditional diagnostic because eligibility and recovery share the perturbation. It cannot prove completeness for real binaries or justify multiplying marginal efficiencies. Report the earlier ground-based sample separately, including disputed cases. Scores are in instrument-specific units, without a Gaussian interpretation. Negative lobes on detected binaries are expected around a fitted primary and are not negative controls.
+
+For Sky Mapper use both pre-existing full and simple models, both signs and the previously defined split-compatible 12 and 15 score rules. Report low-visit failures. Require coverage in each model and sign of at least 80% and at most 5% detections at the stricter 15 criterion. Do not modify the measured contrast on the basis of this null sample.
+
+## Execution
+
+After verifying the new analysis digest, execute `epic211_red_af.py audit`, `epic211_red_paths.py audit` and `epic211_red_stats.py audit` in that order. The scripts live in the project src directory. The geometric trajectory pool is the earlier pair of 65,536 and 131,072 orbital samples. No new training or score adjustments are allowed.
+
