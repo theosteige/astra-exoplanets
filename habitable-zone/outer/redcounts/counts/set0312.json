@@ -1,0 +1,22 @@
+{
+  "count": 797,
+  "endpoint": "https://irsa.ipac.caltech.edu/TAP/sync",
+  "header": "text/csv",
+  "n": 300,
+  "nbytes": 47979,
+  "output": "a8a14898174de5ee7be62f936e41a6b25ebe481bbc86f0371675afa88ed28a67",
+  "params": {
+    "FORMAT": "csv",
+    "LANG": "ADQL",
+    "MAXREC": "20000",
+    "QUERY": "SELECT ztf_objects_dr24.oid,ztf_objects_dr24.ra,ztf_objects_dr24.dec,ztf_objects_dr24.field,ztf_objects_dr24.ccdid,ztf_objects_dr24.qid,ztf_objects_dr24.fid,ztf_objects_dr24.filtercode,ztf_objects_dr24.nobsrel,ztf_objects_dr24.ngoodobsrel FROM ztf_objects_dr24 WHERE CONTAINS(POINT(ra,dec),CIRCLE(TAP_UPLOAD.sky.pt_ra,TAP_UPLOAD.sky.pt_dec,TAP_UPLOAD.sky.radius))=1 AND (fid IN (2,3))",
+    "REQUEST": "doQuery",
+    "UPLOAD": "sky,param:coords"
+  },
+  "query_sha256": "afacc89a9e9b353679d33a6c6b80cc04b0fc902035083ceeb8985691d82940c7",
+  "roster": "221404f5bffc2ba50d9e37449e65dde1a421f53e5a11ef143347524544498878",
+  "sha256": "2c0a51fe73f15fd1c89886a1ef2f44d1559f918e638ac8e8348ef1c1bbcbfed9",
+  "start": 312,
+  "status": 200,
+  "utc": "2026-12-14T07:08:54.593045+00:00"
+}
