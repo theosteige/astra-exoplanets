@@ -1,0 +1,76 @@
+{
+  "utc": "2026-12-14T01:22:35.481980+00:00",
+  "jobs": [
+    {
+      "tic": 312660522,
+      "sector": 75,
+      "camera": 4,
+      "ccd": 1,
+      "col": 556.5382089338179,
+      "row": 1565.9571841462894,
+      "midpoint": 3353.0,
+      "edge": 483.04281585371064,
+      "ra": 313.67344667078106,
+      "dec": 49.34581451454942,
+      "role": "reserved",
+      "product": "qlp",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0075/0000/0003/1266/0522/hlsp_qlp_tess_ffi_s0075-0000000312660522_tess_v01_llc.fits",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=313.67344667&dec=49.34581451&x=15&y=15&units=px&sector=75"
+    },
+    {
+      "tic": 359679221,
+      "sector": 74,
+      "camera": 3,
+      "ccd": 4,
+      "col": 140.60035389881963,
+      "row": 1012.2691797097945,
+      "midpoint": 3326.0,
+      "edge": 96.60035389881963,
+      "ra": 280.9437651565488,
+      "dec": 55.80168964266476,
+      "role": "reserved",
+      "product": "qlp",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0074/0000/0003/5967/9221/hlsp_qlp_tess_ffi_s0074-0000000359679221_tess_v01_llc.fits",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=280.94376516&dec=55.80168964&x=15&y=15&units=px&sector=74"
+    },
+    {
+      "tic": 468749179,
+      "sector": 73,
+      "camera": 3,
+      "ccd": 1,
+      "col": 373.12734923407396,
+      "row": 1080.1227857765866,
+      "midpoint": 3299.0,
+      "edge": 329.12734923407396,
+      "ra": 21.30242299130264,
+      "dec": 77.2595033014745,
+      "role": "reserved",
+      "product": "qlp",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0073/0000/0004/6874/9179/hlsp_qlp_tess_ffi_s0073-0000000468749179_tess_v01_llc.fits",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=21.30242299&dec=77.25950330&x=15&y=15&units=px&sector=73"
+    },
+    {
+      "tic": 289344084,
+      "sector": 75,
+      "camera": 4,
+      "ccd": 1,
+      "col": 251.91003745859533,
+      "row": 1176.5816699559573,
+      "midpoint": 3353.0,
+      "edge": 207.91003745859533,
+      "ra": 315.1431535800825,
+      "dec": 51.93492346243253,
+      "role": "reserved",
+      "product": "qlp",
+      "url": "https://archive.stsci.edu/hlsps/qlp/s0075/0000/0002/8934/4084/hlsp_qlp_tess_ffi_s0075-0000000289344084_tess_v01_llc.fits",
+      "pixels": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=315.14315358&dec=51.93492346&x=15&y=15&units=px&sector=75"
+    }
+  ],
+  "design": "Supplementary test of all four HTTP 404 gaps only. Use the original sealed dimming and brightening clocks once each on the previously unseen missing sector. Apertures of radius 1.55 and 2.35 pixels, annular sky beyond 4 pixels, nominal quality only. Same off-phase scaling and gates as mixed8. No merger with the initial trial. Missing or off-chip windows are unscored.",
+  "files": {
+    "reports/mixed8/series.json": "fc2ce21c8c2edeb6782cbfdd098f4c1a3411277c906835d425ca26e2c41c516a",
+    "reports/mixed8/scores.csv": "f4ab590e4463b95a16e5e03c82306b6f5be0c54c7bb1800c80bed8d8359c0465",
+    "src/mix_pixels.py": "0004b8e61a79d1f96ff928610875836ca59945a4903b5b79883a3638f817b88d",
+    "src/mixed8_cuts.py": "4ec63c83f8c75a0bd7db4e430317d0193a979e04eb02800ace44762c80a66a98"
+  }
+}
