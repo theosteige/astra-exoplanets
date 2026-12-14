@@ -1,0 +1,55 @@
+Interlock mission-status collection on 2026-12-14 UTC
+First invocation after remote release, path redacted in the two traceback lines
+Original SHA-256 cbcb505b0f67e7ee6b3938623927235501842db603e9ce14a9f203ee0b44a387
+Checked 39 systems and 39 prior discovery pairs.
+Synthetic status projection isolated both required fields.
+211519237 5 status_only 3663
+211532351 5 status_only 3663
+211604848 5 status_only 3663
+211636079 5 status_only 3663
+211637449 5 status_only 3663
+211646273 5 status_only 3663
+211690049 5 status_only 3663
+211703196 5 status_only 3663
+211717321 5 status_only 3663
+211753041 5 status_only 3663
+211775440 5 status_only 3663
+211792422 5 prior_standard 3663
+211812859 5 status_only 3663
+211827487 5 status_only 3663
+211915571 5 status_only 3663
+211944621 5 status_only 3663
+211964199 5 status_only 3663
+211965881 5 status_only 3663
+211977786 5 status_only 3663
+211980971 5 status_only 3663
+211982452 5 status_only 3663
+212092607 5 status_only 3663
+212144340 5 status_only 3663
+212151928 5 status_only 3663
+212439664 6 status_only 3863
+212450966 6 status_only 3863
+212467016 6 prior_standard 3863
+212623576 6 status_only 3863
+212664287 6 status_only 3863
+Traceback (most recent call last):
+  File "interlock_status.py", line 117, in <module>
+    if len(sys.argv)==4 and sys.argv[1]=='--authorized':fetch(sys.argv[2],sys.argv[3])
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "interlock_status.py", line 54, in fetch
+    if shutil.disk_usage('.').free<10.*2**30+5*2**20:raise RuntimeError('Disk floor')
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Disk floor
+
+Execution stopped before the next HTTP request when the disk guard activated.
+Recovered using the same command and commit after space exceeded the same guard.
+Checked 39 systems and 39 prior discovery pairs.
+Synthetic status projection isolated both required fields.
+212702463 6 status_only 3863
+212742983 6 status_only 3863
+212747529 6 status_only 3863
+212748291 6 prior_standard 3863
+212755780 6 status_only 3863
+212816266 6 status_only 3863
+212838212 6 status_only 3863
+Discovery status successes 36 failed 0

@@ -1,0 +1,118 @@
+{
+ "utc": "2026-12-14T13:14:29.875422+00:00",
+ "corpora": {
+  "nasa_ps": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20pscomppars&format=csv",
+   "sha256": "badb371a007049722a0e076451c84897ebc1b1a2d800f2e4c7aa84c284d8a394",
+   "count": 6477
+  },
+  "nasa_toi": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20toi&format=csv",
+   "sha256": "3a795a9902f35092a1a2b8de21686327cb92b1c30ba2c12571322969dd00268c",
+   "count": 8183
+  },
+  "exo_toi": {
+   "url": "https://exofop.ipac.caltech.edu/tess/download_toi.php?sort=toi&output=csv",
+   "sha256": "5be485da08dec7b78828c26281430bc9a299f9e53ad1b1f5eab924f5a21ddce6",
+   "count": 8183
+  },
+  "exo_ctoi": {
+   "url": "https://exofop.ipac.caltech.edu/tess/download_ctoi.php?sort=ctoi&output=csv",
+   "sha256": "08d1fb90193a3220561cf117cd846fc98ecdba471f249f508898eb73faa80846",
+   "count": 5139
+  },
+  "k2": {
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20%2A%20from%20k2pandc&format=csv",
+   "sha256": "ed31d240397756a80014cf2edce34f701cfa1e929a21f4c7aa3e38ea32ed6b26",
+   "count": 4086
+  },
+  "candidate": {
+   "url": "https://zenodo.org/api/records/23504163/files/candidate_table.txt/content",
+   "sha256": "7399c3ebecf552a623cbf650fe49655e8c0c814ee225d3fb0dd543eacb919e58"
+  },
+  "tce": {
+   "url": "https://zenodo.org/api/records/23504163/files/tce_table.txt/content",
+   "sha256": "236a28f976fbe85f4b71ab2eee20a8d2c558d2e6c5f7166639c389983a97f54a"
+  },
+  "H": {
+   "url": "https://doi.org/10.5281/zenodo.24033274",
+   "sha256": "06bf3a24e0370c0ce1e38a6f7212d6310caa0fb301feac7cbf384eed342a57ce",
+   "count": 38,
+   "tree": null,
+   "bytes": 498233
+  },
+  "exo": {
+   "url": "https://codeload.github.com/colindm/exofinder/zip/076f4e388afc5de00a04f6b646cc104c958dae32",
+   "sha256": "6563b451be481f1f4dc5438c7381c2e9063ae649778e8e10f816962f27e9c5d1",
+   "count": 7690,
+   "tree": "5fecbceae6db714b5a540163222dcb50dca4e1fa",
+   "bytes": 75899851
+  },
+  "sky": {
+   "url": "https://codeload.github.com/macrogrants/skydex/zip/9a5a2cb710f86f96baee990c3b489d8405b23264",
+   "sha256": "5049a2e16cfa9f98544a03b76e44dfd30cea793aa420954ef3bd3b86e4b9b811",
+   "count": 13850,
+   "tree": "7ea2522a8b0ba0db638fba8dc67a3f7420b80eb7",
+   "bytes": 293118240
+  }
+ },
+ "checks": 9,
+ "aliases": [
+  {
+   "tic": "270485718",
+   "sid": "3617366802680375936",
+   "epic": "212662489",
+   "tm": "13431776-0909192"
+  },
+  {
+   "tic": "27681109",
+   "sid": "657075712199799680",
+   "epic": "211836339",
+   "tm": "08151119+1749534"
+  },
+  {
+   "tic": "178246678",
+   "sid": "662617010284637184",
+   "epic": "211892050",
+   "tm": "08312847+1836343"
+  },
+  {
+   "tic": "196686796",
+   "sid": "3611392778049676288",
+   "epic": "212572350",
+   "tm": "13313611-1111405"
+  },
+  {
+   "tic": "20421452",
+   "sid": "662184283739811328",
+   "epic": "211840719",
+   "tm": "08291526+1753302"
+  },
+  {
+   "tic": "392465903",
+   "sid": "3606951335188936960",
+   "epic": "212464711",
+   "tm": "13402823-1329198"
+  },
+  {
+   "tic": "335638766",
+   "sid": "3609576659718463232",
+   "epic": "212504930",
+   "tm": "13182976-1237448"
+  },
+  {
+   "tic": "20497050",
+   "sid": "659140182718397696",
+   "epic": "211827807",
+   "tm": "08330698+1742422"
+  },
+  {
+   "tic": "294303328",
+   "sid": "3606805924776112128",
+   "epic": "212462249",
+   "tm": "13352689-1332208"
+  }
+ ],
+ "method": "TIC column in planet and candidate tables. EPIC and Gaia identifiers also checked for K2. Whole numeric tokens of 5 to 23 digits or compact 2MASS in repository object names and bytes. Offsets include filename and newline. No OCR or nested decompression. No epoch data exported.",
+ "hits": []
+}
