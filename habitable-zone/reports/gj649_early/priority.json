@@ -1,0 +1,94 @@
+{
+ "grids": {
+  "1": 0,
+  "10": 2,
+  "2": 0,
+  "3": 2,
+  "4": 2,
+  "5": 0,
+  "6": 7,
+  "7": 0,
+  "8": 0,
+  "9": 0
+ },
+ "inputs": {
+  "exofop.html.gz": {
+   "bytes": 87657,
+   "sha256": "07c7189e776bb72693bb5f9895b61b7c32dadc35de12db97145a603c97752c6c",
+   "status": 200,
+   "time": "2026-12-14T12:34:56.459241+00:00",
+   "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=236743275"
+  },
+  "exofop.json": {
+   "bytes": 8704,
+   "sha256": "3a848e56558cccb5c9d2c0615f2a36a7c522c2a60d0796a7d3b9c295f3ceddbd",
+   "status": 200,
+   "time": "2026-12-14T12:34:56.420256+00:00",
+   "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=236743275&json"
+  },
+  "ps.csv": {
+   "bytes": 266,
+   "sha256": "f24bffe182dc29ef00b0bb504a1167c841d0674c56ff1ee7e66b52f05de43816",
+   "status": 200,
+   "time": "2026-12-14T12:34:56.267702+00:00",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cpl_orbper%2Ctic_id%2Cra%2Cdec+from+ps+where+tic_id%3D%27TIC+236743275%27&format=csv"
+  },
+  "toi.csv": {
+   "bytes": 1027,
+   "sha256": "7c6a6990c18ec203ed68512b56149fa3e1487e04d654ad13dcce2506f8986689",
+   "status": 200,
+   "time": "2026-12-14T12:34:55.078937+00:00",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+toi+where+tid%3D236743275&format=csv"
+  },
+  "uploads/41156_TIC236743275I-cl20200115contrastcurve.txt": {
+   "bytes": 1118,
+   "sha256": "7332275c58a5b1a455ae3ea96f7d2d0cada6212ac595fbb0018daf53443bd55f",
+   "status": 200,
+   "time": "2026-12-14T12:36:58.041335+00:00",
+   "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=41156"
+  },
+  "uploads/46814_TIC236743275I-cl20200115summary.pdf": {
+   "bytes": 152168,
+   "sha256": "c23e74cc630de84ee6a2e6dfb0081b5bea669df202fa8f07407fd4636c4e5613",
+   "status": 200,
+   "time": "2026-12-14T12:36:55.444308+00:00",
+   "url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=46814"
+  }
+ },
+ "n_notes": 0,
+ "names": "TIC 236743275, 2MASS J16580884+2544392, BD+25 3173, Gaia DR2 4572835535272064768, Gaia DR3 4572835535272627712, Gaia DR4 4572835535272627712, GJ 649, HIP 83043, IRAS 16560+2549, LHS 3257, TYC 2063-00479-1, UCAC4 579-054393, WISE J165808.75+254433.6",
+ "notes": [
+  "Exclude GJ 649 b. Three published orbital solutions in the query.",
+  "Historical 4.476 d alternative in Wittenmyer et al. 2013, https://www.exoplanet.eu/catalog/gj_649_c--1305/ . Treat as pre-existing irrespective of later acceptance.",
+  "70 matches to broad SciX query. Additional period-specific screening required on any promotion. Direct arXiv returned HTTP 429."
+ ],
+ "sources": {
+  "provenance/abstracts/g649_abstract1.json": "0838ecfcd768a50e01f2858da7d1def79cbabac14e379954c2acc82afc593d98",
+  "provenance/scix/gj649_vel_pre.json": "f0aeb0cfc8a3774deb29f5d602c9c93d6acda40de1b97adb68b72f62647ed781",
+  "reports/gj649_early/catalogue_check.json": "678e35afdcb4bad6c5638a43cad0f2a7507df9e8e0f2a77fa6dc8d04076c531d",
+  "reports/gj649_early/public_repositories.json": "7fc9e612781023cce37fbb8541105e5a21bb079b9a0c58a7aa42539454db0aa9"
+ },
+ "tags": [
+  "11957"
+ ],
+ "text_hits": [],
+ "tic": 236743275,
+ "uploads": [
+  {
+   "check": "Inspected observation summary, LSPM J1658+2544. No companions detected according to image header.",
+   "fdesc": "Robo-AO observation summary, see (Lamman et al. 2020)",
+   "fid": "46814",
+   "fname": "TIC236743275I-cl20200115summary.pdf",
+   "ftag": "11957",
+   "ftype": "Image"
+  },
+  {
+   "check": "Two-column contrast curve, limited to reported range.",
+   "fdesc": "Robo-AO contrast curve, see (Lamman et al. 2020)",
+   "fid": "41156",
+   "fname": "TIC236743275I-cl20200115contrastcurve.txt",
+   "ftag": "11957",
+   "ftype": "Image"
+  }
+ ]
+}
