@@ -1,0 +1,688 @@
+{
+  "files": {
+    "YR_TIME.md": "4a7d71ddd19b6909f2ac08b839568039ac68483ef416b6039013b9af8319eab9",
+    "co_candidate_counts.py": "6656f61c8bf0c2a9ea444d23d593043c7d6ede18a854baeb3c3bb56b14844895",
+    "co_claims.py": "15a02048b43e18d4269dd838a45c927b7c847c2290fb8372c5b924e64abd7814",
+    "co_counts.py": "530916aea356d45ae3c55eb52e9385be1d43b94181f8fd97f31001b780a9a602",
+    "co_geometry.py": "10128235647575088b80f07bce3d7c19e39861537bad9679a77f604191603371",
+    "co_guard.py": "218cffee600db935bd71a00d95c79841fa7b55784049f10a44e7750eb820fcd6",
+    "co_join.py": "99e9a55952651ae6e0354aae6317846316504414ef6c970fd3367c644b3af4f4",
+    "co_known.py": "82959bb6de7559a89669440ee39720fbeb0a7fb48d74a0c85e126d5042350035",
+    "co_match.py": "46d1c138b25951f16fb5d5f336d2209ec83afa9e5d38b892d6832914bcbefd61",
+    "co_overlap.py": "f37c3b494f80a8e3c538b8aadaf74fae6ecf64f0457f1cb2ade86775c156b16f",
+    "co_query.py": "0dd0c59e462a9f9b2dbe502268a42f895137a612e86442e23e28be240be119cc",
+    "co_safety.py": "ee9836f776b38ac08e067202fc6852105361349a014f2bb8b57e5c00ab28fc3c",
+    "co_time.py": "f8fad4ea11646f2a80a046eab19e0ca9329c52fc06c7d4ebbd346afe7a59c401",
+    "gx_gcns.py": "904c7ead195bb94f885807d98da6d4bd6228fcab035d7bd09ee04a5d20433d66",
+    "gx_guard.py": "5b9a5a483cb8303497b23ea72008f6fcb7ed4b3574c6cf86f37c1c73aa3ef0b3",
+    "gx_schema.py": "bc37d1cb3d5ed7105b64eb0a67d6619799021af5c86d8f0963d6efa2738d6e9a",
+    "hx_audit.py": "25e3f60ff0e471b8c32881fb53ba57c23f6c574f38bcfdc34595bfcba2806682",
+    "hx_forms.py": "d3aca91b674079a1f977b74c7efa59cf8c611da9511c1090340a802bb1bf5c9e",
+    "hx_guard.py": "a07b479b3a0f0de744406cd702e0ee31fd7dbf930d693f74ff6106658ae9984a",
+    "hx_match.py": "05aa5728a9773ba8711423a1d5523f628268f4fcd2af4f975ed5d30713a7273e",
+    "hx_nights.py": "0d5c1825621bb44b8c287040014b7e1b52588781da09aef9788045111c0f43b4",
+    "hx_power.py": "623899d6a34ad49ee9ab53f4936273d96902b404545791d1b142636837cc2b84",
+    "hx_time.py": "9c0b40ec2729317a0575657cdafe2f2e39040500a13452055fed65ba1694058a",
+    "joint1151/potential.csv": "1f0bfda515537d6fc289a2c6cbf27c0b465d0fb02ee9f90099990420cf75738d",
+    "joint1151/withheld.csv": "a7c0ed2d6fe141510ad3a8e47f252d44f1a07895a4a9c2205792feb73b4ad59c",
+    "joint725/dr.csv": "7b91792722e8e85e917d35bdb30c89af9df100b99243b888ab108c82cee7cd06",
+    "joint725/ir.csv.gz": "d978244c63a097218e990b91ef10cee99333458fafe07180bdca049a6c72f0bd",
+    "kp_guard.py": "0c0ab2c5d6b128f854cd617d6fabe2455a508de78cb0b45d8bf5eee4a5fa8891",
+    "kp_schema.py": "153bb0934fabe7ec8e97025ad507016236471cf3ba13259a0aa30592b32bf52c",
+    "nirps/allocation.csv.gz": "bfdf7978c3d58af537ce6355c3cf52978e2cefae1ec8a7eea64c301800757889",
+    "nirps/time/prior_ids.csv.gz": "ba92222d71d3e2c9d66cb219c5b6a97b2301adee0ec828b7c1fc0aff54c43877",
+    "north/parts.csv": "04d4b1f5e55f9c8e42ff3cbbdeab8071749f300e82559ae5bf0d6d0577ebe33c",
+    "north/time/v04.csv": "57ed78d854df43c01bab5f7b532620527585de7fb0c2fe3f6faf5994a2b271d4",
+    "north/time/v04.json": "cbd4938b513a4556b2da899cd313aae43681eb6533533dafbbb8911cb09e92d6",
+    "nr_counts.py": "b03dc028bbe0aca6792d039f80b707cdc9903015b3e118dd1f64d4bc7831684d",
+    "nr_gcns.py": "d86ccbbad6baebc1b567a35b67980ae2b8213fa22082e898519c4c909254f8c9",
+    "nr_group.py": "4f5aa0b5c29a4a18d46554abae8361b2d2cbf9e3cedd58905e3b954a88180e7b",
+    "nr_guard.py": "66eeea8249b51c983cb0f87911897bc0c4099a083a4119263d9ad5b50b126983",
+    "nv_base.py": "8b7b8d9dfd6ddb8dd81f776de59c356b3cc8b05f3d836e13868012d5af4963ba",
+    "nv_disjoint.py": "80cc2a91a73e69a7c4ea443e8d3eca9f875c6aced629fe308ae1c029091f67f5",
+    "nv_guard.py": "b25fe0109ba30f94f970e4889b12b9684fe57afc4e52d4c691f4af1b90babe0f",
+    "nv_meta.py": "2fe4edac6e18f150eab021d063a83f1de140457f0ca1cde5e50bd91750f77114",
+    "nv_roster.py": "e264003bdbb9819812d885021a3233921f6a41af67f332926675c1f4e9159fee",
+    "nv_schema.py": "2050996a7ca33f89716b657e0f5baae1b576e4b5e2d2f4c3173c66dd55eae2fa",
+    "nv_viz.py": "53f8705d2af8fc3f486c1f49ec6f9f748b917955673316dccde3768f35d53d5b",
+    "prior_art.py": "af70bce1994b4b26ff95f1cff46357fede2b02586233b011290cb31f7c64a93b",
+    "qr_nasa.py": "cc9c5f7d2a4d3f0f0204431485fc417cf1a3d6636a750c30f766d748e428c6f8",
+    "qr_prior.py": "df30011c826537fd0096bd5e7dc06f93b2d238a85cacd10f7469b27d2318f1a2",
+    "qr_viz.py": "19de2da4a14830d159679c19c8fd0e7ccdf45bab5df49a52302a73b5817e0baf",
+    "quiet/parts.csv": "edafbfe66381b57c014736da49fec7d32cfaa591ba4eac181ccc1da19313ab3b",
+    "sj_dates.py": "cc37391956436b298df64f1d520d6b548432eab06e06ab4189ab2cdd189f3585",
+    "sj_guard.py": "b13d1865e8230965742d48e70de52edf857ada16bbcf0717bc8f910a1b0ecaf6",
+    "sp_claims.py": "7c8166ab4ad6c0cbd81fd76980d58b31060c7cae5d892dc7b0e545ca52655cba",
+    "sp_guard.py": "cc8c19a3be9ae795f8de093a1b1168d783ba7f154b38338b4d05c312e30b313e",
+    "sp_meta.py": "14e3ae70c27ff811e001be18b0a68fdda35cb3300926c570b01412de4c888af4",
+    "sp_names.py": "8373f3da554ecf3874dda7f1c70c5c2c992f42f133b0425af224a25414448491",
+    "sp_positions.py": "256f37a1338feca29d68556b49ee084e79dcdd50550cc9c21266a66d846873c1",
+    "sp_time.py": "dcf9b8627ae234f0a1a86522e87de49007cd899ef83cd08a7b54379f01618cbf",
+    "spirou/allocation.csv.gz": "d39bf98d953a7e8e37363746e3c21dd4938c37ce4be798dba3bff4f9010b19c7",
+    "spirou/epochs/previous.csv.gz": "9fcede7f4a3cada26ca77b3a1b28727f5c86efe55a92a33e4002544819c215f3",
+    "spirou/epochs/previous.json": "9c30c0f4f1fc7442ddf8b08aba652239f65abd3413b4e22a643d4c068ed3d147",
+    "spirou/guard.csv": "d4164fc701cb64ac2e48b65f43b0876bd064942b6c208520725ba09ac3e7abb8",
+    "spjoint/calendar.csv": "187f8a499e16f6fd1fc2ce49693f549f8750672cb256b296acc0c2fe889b6ddc",
+    "spjoint/epochs/m00.csv.gz": "1010ab38109705336aab6eac74a34fe58cd01925b9bdb6848fe9a8c145fa792b",
+    "spjoint/epochs/m01.csv.gz": "7e58774226bb4746440a93c552a097697aac5c7529f8893784e4cbbf6818c070",
+    "spjoint/epochs/m02.csv.gz": "a76190fb48995f3bca710ac66abf2e826e5d8dcd36850a963758dedb74813f99",
+    "spjoint/epochs/m03.csv.gz": "a7593c788e4a94331a961f8097639f2b6cbbfa2d362a20ab41c231bdd7110360",
+    "spjoint/epochs/m04.csv.gz": "2877e867105a3d95dde9928f887e76288aadc3673f92cc070df6d6554da6ad4c",
+    "spjoint/epochs/m05.csv.gz": "1cbdbc098cb654c1c77d994c9482f2696e563f3cf87a027a6f532f98f135e6f1",
+    "tt_public.py": "6017f6257e4d02f723a93adbfe4490681cd9c0c778f7aae384a3b508e1ddd348",
+    "tt_rank.py": "240490c6765bfcc99fb8c25fb5deec7a6bcfe569d958e87e645dd972a2ff1f2d",
+    "tt_reports.py": "3de5582b2d7acc94874d7855f484c71951febe219df6de7f34440221043213eb",
+    "tt_roster.py": "e01d98eccb4d9ed571828451f7df230938a5e487e1424ddb2ff8cf03a7f0df80",
+    "uf_catalog.py": "712415fcc679395ad4e5d737b6840a88df82029d2709f1c288c63e41a382f7a3",
+    "uf_noise.py": "1a8f7de8f1809622ec12a85c24f575c11c9727f1798293aa7a60a28d53c6e732",
+    "uf_prior.py": "4fdb480b7f207b3e3adaa00489373e743bfb2c1081c268d6db0cd89a0ff5cb9e",
+    "uv_guard.py": "82941e6b02d796d761be27d5a80ab2d9d0418bd4ad3cdab0ddb097a9d4804daf",
+    "uv_history.py": "a4372d69bdf719ac00a53ac59490dc8c0c302992fd48c52cac54e3f6bf1bf005",
+    "uv_meta.py": "aef6fd9178ae1a2325d97499dcab24ec4f7b9e0915a73652cc17a79af3603e3c",
+    "uv_names.py": "e44ab52581f7c1b0d53627c1e1c6a5d00c302e0a3b5acba233330a8f6c173a8d",
+    "uv_positions.py": "c73a8a7e1e1b85dba7ed1b3869033599f461c5bf313edb7d56b834a86b5816c1",
+    "uv_roster.py": "a5154dc50cedd18d1a7d514cc4d96c11778a12de2b268b5ac1e2deacaefa854f",
+    "uv_safety.py": "312b5320416c8a45b557ded9b3d78ee52943fa1cd8808d870f4fb49d36879f3f",
+    "wx_meta.py": "ce0348dc64f9ea6a91c0ae03cba4ea2a1ec440d81592adf053fc8b708bd0d8e2",
+    "xg_guard.py": "d2fde41b3a860be4418522cfe777c7971d20cfde90ce6ec9a1becac0962292b5",
+    "xg_inventory.py": "612b7721b8d1176b341003bc3ad76b28f5e4caf8765ed15250b3f94899b1fa22",
+    "xm/final_roles.csv.gz": "49ea1d89ab31518be81051c892616cfc283fabc40bac52d600c1b8fdcd29f645",
+    "xm_counts.py": "3dd2d6f63979c6f9d97980b0bef7a36a4a95c5c42d227fa78491dead96ef3698",
+    "xm_guard.py": "e979a36bc654524fb123737425afbf945d96520881ae400dc423a15eea1d8732",
+    "xm_history.py": "b65afde56a81e81b45f836e264344aaeed005b1f84f8ae7455e5cb8a8115238b",
+    "xm_reg.py": "315f570f2c93cd993f2f459e160c0a388061afdaddee58731077f22da5332551",
+    "yields/aliases.csv": "bb57b3aeef024214f6f01e01d03629ed1b7d07f5c7d6a874be25b2dd274fc10c",
+    "yields/catalogs.csv": "e3854a390b356724954e1d6b57cb1dd9e39ed2ec73e22312bacbdcb696d0ea24",
+    "yields/catalogs.jsonl": "5bd5445fe52aa30289f652c875382d87e299784c7f10ac3cfb96ba0c9d56b7c2",
+    "yields/claims.json": "87952d3f53243f7afe777d33ef70c88deb53b5b0bd407ade97fe028419785d89",
+    "yields/eligible_eso.csv": "440acaf5060fbf0686246493e56d1c4c00ba604c17379dcc754dc6d74b2c16f0",
+    "yields/eligible_eso.json": "3993ff8d33f5838d4c978149b6b49fc5ee1aea2603324d4f7dd92ec991d026ba",
+    "yields/guard.csv": "6de01f8d71b499566a07dc1a9666da5566a47160fda57a3d73b593268d0927e6",
+    "yields/guard.log": "ae0ed063fa24a9b5d6e6e8f2ea6b57e554645c8e6678b233f3549055e427ccb1",
+    "yields/history.csv.gz": "e1634f01407dd504dbb46c957e079dc07928c96d35b9440f9ef654aa0a3dfc76",
+    "yields/hits.csv": "12ad21e7f789484e13e78b726fc69ea92234ed0bf4b141d652ab33adb3f633e8",
+    "yields/intersections.csv": "efb0425725e15f7ad60d6c746a80fc102d06cf249af04f338bee731a20b8c0df",
+    "yields/models.csv.gz": "934d4ba35185c0b1f665cc5656fd0c15651a08884667e14a449bb902df87279b",
+    "yields/neid.csv": "96a3b56ab7fd62d355cc17713e417cd6d1a7e1b74c57cc3b940ab2996b1609c6",
+    "yields/neid.json": "465800fdb1578d7525ffb7d9d7bae5c75fbb2927ddec1f9c5250cb9aa3e57a17",
+    "yields/priority.csv": "545e39974f4b02d2cbf49dc33b90f2a05d2c961a1e3c6cbacbbb02c1254c3d01",
+    "yields/public.log": "d17552e21f3f8dc248229eaf96cf4ec91708c3c70a9c54b237064d11aca0fc63",
+    "yields/public/207492082/exofop.json": "d95dac8e8344ef159dcc98381c588c15fad33d007dd3f7c7f2c8b035abd7326a",
+    "yields/public/207492082/exofop.json.origin": "994047282c2f42977fd7e31b4a7ce13759fdccc099eacdf66fb9f79e140e1d07",
+    "yields/public/207492082/metadata.json": "b9bcc26990354f506f5535984df379a095fe91fd6046f65780c0145ba38b8500",
+    "yields/public/230073581/exofop.json": "c8500fb349368cb4531ae86491b305b94c42474c4e03f6c1990a2cde86208837",
+    "yields/public/230073581/exofop.json.origin": "b7662e88f77c54e994c3588e20584485398b1c14a78eda91c0e878f3e3b312dc",
+    "yields/public/230073581/metadata.json": "bf30caeb76c053af18fe7d0eec7522baa8551896977548883a651d207101124a",
+    "yields/public/243185500/exofop.json": "51737a6e3fb4533aa466a71301a368a052adaafd0d667ffe2d1a6e3b8615e14d",
+    "yields/public/243185500/exofop.json.origin": "05739d6f6a023b084af63507e46cfee2b08748c00af88b897f649ab30b89254b",
+    "yields/public/243185500/metadata.json": "5ba5c78ebcf08c82e9444734ed77c4dec1f4709facbb660985d2007e49d2eba2",
+    "yields/public/27649847/exofop.json": "c2195927c98674c47acb57420d5f34400b3dda6ae5752423405a955af9272421",
+    "yields/public/27649847/exofop.json.origin": "74b4c1a0e319ca3db018b4593e982c996fb6be1e77a38bc92891fe30968fe9b9",
+    "yields/public/27649847/metadata.json": "233f9b6510b597eb2fa5778c32206fd7f416baf8f991990b0f038cd50756e45f",
+    "yields/public/28900646/exofop.json": "4a1f62b68020e3422510079b7762c4afadcbab0956114fb9c6fb5cc86e022bd9",
+    "yields/public/28900646/exofop.json.origin": "be8a6cf5389c691652c9f7d94e9c2523341ae9d8b18e30b5b3a86d12bc4b2cd0",
+    "yields/public/28900646/metadata.json": "639e6647ee164f5c765cf87ee2e2ef86782dc8e11def21c623e56ba7c4f69348",
+    "yields/public/365006789/exofop.json": "0febafd23f0f4be519164ac7151ededc75a0701fb215d323c185c4ac6ecc0b80",
+    "yields/public/365006789/exofop.json.origin": "2d7ea22c49ace8ac016273caad0a624120c991baf281c25de4456af1f40cb170",
+    "yields/public/365006789/metadata.json": "1681d44076dbacb8e549f8ba53f57e75d154179a9f90e66ec5cc55ced44707f4",
+    "yields/public/36724087/exofop.json": "e43a7e24f95f69f2e49990dbf2ce8612a33ea9543ae1854ff88d79f4d0f153a7",
+    "yields/public/36724087/exofop.json.origin": "a47a0a0b2ff19f3bf00bb4f6fbeeda07ef0eb4fe45399113b0a51316e59a3cdf",
+    "yields/public/36724087/metadata.json": "42879c8288892bc24da2e640347c051d553992b7fe0525a9c9ed4970732df26c",
+    "yields/public/dr4.json": "aed708ed68c83dd8d5ee0aa644b8239bf7eef15af72c2ea52939491af4345fc1",
+    "yields/public/models.csv.gz": "731c834f88c4d5de58f233949a4a418c089884403f127edcfa326614dcaeb0c0",
+    "yields/public/models.json": "1ea7541eb18a0af419a6496247aa9bcc7fe6806292726c3f147e3d49de7a161f",
+    "yields/schema.jsonl": "b80d2419756dd8a45cf5cf666871d7abefc90dfc2fc2bcb7fbb8533fcbef3b47",
+    "yields/stars.csv": "4f4757dd7f47589f8f5f56e63939b51b9d05b80567143d6ef6b22212006d8914",
+    "yields/tic.csv": "b78503403e181796dbe5cf01415a3e5cc24ed3770bacd7d199285785b787d14c",
+    "yr_counts.py": "9008a4d79439fd27d8d58ad6002108ffcd6d2ab650caff0d881da1be67b95a9c",
+    "yr_dates.py": "d42b2620e61d6665876c3a869e49fc47e0c26f8f225d455ace352d890f46fb7b",
+    "yr_eso.py": "087c9931134a8e9361632a252f815c055366440d6f499fe2dd6cd9b5b2598510",
+    "yr_guard.py": "abe87fb1ca47be17c4a06c7ccc26be65598f1569a3764765c4f349164dd53056",
+    "yr_lock.py": "557c076f9c84bf2d5884f9b17d94bce208e72e2d59a962cb2b2183eb63ffbda0",
+    "yr_neid.py": "98ab65c1a550a6bfda8d31e3360012202e085dc4d1aea7d71f2364bbc30b7266",
+    "yr_public.py": "95c68e6af3a8036fbf111062abc21a46b24c2b930736738d1ebbd45a7389dbf6",
+    "yr_schema.py": "9704b75e8d4bf9833320609af66c5f7d2800ced15084137b545c1ad86e429e68",
+    "yr_targets.py": "95a149dc47ff834034f27e4617d11c941340a15fcb91f46d430baa7e5acc67a8"
+  },
+  "selectors": {
+    "previous": [
+      {
+        "count": 477,
+        "fields": [
+          "object",
+          "bjd"
+        ],
+        "id": "dr1",
+        "match": {
+          "object": [
+            "J16254+543",
+            "J10564+070",
+            "J16167+672S",
+            "J10185-117",
+            "J04343+430",
+            "J01066+192"
+          ]
+        },
+        "path": "rv_neon/data/carmenes_rvs.parquet"
+      },
+      {
+        "count": 191,
+        "fields": [
+          "BJD"
+        ],
+        "id": "cab",
+        "match": {},
+        "path": "rv_neon/data/cab_vet/J16167+672S.parquet"
+      },
+      {
+        "count": 164,
+        "fields": [
+          "Target",
+          "BJD"
+        ],
+        "id": "hades",
+        "match": {
+          "Target": [
+            "GJ625"
+          ]
+        },
+        "path": "rv_coord/data/hades_bjd_meta_only.parquet"
+      },
+      {
+        "count": 78,
+        "fields": [
+          "bjd"
+        ],
+        "id": "had1",
+        "match": {},
+        "path": "rv_coord/data/prongD_hades_ep1_only/GJ625_hades_ep1.csv"
+      },
+      {
+        "count": 78,
+        "fields": [
+          "bjd"
+        ],
+        "id": "had2",
+        "match": {},
+        "path": "rv_coord/data/holdout_prongD_hades_ep2/GJ625_hades_ep2.csv"
+      },
+      {
+        "count": 182,
+        "fields": [
+          "CPS",
+          "Inst",
+          "ObID",
+          "BJD",
+          "recno"
+        ],
+        "id": "cls",
+        "match": {
+          "CPS": [
+            "gl625",
+            "147379a",
+            "147379b"
+          ]
+        },
+        "path": "legacy/data/rv/cls6.parquet"
+      },
+      {
+        "count": 79,
+        "fields": [
+          "main_id_simbad",
+          "adp_dpid",
+          "drs_bjd",
+          "mjd_obs"
+        ],
+        "id": "har",
+        "match": {
+          "main_id_simbad": [
+            "Wolf  359"
+          ]
+        },
+        "path": "legacy/data/rv/harps.parquet"
+      },
+      {
+        "count": 79,
+        "fields": [
+          "Target",
+          "recno",
+          "BJD"
+        ],
+        "id": "bank",
+        "match": {
+          "Target": [
+            "GJ406"
+          ]
+        },
+        "path": "legacy/data/rv/rvbank2/table4.parquet"
+      },
+      {
+        "count": 104,
+        "fields": [
+          "target_name",
+          "s_ra",
+          "s_dec",
+          "t_min",
+          "t_exptime",
+          "obs_publisher_did"
+        ],
+        "id": "p3har",
+        "match": {
+          "target_name": [
+            "GJ406",
+            "Gl406",
+            "Wolf359",
+            "TOI-732"
+          ]
+        },
+        "path": "rv_coord/data/eso_p3_harps_post2017_meta.parquet"
+      },
+      {
+        "count": 28,
+        "fields": [
+          "target_name",
+          "s_ra",
+          "s_dec",
+          "t_min",
+          "t_exptime",
+          "obs_publisher_did"
+        ],
+        "id": "p3es",
+        "match": {
+          "target_name": [
+            "G 162-44",
+            "TOI-1468",
+            "TOI-521"
+          ]
+        },
+        "path": "rv_coord/data/eso_p3_espresso_meta.parquet"
+      },
+      {
+        "count": 6,
+        "fields": [
+          "spectrum_id",
+          "target_name",
+          "obs_start_mjd",
+          "ra_deg",
+          "dec_deg"
+        ],
+        "id": "dace",
+        "match": {
+          "target_name": [
+            "G 162-44",
+            "LSPM J0106+1913"
+          ]
+        },
+        "path": "rv_coord/data/dace_espresso_all_meta.parquet"
+      },
+      {
+        "count": 20,
+        "fields": [
+          "dp_id",
+          "bjd"
+        ],
+        "id": "J01048-181",
+        "match": {},
+        "path": "rv_neon/data/holdout_nirps/J01048-181_nirps.csv"
+      },
+      {
+        "count": 18,
+        "fields": [
+          "dp_id",
+          "bjd"
+        ],
+        "id": "J14342-125",
+        "match": {},
+        "path": "rv_neon/data/holdout_nirps/J14342-125_nirps.csv"
+      },
+      {
+        "count": 47,
+        "fields": [
+          "dp_id",
+          "bjd"
+        ],
+        "id": "J16554-083N",
+        "match": {},
+        "path": "rv_neon/data/holdout_nirps/J16554-083N_nirps.csv"
+      },
+      {
+        "count": 28,
+        "fields": [
+          "cntr",
+          "cluster_id"
+        ],
+        "id": "clusters",
+        "match": {
+          "cluster_id": [
+            723,
+            48
+          ]
+        },
+        "path": "rv_neid/catalog/neidl2_cluster_map.parquet"
+      },
+      {
+        "count": 28,
+        "fields": [
+          "cntr",
+          "expid",
+          "l2filename",
+          "obsmjd",
+          "exptime",
+          "qrad",
+          "qdecd"
+        ],
+        "id": "neid",
+        "match": {
+          "cntr": "clusters.cntr"
+        },
+        "path": "rv_neid/catalog/neidl2_public_sci_meta.parquet"
+      },
+      {
+        "count": 2418,
+        "fields": [
+          "dp_id",
+          "night",
+          "t_min"
+        ],
+        "id": "south",
+        "match": {
+          "ep1_dp_ids": [
+            "NIRPS"
+          ],
+          "ep2_dp_ids": [
+            "NIRPS"
+          ]
+        },
+        "path": "rv_south/protocol/protocol_and_split_lock.json"
+      }
+    ],
+    "protocol": {
+      "neid": "bf789d041a9427563d5a2d3acaec13092734a32b61fbde612b5c73b9be35d4b6",
+      "south": "8a455c4aebe1c4f1b7857b3e692237ceae45ea394cb6db4f06243788d87b830e"
+    },
+    "public": [
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 291,
+        "fields": [
+          "recno",
+          "BJD",
+          "Inst"
+        ],
+        "host": "GJ 625",
+        "id": "lofar",
+        "offset": 0,
+        "params": {
+          "-out": "recno,BJD,Inst",
+          "-out.max": "292",
+          "-source": "J/A+A/706/A98/tablea1"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 275,
+        "fields": [
+          "recno",
+          "BJD",
+          "Inst"
+        ],
+        "host": "Wolf 359",
+        "id": "wolf6",
+        "offset": 2400000,
+        "params": {
+          "-out": "recno,BJD,Inst",
+          "-out.max": "276",
+          "-source": "J/AJ/166/260/table6"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 12,
+        "fields": [
+          "recno",
+          "BJD"
+        ],
+        "host": "Wolf 359",
+        "id": "wolf7",
+        "offset": 0,
+        "params": {
+          "-out": "recno,BJD",
+          "-out.max": "13",
+          "-source": "J/AJ/166/260/table7"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 68,
+        "fields": [
+          "recno",
+          "Arm",
+          "BJD"
+        ],
+        "host": "Wolf 359",
+        "id": "wolf8",
+        "offset": 0,
+        "params": {
+          "-out": "recno,Arm,BJD",
+          "-out.max": "69",
+          "-source": "J/AJ/166/260/table8"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 146,
+        "fields": [
+          "recno",
+          "BJD"
+        ],
+        "host": "HD 147379",
+        "id": "hd",
+        "offset": 2400000,
+        "params": {
+          "-out": "recno,BJD",
+          "-out.max": "147",
+          "-source": "J/A+A/678/A90/hd147379"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 124,
+        "fields": [
+          "recno",
+          "BJD",
+          "Inst"
+        ],
+        "host": "LTT 3780",
+        "id": "ltt",
+        "offset": 0,
+        "params": {
+          "-out": "recno,BJD,Inst",
+          "-out.max": "125",
+          "-source": "J/other/Sci/377.1211/ltt3780r"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 63,
+        "fields": [
+          "recno",
+          "BJD",
+          "Inst"
+        ],
+        "host": "LTT 3780",
+        "id": "ltt2",
+        "offset": 2457000,
+        "params": {
+          "-out": "recno,BJD,Inst",
+          "-out.max": "64",
+          "-source": "J/AJ/160/3/table2"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 91,
+        "fields": [
+          "recno",
+          "BJD",
+          "Inst"
+        ],
+        "host": "TOI-1685",
+        "id": "t1685",
+        "offset": 0,
+        "params": {
+          "-out": "recno,BJD,Inst",
+          "-out.max": "92",
+          "-source": "J/other/Sci/377.1211/toi1685r"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 65,
+        "fields": [
+          "recno",
+          "BJD",
+          "Arm"
+        ],
+        "host": "TOI-1468",
+        "id": "t1468c",
+        "offset": 0,
+        "params": {
+          "-out": "recno,BJD,Arm",
+          "-out.max": "66",
+          "-source": "J/A+A/666/A155/tableb2"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 32,
+        "fields": [
+          "recno",
+          "BJD",
+          "Arm"
+        ],
+        "host": "TOI-1468",
+        "id": "t1468m",
+        "offset": 0,
+        "params": {
+          "-out": "recno,BJD,Arm",
+          "-out.max": "33",
+          "-source": "J/A+A/666/A155/tableb3"
+        }
+      },
+      {
+        "base": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        "count": 21,
+        "fields": [
+          "recno",
+          "BJD"
+        ],
+        "host": "TOI-521",
+        "id": "t521",
+        "offset": 0,
+        "params": {
+          "-out": "recno,BJD",
+          "-out.max": "22",
+          "-source": "J/A+A/705/A260/toi521e"
+        }
+      },
+      {
+        "base": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+        "count": 695,
+        "fields": [
+          "target_name",
+          "obs_id",
+          "product_id",
+          "uri",
+          "mjd_start",
+          "mjd_end",
+          "exposure",
+          "ra",
+          "dec",
+          "public_date"
+        ],
+        "host": "Wolf 359",
+        "id": "gl406",
+        "label": "Gl406",
+        "params": {
+          "FORMAT": "csv",
+          "LANG": "ADQL",
+          "MAXREC": "696",
+          "QUERY": "SELECT o.target_name,o.obsID AS obs_id,p.productID AS product_id,a.uri,p.time_bounds_lower AS mjd_start,p.time_bounds_upper AS mjd_end,p.time_exposure AS exposure,COORD1(CENTROID(p.position_bounds)) AS ra,COORD2(CENTROID(p.position_bounds)) AS dec,p.dataRelease AS public_date FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID = p.obsID JOIN caom2.Artifact AS a ON p.planeID = a.planeID WHERE o.collection = 'CFHT' AND o.instrument_name = 'SPIRou' AND p.productID LIKE '%v' AND p.dataRelease <= '2026-12-13' AND a.uri LIKE '%v.fits' AND o.target_name = 'Gl406' ORDER BY p.time_bounds_lower ASC",
+          "REQUEST": "doQuery"
+        }
+      },
+      {
+        "base": "https://archive.eso.org/tap_obs/sync",
+        "count": 131,
+        "fields": [
+          "obs_publisher_did",
+          "dp_id",
+          "obs_creator_did",
+          "obs_id",
+          "target_name",
+          "instrument_name",
+          "obs_collection",
+          "s_ra",
+          "s_dec",
+          "t_min",
+          "t_max",
+          "t_exptime",
+          "calib_level",
+          "obs_release_date",
+          "dataproduct_subtype",
+          "em_min",
+          "em_max",
+          "em_xel",
+          "em_res_power"
+        ],
+        "host": "Wolf 359",
+        "id": "nr406",
+        "label": "GJ406",
+        "params": {
+          "FORMAT": "csv",
+          "LANG": "ADQL",
+          "MAXREC": "132",
+          "QUERY": "SELECT obs_publisher_did,dp_id,obs_creator_did,obs_id,target_name,instrument_name,obs_collection,s_ra,s_dec,t_min,t_max,t_exptime,calib_level,obs_release_date,dataproduct_subtype,em_min,em_max,em_xel,em_res_power FROM ivoa.ObsCore WHERE dataproduct_type='spectrum' AND calib_level>=2 AND instrument_name='NIRPS' AND obs_collection='NIRPS' AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' AND t_min>=59945. AND t_min<60676. AND obs_creator_did IS NOT NULL AND obs_creator_did NOT LIKE '%TRUNCAT%' AND target_name='GJ406' ORDER BY t_min,dp_id",
+          "REQUEST": "doQuery"
+        }
+      },
+      {
+        "base": "https://archive.eso.org/tap_obs/sync",
+        "count": 37,
+        "fields": [
+          "obs_publisher_did",
+          "dp_id",
+          "obs_creator_did",
+          "obs_id",
+          "target_name",
+          "instrument_name",
+          "obs_collection",
+          "s_ra",
+          "s_dec",
+          "t_min",
+          "t_max",
+          "t_exptime",
+          "calib_level",
+          "obs_release_date",
+          "dataproduct_subtype",
+          "em_min",
+          "em_max",
+          "em_xel",
+          "em_res_power"
+        ],
+        "host": "LTT 3780",
+        "id": "nr732",
+        "label": "TOI-732",
+        "params": {
+          "FORMAT": "csv",
+          "LANG": "ADQL",
+          "MAXREC": "38",
+          "QUERY": "SELECT obs_publisher_did,dp_id,obs_creator_did,obs_id,target_name,instrument_name,obs_collection,s_ra,s_dec,t_min,t_max,t_exptime,calib_level,obs_release_date,dataproduct_subtype,em_min,em_max,em_xel,em_res_power FROM ivoa.ObsCore WHERE dataproduct_type='spectrum' AND calib_level>=2 AND instrument_name='NIRPS' AND obs_collection='NIRPS' AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' AND t_min>=59945. AND t_min<60676. AND obs_creator_did IS NOT NULL AND obs_creator_did NOT LIKE '%TRUNCAT%' AND target_name='TOI-732' ORDER BY t_min,dp_id",
+          "REQUEST": "doQuery"
+        }
+      }
+    ]
+  },
+  "stage": "Metadata only. Times, exposure IDs and instrument labels. All measurements remain closed.",
+  "utc": "2026-12-14T10:02:43.954687+00:00"
+}
