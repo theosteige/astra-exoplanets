@@ -1,0 +1,853 @@
+{
+  "generated_utc": "2026-12-14T03:13:05.198773+00:00",
+  "target": {
+    "epic": "211718187",
+    "tic": "437043712",
+    "gaia": "610656186698542336",
+    "twomass": "J08565583+1609374",
+    "ra_deg": 134.23266022,
+    "dec_deg": 16.16033299,
+    "outer_period_d": 43.87804916,
+    "outer_epochs_bkjd": [
+      2327.810792,
+      2371.688841,
+      3424.762021,
+      3468.64007
+    ],
+    "outer_dur_hr": 2.13,
+    "outer_depth_ppm": 1450.0,
+    "inner_known_period_d": 5.51633,
+    "ph_c5_unrelated_bkjd": 2336.28
+  },
+  "ephemeris_and_aliases": {
+    "outer_period_d": 43.87804916,
+    "epochs_bkjd_c5_c18": [
+      2327.810792,
+      2371.688841,
+      3424.762021,
+      3468.64007
+    ],
+    "epochs_bjd_tdb_c5_c18": [
+      2457160.810792,
+      2457204.688841,
+      2458257.762021,
+      2458301.64007
+    ],
+    "epochs_btjd_c5_c18": [
+      160.810792,
+      204.688841,
+      1257.762021,
+      1301.64007
+    ],
+    "epochs_mjd_c5_c18": [
+      57160.310792,
+      57204.188841,
+      58257.262021,
+      58301.14007
+    ],
+    "dt_c5_d": 43.878049,
+    "dt_c18_d": 43.878049,
+    "dt_c5_to_c18_d": 1096.951229,
+    "cycles_c5_to_c18": 25.0,
+    "period_aliases_d": {
+      "P/1": 43.87804916,
+      "P/2": 21.93902458,
+      "P/3": 14.62601639,
+      "P/4": 10.96951229,
+      "P/5": 8.77560983,
+      "P/6": 7.31300819,
+      "P/8": 5.48475615,
+      "2P": 87.75609832,
+      "3P": 131.63414748
+    },
+    "p_half_c5_intermediate_bkjd": [
+      2305.871767,
+      2349.749817,
+      2393.627866
+    ],
+    "p_half_c18_intermediate_bkjd": [
+      3402.822996,
+      3446.701046,
+      3490.579095
+    ],
+    "ratio_outer_to_inner_5p51633": 7.95421,
+    "8x_inner_minus_outer_d": 0.252591,
+    "ph_c5_2336p28_vs_e0_dt_d": 8.469208,
+    "ph_c5_2336p28_phase_P": 0.193017,
+    "ph_c5_2336p28_phase_P_half": 0.386034,
+    "note": "C16 projections intentionally omitted to enforce strict C16 blindness."
+  },
+  "simbad": {
+    "direct_id_lookup": {
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "status": 200,
+      "result": {
+        "metadata": [
+          {
+            "name": "oid",
+            "description": "Object internal identifier",
+            "datatype": "LONG",
+            "ucd": "meta.record"
+          },
+          {
+            "name": "main_id",
+            "description": "Main identifier for an object",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "meta.id;meta.main",
+            "utype": "mango:MangoObject.identifier"
+          },
+          {
+            "name": "otype",
+            "description": "Object type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.class",
+            "utype": "mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]"
+          },
+          {
+            "name": "otype_txt",
+            "description": "Object type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.class"
+          },
+          {
+            "name": "ra",
+            "description": "Right ascension",
+            "datatype": "DOUBLE",
+            "unit": "deg",
+            "ucd": "pos.eq.ra;meta.main",
+            "utype": "mango:EpochPosition.longitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "dec",
+            "description": "Declination",
+            "datatype": "DOUBLE",
+            "unit": "deg",
+            "ucd": "pos.eq.dec;meta.main",
+            "utype": "mango:EpochPosition.latitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "pmra",
+            "description": "Proper motion in RA",
+            "datatype": "DOUBLE",
+            "unit": "mas.yr-1",
+            "ucd": "pos.pm;pos.eq.ra",
+            "utype": "mango:EpochPosition.pmLongitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "pmdec",
+            "description": "Proper motion in DEC",
+            "datatype": "DOUBLE",
+            "unit": "mas.yr-1",
+            "ucd": "pos.pm;pos.eq.dec",
+            "utype": "mango:EpochPosition.pmLatitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "plx_value",
+            "description": "Parallax",
+            "datatype": "DOUBLE",
+            "unit": "mas",
+            "ucd": "pos.parallax.trig",
+            "utype": "mango:EpochPosition.parallax[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "sp_type",
+            "description": "MK spectral type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.spType"
+          },
+          {
+            "name": "nbref",
+            "description": "number of references",
+            "datatype": "INT",
+            "ucd": "meta.bib;arith.sum"
+          },
+          {
+            "name": "matched_id",
+            "description": "Identifier",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "meta.id"
+          }
+        ],
+        "data": [
+          [
+            17421223,
+            "2MASS J08565583+1609374",
+            "*",
+            "*",
+            134.23265947441834,
+            16.160332992762218,
+            -0.553,
+            -28.217,
+            6.3094,
+            null,
+            1,
+            "2MASS J08565583+1609374"
+          ],
+          [
+            17421223,
+            "2MASS J08565583+1609374",
+            "*",
+            "*",
+            134.23265947441834,
+            16.160332992762218,
+            -0.553,
+            -28.217,
+            6.3094,
+            null,
+            1,
+            "EPIC 211718187"
+          ],
+          [
+            17421223,
+            "2MASS J08565583+1609374",
+            "*",
+            "*",
+            134.23265947441834,
+            16.160332992762218,
+            -0.553,
+            -28.217,
+            6.3094,
+            null,
+            1,
+            "Gaia DR2 610656186698542336"
+          ],
+          [
+            17421223,
+            "2MASS J08565583+1609374",
+            "*",
+            "*",
+            134.23265947441834,
+            16.160332992762218,
+            -0.553,
+            -28.217,
+            6.3094,
+            null,
+            1,
+            "Gaia DR3 610656186698542336"
+          ]
+        ]
+      }
+    },
+    "cone_180arcsec": {
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "status": 200,
+      "result": {
+        "metadata": [
+          {
+            "name": "oid",
+            "description": "Object internal identifier",
+            "datatype": "LONG",
+            "ucd": "meta.record"
+          },
+          {
+            "name": "main_id",
+            "description": "Main identifier for an object",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "meta.id;meta.main",
+            "utype": "mango:MangoObject.identifier"
+          },
+          {
+            "name": "otype",
+            "description": "Object type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.class",
+            "utype": "mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]"
+          },
+          {
+            "name": "otype_txt",
+            "description": "Object type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.class"
+          },
+          {
+            "name": "ra",
+            "description": "Right ascension",
+            "datatype": "DOUBLE",
+            "unit": "deg",
+            "ucd": "pos.eq.ra;meta.main",
+            "utype": "mango:EpochPosition.longitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "dec",
+            "description": "Declination",
+            "datatype": "DOUBLE",
+            "unit": "deg",
+            "ucd": "pos.eq.dec;meta.main",
+            "utype": "mango:EpochPosition.latitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "pmra",
+            "description": "Proper motion in RA",
+            "datatype": "DOUBLE",
+            "unit": "mas.yr-1",
+            "ucd": "pos.pm;pos.eq.ra",
+            "utype": "mango:EpochPosition.pmLongitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "pmdec",
+            "description": "Proper motion in DEC",
+            "datatype": "DOUBLE",
+            "unit": "mas.yr-1",
+            "ucd": "pos.pm;pos.eq.dec",
+            "utype": "mango:EpochPosition.pmLatitude[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "plx_value",
+            "description": "Parallax",
+            "datatype": "DOUBLE",
+            "unit": "mas",
+            "ucd": "pos.parallax.trig",
+            "utype": "mango:EpochPosition.parallax[CS.spaceSys=ICRS CT.epoch=J2000]"
+          },
+          {
+            "name": "sp_type",
+            "description": "MK spectral type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.spType"
+          },
+          {
+            "name": "nbref",
+            "description": "number of references",
+            "datatype": "INT",
+            "ucd": "meta.bib;arith.sum"
+          },
+          {
+            "name": "sep_arcsec",
+            "datatype": "DOUBLE"
+          }
+        ],
+        "data": [
+          [
+            17421223,
+            "2MASS J08565583+1609374",
+            "*",
+            "*",
+            134.23265947441834,
+            16.160332992762218,
+            -0.553,
+            -28.217,
+            6.3094,
+            null,
+            1,
+            0.0025780555775283646
+          ],
+          [
+            17422336,
+            "EPIC 211718187.01",
+            "Pl?",
+            "Pl?",
+            134.23265947441834,
+            16.160332992762218,
+            -0.553,
+            -28.217,
+            6.3094,
+            null,
+            1,
+            0.0025780555775283646
+          ],
+          [
+            24153524,
+            "Gaia DR3 610655873165771008",
+            "*",
+            "*",
+            134.19698486071374,
+            16.148188187936945,
+            -3.27,
+            -12.183,
+            0.071,
+            null,
+            2,
+            130.87903057387135
+          ],
+          [
+            12261625,
+            "LEDA 3735833",
+            "G",
+            "G",
+            134.19462407051,
+            16.13931929722,
+            null,
+            null,
+            null,
+            null,
+            4,
+            151.73018433151083
+          ],
+          [
+            18642622,
+            "UCAC4 531-047802",
+            "*",
+            "*",
+            134.19189645196792,
+            16.137681264708334,
+            6.059,
+            -16.111,
+            2.5045,
+            null,
+            1,
+            162.84729505483043
+          ]
+        ]
+      }
+    },
+    "target_oids": [
+      17421223,
+      17422336
+    ],
+    "neighbor_oids": [
+      12261625,
+      18642622,
+      24153524
+    ],
+    "target_idents": {
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "status": 200,
+      "result": {
+        "metadata": [
+          {
+            "name": "oidref",
+            "description": "Object internal identifier",
+            "datatype": "LONG",
+            "ucd": "meta.record"
+          },
+          {
+            "name": "id",
+            "description": "Identifier",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "meta.id"
+          }
+        ],
+        "data": [
+          [
+            17421223,
+            "2MASS J08565583+1609374"
+          ],
+          [
+            17421223,
+            "EPIC 211718187"
+          ],
+          [
+            17421223,
+            "Gaia DR2 610656186698542336"
+          ],
+          [
+            17421223,
+            "Gaia DR3 610656186698542336"
+          ],
+          [
+            17422336,
+            "EPIC 211718187.01"
+          ]
+        ]
+      }
+    },
+    "target_hierarchy": {
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "status": 200,
+      "result": {
+        "metadata": [
+          {
+            "name": "parent",
+            "description": "parent oid",
+            "datatype": "LONG",
+            "ucd": "meta.record"
+          },
+          {
+            "name": "parent_id",
+            "description": "Main identifier for an object",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "meta.id;meta.main",
+            "utype": "mango:MangoObject.identifier"
+          },
+          {
+            "name": "parent_otype",
+            "description": "Object type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.class",
+            "utype": "mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]"
+          },
+          {
+            "name": "child",
+            "description": "child oid",
+            "datatype": "LONG",
+            "ucd": "meta.record"
+          },
+          {
+            "name": "child_id",
+            "description": "Main identifier for an object",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "meta.id;meta.main",
+            "utype": "mango:MangoObject.identifier"
+          },
+          {
+            "name": "child_otype",
+            "description": "Object type",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "src.class",
+            "utype": "mango:Label.text[CT.vocabulary=https://www.ivoa.net/rdf/uat#classification]"
+          }
+        ],
+        "data": [
+          [
+            17421223,
+            "2MASS J08565583+1609374",
+            "*",
+            17422336,
+            "EPIC 211718187.01",
+            "Pl?"
+          ]
+        ]
+      }
+    },
+    "target_bibliography": {
+      "error": "All SIMBAD TAP endpoints failed",
+      "last": {
+        "ok": false,
+        "error": "HTTP Error 400: 400"
+      }
+    },
+    "neighbor_idents": {
+      "endpoint": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+      "status": 200,
+      "result": {
+        "metadata": [
+          {
+            "name": "oidref",
+            "description": "Object internal identifier",
+            "datatype": "LONG",
+            "ucd": "meta.record"
+          },
+          {
+            "name": "id",
+            "description": "Identifier",
+            "datatype": "CHAR",
+            "arraysize": "*",
+            "ucd": "meta.id"
+          }
+        ],
+        "data": [
+          [
+            12261625,
+            "2MASX J08564671+1608212"
+          ],
+          [
+            12261625,
+            "Gaia DR3 610655877461956096"
+          ],
+          [
+            12261625,
+            "LEDA 3735833"
+          ],
+          [
+            12261625,
+            "SDSS J085646.70+160821.5"
+          ],
+          [
+            18642622,
+            "2MASS J08564605+1608158"
+          ],
+          [
+            18642622,
+            "Gaia DR3 610655873165261952"
+          ],
+          [
+            18642622,
+            "LAMOST J085646.06+160815.4"
+          ],
+          [
+            18642622,
+            "UCAC4 531-047802"
+          ],
+          [
+            18642622,
+            "WISE J085646.07+160815.6"
+          ],
+          [
+            24153524,
+            "Gaia DR3 610655873165771008"
+          ]
+        ]
+      }
+    }
+  },
+  "local_safe_caches": {
+    "santoni_cached_bib211": {
+      "source": "bib211/data/01_critical_leads.json",
+      "keys": [
+        "record_id",
+        "status",
+        "title",
+        "doi",
+        "publication_date",
+        "creators",
+        "description",
+        "files",
+        "related_zenodo_queries"
+      ],
+      "pattern_hits": {}
+    },
+    "phantom_cached_bib211": {
+      "source": "bib211/data/06d_phantom_all70_and_santoni.json",
+      "phantom_total_audited": 70,
+      "santoni_records_count": 33,
+      "pattern_hits": {},
+      "santoni_record_titles": [
+        {
+          "id": 25136404,
+          "doi": "10.5281/zenodo.25136404",
+          "title": "Anti-correlated transit timing variations of HD 191939 c and d: an update with TESS data to 2024",
+          "created": null
+        },
+        {
+          "id": 25025663,
+          "doi": "10.5281/zenodo.25025663",
+          "title": "TOI-1754.01: statistical validation, transit timing variations in TESS data, and Gaia DR4 limits on outer companions",
+          "created": null
+        },
+        {
+          "id": 25024946,
+          "doi": "10.5281/zenodo.25024946",
+          "title": "Two new small transiting planet candidates from a joint search of K2 Campaigns 5, 16 and 18",
+          "created": null
+        },
+        {
+          "id": 24907332,
+          "doi": "10.5281/zenodo.24907332",
+          "title": "TOI-794.01: large transit timing variations in TESS data and statistical validation",
+          "created": null
+        },
+        {
+          "id": 24888780,
+          "doi": "10.5281/zenodo.24888780",
+          "title": "TOI-208.01: TESS transit timing variations indicate an additional, non-transiting body",
+          "created": null
+        },
+        {
+          "id": 14468402,
+          "doi": "10.1038/s41374-019-0333-7",
+          "title": "The TRPV2 cation channels: from urothelial cancer invasiveness to glioblastoma multiforme interactome signature",
+          "created": null
+        },
+        {
+          "id": 14391100,
+          "doi": "10.1093/carcin/bgr025",
+          "title": "Capsaicin promotes a more aggressive gene expression phenotype and invasiveness in null-TRPV1 urothelial cancer cells",
+          "created": null
+        },
+        {
+          "id": 14379528,
+          "doi": "10.1017/s0029665120006229",
+          "title": "Potential immunological effects of fermentable fibres in athletes",
+          "created": null
+        },
+        {
+          "id": 25157776,
+          "doi": "10.5281/zenodo.25157776",
+          "title": "Expansion at fixed parameters and one random kick for the standard map",
+          "created": null
+        },
+        {
+          "id": 25157698,
+          "doi": "10.5281/zenodo.25157698",
+          "title": "Finite-time expansion and sparse random kicks for the standard map",
+          "created": null
+        },
+        {
+          "id": 25148092,
+          "doi": "10.5281/zenodo.25148092",
+          "title": "A counterexample to Plante's conjecture on generalised radiality of fat Sierpi\u0144ski triangles",
+          "created": null
+        },
+        {
+          "id": 25148090,
+          "doi": "10.5281/zenodo.25148090",
+          "title": "Semilinear transport, spectra, and extensions of quadratic APN switching families",
+          "created": null
+        },
+        {
+          "id": 25148056,
+          "doi": "10.5281/zenodo.25148056",
+          "title": "Sharp odd-order critical thresholds through tight winning pairs",
+          "created": null
+        },
+        {
+          "id": 25148034,
+          "doi": "10.5281/zenodo.25148034",
+          "title": "Equal arithmetic expressions: factorial growth and the cost of equal products",
+          "created": null
+        },
+        {
+          "id": 25147962,
+          "doi": "10.5281/zenodo.25147962",
+          "title": "Finite-dimensional minima of signed exponential moments",
+          "created": null
+        },
+        {
+          "id": 25147960,
+          "doi": "10.5281/zenodo.25147960",
+          "title": "Erased-word clocks, moments and Gaussian fluctuations of random Fibonacci recurrences",
+          "created": null
+        },
+        {
+          "id": 25147851,
+          "doi": "10.5281/zenodo.25147851",
+          "title": "Variance-clock criteria for rough path-dependent volatility",
+          "created": null
+        },
+        {
+          "id": 25147734,
+          "doi": "10.5281/zenodo.25147734",
+          "title": "Exact growth exponent of the canonical Ulam\u2013Harris intersection in preferential attachment",
+          "created": null
+        },
+        {
+          "id": 25147616,
+          "doi": "10.5281/zenodo.25147616",
+          "title": "Exact line-search guarantees with adversarially faulty advice",
+          "created": null
+        },
+        {
+          "id": 25147497,
+          "doi": "10.5281/zenodo.25147497",
+          "title": "Counting fair words and resolving the parity oscillation",
+          "created": null
+        },
+        {
+          "id": 25147154,
+          "doi": "10.5281/zenodo.25147154",
+          "title": "Gaussian readout and energy costs for optical entropy-crossing tests",
+          "created": null
+        },
+        {
+          "id": 25146857,
+          "doi": "10.5281/zenodo.25146857",
+          "title": "Capacity-respecting arborescence groups over a common connected core",
+          "created": null
+        },
+        {
+          "id": 25146823,
+          "doi": "10.5281/zenodo.25146823",
+          "title": "Terminal metrics, separator reductions and recognition of Seymour graphs at diameter two",
+          "created": null
+        },
+        {
+          "id": 25146243,
+          "doi": "10.5281/zenodo.25146243",
+          "title": "Traceable density for every fixed forbidden induced graph",
+          "created": null
+        },
+        {
+          "id": 25146198,
+          "doi": "10.5281/zenodo.25146198",
+          "title": "The sharp bounded-abundancy envelope of the Zaremba function",
+          "created": null
+        },
+        {
+          "id": 25146139,
+          "doi": "10.5281/zenodo.25146139",
+          "title": "Stationary-measure certificates for random Fibonacci growth: slopes, curvature and a uniform negative sign",
+          "created": null
+        },
+        {
+          "id": 25146101,
+          "doi": "10.5281/zenodo.25146101",
+          "title": "Area and perimeter laws for random spherical triangles and three-circle cells",
+          "created": null
+        },
+        {
+          "id": 25145959,
+          "doi": "10.5281/zenodo.25145959",
+          "title": "Frozen-site blocks for coloured dimers and Dyck paths",
+          "created": null
+        },
+        {
+          "id": 25145947,
+          "doi": "10.5281/zenodo.25145947",
+          "title": "Reconstruction and finite automaticity of binomial equivalence representatives",
+          "created": null
+        },
+        {
+          "id": 25145136,
+          "doi": "10.5281/zenodo.25145136",
+          "title": "Exact binary-tree boundary laws at periods eleven, twelve and sixteen",
+          "created": null
+        },
+        {
+          "id": 25145100,
+          "doi": "10.5281/zenodo.25145100",
+          "title": "Summable but subexponential left branches and the critical random Fibonacci mean",
+          "created": null
+        },
+        {
+          "id": 25145024,
+          "doi": "10.5281/zenodo.25145024",
+          "title": "Pell diagonals and a growing log-concavity band for Markov polynomial coefficients",
+          "created": null
+        },
+        {
+          "id": 25144481,
+          "doi": "10.5281/zenodo.25144481",
+          "title": "Incidence obstructions to partitions by ambient graph-polyform types",
+          "created": null
+        }
+      ]
+    },
+    "ph_c5_cached_bib211": {
+      "source": "bib211/data/ph_DPH00019on_p1.html",
+      "size_bytes": 411575,
+      "hits": {}
+    },
+    "refs_trees_and_md_hits": {
+      "refs/exo_tree.txt": {},
+      "refs/sky_tree.txt": {},
+      "refs/tess-archival-confirmations-2026.md": {},
+      "refs/tess-novel-photometric-candidates-2026.md": {},
+      "refs/tess-prior-candidate-statistical-validations-2026.md": {},
+      "refs/tess-qlp-single-duo-transit-candidates-hendrik.md": {},
+      "refs/tess-statistically-validated-novel-planets-2026.md": {}
+    },
+    "refs_zen_hits": {
+      "files_checked": 167,
+      "hits": [
+        {
+          "file": "93d796f97755155d416f9d4d09e09a06497775f1a4ebfa5da1043b7af33cac96.json",
+          "pattern": "211718187"
+        },
+        {
+          "file": "93d796f97755155d416f9d4d09e09a06497775f1a4ebfa5da1043b7af33cac96.json",
+          "pattern": "437043712"
+        },
+        {
+          "file": "93d796f97755155d416f9d4d09e09a06497775f1a4ebfa5da1043b7af33cac96.json",
+          "pattern": "610656186698542336"
+        },
+        {
+          "file": "dc_1bfe497fa2c870736c94005a70ce22c3c317da4777acc9086f4b5e00d29d93ba.json",
+          "pattern": "211718187"
+        },
+        {
+          "file": "dc_1bfe497fa2c870736c94005a70ce22c3c317da4777acc9086f4b5e00d29d93ba.json",
+          "pattern": "437043712"
+        },
+        {
+          "file": "dc_1bfe497fa2c870736c94005a70ce22c3c317da4777acc9086f4b5e00d29d93ba.json",
+          "pattern": "610656186698542336"
+        }
+      ]
+    }
+  }
+}

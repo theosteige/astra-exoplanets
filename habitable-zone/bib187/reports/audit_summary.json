@@ -1,0 +1,86 @@
+{
+  "generated_utc": "2026-12-14T03:32:00Z",
+  "verdict": "NO_DIRECT_CONFLICT_FOUND",
+  "policy": {
+    "novelty_only": true,
+    "c16_fully_blind": true,
+    "no_arxiv_requests": true,
+    "no_flux_lc_images_spectra_rv_gaia_epochs_exofop_attachments": true,
+    "no_git_no_subagents_no_external_contacts": true
+  },
+  "target": {
+    "epic": "211718187",
+    "tic": "437043712",
+    "gaia": "610656186698542336",
+    "twomass": "J08565583+1609374",
+    "allwise": "J085655.83+160936.9",
+    "ps1": "127391342326902864",
+    "sdss": "1237667537463607574",
+    "ra_deg": 134.23266022,
+    "dec_deg": 16.16033299
+  },
+  "outer_signal": {
+    "period_d": 43.87804916,
+    "epochs_bkjd_c5_c18": [2327.810792, 2371.688841, 3424.762021, 3468.64007],
+    "duration_hr": 2.13,
+    "depth_ppm": 1450,
+    "aliases_checked_d": {
+      "P/2": 21.93902458,
+      "P/3": 14.62601639,
+      "P/4": 10.96951229,
+      "P/5": 8.77560983,
+      "P/6": 7.31300819,
+      "P/8": 5.48475615,
+      "2P": 87.75609832,
+      "3P": 131.63414748
+    }
+  },
+  "disjoint_known_records": {
+    "inner_candidate_epic_211718187_01": {
+      "source": "Kruse et al. (2019, J/ApJS/244/11; sole SIMBAD ref 2019ApJS..244...11K) & Hardegree-Ullman et al. (2020, J/ApJS/247/28)",
+      "period_d": 5.51633,
+      "t0_bkjd": 2141.7112,
+      "np": 1,
+      "eb": 0,
+      "ratio_outer_to_inner": 7.95421,
+      "is_harmonic": false
+    },
+    "planethunters_c5_single_dip": {
+      "bkjd": 2336.28,
+      "dt_from_2327_8108_d": 8.469208,
+      "phase_P": 0.193017,
+      "phase_P_half": 0.386034,
+      "matches_outer": false
+    },
+    "explicit_null_detections": [
+      "Zink et al. (2020, J/AJ/159/154, Scaling K2 II, C5): Np=0",
+      "Hardegree-Ullman et al. (2025, J/AJ/170/183, Scaling K2 VIII, C5 & C18): Np=0"
+    ],
+    "gaia_dr4_static": {
+      "ruwe": 1.0357,
+      "phot_variable_flag": "VARIABLE",
+      "classifier_best_class_name": null,
+      "prob_other": 0.7525681,
+      "prob_solarlike": 0.34558594,
+      "prob_ep": 3.6597252e-05,
+      "prob_ecl": 2.0861626e-05,
+      "exoplanet_transit_eb_nss_rows": 0
+    }
+  },
+  "key_checks": {
+    "santoni_2026_zenodo_25024946_hits": 0,
+    "k2_ojos_full_published_pdf_hits": 0,
+    "planethunters_c5_c18_non_c16_threads_scanned": 20,
+    "planethunters_c5_c18_target_hits": 0,
+    "zooniverse_projects_audited": 6,
+    "zooniverse_hits": 0,
+    "phantom_zenodo_total_audited": 70,
+    "phantom_hits": 0,
+    "vizier_targeted_catalogs_c16blind": 34,
+    "vizier_outer_signal_hits": 0,
+    "vsx_and_variable_eb_catalogs_target_hits": 0,
+    "gaia_dr3_dr4_neighbors_120arcsec_transit_eb_nss_hits": 0,
+    "exominer_plusplus_labeled_rows_scanned": 57162,
+    "exominer_plusplus_labeled_hits": 0
+  }
+}
