@@ -1,0 +1,97 @@
+=== 1. Loading allowed workspace products (no downloads, no off-limits archives) ===
+Loaded 24 Gaia DR4 RVS epoch spectra (20623 unclipped fit pixels).
+Mass range reference from sed211/results/lr_vs_q.csv (masses only, LR ignored): q=0 -> 0.3226, q=0.95 -> 0.2330, q=1.0 -> 0.2271 Msun.
+
+=== 2. Measuring K2 8-event odd-vs-even timing constraint (pure geometry) ===
+  planet_tau0.20_eqdur     : best= -5.0 min, 2sig=[-17.5, 5.0], 3sig=[-22.5, 12.5]
+  grazing_tau0.50_eqdur    : best= -7.5 min, 2sig=[-17.5, 5.0], 3sig=[-25.0, 12.5]
+  grazing_tau0.50_freedur  : best=-10.0 min, 2sig=[-20.0, 7.5], 3sig=[-37.5, 15.0]
+
+=== 3. Recording original raw TRICERATOPS probabilities ===
+variant  lnZ_TP_raw  lnZ_EBx2P_raw  raw_EBx2P_over_TP  raw_rel_P_EBx2P  frac_offset_model_60
+primary  -75.329151     -81.439016           0.002221         0.002216              0.000030
+   quad  -79.596438     -85.799992           0.002022         0.002018              0.000014
+    sff  -83.922995     -89.446992           0.003990         0.003974              0.000219
+  noise  -34.708460     -39.756504           0.006422         0.006381              0.004569
+   flat  -77.355923     -81.439016           0.016855         0.016576              0.000030
+    pdc -153.298392    -157.236986           0.019476         0.019103              0.016879
+
+=== 4. Building full-covariance whitening & eccentric orbital catalogs ===
+Corridor catalog: 8430 configs; Full 2D (e,w) catalog: 2379 configs.
+
+=== 5. Evaluating exact full-covariance GLS across (R_eff, vsini, gamma) nuisance grid ===
+  completed 6/24 nuisance points (R=8500, vsini=25, RSS=537 MB)
+  completed 12/24 nuisance points (R=10000, vsini=25, RSS=538 MB)
+  completed 18/24 nuisance points (R=11500, vsini=25, RSS=538 MB)
+  completed 24/24 nuisance points (R=12500, vsini=25, RSS=538 MB)
+Evaluated 10809 orbits x 24 (R_eff, vsini) x 27 gamma in 77.2s (RSS=538.3 MB).
+Baselines: {'h0_matched_fix11500_fixA': 20577.668, 'h0_matched_fix11500_freeA': 20577.641, 'h0_matched_nom_min': 20574.364, 'h0_lumspec_nom_min': 20576.098, 'h0_matched_cons25_min': 20573.729, 'h0_matched_vs_lumspec_dchi2': -1.734}
+
+=== 6. Computing conservative conditional envelopes & normalized weighted spectral LR ===
+                 mass_set                  condition  lnLR_max_cons  LR_max_cons  lnLR_w_unif_e  lnLR_w_geom_2d  worst_case_e
+    0.227+0.227_lum_split                circular_e0         -3.218        0.040         -3.218          -3.218          0.00
+    0.227+0.227_lum_split   timing30m_AND_dual_graze         -3.182        0.041         -3.218          -3.218          0.01
+    0.227+0.227_lum_split  timing_only_30m_e_le_0.90         -2.215        0.109         -3.222          -3.190          0.90
+    0.227+0.227_lum_split  timing_only_30m_e_le_0.95         -1.353        0.259         -3.035          -3.177          0.95
+    0.227+0.227_lum_split  timing_only_60m_e_le_0.95         -1.326        0.265         -3.035          -3.177          0.95
+    0.227+0.227_lum_split timing_only_240m_e_le_0.95         -1.173        0.309         -3.034          -3.177          0.95
+   0.233+0.221_q095_qL090                circular_e0         -3.051        0.047         -3.211          -3.211          0.00
+   0.233+0.221_q095_qL090   timing30m_AND_dual_graze         -3.010        0.049         -3.210          -3.210          0.01
+   0.233+0.221_q095_qL090  timing_only_30m_e_le_0.90         -2.105        0.122         -3.215          -3.181          0.90
+   0.233+0.221_q095_qL090  timing_only_30m_e_le_0.95         -1.243        0.289         -3.027          -3.169          0.95
+   0.233+0.221_q095_qL090  timing_only_60m_e_le_0.95         -1.218        0.296         -3.027          -3.169          0.95
+   0.233+0.221_q095_qL090 timing_only_240m_e_le_0.95         -1.073        0.342         -3.026          -3.169          0.95
+    0.323+0.323_canonical                circular_e0         -4.600        0.010         -4.600          -4.600          0.00
+    0.323+0.323_canonical   timing30m_AND_dual_graze         -4.537        0.011         -4.599          -4.599          0.01
+    0.323+0.323_canonical  timing_only_30m_e_le_0.90         -3.301        0.037         -4.572          -4.483          0.30
+    0.323+0.323_canonical  timing_only_30m_e_le_0.95         -3.002        0.050         -4.432          -4.477          0.95
+    0.323+0.323_canonical  timing_only_60m_e_le_0.95         -2.970        0.051         -4.431          -4.477          0.95
+    0.323+0.323_canonical timing_only_240m_e_le_0.95         -2.787        0.062         -4.430          -4.476          0.95
+   0.323+0.307_q095_qL090                circular_e0         -4.285        0.014         -4.467          -4.467          0.00
+   0.323+0.307_q095_qL090   timing30m_AND_dual_graze         -4.219        0.015         -4.467          -4.467          0.01
+   0.323+0.307_q095_qL090  timing_only_30m_e_le_0.90         -3.011        0.049         -4.450          -4.362          0.30
+   0.323+0.307_q095_qL090  timing_only_30m_e_le_0.95         -2.729        0.065         -4.305          -4.355          0.95
+   0.323+0.307_q095_qL090  timing_only_60m_e_le_0.95         -2.700        0.067         -4.305          -4.355          0.95
+   0.323+0.307_q095_qL090 timing_only_240m_e_le_0.95         -2.530        0.080         -4.304          -4.355          0.95
+     broad_phys_0.18_0.38                circular_e0         -2.200        0.111         -3.333          -3.333          0.00
+     broad_phys_0.18_0.38   timing30m_AND_dual_graze         -2.172        0.114         -3.327          -3.326          0.01
+     broad_phys_0.18_0.38  timing_only_30m_e_le_0.90         -1.055        0.348         -3.294          -3.287          0.90
+     broad_phys_0.18_0.38  timing_only_30m_e_le_0.95         -0.433        0.649         -3.107          -3.273          0.95
+     broad_phys_0.18_0.38  timing_only_60m_e_le_0.95         -0.411        0.663         -3.111          -3.276          0.95
+     broad_phys_0.18_0.38 timing_only_240m_e_le_0.95         -0.288        0.750         -3.100          -3.268          0.95
+broad_phys_floor_0.18_q95                circular_e0         -2.200        0.111         -2.463          -2.463          0.00
+broad_phys_floor_0.18_q95   timing30m_AND_dual_graze         -2.172        0.114         -2.462          -2.463          0.01
+broad_phys_floor_0.18_q95  timing_only_30m_e_le_0.90         -1.055        0.348         -2.386          -2.435          0.90
+broad_phys_floor_0.18_q95  timing_only_30m_e_le_0.95         -0.433        0.649         -2.189          -2.418          0.95
+broad_phys_floor_0.18_q95  timing_only_60m_e_le_0.95         -0.411        0.663         -2.189          -2.418          0.95
+broad_phys_floor_0.18_q95 timing_only_240m_e_le_0.95         -0.288        0.750         -2.188          -2.418          0.95
+      stress_subphys_0.15                circular_e0         -2.106        0.122         -2.106          -2.106          0.00
+      stress_subphys_0.15   timing30m_AND_dual_graze         -2.089        0.124         -2.106          -2.106          0.01
+      stress_subphys_0.15  timing_only_30m_e_le_0.90         -0.525        0.591         -1.939          -2.061          0.90
+      stress_subphys_0.15  timing_only_30m_e_le_0.95         -0.022        0.978         -1.736          -2.041          0.95
+      stress_subphys_0.15  timing_only_60m_e_le_0.95         -0.002        0.998         -1.736          -2.041          0.95
+    0.227+0.227_lum_split   unrestricted_all_e_omega          1.171        3.225         -1.198          -2.665          0.90
+    0.323+0.323_canonical   unrestricted_all_e_omega          1.066        2.904         -1.401          -3.325          0.60
+    broad_phys_floor_0.18   unrestricted_all_e_omega          1.604        4.973         -1.045          -2.208          0.90
+
+=== 7. Evaluating TRICERATOPS validation/twins draws (spectral-only) ===
+  TRICERATOPS draws (model_90_minus_argp): {'n_total': 1600, 'frac_all_with_lnLR_gt_neg1': 0.381875, 'all_draws_lnLR_w_mean': -1.9922328435245107, 'all_draws_LR_w_mean': 0.13639054645019963, 'all_draws_lnLR_median': -2.1635234046107144, 'all_draws_lnLR_max': 2.767484445586888, 'all_draws_dt_median_days': 18.3238442175, 'n_within_60m': 31, 'within_60m_lnLR_max': -5.685349273588145, 'within_60m_lnLR_median': -5.909796927569914, 'n_within_240m': 69, 'within_240m_lnLR_max': -5.685349273588145, 'within_240m_lnLR_median': -5.903257150821446}
+  TRICERATOPS draws (prior_argp): {'n_total': 1600, 'frac_all_with_lnLR_gt_neg1': 0.098125, 'all_draws_lnLR_w_mean': -4.587361839639954, 'all_draws_LR_w_mean': 0.010179678604351176, 'all_draws_lnLR_median': -5.6135379331435615, 'all_draws_lnLR_max': 0.7152305822492053, 'all_draws_dt_median_days': 15.46245473125, 'n_within_60m': 29, 'within_60m_lnLR_max': -5.7382640452633495, 'within_60m_lnLR_median': -5.8990511633128335, 'n_within_240m': 75, 'within_240m_lnLR_max': -4.777675875062414, 'within_240m_lnLR_median': -5.874990119818904}
+
+=== 8. Running sensitivity, calibration jitter, ephemeris draws, & epoch-group leave-out ===
+Sensitivity & leave-out complete (59 rows) in 64.5s (RSS=691.6 MB).
+
+=== 9. Running correlated-residual circular-shift injections & null controls ===
+Correlated-residual MC complete in 17.2s (g_emp=0.965, RSS=691.6 MB).
+                  case  obs_lnLR_R11500  null_lnLR_mean  inj_lnLR_mean  inj_lnLR_sd  z_obs_below_inj  frac_inj_le_obs
+         circ_0.227_q1           -4.449          -8.808          7.599        3.560            3.384             0.00
+         circ_0.323_q1           -6.011         -11.924          8.153        5.387            2.629             0.04
+     ecc0.30_w90_0.227           -3.997          -7.233          4.682        3.071            2.826             0.02
+     ecc0.70_w90_0.227           -7.259         -10.966          9.777        4.334            3.931             0.00
+    ecc0.90_w270_0.227           -2.663         -16.558         12.340        4.787            3.134             0.00
+    ecc0.95_w270_0.227           -1.389         -14.690         11.137        4.466            2.805             0.00
+mimic_e0.60_w350_0.227            2.015          -3.135          2.606        2.509            0.236             0.44
+
+=== 10. Checking 1P (26.67 d) single-eclipse eccentric twin caveat & generating figures ===
+
+=== DONE in 182.1s | Peak RSS = 691.6 MB ===

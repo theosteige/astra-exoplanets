@@ -1,0 +1,60 @@
+category,variant,n_ep,gamma0_kms,alpha0,notes,lnLR_circ_0.227,lnLR_circ_0.323,lnLR_ecc0.30_w90_0.227,lnLR_ecc0.70_w90_0.227,lnLR_ecc0.90_w270_0.227,lnLR_ecc0.95_w270_0.227,lnLR_mimic_e0.60_w350_0.227
+covariance,cov_nom_R11500_freeA,24,-60.5,0.988489,Two-comp empirical pixel cov,-4.45122,-6.01491,-4.00086,-7.26653,-2.66664,-1.39158,2.01408
+covariance,cov_nom_R11500_fixA,24,-60.5,1,Fixed alpha=1,-4.76996,-6.39518,-4.22353,-7.31989,-3.29261,-2.01975,1.77563
+calibration,vcal_jitter_1.0kms,24,-60.5,1,Per-epoch RV zero-point jitter 1.0 km/s,-4.88454,-6.47841,-4.56252,-7.33474,-3.31087,-2.05232,1.72817
+calibration,vcal_jitter_2.5kms,24,-60.5,1,Per-epoch RV zero-point jitter 2.5 km/s,-4.97513,-6.55906,-4.67711,-7.43537,-3.35563,-2.0801,1.69431
+covariance,cov_hi_corr_R11500_freeA,24,-60.5,0.983481,Upper-quartile pixel cov,-4.3988,-5.80896,-4.03456,-7.16359,-2.68452,-1.50309,1.67669
+covariance,cov_diag_gcal1.455_freeA,24,-60.5,1.02075,rvs211 diagonal+g_cal,-3.01654,-4.39143,-2.57965,-5.1485,-1.88067,-0.792413,2.13936
+continuum,poly_deg2_cov_nom,24,-60.5,0.992085,Per-epoch quadratic continuum,-4.30814,-5.84732,-3.87764,-7.15963,-2.40966,-1.13433,2.08564
+template,tpl_feh_m050,24,-60.5,0.979931,Template sensitivity,-4.81393,-6.40052,-4.36037,-7.40135,-2.73012,-1.47237,1.86363
+template,tpl_feh_m021,24,-60.5,1.00363,Template sensitivity,-3.47451,-4.96941,-3.02849,-6.82416,-2.39133,-1.07651,2.47592
+template,tpl_feh_000,24,-61,1.01238,Template sensitivity,-2.20866,-3.6182,-1.77187,-6.14666,-1.90353,-0.540067,3.11158
+template,tpl_cooler3310_caii0.85_cool1.15_fixA,24,-61,1,Template sensitivity,-4.34184,-5.92144,-4.24674,-7.59825,-2.84801,-1.64334,1.9555
+template,tpl_cooler3310_caii0.85_cool1.15_freeA,24,-61,1.0393,Template sensitivity,-3.28455,-4.76856,-3.43918,-7.24363,-1.28372,-0.0569881,2.88066
+template,tpl_cooler3310_caii0.75_cool1.20_freeA,24,-61,1.07816,Template sensitivity,-2.51054,-3.91594,-3.00334,-7.09447,-0.398407,0.771061,3.37361
+template,tpl_unflattened,24,-60.5,1.00389,Template sensitivity,-4.4797,-6.05198,-4.00503,-7.2377,-2.69248,-1.40951,2.02011
+template,tpl_no_pixel_boxcar,24,-60.5,0.983054,Template sensitivity,-4.56877,-6.13892,-4.13331,-7.55252,-2.7762,-1.46158,2.08058
+template,empirical_pvoigt_conj_out_of_sample_n17,17,-60.5,1.02402,Out-of-sample smooth empirical CaII Voigt from 7 conj epochs (sig=0.087nm) on 17 held-out,-1.9951,-2.66161,-1.39254,-0.779122,-1.77128,-1.51774,-0.540016
+template,distinct_cooler_components_q095_freeA,24,-60.5,1.02582,"Distinct cooler M4V component templates (caii=0.90/0.80, cool=1.10/1.18)",-5.43819,-6.94109,-5.73072,-9.79802,-3.46535,-2.25251,0.560886
+broadening,R8500_vsini0,24,-61,1.05578,"R_eff=8500, vsini=0 km/s",-3.32346,-4.73674,-2.57848,-4.30872,-2.19583,-1.2881,1.12469
+broadening,R10000_vsini0,24,-61,1.01805,"R_eff=10000, vsini=0 km/s",-3.8396,-5.34523,-3.28431,-5.82062,-2.26343,-1.1816,1.64268
+broadening,R12500_vsini0,24,-60.5,0.971835,"R_eff=12500, vsini=0 km/s",-4.7843,-6.38022,-4.38778,-8.14092,-3.00941,-1.61973,2.22161
+broadening,R11500_vsini5,24,-60.5,0.992991,"R_eff=11500, vsini=5 km/s",-4.35564,-5.90663,-3.88733,-7.03409,-2.58315,-1.34243,1.95945
+broadening,R11500_vsini10,24,-60.5,1.00604,"R_eff=11500, vsini=10 km/s",-4.05127,-5.58221,-3.54067,-6.35505,-2.36099,-1.2061,1.80867
+broadening,R11500_vsini15,24,-61,1.02571,"R_eff=11500, vsini=15 km/s",-3.58252,-5.08166,-2.99721,-5.34766,-2.09401,-1.06834,1.58046
+broadening,R11500_vsini20,24,-61,1.04992,"R_eff=11500, vsini=20 km/s",-3.05654,-4.50092,-2.34051,-4.17171,-1.90426,-1.01509,1.30273
+broadening,R11500_vsini25,24,-61.5,1.07665,"R_eff=11500, vsini=25 km/s",-2.6158,-3.97246,-1.72574,-3.00606,-1.90561,-1.12121,0.980186
+broadening,R11500_vsini30,24,-61.5,1.10466,"R_eff=11500, vsini=30 km/s",-2.35811,-3.60355,-1.27922,-1.99599,-2.11979,-1.41241,0.612586
+broadening,R8500_vsini20,24,-61.5,1.09905,"R_eff=8500, vsini=20 km/s",-2.99781,-4.28394,-2.0184,-2.89288,-2.44505,-1.66703,0.536011
+broadening,R8500_vsini30,24,-61.5,1.14196,"R_eff=8500, vsini=30 km/s",-2.83647,-3.9799,-1.6857,-1.77538,-2.81555,-2.13102,-0.0162357
+subset,subset_ccds_ge_2_n23,23,-60.5,0.985566,Epoch quality subset,-4.13981,-5.66441,-3.17538,-4.83203,-2.68287,-1.40339,2.16292
+subset,subset_sig_lt_0.55_n15,15,-63,0.971245,Epoch quality subset,-3.10319,-4.48626,-1.97109,-3.35519,-1.87554,-0.631369,1.91198
+subset,subset_gaia_invalid_n17,17,-62,0.857412,Epoch quality subset,-2.18984,-2.69226,-1.39978,-4.85676,-2.91573,-2.09737,0.489037
+subset,subset_gaia_clean_n6,6,-56.5,1.3323,Epoch quality subset,0.133261,-0.477899,-0.352571,-0.521625,-0.721655,-0.321234,0.681068
+leave_visit_group,"drop_visit_00_ep[0, 1]",22,-61,0.980915,"Leave out same-day visit group 0 (epochs [0, 1])",-4.87693,-6.49464,-4.36501,-7.61508,-2.84306,-1.53423,1.67065
+leave_visit_group,drop_visit_01_ep[2],23,-61,0.991157,Leave out same-day visit group 1 (epochs [2]),-4.09551,-5.67379,-3.47334,-7.0393,-4.00547,-2.74418,1.95954
+leave_visit_group,drop_visit_02_ep[3],23,-60.5,1.01,Leave out same-day visit group 2 (epochs [3]),-4.79554,-6.43539,-4.13594,-7.23941,-3.22646,-1.87741,1.9492
+leave_visit_group,"drop_visit_03_ep[4, 5]",22,-60,1.01162,"Leave out same-day visit group 3 (epochs [4, 5])",-5.85957,-7.56969,-4.93612,-7.53236,-3.99329,-2.62678,1.52668
+leave_visit_group,"drop_visit_04_ep[6, 7]",22,-61,0.943716,"Leave out same-day visit group 4 (epochs [6, 7])",-1.78014,-3.06777,-1.01458,-5.0344,-2.75186,-1.512,1.70268
+leave_visit_group,drop_visit_05_ep[8],23,-59.5,1.00146,Leave out same-day visit group 5 (epochs [8]),-4.68306,-6.00492,-4.62759,-7.44814,-2.5749,-1.35151,1.92743
+leave_visit_group,drop_visit_06_ep[9],23,-60.5,1.0221,Leave out same-day visit group 6 (epochs [9]),-4.07424,-5.61647,-3.99675,-7.58311,-1.90979,-0.649769,2.32735
+leave_visit_group,"drop_visit_07_ep[10, 11]",22,-61.5,0.991104,"Leave out same-day visit group 7 (epochs [10, 11])",-3.54319,-4.84288,-3.35166,-6.6263,-1.94177,-0.755865,2.40963
+leave_visit_group,drop_visit_08_ep[12],23,-60,0.990328,Leave out same-day visit group 8 (epochs [12]),-4.89485,-6.43433,-4.5206,-7.42795,-2.84901,-1.60762,1.82858
+leave_visit_group,drop_visit_09_ep[13],23,-60,0.962357,Leave out same-day visit group 9 (epochs [13]),-5.20837,-6.76534,-4.83757,-7.59624,0.0651024,0.969624,1.63062
+leave_visit_group,"drop_visit_10_ep[14, 15]",22,-60,0.997635,"Leave out same-day visit group 10 (epochs [14, 15])",-4.37868,-5.84923,-3.36517,-2.88225,-2.32445,-1.11996,2.21278
+leave_visit_group,drop_visit_11_ep[16],23,-60.5,0.968355,Leave out same-day visit group 11 (epochs [16]),-4.66888,-5.94982,-4.4476,-7.5685,-2.71301,-1.62905,1.51076
+leave_visit_group,drop_visit_12_ep[17],23,-61,0.999501,Leave out same-day visit group 12 (epochs [17]),-3.62101,-5.09252,-3.24382,-6.92939,-1.0182,0.129791,2.5334
+leave_visit_group,drop_visit_13_ep[18],23,-61,0.979324,Leave out same-day visit group 13 (epochs [18]),-4.61321,-6.27481,-4.4991,-6.73353,-2.80315,-1.50246,1.83735
+leave_visit_group,drop_visit_14_ep[19],23,-61,0.982923,Leave out same-day visit group 14 (epochs [19]),-1.96857,-3.10258,-2.3926,-6.5852,-0.969712,0.135158,2.63756
+leave_visit_group,drop_visit_15_ep[20],23,-60.5,0.962885,Leave out same-day visit group 15 (epochs [20]),-4.35864,-5.77357,-4.04962,-7.39817,-1.78569,-0.757723,1.79588
+leave_visit_group,drop_visit_16_ep[21],23,-60.5,0.990169,Leave out same-day visit group 16 (epochs [21]),-4.42804,-5.9548,-3.75561,-6.97111,-2.62295,-1.33799,2.07795
+leave_visit_group,drop_visit_17_ep[22],23,-60.5,0.982071,Leave out same-day visit group 17 (epochs [22]),-3.29997,-4.57662,-2.84377,-6.64438,-2.62322,-1.3731,2.01173
+leave_visit_group,drop_visit_18_ep[23],23,-60.5,1.01662,Leave out same-day visit group 18 (epochs [23]),-4.80586,-6.49744,-3.97014,-7.16422,-4.89404,-3.73784,0.903115
+leave_year_group,drop_year_2014_n4,20,-61,1.00693,"Leave out year 2014 (epochs [0, 1, 2, 3])",-4.89919,-6.61018,-4.03091,-7.43242,-4.80958,-3.44563,1.4832
+leave_year_group,drop_year_2015_n5,19,-59.5,0.978101,"Leave out year 2015 (epochs [4, 5, 6, 7, 8])",-3.28506,-4.45508,-2.39695,-5.7123,-4.10478,-2.81486,1.05139
+leave_year_group,drop_year_2016_n5,19,-60,1.00323,"Leave out year 2016 (epochs [9, 10, 11, 12, 13])",-3.37083,-4.31184,-4.25619,-7.54605,1.58439,2.35542,2.22033
+leave_year_group,drop_year_2017_n4,20,-60.5,0.988106,"Leave out year 2017 (epochs [14, 15, 16, 17])",-3.76399,-4.87892,-3.05857,-2.85746,-0.805868,0.0841234,2.18733
+leave_year_group,drop_year_2018_n3,21,-61.5,0.94527,"Leave out year 2018 (epochs [18, 19, 20])",-2.01546,-3.11115,-2.80335,-6.26043,-0.291851,0.595166,2.2325
+leave_year_group,drop_year_2019_n3,21,-60.5,1.01337,"Leave out year 2019 (epochs [21, 22, 23])",-3.62483,-4.99963,-2.56691,-6.26526,-4.75333,-3.60551,0.998355
+ephemeris_draws,circular_draws_64draws_sd,24,-60.5,1,"SD of lnLR across 64 draws: circ_rng=[-4.452,-4.451], e0.70_rng=[-7.270,-7.264], e0.90_rng=[-2.684,-2.654]",0.000217106,,,0.00157346,0.0062068,,
+ephemeris_draws,speed_draws_64draws_sd,24,-60.5,1,"SD of lnLR across 64 draws: circ_rng=[-4.452,-4.451], e0.70_rng=[-7.270,-7.263], e0.90_rng=[-2.681,-2.652]",0.000218455,,,0.00141658,0.00592277,,
