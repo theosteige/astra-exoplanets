@@ -1,0 +1,399 @@
+{
+  "validated_utc": "2026-12-14T01:06:18.392624+00:00",
+  "sources": [
+    {
+      "file": "data/comp1_sky_adjacent_661185755383916160_epoch_image.parquet",
+      "file_bytes": 131284,
+      "file_sha256": "c0a4d718be45acfdd98002f3056e35b859a1d6c0209bbb60c5fab9a37c4ea62d",
+      "voparquet_version": "1.0",
+      "source_id": 661185755383916160,
+      "n_rows": 56,
+      "n_unique_transit_ids": 56,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 130.11744990306448,
+      "dec0_deg": 18.93575029920531,
+      "ra0_dec0_constant": true,
+      "g_class_counts": {
+        "2": 56
+      },
+      "ccd_row_counts": {
+        "1": 8,
+        "2": 13,
+        "3": 6,
+        "4": 4,
+        "5": 8,
+        "6": 6,
+        "7": 11
+      },
+      "object_type_counts": {
+        "0": 2,
+        "1": 54
+      },
+      "transit_acq_summary": {
+        "is_1d_transits": 56,
+        "is_2d_transits": 0,
+        "full_12pix_ac_transits": 56,
+        "ac_trimmed_transits": 0
+      },
+      "transit_proc_ipd_strategy_counts": {
+        "0": 9,
+        "4": 47
+      },
+      "shape_af_lengths": {
+        "18": 56
+      },
+      "shape_af_nonstandard_ac_transits": 0,
+      "sm_sample_lengths": {
+        "60": 56
+      },
+      "af_window_counts": {
+        "total_af_ccd_slots": 504,
+        "non_missing_af_windows": 500,
+        "clean_1d_af_windows": 406,
+        "transits_with_at_least_1_clean_af": 47,
+        "nonfinite_sample_windows": 0,
+        "lpc_nan_windows": 81,
+        "lpc_nan_transits": 9,
+        "lpc_finite_outlier_windows": 0
+      },
+      "af_sample_lengths_by_ccd": {
+        "AF1_len12": 56,
+        "AF2_len18": 56,
+        "AF3_len18": 56,
+        "AF4_len18": 56,
+        "AF5_len18": 56,
+        "AF6_len18": 56,
+        "AF7_len18": 56,
+        "AF8_len18": 56,
+        "AF9_len18": 52
+      },
+      "af_ccd_acq_flag_counts": {
+        "abnormal_prev_ci": 7,
+        "ci_in_window": 4,
+        "eliminated_samples": 4,
+        "missing": 4,
+        "wide_window": 448
+      },
+      "af_ccd_proc_result_counts": {
+        "0": 498,
+        "14": 6
+      },
+      "af_ccd_proc_highbit_counts": {
+        "cosmetic_issue": 7,
+        "ipd_non_nominal_subwin": 3,
+        "ipd_not_available": 2,
+        "lower_bias_mitigation_fallback": 56,
+        "part_of_window_discarded": 5
+      },
+      "af_gate_counts": {
+        "0": 504
+      },
+      "clean_af_diagnostics": {
+        "median_sample_size_al_mas": 58.9335,
+        "median_sample_size_ac_mas": 0.0,
+        "w0_al_min_med_max_mas": [
+          -1463.77,
+          -485.85,
+          333.36
+        ],
+        "peak_sample_e_min_med_max": [
+          19704.9,
+          33338.5,
+          39596.0
+        ],
+        "sum_window_e_min_med_max": [
+          68822.4,
+          86255.1,
+          122605.1
+        ],
+        "median_background_e_s_pix": 4.9733
+      },
+      "scan_geometry": {
+        "n_transits_with_scan_angle": 47,
+        "scan_angle_min_deg": -158.08,
+        "scan_angle_max_deg": 166.97,
+        "max_azimuthal_gap_mod180_deg": 91.68,
+        "mod180_18deg_bin_counts_0_to_180": [
+          0,
+          4,
+          11,
+          14,
+          0,
+          0,
+          0,
+          0,
+          7,
+          11
+        ]
+      },
+      "epoch_astrometry_crosscheck": null
+    },
+    {
+      "file": "data/comp2_colour_matched_659777074828577024_epoch_image.parquet",
+      "file_bytes": 140605,
+      "file_sha256": "ca34777a691f0dbaca856a2437387ac1d69ce52b83a2a436c3af9934989c5913",
+      "voparquet_version": "1.0",
+      "source_id": 659777074828577024,
+      "n_rows": 62,
+      "n_unique_transit_ids": 62,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 129.35064330669897,
+      "dec0_deg": 19.416942860847385,
+      "ra0_dec0_constant": true,
+      "g_class_counts": {
+        "2": 62
+      },
+      "ccd_row_counts": {
+        "1": 6,
+        "2": 11,
+        "3": 10,
+        "4": 14,
+        "5": 9,
+        "6": 8,
+        "7": 4
+      },
+      "object_type_counts": {
+        "0": 3,
+        "1": 56,
+        "5": 3
+      },
+      "transit_acq_summary": {
+        "is_1d_transits": 62,
+        "is_2d_transits": 0,
+        "full_12pix_ac_transits": 62,
+        "ac_trimmed_transits": 0
+      },
+      "transit_proc_ipd_strategy_counts": {
+        "0": 7,
+        "4": 55
+      },
+      "shape_af_lengths": {
+        "18": 62
+      },
+      "shape_af_nonstandard_ac_transits": 0,
+      "sm_sample_lengths": {
+        "60": 62
+      },
+      "af_window_counts": {
+        "total_af_ccd_slots": 558,
+        "non_missing_af_windows": 544,
+        "clean_1d_af_windows": 448,
+        "transits_with_at_least_1_clean_af": 52,
+        "nonfinite_sample_windows": 0,
+        "lpc_nan_windows": 59,
+        "lpc_nan_transits": 7,
+        "lpc_finite_outlier_windows": 0
+      },
+      "af_sample_lengths_by_ccd": {
+        "AF1_len12": 62,
+        "AF2_len18": 62,
+        "AF3_len18": 62,
+        "AF4_len18": 62,
+        "AF5_len18": 62,
+        "AF6_len18": 62,
+        "AF7_len18": 62,
+        "AF8_len18": 62,
+        "AF9_len18": 48
+      },
+      "af_ccd_acq_flag_counts": {
+        "abnormal_prev_ci": 10,
+        "ci_in_window": 4,
+        "eliminated_samples": 14,
+        "missing": 14,
+        "multi_gate": 17,
+        "wide_window": 496
+      },
+      "af_ccd_proc_result_counts": {
+        "0": 543,
+        "6": 1,
+        "14": 14
+      },
+      "af_ccd_proc_highbit_counts": {
+        "cosmetic_issue": 10,
+        "ipd_non_nominal_subwin": 20,
+        "ipd_not_available": 1,
+        "lower_bias_mitigation_fallback": 62,
+        "part_of_window_discarded": 21
+      },
+      "af_gate_counts": {
+        "0": 541,
+        "32": 17
+      },
+      "clean_af_diagnostics": {
+        "median_sample_size_al_mas": 58.9331,
+        "median_sample_size_ac_mas": 0.0,
+        "w0_al_min_med_max_mas": [
+          -1431.92,
+          -481.74,
+          379.62
+        ],
+        "peak_sample_e_min_med_max": [
+          15653.1,
+          33385.2,
+          39374.5
+        ],
+        "sum_window_e_min_med_max": [
+          68936.6,
+          86421.2,
+          127723.4
+        ],
+        "median_background_e_s_pix": 4.6429
+      },
+      "scan_geometry": {
+        "n_transits_with_scan_angle": 55,
+        "scan_angle_min_deg": -156.12,
+        "scan_angle_max_deg": 167.53,
+        "max_azimuthal_gap_mod180_deg": 90.18,
+        "mod180_18deg_bin_counts_0_to_180": [
+          0,
+          7,
+          9,
+          10,
+          0,
+          0,
+          0,
+          0,
+          17,
+          12
+        ]
+      },
+      "epoch_astrometry_crosscheck": null
+    },
+    {
+      "file": "data/target_epic211904757_660995883467817472_epoch_image.parquet",
+      "file_bytes": 134827,
+      "file_sha256": "da38c90d50e8eee4dd4591af17deaed38e938e51359ed443bb76b96d440758af",
+      "voparquet_version": "1.0",
+      "source_id": 660995883467817472,
+      "n_rows": 58,
+      "n_unique_transit_ids": 58,
+      "duplicate_transit_ids": 0,
+      "ra0_deg": 130.14671082072243,
+      "dec0_deg": 18.796492301973693,
+      "ra0_dec0_constant": true,
+      "g_class_counts": {
+        "2": 58
+      },
+      "ccd_row_counts": {
+        "1": 12,
+        "2": 6,
+        "3": 9,
+        "4": 8,
+        "5": 8,
+        "6": 4,
+        "7": 11
+      },
+      "object_type_counts": {
+        "0": 6,
+        "1": 52
+      },
+      "transit_acq_summary": {
+        "is_1d_transits": 58,
+        "is_2d_transits": 0,
+        "full_12pix_ac_transits": 58,
+        "ac_trimmed_transits": 0
+      },
+      "transit_proc_ipd_strategy_counts": {
+        "0": 8,
+        "4": 50
+      },
+      "shape_af_lengths": {
+        "18": 58
+      },
+      "shape_af_nonstandard_ac_transits": 0,
+      "sm_sample_lengths": {
+        "60": 58
+      },
+      "af_window_counts": {
+        "total_af_ccd_slots": 522,
+        "non_missing_af_windows": 514,
+        "clean_1d_af_windows": 429,
+        "transits_with_at_least_1_clean_af": 50,
+        "nonfinite_sample_windows": 0,
+        "lpc_nan_windows": 69,
+        "lpc_nan_transits": 8,
+        "lpc_finite_outlier_windows": 0
+      },
+      "af_sample_lengths_by_ccd": {
+        "AF1_len12": 58,
+        "AF2_len18": 58,
+        "AF3_len18": 58,
+        "AF4_len18": 58,
+        "AF5_len18": 58,
+        "AF6_len18": 58,
+        "AF7_len18": 58,
+        "AF8_len18": 58,
+        "AF9_len18": 50
+      },
+      "af_ccd_acq_flag_counts": {
+        "abnormal_prev_ci": 1,
+        "ccd_edge": 2,
+        "ci_in_window": 4,
+        "eliminated_samples": 8,
+        "missing": 8,
+        "wide_window": 464
+      },
+      "af_ccd_proc_result_counts": {
+        "0": 510,
+        "14": 12
+      },
+      "af_ccd_proc_highbit_counts": {
+        "cosmetic_issue": 13,
+        "ipd_non_nominal_subwin": 4,
+        "ipd_not_available": 4,
+        "lower_bias_mitigation_fallback": 58,
+        "part_of_window_discarded": 8
+      },
+      "af_gate_counts": {
+        "0": 521,
+        "76": 1
+      },
+      "clean_af_diagnostics": {
+        "median_sample_size_al_mas": 58.9335,
+        "median_sample_size_ac_mas": 0.0,
+        "w0_al_min_med_max_mas": [
+          -1495.42,
+          -530.38,
+          421.76
+        ],
+        "peak_sample_e_min_med_max": [
+          21937.4,
+          44552.3,
+          51432.9
+        ],
+        "sum_window_e_min_med_max": [
+          91149.5,
+          115959.5,
+          153048.0
+        ],
+        "median_background_e_s_pix": 5.3713
+      },
+      "scan_geometry": {
+        "n_transits_with_scan_angle": 50,
+        "scan_angle_min_deg": -178.92,
+        "scan_angle_max_deg": 166.98,
+        "max_azimuthal_gap_mod180_deg": 90.24,
+        "mod180_18deg_bin_counts_0_to_180": [
+          2,
+          4,
+          12,
+          11,
+          0,
+          0,
+          0,
+          0,
+          9,
+          12
+        ]
+      },
+      "epoch_astrometry_crosscheck": {
+        "epoch_astrometry_unique_transits": 58,
+        "epoch_image_unique_transits": 58,
+        "overlap_transits": 58,
+        "only_in_epoch_image": 0,
+        "only_in_epoch_astrometry": 0
+      }
+    }
+  ],
+  "peak_rss_mb": 106.77
+}

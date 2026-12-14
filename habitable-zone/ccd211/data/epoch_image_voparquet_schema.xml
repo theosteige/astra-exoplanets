@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.5"
+         xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+  <RESOURCE type="results">
+    <PARAM name="RELEASE"
+           datatype="char"
+           arraysize="*"
+           value="Gaia DR4">
+    </PARAM>
+    <PARAM name="CITATION"
+           datatype="char"
+           arraysize="*"
+           value="https://www.cosmos.esa.int/web/gaia-users/credits">
+      <DESCRIPTION>How to cite and acknowledge Gaia: </DESCRIPTION>
+    </PARAM>
+    <PARAM name="HELP"
+           datatype="char"
+           arraysize="*"
+           value="https://www.cosmos.esa.int/web/gaia-users/archive">
+      <DESCRIPTION>Tutorials, documentation, and help: </DESCRIPTION>
+    </PARAM>
+    <PARAM name="ISSUES"
+           datatype="char"
+           arraysize="*"
+           value="https://www.cosmos.esa.int/web/gaia-users/known-issues">
+      <DESCRIPTION>Known issues in the data: </DESCRIPTION>
+    </PARAM>
+    <PARAM name="DATA"
+           datatype="char"
+           arraysize="*"
+           value="https://www.cosmos.esa.int/web/gaia/data-access">
+      <DESCRIPTION>Gaia data: </DESCRIPTION>
+    </PARAM>
+    <PARAM name="TERMS"
+           datatype="char"
+           arraysize="*"
+           value="https://www.cosmos.esa.int/web/esdc/terms-and-conditions">
+      <DESCRIPTION>Terms and conditions for use of Gaia data: </DESCRIPTION>
+    </PARAM>
+    <PARAM name="HOME"
+           datatype="char"
+           arraysize="*"
+           value="https://www.cosmos.esa.int/web/gaia">
+      <DESCRIPTION>Gaia mission home: </DESCRIPTION>
+    </PARAM>
+    <PARAM name="PUBLISHER"
+           datatype="char"
+           arraysize="*"
+           value="ESA/Gaia/DPAC">
+      <DESCRIPTION>Dataset publisher: </DESCRIPTION>
+    </PARAM>
+    <PARAM name="CREATOR"
+           datatype="char"
+           arraysize="*"
+           value="Gaia Collaboration">
+      <DESCRIPTION>Dataset creator: </DESCRIPTION>
+    </PARAM>
+    <COOSYS ID="ref_ICRS"     epoch="2017.5" system="ICRS"     refposition="BARYCENTER"/>
+    <TABLE name="epoch_image">
+      <DESCRIPTION>
+        This table provides the image data from the Sky Mapper CCDs and from the CCDs of the main astrometric field, for all sources treated in the main astrometric processing. It provides the individual CCD sample values (not the original data, but pre-processed by various electronic calibration corrections), plus their precise projection onto the celestial sphere, and all relevant flags describing the properties of each image.
+      </DESCRIPTION>
+      <FIELD name="solution_id"
+             datatype="long"
+             ucd="meta.version">
+        <DESCRIPTION>
+          Solution Identifier
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="source_id"
+             datatype="long"
+             ucd="meta.id;meta.main">
+        <DESCRIPTION>
+          Unique source identifier
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="transit_id"
+             datatype="long"
+             ucd="meta.id.assoc">
+        <DESCRIPTION>
+          Transit Identifier
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="ra0"
+             datatype="double"
+             ucd="pos.eq.ra"
+             unit="deg"
+             ref="ref_ICRS">
+        <DESCRIPTION>
+          Right ascension of reference point
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="dec0"
+             datatype="double"
+             ucd="pos.eq.dec"
+             unit="deg"
+             ref="ref_ICRS">
+        <DESCRIPTION>
+          Declination of reference point
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="ccd_row"
+             datatype="int"
+             ucd="instr.tel;instr.det">
+        <DESCRIPTION>
+          CCD Row
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="res_ref_time"
+             datatype="int"
+             ucd="time.epoch;arith.diff"
+             unit="50ns">
+        <DESCRIPTION>
+          Residual (high-resolution) reference time
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="object_type"
+             datatype="int"
+             ucd="meta.code.class">
+        <DESCRIPTION>
+          Object type
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="g_class"
+             datatype="int"
+             ucd="obs.param">
+        <DESCRIPTION>
+          Window class used in SM, AF and XP
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="af19_centring"
+             datatype="int"
+             arraysize="*"
+             ucd="meta.code.status">
+        <DESCRIPTION>
+          Centring information for AF1-9
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="shape_af"
+             datatype="int"
+             arraysize="*"
+             ucd="instr.tel;instr.det">
+        <DESCRIPTION>
+          Shape (truncation) information for AF2-9 windows
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="aocs_update"
+             datatype="int"
+             arraysize="*"
+             ucd="meta.code">
+        <DESCRIPTION>
+          Information on AOCS updates occurred in SM + AF1-9
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="transit_acq_flags"
+             datatype="int"
+             ucd="meta.code.qual">
+        <DESCRIPTION>
+          Transit-level information on the on-board acquisition
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="ccd_acq_flags"
+             datatype="int"
+             arraysize="*"
+             ucd="meta.code.qual">
+        <DESCRIPTION>
+          CCD-level information on the on-board acquisition
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="gates"
+             datatype="int"
+             arraysize="*"
+             ucd="obs.param">
+        <DESCRIPTION>
+          Gate information for all CCDs
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="al_win_coord"
+             datatype="int"
+             arraysize="*"
+             ucd="time.crossing"
+             unit="0.9828e-3s">
+        <DESCRIPTION>
+          Along Scan Coordinate of transmitted SM and AF windows wrt ref
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="ac_win_coord"
+             datatype="int"
+             arraysize="*"
+             ucd="pos.frame;instr.det"
+             unit="pixel">
+        <DESCRIPTION>
+          AC coordinate of the transmitted SM and AF windows
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="sm_samples"
+             datatype="float"
+             arraysize="*"
+             ucd="phot.count"
+             unit="'electron'">
+        <DESCRIPTION>
+          De-biased sample values from the sky mapper
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="af19_samples"
+             datatype="float"
+             arraysize="*"
+             ucd="phot.count"
+             unit="'electron'">
+        <DESCRIPTION>
+          De-biased sample values from the Astrometric Field (AF1-AF9)
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="background"
+             datatype="float"
+             arraysize="*"
+             ucd="instr.background"
+             unit="'electron'.s**-1.pixel**-1">
+        <DESCRIPTION>
+          Mean background derived by IPD for these SM and AF windows
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="background_err"
+             datatype="float"
+             arraysize="*"
+             ucd="stat.error;instr.background"
+             unit="'electron'.s**-1.pixel**-1">
+        <DESCRIPTION>
+          Background formal error at the centre of these SM and AF windows
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="transit_proc_flags"
+             datatype="int"
+             ucd="meta.code.qual">
+        <DESCRIPTION>
+          Transit-level information on the processing results
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="ccd_proc_flags"
+             datatype="int"
+             arraysize="*"
+             ucd="meta.code.qual">
+        <DESCRIPTION>
+          CCD-level information on the processing results
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="ccd_proc_geom"
+             datatype="int"
+             arraysize="*"
+             ucd="meta.code.qual">
+        <DESCRIPTION>
+          CCD-level information on the processing geometry used
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="scan_pos_angle"
+             datatype="double"
+             arraysize="*"
+             ucd="pos.posAng"
+             unit="deg">
+        <DESCRIPTION>
+          Position angle of the scan
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="parallax_factor_al"
+             datatype="float"
+             ucd="obs.param">
+        <DESCRIPTION>
+          Parallax factor AL
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="parallax_factor_ac"
+             datatype="float"
+             ucd="obs.param">
+        <DESCRIPTION>
+          Parallax factor AC
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="n_samp_al"
+             datatype="int"
+             arraysize="*"
+             ucd="meta.number">
+        <DESCRIPTION>
+          Number of samples AL
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="n_samp_ac"
+             datatype="int"
+             arraysize="*"
+             ucd="meta.number">
+        <DESCRIPTION>
+          Number of samples AC
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="sample_pos_al"
+             datatype="float"
+             arraysize="*"
+             ucd="pos"
+             unit="mas">
+        <DESCRIPTION>
+          Local plane coord. of samples (0, 0) AL
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="sample_pos_ac"
+             datatype="float"
+             arraysize="*"
+             ucd="pos"
+             unit="mas">
+        <DESCRIPTION>
+          Local plane coord. of samples (0, 0) AC
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="sample_size_al"
+             datatype="float"
+             arraysize="*"
+             ucd="instr.scale"
+             unit="mas">
+        <DESCRIPTION>
+          Sample sizes AL
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="sample_size_ac"
+             datatype="float"
+             arraysize="*"
+             ucd="instr.scale"
+             unit="mas">
+        <DESCRIPTION>
+          Sample sizes AC
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="shear_term_al"
+             datatype="float"
+             arraysize="*"
+             ucd="instr.param"
+             unit="mas">
+        <DESCRIPTION>
+          Shear terms AL
+        </DESCRIPTION>
+      </FIELD>
+      <FIELD name="shear_term_ac"
+             datatype="float"
+             arraysize="*"
+             ucd="instr.param"
+             unit="mas">
+        <DESCRIPTION>
+          Shear terms AC
+        </DESCRIPTION>
+      </FIELD>
+      <!-- Metadata-only TABLE - no DATA element -->
+    </TABLE>
+  </RESOURCE>
+</VOTABLE>
