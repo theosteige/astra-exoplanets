@@ -1,0 +1,153 @@
+{
+  "aliases": [
+    "2MASSJ165808842544392",
+    "BD253173",
+    "GAIADR24572835535272064768",
+    "GAIADR34572835535272627712",
+    "GAIADR44572835535272627712",
+    "GJ649",
+    "GL649",
+    "GLIESE649",
+    "HIP83043",
+    "IRAS165602549",
+    "J16581257",
+    "LHS3257",
+    "TIC236743275",
+    "TYC2063004791",
+    "UCAC4579054393",
+    "WISEJ165808752544336"
+  ],
+  "avoid": [
+    {
+      "columns": "target_name target_catname ra_deg dec_deg",
+      "matched": [],
+      "minimum": 108227.21800589643,
+      "n": 5425,
+      "sha": "d40545e69681b80d1f0e2722786f2f4522e5a3c105572694ae9316182aad827d",
+      "source": "../rv_coord/data/dace_harpn_meta.parquet"
+    },
+    {
+      "columns": "Target SName ra dec",
+      "matched": [],
+      "minimum": 28376.419501954322,
+      "n": 56,
+      "sha": "bb923e55c72ae5b5e8b40f3378b07117f5c0d3e73aecb9f4fc8324b57bd6ca6e",
+      "source": "../rv_coord/data/hades_stellar_params.parquet"
+    }
+  ],
+  "previous": [
+    {
+      "P_cand": "133.89546414926627",
+      "alias_flag": "",
+      "carmenes_id": "J16581+257",
+      "glob_alias": "glob_1yr+(339.13d)",
+      "glob_max_P": "339.12575726325156",
+      "known_flag": "",
+      "n_known_planets": "1",
+      "n_nights": "34",
+      "prior_tic": "-1",
+      "prot_flag": "",
+      "span_days": "398.97147913323715",
+      "star": "BD+25 3173"
+    },
+    {
+      "P_cand": "40.38285825357945",
+      "alias_flag": "",
+      "carmenes_id": "J16581+257",
+      "glob_alias": "",
+      "glob_max_P": "339.12575726325156",
+      "known_flag": "",
+      "n_known_planets": "1",
+      "n_nights": "34",
+      "prior_tic": "-1",
+      "prot_flag": "2Prot_1yr_alias",
+      "span_days": "398.97147913323715",
+      "star": "BD+25 3173"
+    }
+  ],
+  "prior_files": [],
+  "roles": [
+    {
+      "digest": "3230f982d14dd267688c797e6d8d791ce35f1c18a583a865706ba42f8edc24e7",
+      "matches": [],
+      "name": "prongA_pool_lock.json"
+    },
+    {
+      "digest": "c2c8cc40fef44424635610692343a878c2c00d3815e4bb0691b098cf7da5c083",
+      "matches": [],
+      "name": "prongB_temporal_lock.json"
+    },
+    {
+      "digest": "bc87c99842441b0c75b8bf83264cd8710562bec66b937241808091db9a95d328",
+      "matches": [],
+      "name": "prongC2_harpn_temporal_lock.json"
+    },
+    {
+      "digest": "69d9caace1c7cc079e2318c4271562250e621551ce9d4ce2eddf6a2eea970999",
+      "matches": [],
+      "name": "prongD_hades_lock.json"
+    },
+    {
+      "digest": "212577c97659ea4e04bf00b2f2570b01f5212464670670c1dd0848be3027baab",
+      "matches": [],
+      "name": "prongE_espresso_ext_lock.json"
+    },
+    {
+      "digest": "47669a526b5ff0ab60f42ffdbc4b06a1a0f57e295ba6ed49c4bfa35b9d981749",
+      "matches": [
+        {
+          "CPS": "hip83043",
+          "SimbadName": "HIP83043",
+          "ep2_insts": "j",
+          "mass": 0.53,
+          "n_ep1_meta": 34,
+          "n_ep2_meta": 34,
+          "p_hz_in_opt": 37.50415964571271,
+          "p_hz_out_opt": 153.2191728659395,
+          "rad": 0.502,
+          "split_bjd": 2454703.5,
+          "teff": 3807.2
+        }
+      ],
+      "name": "prongF_cls_northern_lock.json"
+    },
+    {
+      "digest": "0ad18ea33d61310640a18cbbcb8cbe13d377feb23a4b102bce6a147d2d6ad924",
+      "matches": [],
+      "name": "prongG_harps_temporal_lock.json"
+    }
+  ],
+  "script_search": [
+    {
+      "aggregate": "01e8dc4921bffa03f8d1a9bcf92472f6621d385de3eae3ddddd29539041256fa",
+      "files": 391,
+      "hits": [],
+      "label": "legacy-src"
+    },
+    {
+      "aggregate": "7a5ae2c507d42a1bd0edba2b2277df6ac2c4b9dcd7c97368d69b9a333631d83f",
+      "files": 34,
+      "hits": [],
+      "label": "legacy-reports"
+    },
+    {
+      "aggregate": "c1395dbe51d76ab27270e8aa72c578595afc43bf6f5deaae8c4d27d5fa17e496",
+      "files": 27,
+      "hits": [],
+      "label": "career-A"
+    },
+    {
+      "aggregate": "fc39d7646bda49f610168e46b8cf57c83fad9ab664be8eca7e486d8c1ca10001",
+      "files": 14,
+      "hits": [],
+      "label": "career-B"
+    },
+    {
+      "aggregate": "e6c066a828531db730a9741335132060ebe0d15a13d49f0fa3c4d4057ee3d4ae",
+      "files": 26,
+      "hits": [],
+      "label": "career-C"
+    }
+  ],
+  "utc": "2026-12-14T12:35:40.468990+00:00"
+}
