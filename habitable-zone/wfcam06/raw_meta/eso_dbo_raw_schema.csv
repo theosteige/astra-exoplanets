@@ -1,0 +1,63 @@
+column_name,datatype,description
+access_estsize,long,"Estimated size of the downloaded file in KBytes. It is only ""estimated"" as in general, FITS headers can be patched at download time, making the file size varying with time.)"
+access_url,char,"A URL that can be used to download the raw file; if the file is under proprietary period, only authenticated users with the necessary access rights will be given access to it."
+datalink_url,char,"A URL that can be used to find the access points of the raw file itself, and of all its related files. Related files are: the calibration files necessary to reduce a science raw frame (see calSelector entries), and, if available, a (list of) calibrated product(s) generated out of it.)"
+date_obs,char,"The content of the DATE_OBS keyword exposed as a string and not a datetime field (ESO_DATEADD_SEC does not work on this column, use exp_start instead)."
+dec,double,Declination FK5 J2000
+dec_pnt,double,Pointing Declination FK5 J2000 of the telescope
+det_chip1id,char,Detector chip identification. Read from keyword DET CHIP1 ID (alias DET CHIP ID). Example: HASCI03
+det_chop_ncycles,short,Number of cycles for chopping. Read from keyword DET CHOP NCYCLES. Example:  1
+det_dit,float,Detector Integration Time (Infrared instruments).
+det_expid,short,"Unique exposure ID number. Read from keyword DET EXP ID (aliases DET EXPO NO, DET EXP NO)."
+det_ndit,short,"Number of exposures, each with det_dit integration time (Infrared instruments)."
+dp_cat,char,"Observation category: SCIENCE,CALIB,ACQUISITION,TECHNICAL,TEST,SIMULATION,OTHER"
+dp_id,char,The main unique ESO archive file identifier
+dp_tech,char,Mode/technique used for the observation
+dp_type,char,Type of observation/exposure
+ecl_lat,double,Ecliptic latitude of the observation.
+ecl_lon,double,Ecliptic longitude of the observation.
+exp_start,char,The start time of the observation (format: ISO-8601).
+exposure,float,Total exposure time on target.
+filter_path,char,"All filters.  The string is in the format <value>,<value>,... where <value> is the value of one of the keywords INS.FILT*.NAME"
+gal_lat,double,Galactic latitude of the observation.
+gal_lon,double,Galactic longitude of the observation.
+grat_path,char,"All gratings. The string is in the format <value>, <value>,... where <value> is the value of one of the keywords INS.GRAT*.NAME."
+gris_path,char,"All grisms.  The string is in the format <value>, <value>,...  where <value> is the value of one of the keywords INS.GRIS*.NAME. Example: GRIS_600B"
+ins_mode,char,Instrument mode
+instrument,char,Instrument name
+lambda_max,double,[nm] Maximum wavelength of the overall transmission curve (filter + detector + optics); currently available only for images.
+lambda_min,double,[nm] Minimum wavelength of the overall transmission curve (filter + detector + optics); currently available only for images.
+last_mod_date,char,The last modification date of this record (format: ISO-8601).
+mjd_obs,double,Modified Julian Date (JD - 2400000.5) of the start of the observation.
+ob_id,int,"The identifier of the ESO Observation Block, a unique numeric ID assigned by the Observation Handling System"
+ob_name,char,The name of the ESO Observation Block
+object,char,"Target designation as given by the astronomer, though at times overwritten by the obeservatory, especially for CALIB observations. Compare with the similar field called ""target"".)"
+obs_mode,char,Service or Visitor mode
+origfile,char,The original file name as used on the instrument workstation at the telescope. Read from keyword ORIGFILE. Example: HD75289_0012.fits
+period,short,ESO proposal cycle
+pi_coi,char,Names of the Principal and Co-Investigators
+prog_id,char,ESO program run identification code
+prog_title,char,Title of the observing programme
+prog_type,int,"Program type: 0=Normal, 1=GTO, 2=DDT, 3=ToO, 4=Large, 5=Short, 6=Calibration, 7=Monitoring MAPPING"
+ra,double,Right Ascension FK5 J2000
+ra_pnt,double,Pointing Right Ascension FK5 J2000 of the telescope
+release_date,char,The date at which the data become publicly available at the end of the proprietary period
+s_region,char,"This is the field to be used for spatial queries. Example: select * from dbo.raw where contains( s_region, circle('', 56.3, 20, 1)=1  to search in a cone of 1 deg radius around ra=56.3 dec=20. In output it provides the spatial coordinates of the raw data set expressed as POSITION ra dec, as, for raw data, the footprints of the observations are currently not available."
+slit_path,char,"All slits. The string is in the format <value>, <value>,... where <value> is the value of one of the keywords INS.SLIT*.NAME."
+target,char,Target designation (as given by the astronomer)
+tel_airm_end,float,The airmass at the end of the observation.
+tel_airm_start,float,The airmass at the start of the observation.
+tel_alt,float,The Altitude angle (deg) at the start of the observation.
+tel_ambi_fwhm_end,float,"Site seeing at the end of the observation as measured by the ASM (Astronomical Site Monitor). FWHM at 0.5 um, in arcseconds."
+tel_ambi_fwhm_start,float,"Site seeing at the start of the observation as measured by the ASM (Astronomical Site Monitor). FWHM at 0.5 um, in arcseconds."
+tel_ambi_pres_end,float,"Average site barometric air pressure at the end of the observation, as measured by the ASM (Astronomical Site Monitor). Expressed in hectopascal."
+tel_ambi_pres_start,float,"Average site barometric air pressure at the start of the observation, as measured by the ASM (Astronomical Site Monitor). Expressed in hectopascal."
+tel_ambi_rhum,float,"Average ambient relative humidity at the observation site, as measured by the ASM (Astronomical Site Monitor). Expressed as a percentage."
+tel_az,float,"The Azimuth angle (deg) S=0,W=90 at the start of the observation."
+telescope,char,The name of the telescope.
+tpl_expno,int,The exposure number within its template execution.
+tpl_id,char,"The observing template identifier, a unique ID assigned to a template, that is, to a pre-defined sequence of operations involving any combination of telescope, instrument and detector actions"
+tpl_name,char,The name of the observing template.
+tpl_nexp,int,The total number of exposures for the given template.
+tpl_seqno,int,The template sequence number within the Observing Block
+tpl_start,char,"The start time of the execution of the observing template, exposed as a string and not as a datetime field as this is used as an identifier (ESO_DATEADD_SEC does not work on this column)."

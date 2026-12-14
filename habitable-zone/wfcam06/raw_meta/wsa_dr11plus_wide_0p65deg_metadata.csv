@@ -1,0 +1,18 @@
+# multiframeID,fileName,frameType,filterID,utDate,mjdObs,expTime,nuStep,njitter,object,project,obsNum,grpNum,raBase,decBase,amStart,amEnd,deprecated,filt,extNum,seeing,avStellarEll,skyLevel,skyNoise,photZPCat,axis1Length,axis2Length,detDep,centralRa,centralDec,minRa,maxRa,minDec,maxDec
+#,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# Results of Query: Database UKIDSSDR11PLUS 14/12/26 11:43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# SELECT m.multiframeID,m.fileName,m.frameType,m.filterID,m.utDate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# m.mjdObs,m.expTime,m.nuStep,m.njitter,m.object,m.project,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# m.obsNum,m.grpNum,m.raBase,m.decBase,m.amStart,m.amEnd,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# m.deprecated,f.shortName AS filt,d.extNum,d.seeing,d.avStellarEll,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#  d.skyLevel,d.skyNoise,d.photZPCat,d.axis1Length,d.axis2Length,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# d.deprecated AS detDep,a.centralRa,a.centralDec,a.minRa,a.maxRa,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# a.minDec,a.maxDec FROM Multiframe AS m JOIN MultiframeDetector AS d,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# ON m.multiframeID = d.multiframeID JOIN CurrentAstrometry AS a ON,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# d.multiframeID = a.multiframeID AND d.extNum = a.extNum JOIN Filter,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# AS f ON m.filterID = f.filterID WHERE m.raBase BETWEEN 129.4967 AND,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# 130.7967 AND m.decBase BETWEEN 18.1465 AND 19.4465 AND m.frameType,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# NOT LIKE '%conf%' ORDER BY m.mjdObs,m.frameType,d.extNum,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# Column Headers at start of file AND below,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+#,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# multiframeID,fileName,frameType,filterID,utDate,mjdObs,expTime,nuStep,njitter,object,project,obsNum,grpNum,raBase,decBase,amStart,amEnd,deprecated,filt,extNum,seeing,avStellarEll,skyLevel,skyNoise,photZPCat,axis1Length,axis2Length,detDep,centralRa,centralDec,minRa,maxRa,minDec,maxDec

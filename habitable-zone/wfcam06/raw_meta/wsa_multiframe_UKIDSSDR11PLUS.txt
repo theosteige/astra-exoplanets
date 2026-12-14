@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="ISO-8859-1"?> 
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" 
+          "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"> 
+  <head> 
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" /> 
+    <title>WSA Database - SQL Query Results</title> 
+
+    <script type="text/javascript" src="http://wsa.roe.ac.uk/common/configurestyles.js"> 
+    </script> 
+  </head> 
+
+  <body bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#000080" alink="#FF0000" onLoad="swap(0);" > 
+
+<img name="imgMain" src="http://wsa.roe.ac.uk/static.gif" border="1"><p>
+    <h1>WSA Database - SQL Query Results</h1> 
+
+    <p> 
+      Data file generating queries can take a bit longer to execute 
+      as they write to a file ALL rows returned by the query. 
+    </p> 
+
+    <p> 
+      A web link to your generated output file will appear at the 
+      bottom of this page. 
+    </p> 
+
+    <p>
+<b>Connecting to UKIDSSDR11PLUS database</b><br>
+      <b>QUERY STARTED:</b> Mon Dec 14 11:42:29 GMT 2026&nbsp;&nbsp;&nbsp;[5 active, 263426 total] 
+    </p> 
+
+    <p> 
+      Please keep this browser window open and wait for your results or further information to	 appear below... 
+    </p> 
+
+timeout: 60<p>Connected to database
+<p>Submitted query: SELECT TOP 200 m.multiframeID, m.fileName, m.frameType, m.filterID, f.shortName AS filt, m.utDate, m.mjdObs, m.expTime, m.nuStep, m.njitter, m.object, m.project, m.obsNum, m.raBase, m.decBase, m.deprecated, d.extNum, d.detNum, d.seeing, d.avStellarEll, d.skyLevel, d.skyNoise, d.photZPCat, d.raMin, d.raMax, d.decMin, d.decMax, d.xPixSize, d.yPixSize, d.deprecated AS detDep FROM Multiframe AS m JOIN MultiframeDetector AS d ON m.multiframeID = d.multiframeID JOIN Filter AS f ON m.filterID = f.filterID WHERE 130.146560 BETWEEN d.raMin AND d.raMax AND 18.796764 BETWEEN d.decMin AND d.decMax ORDER BY m.mjdObs, m.frameType<p>
+    <p>
+<script language="JavaScript" type="text/javascript"> <!-- 
+swap(1);
+--> </script>
+&#8226;<!--                                                                                                    -->      OK
+    </p> 
+
+    <h1 class="error">Error Message</h1> 
+
+    <p class="error"> 
+      <b>SQL Error:</b> Invalid column name 'raMin'. 
+    </p> 
+
+
+    <p> 
+      <b>QUERY FINISHED:</b> Mon Dec 14 11:42:30 GMT 2026 
+    </p> 
+
+<script language="JavaScript" type="text/javascript"> <!-- 
+swap(0);
+--> </script>
+    <p> 
+      Click your browsers 'BACK' button to try another query...
+    </p> 
+
+
+    <hr size="1" noshade="noshade" /> 
+
+    <small class="FooterText"> 
+      &nbsp;Page created: 14 December 2026&nbsp;&nbsp;&#8226;&nbsp;&nbsp; 
+
+    <script type="text/javascript" src="http://wsa.roe.ac.uk/browserversion.js"> 
+    </script> 
+      <noscript> 
+        [!!]&nbsp;&nbsp;Style-sheets disabled (cannot detect browser support) 
+      </noscript> 
+    </small> 
+  </body> 
+</html> 
+

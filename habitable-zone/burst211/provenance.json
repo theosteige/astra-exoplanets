@@ -1,0 +1,245 @@
+{
+  "purpose": "Independent retrospective stellar activity and continuum uncertainty diagnostic for EPIC 211904757 (no validation claim; no likelihood combination).",
+  "inputs": {
+    "FCOR": {
+      "path": "burst211/input/FCOR_timeseries.csv.gz",
+      "bytes": 162225,
+      "sha256": "991c6a11a2c0311b232ef9f1cf06e1c3abef6a422e6872b0dee89b4249406b44"
+    },
+    "PDC": {
+      "path": "burst211/input/PDC_timeseries.csv.gz",
+      "bytes": 157810,
+      "sha256": "e3d4a7ccfbee717b1c009d86098f379c5fb33822e28bdc301cd8eb2833981f69"
+    },
+    "K2SFF": {
+      "path": "burst211/input/K2SFF_timeseries.csv.gz",
+      "bytes": 147096,
+      "sha256": "b481020e6f6aa6f329fc1d86c81aeb7013fdc9af881e48c75cd4708e9e61ee54"
+    },
+    "SAP": {
+      "path": "burst211/input/SAP_timeseries.csv.gz",
+      "bytes": 166099,
+      "sha256": "a7be065924e98ce6d20937df0f8bc39faf0a8c7d664d026787581cb1e6c4ad7d"
+    },
+    "HORNE": {
+      "path": "shape211/exports/full_lc_primary_horne.csv.gz",
+      "bytes": 435702,
+      "sha256": "61494a4fef5b3155fcda9754a987f5e5bb517610a013093493cb6b58f5857e4f"
+    },
+    "LCO_JSON": {
+      "path": "reports/epic211904757/external/praesepe/LCO.json",
+      "bytes": 91005,
+      "sha256": "a5f9d74f8127e001b65da9cfb52ff950cae3448afb815dd72ad12e5bed3e2da1"
+    },
+    "WINDOWS_CSV": {
+      "path": "reports/epic211904757/external/praesepe/windows.csv",
+      "bytes": 190358,
+      "sha256": "3d5dc3128eedece8175816942e96d44ade6cf43caaab5877ce848c7fcaf491a7"
+    }
+  },
+  "masking": {
+    "target_t0_bkjd": 2308.504583,
+    "target_period_d": 26.67152436,
+    "target_half_window_d": 0.3,
+    "former_bkjd": 3301.962,
+    "former_half_window_d": 0.5,
+    "c16_masked_counts": {
+      "FCOR": {
+        "n_total": 3645,
+        "n_unmasked": 3517,
+        "n_masked": 128,
+        "n_masked_target": 82,
+        "n_masked_former": 46,
+        "camp_median_ppm": 90.3128514032
+      },
+      "PDC": {
+        "n_total": 3629,
+        "n_unmasked": 3501,
+        "n_masked": 128,
+        "n_masked_target": 82,
+        "n_masked_former": 46,
+        "camp_median_ppm": -16.6124437213
+      },
+      "K2SFF": {
+        "n_total": 3333,
+        "n_unmasked": 3205,
+        "n_masked": 128,
+        "n_masked_target": 82,
+        "n_masked_former": 46,
+        "camp_median_ppm": 6.8648840685
+      },
+      "SAP": {
+        "n_total": 3640,
+        "n_unmasked": 3512,
+        "n_masked": 128,
+        "n_masked_target": 82,
+        "n_masked_former": 46,
+        "camp_median_ppm": -518.09198107455
+      },
+      "HORNE": {
+        "n_total": 3640,
+        "n_unmasked": 3512,
+        "n_masked": 128,
+        "n_masked_target": 82,
+        "n_masked_former": 46,
+        "camp_median_ppm": -839.2839207315151
+      }
+    }
+  },
+  "bkjd_mapping_audit": {
+    "n_lco_candidate_rows": 269,
+    "n_unique_indices": 269,
+    "ra_deg": 130.146463,
+    "dec_deg": 18.796941,
+    "bkjd_offset": 2454833.0,
+    "mjd_start_diff_ms": {
+      "min": -4.27979975938797,
+      "median": 0.0798376277089119,
+      "max": 4.239566624164581
+    },
+    "geocentric_bkjd_diff_ms": {
+      "min": -1.261410943698138,
+      "median": 0.017641286831349134,
+      "max": 2.2776119294576347
+    },
+    "topocentric_bkjd_diff_ms": {
+      "min": 10.955474863294512,
+      "median": 13.42387986369431,
+      "max": 22.313713270705193
+    },
+    "mapping_conclusion": "windows.csv bkjd equals mid-exposure (DATE_OBS + EXPTIME/2) geocentric BJD_TDB - 2454833.0 at ICRS (130.146463, +18.796941) to within +/-2.3 ms; topocentric light-travel correction is +11 to +22 ms."
+  },
+  "gp_hyperparameters_c16": {
+    "FCOR": {
+      "a1_ppm": 103.298165237402,
+      "l1_d": 0.08405939384108167,
+      "a2_ppm": 5614.2590635005,
+      "l2_d": 25.747608683065412,
+      "wn_ppm": 263.5290435668159,
+      "nll_strided": 8268.763390643571,
+      "n_strided": 1159,
+      "stride": 3
+    },
+    "PDC": {
+      "a1_ppm": 941.8214041489025,
+      "l1_d": 0.06402535737574884,
+      "a2_ppm": 1071.7546671830487,
+      "l2_d": 2.739254554465862,
+      "wn_ppm": 20.03056445623538,
+      "nll_strided": 9329.14902855517,
+      "n_strided": 1141,
+      "stride": 3
+    },
+    "K2SFF": {
+      "a1_ppm": 118.11278060516906,
+      "l1_d": 0.22519862150139014,
+      "a2_ppm": 7188.525743528572,
+      "l2_d": 34.95693708240499,
+      "wn_ppm": 323.4480550329748,
+      "nll_strided": 7696.538834116679,
+      "n_strided": 1053,
+      "stride": 3
+    },
+    "SAP": {
+      "a1_ppm": 18264.40197222781,
+      "l1_d": 0.07827931876602184,
+      "a2_ppm": 18084.670832406322,
+      "l2_d": 5.115826228694742,
+      "wn_ppm": 360.4695980917021,
+      "nll_strided": 12650.211699041623,
+      "n_strided": 1146,
+      "stride": 3
+    },
+    "HORNE": {
+      "a1_ppm": 151.83025623142183,
+      "l1_d": 0.9180849631642164,
+      "a2_ppm": 8732.18576588127,
+      "l2_d": 25.548880429755197,
+      "wn_ppm": 314.1975640314238,
+      "nll_strided": 8437.78956071712,
+      "n_strided": 1159,
+      "stride": 3
+    }
+  },
+  "flare_summary_c16": {
+    "effective_unmasked_days": 71.86454916,
+    "fcor_local_mad_ppm": 271.7351236346844,
+    "threshold_4p5mad_ppm": 1222.8080563560798,
+    "n_positive_cadences": 37,
+    "n_negative_cadences": 3,
+    "pos_neg_ratio": 12.333333333333334,
+    "n_all_positive_episodes": 29,
+    "rate_all_per_day": 0.40353693634721194,
+    "n_astrophysical_flares": 18,
+    "rate_astrophysical_per_day": 0.2504712018706833,
+    "n_bit2048_single_spikes": 5,
+    "rates_by_threshold_ppm": {
+      "1000": {
+        "n_all": 29,
+        "rate_all_per_day": 0.40353693634721194,
+        "n_astro": 18,
+        "rate_astro_per_day": 0.2504712018706833,
+        "prob_astro_in_1h_window": 0.01038203085233591,
+        "prob_astro_in_2_ref_1h_windows": 0.02065627514005297,
+        "prob_astro_in_7_ref_1h_windows": 0.07044946052593126
+      },
+      "1500": {
+        "n_all": 25,
+        "rate_all_per_day": 0.34787666926483785,
+        "n_astro": 15,
+        "rate_astro_per_day": 0.20872600155890272,
+        "prob_astro_in_1h_window": 0.00865920794720254,
+        "prob_astro_in_2_ref_1h_windows": 0.01724343401213213,
+        "prob_astro_in_7_ref_1h_windows": 0.0590623652721014
+      },
+      "2000": {
+        "n_all": 22,
+        "rate_all_per_day": 0.3061314689530573,
+        "n_astro": 13,
+        "rate_astro_per_day": 0.18089586801771568,
+        "prob_astro_in_1h_window": 0.007508993411933784,
+        "prob_astro_in_2_ref_1h_windows": 0.01496160184180706,
+        "prob_astro_in_7_ref_1h_windows": 0.0513935772920896
+      },
+      "3000": {
+        "n_all": 14,
+        "rate_all_per_day": 0.19481093478830921,
+        "n_astro": 5,
+        "rate_astro_per_day": 0.06957533385296757,
+        "prob_astro_in_1h_window": 0.002894774281410273,
+        "prob_astro_in_2_ref_1h_windows": 0.005781168844680273,
+        "prob_astro_in_7_ref_1h_windows": 0.02008829244424093
+      },
+      "5000": {
+        "n_all": 10,
+        "rate_all_per_day": 0.13915066770593515,
+        "n_astro": 2,
+        "rate_astro_per_day": 0.02783013354118703,
+        "prob_astro_in_1h_window": 0.001158916834141266,
+        "prob_astro_in_2_ref_1h_windows": 0.0023164905800542313,
+        "prob_astro_in_7_ref_1h_windows": 0.008084267401564094
+      },
+      "10000": {
+        "n_all": 5,
+        "rate_all_per_day": 0.06957533385296757,
+        "n_astro": 0,
+        "rate_astro_per_day": 0.0,
+        "prob_astro_in_1h_window": 0.0,
+        "prob_astro_in_2_ref_1h_windows": 0.0,
+        "prob_astro_in_7_ref_1h_windows": 0.0
+      }
+    }
+  },
+  "runtime_audit": {
+    "elapsed_seconds": 101.54,
+    "peak_rss_mb": 730.7,
+    "ram_limit_mb": 800.0,
+    "output_dir_mb": 1.243,
+    "storage_limit_mb": 30.0,
+    "disk_free_gib_after": 12.71,
+    "disk_guard_gib": 10.4,
+    "python_version": "3.12.13",
+    "numpy_version": "2.5.5",
+    "omp_num_threads": "1"
+  }
+}
