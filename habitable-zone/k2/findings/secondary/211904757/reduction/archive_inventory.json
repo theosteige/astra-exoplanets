@@ -1,0 +1,582 @@
+{
+  "GO": {
+    "5": {
+      "query": "https://keplergo.github.io/KeplerScienceWebsite/data/campaigns/c5/K2Campaign5targets.csv",
+      "sha256": "3a9e8b3a040c497cf850044c4f041ae56d2a013bed7d6959dc6ffedd8eadcb48",
+      "bytes": 1602673,
+      "programs": [
+        "GO5006_LC",
+        "GO5007_LC",
+        "GO5020_LC",
+        "GO5097_LC",
+        "GO5011_LC"
+      ]
+    },
+    "16": {
+      "query": "https://keplergo.github.io/KeplerScienceWebsite/data/campaigns/c16/K2Campaign16targets.csv",
+      "sha256": "2749356633e1ae272402f8905661bb2d99cb29db6d1ba3daf7e1056512bac2d3",
+      "bytes": 2098187,
+      "programs": [
+        "GO16005_LC",
+        "GO16015_LC",
+        "GO16052_LC"
+      ]
+    },
+    "18": {
+      "query": "https://keplergo.github.io/KeplerScienceWebsite/data/campaigns/c18/K2Campaign18targets.csv",
+      "sha256": "d03f7b7ee132184ce84c0b3ca793a7420b7d15f88d023091621991b69b9c7bb2",
+      "bytes": 1900056,
+      "programs": [
+        "GO18027_LC",
+        "GO18063_LC",
+        "GO18068_LC"
+      ]
+    }
+  },
+  "POLAR": {
+    "pl": {
+      "query": "https://archive.stsci.edu/hlsps/polar/hlsp_polar_k2_catalog_all_kepler_v1_pl-cand.csv",
+      "sha256": "1fd4b8c74e9b7df53a1eb383f7a01ae86c56f8ea8099b10dc68cf1140094cf37",
+      "bytes": 24897,
+      "catalog_rows": 177,
+      "epic_matches": 0
+    },
+    "eb": {
+      "query": "https://archive.stsci.edu/hlsps/polar/hlsp_polar_k2_catalog_all_kepler_v1_eb-cand.csv",
+      "sha256": "8604c17eaf985a463112c4590808c4a2d69a71d21a0f228a4707e920ee2b63cc",
+      "bytes": 48046,
+      "catalog_rows": 351,
+      "epic_matches": 0
+    }
+  },
+  "observations": {
+    "Mast.Caom.Cone": {
+      "query": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Cone%22%2C+%22params%22%3A+%7B%22ra%22%3A+130.1467108%2C+%22dec%22%3A+18.7964923%2C+%22radius%22%3A+0.002%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+500%2C+%22page%22%3A+1%7D",
+      "sha256": "84b38970eff92e987c2df087f49d31124ac8f541ce13112c2a983b346770f5ae",
+      "bytes": 101531,
+      "target_rows": [
+        {
+          "obsid": 654629,
+          "target_name": "ktwo211904757",
+          "obs_id": "ktwo211904757-c05_lc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2"
+        },
+        {
+          "obsid": 834972,
+          "target_name": "ktwo211904757",
+          "obs_id": "ktwo211904757-c16_lc",
+          "sequence_number": 16,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2"
+        },
+        {
+          "obsid": 943342,
+          "target_name": "ktwo211904757",
+          "obs_id": "ktwo211904757-c18_lc",
+          "sequence_number": 18,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2"
+        },
+        {
+          "obsid": 1307905,
+          "target_name": "polar211904757",
+          "obs_id": "polar211904757-c05_lc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 6465126,
+          "provenance_name": "hlsp_polar"
+        },
+        {
+          "obsid": 30849693,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_lc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "EVEREST"
+        },
+        {
+          "obsid": 30785132,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_lc",
+          "sequence_number": 16,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "EVEREST"
+        },
+        {
+          "obsid": 30786405,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_lc",
+          "sequence_number": 18,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "EVEREST"
+        },
+        {
+          "obsid": 31047959,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SC"
+        },
+        {
+          "obsid": 30217091,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SFF"
+        },
+        {
+          "obsid": 30412077,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc",
+          "sequence_number": 16,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SFF"
+        },
+        {
+          "obsid": 30471440,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc",
+          "sequence_number": 18,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SFF"
+        }
+      ]
+    },
+    "Mast.Caom.Filtered": {
+      "query": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Filtered%22%2C+%22params%22%3A+%7B%22columns%22%3A+%22obsid%2Cobs_collection%2Cobs_id%2Ctarget_name%2Ct_exptime%2Cprovenance_name%2Csequence_number%2Cdataproduct_type%22%2C+%22filters%22%3A+%5B%7B%22paramName%22%3A+%22target_name%22%2C+%22values%22%3A+%5B%22211904757%22%2C+%22EPIC+211904757%22%2C+%22ktwo211904757%22%2C+%22EPIC211904757%22%5D%7D%5D%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+500%2C+%22page%22%3A+1%7D",
+      "sha256": "155ea640eead848d39b234fd677fe83db7649259150f7be412490b4b9430f2da",
+      "bytes": 2654,
+      "target_rows": [
+        {
+          "obsid": 654629,
+          "target_name": "ktwo211904757",
+          "obs_id": "ktwo211904757-c05_lc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2"
+        },
+        {
+          "obsid": 834972,
+          "target_name": "ktwo211904757",
+          "obs_id": "ktwo211904757-c16_lc",
+          "sequence_number": 16,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2"
+        },
+        {
+          "obsid": 943342,
+          "target_name": "ktwo211904757",
+          "obs_id": "ktwo211904757-c18_lc",
+          "sequence_number": 18,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2"
+        },
+        {
+          "obsid": 31047959,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SC"
+        },
+        {
+          "obsid": 30849693,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_lc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "EVEREST"
+        },
+        {
+          "obsid": 30785132,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_lc",
+          "sequence_number": 16,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "EVEREST"
+        },
+        {
+          "obsid": 30786405,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_lc",
+          "sequence_number": 18,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "EVEREST"
+        },
+        {
+          "obsid": 30217091,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc",
+          "sequence_number": 5,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SFF"
+        },
+        {
+          "obsid": 30412077,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc",
+          "sequence_number": 16,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SFF"
+        },
+        {
+          "obsid": 30471440,
+          "target_name": "ktwo211904757",
+          "obs_id": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc",
+          "sequence_number": 18,
+          "dataproduct_type": "timeseries",
+          "t_exptime": 1800,
+          "provenance_name": "K2SFF"
+        }
+      ]
+    }
+  },
+  "products": {
+    "query": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Products%22%2C+%22params%22%3A+%7B%22obsid%22%3A+%22654629%2C834972%2C943342%2C1307905%2C30849693%2C30785132%2C30786405%2C31047959%2C30217091%2C30412077%2C30471440%22%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+500%2C+%22page%22%3A+1%7D",
+    "sha256": "d0c08f9ae0528b6bbf4e3768c26f1ec53de438fbb0898d1a45787fec8658fea1",
+    "bytes": 35179,
+    "records": [
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_correction.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_correction.png"
+      },
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_image.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_image.png"
+      },
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_medians.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_medians.png"
+      },
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_skypos.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_skypos.png"
+      },
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc.png"
+      },
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_allfiles.tar.gz",
+        "description": "GZIP file",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_allfiles.tar.gz"
+      },
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc-default-aper.txt",
+        "description": "Text",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc-default-aper.txt"
+      },
+      {
+        "obsID": 30217091,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc.fits",
+        "description": "FITS",
+        "dataURI": "mast:HLSP/k2sff/c05/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c05_kepler_v1_llc.fits"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_correction.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_correction.png"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_image.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_image.png"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_medians.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_medians.png"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_skypos.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_skypos.png"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc.png"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_allfiles.tar.gz",
+        "description": "GZIP file",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_allfiles.tar.gz"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc-default-aper.txt",
+        "description": "Text",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc-default-aper.txt"
+      },
+      {
+        "obsID": 30412077,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc.fits",
+        "description": "FITS",
+        "dataURI": "mast:HLSP/k2sff/c16/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c16_kepler_v1_llc.fits"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_correction.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_correction.png"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_image.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_image.png"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_medians.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_medians.png"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_skypos.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_skypos.png"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc.png"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_allfiles.tar.gz",
+        "description": "GZIP file",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_allfiles.tar.gz"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc-default-aper.txt",
+        "description": "Text",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc-default-aper.txt"
+      },
+      {
+        "obsID": 30471440,
+        "productFilename": "hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc.fits",
+        "description": "FITS",
+        "dataURI": "mast:HLSP/k2sff/c18/211900000/04757/hlsp_k2sff_k2_lightcurve_211904757-c18_kepler_v1_llc.fits"
+      },
+      {
+        "obsID": 30785132,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs-0.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/everest/v2/c16/211900000/04757/hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs-0.png"
+      },
+      {
+        "obsID": 30785132,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs-1.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/everest/v2/c16/211900000/04757/hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs-1.png"
+      },
+      {
+        "obsID": 30785132,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs.pdf",
+        "description": "PDF",
+        "dataURI": "mast:HLSP/everest/v2/c16/211900000/04757/hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs.pdf"
+      },
+      {
+        "obsID": 30785132,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs-prev.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:HLSP/everest/v2/c16/211900000/04757/hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_dvs-prev.png"
+      },
+      {
+        "obsID": 30785132,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_lc.fits",
+        "description": "FITS",
+        "dataURI": "mast:HLSP/everest/v2/c16/211900000/04757/hlsp_everest_k2_llc_211904757-c16_kepler_v2.0_lc.fits"
+      },
+      {
+        "obsID": 30786405,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs-0.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/everest/v2/c18/211900000/04757/hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs-0.png"
+      },
+      {
+        "obsID": 30786405,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs-1.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/everest/v2/c18/211900000/04757/hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs-1.png"
+      },
+      {
+        "obsID": 30786405,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs.pdf",
+        "description": "PDF",
+        "dataURI": "mast:HLSP/everest/v2/c18/211900000/04757/hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs.pdf"
+      },
+      {
+        "obsID": 30786405,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs-prev.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:HLSP/everest/v2/c18/211900000/04757/hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_dvs-prev.png"
+      },
+      {
+        "obsID": 30786405,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_lc.fits",
+        "description": "FITS",
+        "dataURI": "mast:HLSP/everest/v2/c18/211900000/04757/hlsp_everest_k2_llc_211904757-c18_kepler_v2.0_lc.fits"
+      },
+      {
+        "obsID": 30849693,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs-0.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/everest/v2/c05/211900000/04757/hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs-0.png"
+      },
+      {
+        "obsID": 30849693,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs-1.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/everest/v2/c05/211900000/04757/hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs-1.png"
+      },
+      {
+        "obsID": 30849693,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs.pdf",
+        "description": "PDF",
+        "dataURI": "mast:HLSP/everest/v2/c05/211900000/04757/hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs.pdf"
+      },
+      {
+        "obsID": 30849693,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs-prev.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:HLSP/everest/v2/c05/211900000/04757/hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_dvs-prev.png"
+      },
+      {
+        "obsID": 30849693,
+        "productFilename": "hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_lc.fits",
+        "description": "FITS",
+        "dataURI": "mast:HLSP/everest/v2/c05/211900000/04757/hlsp_everest_k2_llc_211904757-c05_kepler_v2.0_lc.fits"
+      },
+      {
+        "obsID": 31047959,
+        "productFilename": "hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc-sap.png",
+        "description": "Image",
+        "dataURI": "mast:HLSP/k2sc/v2/c05/211900000/hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc-sap.png"
+      },
+      {
+        "obsID": 31047959,
+        "productFilename": "hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc-pdc.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:HLSP/k2sc/v2/c05/211900000/hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc-pdc.png"
+      },
+      {
+        "obsID": 31047959,
+        "productFilename": "hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc.fits",
+        "description": "FITS",
+        "dataURI": "mast:HLSP/k2sc/v2/c05/211900000/hlsp_k2sc_k2_llc_211904757-c05_kepler_v2_lc.fits"
+      },
+      {
+        "obsID": 654629,
+        "productFilename": "ktwo211904757-c05_llc_bw_large.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:K2/url/missions/k2/previews/c5/211900000/04000/ktwo211904757-c05_llc_bw_large.png"
+      },
+      {
+        "obsID": 654629,
+        "productFilename": "ktwo211904757-c05_llc.fits",
+        "description": "Lightcurve Long Cadence (KLC) - C05",
+        "dataURI": "mast:K2/url/missions/k2/lightcurves/c5/211900000/04000/ktwo211904757-c05_llc.fits"
+      },
+      {
+        "obsID": 654629,
+        "productFilename": "ktwo211904757-c05_lpd-targ.fits.gz",
+        "description": "Target Pixel Long Cadence (KTL) - C05",
+        "dataURI": "mast:K2/url/missions/k2/target_pixel_files/c5/211900000/04000/ktwo211904757-c05_lpd-targ.fits.gz"
+      },
+      {
+        "obsID": 834972,
+        "productFilename": "ktwo211904757-c16_llc_bw_large.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:K2/url/missions/k2/previews/c16/211900000/04000/ktwo211904757-c16_llc_bw_large.png"
+      },
+      {
+        "obsID": 834972,
+        "productFilename": "ktwo211904757-c16_llc.fits",
+        "description": "Lightcurve Long Cadence (KLC) - C16",
+        "dataURI": "mast:K2/url/missions/k2/lightcurves/c16/211900000/04000/ktwo211904757-c16_llc.fits"
+      },
+      {
+        "obsID": 834972,
+        "productFilename": "ktwo211904757-c16_lpd-targ.fits.gz",
+        "description": "Target Pixel Long Cadence (KTL) - C16",
+        "dataURI": "mast:K2/url/missions/k2/target_pixel_files/c16/211900000/04000/ktwo211904757-c16_lpd-targ.fits.gz"
+      },
+      {
+        "obsID": 943342,
+        "productFilename": "ktwo211904757-c18_llc_bw_large.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:K2/url/missions/k2/previews/c18/211900000/04000/ktwo211904757-c18_llc_bw_large.png"
+      },
+      {
+        "obsID": 943342,
+        "productFilename": "ktwo211904757-c18_llc.fits",
+        "description": "Lightcurve Long Cadence (KLC) - C18",
+        "dataURI": "mast:K2/url/missions/k2/lightcurves/c18/211900000/04000/ktwo211904757-c18_llc.fits"
+      },
+      {
+        "obsID": 943342,
+        "productFilename": "ktwo211904757-c18_lpd-targ.fits.gz",
+        "description": "Target Pixel Long Cadence (KTL) - C18",
+        "dataURI": "mast:K2/url/missions/k2/target_pixel_files/c18/211900000/04000/ktwo211904757-c18_lpd-targ.fits.gz"
+      },
+      {
+        "obsID": 1307905,
+        "productFilename": "hlsp_polar_k2_lightcurve_211904757-c05_kepler_v1_llc-small.png",
+        "description": "Preview-Full",
+        "dataURI": "mast:K2/url/hlsps/polar/c05/211900000/04757/hlsp_polar_k2_lightcurve_211904757-c05_kepler_v1_llc-small.png"
+      },
+      {
+        "obsID": 1307905,
+        "productFilename": "hlsp_polar_k2_lightcurve_211904757-c05_kepler_v1_llc.fits",
+        "description": "Lightcurve Long Cadence(LC) - C03 to C10",
+        "dataURI": "mast:K2/url/hlsps/polar/c05/211900000/04757/hlsp_polar_k2_lightcurve_211904757-c05_kepler_v1_llc.fits"
+      }
+    ]
+  }
+}
