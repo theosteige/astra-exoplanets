@@ -1,0 +1,11 @@
+scan 7 9950612 CPU 3.0 linear 5.93 5.5 offset 6.0 5.65 ranks
+scan 8 9388479 CPU 2.51 linear 6.02 6.09 offset 0.0 0.0 ranks
+Traceback (most recent call last):
+  File "scan.py", line 60, in <module>
+    run(p.parse_args())
+  File "scan.py", line 55, in run
+    inspect(k,r,root)
+  File "scan.py", line 33, in inspect
+    assert np.isfinite(z).all()and np.isfinite(w).all()and np.any(w>0.)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
