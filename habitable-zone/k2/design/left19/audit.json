@@ -1,0 +1,658 @@
+{
+  "pre_open_archive_names": [],
+  "purpose": "Additional K2-only identity and motion audit. No files with measurements opened. All TESS visits remain excluded.",
+  "sources": {
+    "design/block19/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 496.78218212743957,
+      "n": 246,
+      "propagated": true,
+      "sha256": "e2785f9c7e9481443b2ef2807595e47be538b8294fe5d7ee2b3cbc669c32754f",
+      "used": 246
+    },
+    "design/blocked/inputs.csv": {
+      "direct": [],
+      "n": 8000,
+      "sha256": "8294d9bb9ac57a58a771a7ce6bf9dda478f885ba051115857f381e63921bd186"
+    },
+    "design/blocked/sample.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 337.60423269441577,
+      "n": 8000,
+      "propagated": false,
+      "sha256": "51b78fd6abc33a99a44a27f87ebbe52d512654d60a2b39dd7b902d027d522097",
+      "used": 8000
+    },
+    "design/coherent/sample.csv": {
+      "columns": [
+        "ra",
+        "dec",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2000.0,
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 386062.33739661594,
+      "n": 300,
+      "propagated": true,
+      "sha256": "ac7b48db53379f21666b8cb4b9d5a3dda76926abf9e87c3c3331e1814d7f76e9",
+      "used": 300
+    },
+    "design/drift/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 387305.18271408,
+      "n": 73,
+      "propagated": true,
+      "sha256": "c2ff2674208024b02569e7cef4ab6dabc39a338931e7db2c094fb9fae6232b97",
+      "used": 73
+    },
+    "design/everest/receipts.csv": {
+      "direct": [],
+      "n": 838,
+      "sha256": "c3f198cf12d792ca15c1c93b3949eee39cecc219052d8738f7f4ca3d09920135"
+    },
+    "design/everest/sample.csv": {
+      "direct": [],
+      "n": 642,
+      "sha256": "331b649da34565c79fd3b0fc024d66b6478a46c4588a4f1ff612b6a7227ccd0e"
+    },
+    "design/everest2/receipts.csv": {
+      "direct": [],
+      "n": 969,
+      "sha256": "b4775e7decb08176377b1ac7a485e2676468c5b6aeb21b08ec59b2a98043e403"
+    },
+    "design/everest2/sample.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 954.0137182699782,
+      "n": 799,
+      "propagated": false,
+      "sha256": "249745164ccdee9ecb80ae4150773547a80ddbac8b4c0b6fba35c6b6b4ac9eb0",
+      "used": 799
+    },
+    "design/extended19/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 373.74118972540333,
+      "n": 828,
+      "propagated": true,
+      "sha256": "7c9f5e65d3ac8cfa4672c025af84502e1c614884861392adb308edb3bafe4e5d",
+      "used": 828
+    },
+    "design/external/inputs.csv": {
+      "direct": [],
+      "n": 1553,
+      "sha256": "fe548f32278eeb02b352e4492eba27c44b54a98207437c6d1ee204f52a3ca5d9"
+    },
+    "design/external/sample.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 452.11566945373414,
+      "n": 1553,
+      "propagated": false,
+      "sha256": "f8d8bd30a41ffc732ff0573f3cd4df80e360de57e5df12e8adeb882843a9798f",
+      "used": 1553
+    },
+    "design/faint19/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 524.2190913493611,
+      "n": 441,
+      "propagated": true,
+      "sha256": "3c6a6508f0a52bdcf8baec7c669dede46adec6a6f431244a710c53af35f9d9ca",
+      "used": 441
+    },
+    "design/fill/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 118937.41213646649,
+      "n": 6,
+      "propagated": true,
+      "sha256": "79b0fa73ce1426d1b7aff8c2301c8ae2fc0821943843a67ecbd5bdf98687309d",
+      "used": 6
+    },
+    "design/fill_pixels/sample.csv": {
+      "columns": [
+        "ra",
+        "dec",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2000.0,
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 394082.3768038074,
+      "n": 2,
+      "propagated": true,
+      "sha256": "d90b636f299922b8f05c269bae6798da591d28e92e1112f0037c6f5b49d7d6ca",
+      "used": 2
+    },
+    "design/fill_track/positive.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 405216.45403592323,
+      "n": 2,
+      "propagated": false,
+      "sha256": "502378413ce02b4ce19eacf383aa7f50917c12c3a72b1621bcf0cd2fafa7de23",
+      "used": 2
+    },
+    "design/fill_track/sample.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 387023.29189084563,
+      "n": 77,
+      "propagated": false,
+      "sha256": "627332113305f792d237e4f5e7ef56dc7584a5e6a61a62f0ee0c09f638e6eaa5",
+      "used": 77
+    },
+    "design/imaged/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 956.1829940010052,
+      "n": 12,
+      "propagated": true,
+      "sha256": "a66d4a902daa1275207cf0d8bfc8d5b4a33555d56c29752afb69bd010d0c73e3",
+      "used": 12
+    },
+    "design/inputs.csv": {
+      "direct": [],
+      "n": 5820,
+      "sha256": "eb60ef00d6054bf3d612e82d04ba648e108f2baa8deb3809190b35b6d22e1a80"
+    },
+    "design/latek/inputs.csv": {
+      "direct": [],
+      "n": 465,
+      "sha256": "c1f0d5a55579a07d656e36c2f11467037c8f3c70c59cdd076922b69b2d2de57d"
+    },
+    "design/latek/sample.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 980.8070082526698,
+      "n": 323,
+      "propagated": false,
+      "sha256": "af2143c09fbce20b2490a1862ad1a8aa6bdc009bb8abb812987dcab369bf5646",
+      "used": 323
+    },
+    "design/m67/sample.csv": {
+      "columns": [
+        "ra",
+        "dec",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2000.0,
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 398551.9934864444,
+      "n": 3,
+      "propagated": true,
+      "sha256": "a5ac7702924c99d3f5d521f63174079a80ed16967420819c1946fb9f22bc1c58",
+      "used": 3
+    },
+    "design/nearby/receipts.csv": {
+      "direct": [],
+      "n": 175,
+      "sha256": "5d876779a978a468f37a3345512500c30064e3ec6730ec5d30e5e0cf22ec6707"
+    },
+    "design/nearby/sample.csv": {
+      "columns": [
+        "ra",
+        "dec",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2000.0,
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 1046.293693177798,
+      "n": 175,
+      "propagated": true,
+      "sha256": "84da682c1008a78644954fb5d6f7a44454a3a342e3e053c3bc49b2e00a923dbc",
+      "used": 175
+    },
+    "design/optics/analog.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 138040.71882965727,
+      "n": 36,
+      "propagated": false,
+      "sha256": "e2b147b2735ba86780c0438632a223bc21cb8e8b585511fd0ef7f4d8bf207b4b",
+      "used": 36
+    },
+    "design/optics/receipts.csv": {
+      "direct": [],
+      "n": 180,
+      "sha256": "451dc9fb97a965e817665e0a2ace7133e7d5dcae6d31488093471c701f83f34a"
+    },
+    "design/optics/sample.csv": {
+      "direct": [],
+      "n": 45,
+      "sha256": "8d70e1fce96b7c7fd1401c3808486be3fb8c88b4cee5c0c19bf6db9ac110ecac"
+    },
+    "design/pdc_inputs.csv": {
+      "direct": [],
+      "n": 1366,
+      "sha256": "bd99b5144f6348f85edac8d150040055f5927dac0354cfb6ec65c3f7597da6b5"
+    },
+    "design/peer/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 387305.18271408,
+      "n": 73,
+      "propagated": true,
+      "sha256": "c2ff2674208024b02569e7cef4ab6dabc39a338931e7db2c094fb9fae6232b97",
+      "used": 73
+    },
+    "design/precision/receipts.csv": {
+      "direct": [],
+      "n": 231,
+      "sha256": "0abdbfc129163721f627f1062896aff1b714f4c9be43579f8e49e705444f17aa"
+    },
+    "design/precision/sample.csv": {
+      "columns": [
+        "ra",
+        "dec",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2000.0,
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 711.586217740863,
+      "n": 219,
+      "propagated": true,
+      "sha256": "98e580f4f00f49faf17ffe3ca21d61aafd3e2dad3ecf4d981e7a90cfffde69d6",
+      "used": 219
+    },
+    "design/relay/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 133242.05711245348,
+      "n": 2,
+      "propagated": true,
+      "sha256": "ec0694834b09f6edbeee10807644f1ed27b5e0db0f8ee7a0e65b93c39933e932",
+      "used": 2
+    },
+    "design/reseed/sample.csv": {
+      "columns": [
+        "ra",
+        "dec",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2000.0,
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 386858.1204496024,
+      "n": 72,
+      "propagated": true,
+      "sha256": "8b5018c45e4be25532161800dc0d763120d0d6ad8e5b823c210d5a8559cb7cb2",
+      "used": 72
+    },
+    "design/return19/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 515.3554977889397,
+      "n": 40,
+      "propagated": true,
+      "sha256": "9f4069db5f2a1077b38be7d6e8d22097d5a6322a884b8e01138c53d143de4b38",
+      "used": 40
+    },
+    "design/sample.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 954.0137182699782,
+      "n": 5156,
+      "propagated": false,
+      "sha256": "ed249eaec98a2b32fa7f82760beaf0bbb5dae885d72f9810c75e1b26cc862694",
+      "used": 5156
+    },
+    "design/serendip/guards64.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 587.9875817063776,
+      "n": 64,
+      "propagated": true,
+      "sha256": "3ea8f5cdc841b6f2033928270fde8b31b73c9a2ce00170cc905388bd7520b19a",
+      "used": 64
+    },
+    "design/serendip/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 123574.03621557323,
+      "n": 27,
+      "propagated": true,
+      "sha256": "52c46b87cdd76f7bf7c1f4e1321e906624c1c5b5920e76e027b3f281ebf0026a",
+      "used": 27
+    },
+    "design/singlefold/sample.csv": {
+      "columns": [
+        "ra",
+        "dec",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2000.0,
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 114729.910933331,
+      "n": 640,
+      "propagated": true,
+      "sha256": "11661419732d85e6f783de5b1b877711ce8ba4645c0ba1ef6b29b0394f5a2da7",
+      "used": 640
+    },
+    "design/tail19/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 328.4386667915643,
+      "n": 152,
+      "propagated": true,
+      "sha256": "e043daa64210499346ca9e82201a1c514da52663639be8a550e755baa2064e0e",
+      "used": 152
+    },
+    "design/triplet/guard.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 410786.39241996576,
+      "n": 3,
+      "propagated": true,
+      "sha256": "9a9c1d8b19e43abbdfa1b161a6906a2d34b60cef8dcc2ebc6f49253a9ff4fd92",
+      "used": 3
+    },
+    "design/triplet/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 410786.39241996576,
+      "n": 2,
+      "propagated": true,
+      "sha256": "a8f24fb525721fb1ba455c54a5ee3f3f4fd001d14542f4295b39568d03eeb009",
+      "used": 2
+    },
+    "design/unused19/sample.csv": {
+      "columns": [
+        "ra16",
+        "dec16",
+        "pmra",
+        "pmdec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 8458.818672137013,
+      "n": 550,
+      "propagated": true,
+      "sha256": "80850e55717f299a398322ace79d752e9213f078d802b215194c25a825cb1215",
+      "used": 550
+    },
+    "findings/isolated/212621588/test_design/analog.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 315.0,
+      "minimum_arcsec": 145951.77871118303,
+      "n": 18,
+      "propagated": false,
+      "sha256": "d3f1c7813ada0fbde00505121ed00e6043c94c4ec3dcd4b741c8673d5f55c041",
+      "used": 18
+    },
+    "outer/kbridge/cheops.csv": {
+      "direct": [],
+      "n": 97,
+      "sha256": "a10d1d495596129085185ea381710fe802222493658d275142a387a760631ae6"
+    },
+    "outer/kbridge/eligible.csv": {
+      "columns": [
+        "ra",
+        "dec"
+      ],
+      "direct": [],
+      "epochs": [
+        2016.0
+      ],
+      "limit": 400.0,
+      "minimum_arcsec": 1036.3829261105875,
+      "n": 278,
+      "propagated": false,
+      "sha256": "49baf9c8e79dac154544b26726041a5b24e9209566d3eaae6960fcf44cc73aa3",
+      "used": 278
+    },
+    "outer/kbridge/inputs.csv": {
+      "direct": [],
+      "n": 1173,
+      "sha256": "73f07551b65d79331989af716a52745e39b6db2bec8b1f179f94880f781696b7"
+    },
+    "outer/kbridge/k2.csv": {
+      "direct": [],
+      "n": 316,
+      "sha256": "3b183ffb8d8d99ce53dfe125dbf33ec0e64fbd7c3c082598bd7c886755d54b5b"
+    },
+    "outer/kbridge/tess.csv": {
+      "direct": [],
+      "n": 779,
+      "sha256": "43cc81a7bbc8a3140174782d37a5ddf48e78515e810e5162e8467e6dd2032457"
+    }
+  },
+  "year_offsets": [
+    -17.5,
+    -16.0,
+    0.0,
+    1.5,
+    6.5,
+    11.0,
+    13.0
+  ]
+}
