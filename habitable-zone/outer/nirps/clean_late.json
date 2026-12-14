@@ -1,0 +1,9 @@
+{
+  "extracted": "5490d6753f822a056a9c99ad5d9d063aeda5ae015107507aef7c8abd62575879",
+  "nbytes": 203,
+  "sha256": "53fac4f60151ef4af81294666103b2b9c1f01bbca284d49b36c7453f4a5bc03c",
+  "sql": "SELECT target_name,instrument_name,obs_collection,count(*) as n,count(distinct floor(t_min-0.5)) as nights,max(t_min)-min(t_min) as span,avg(s_ra) as ra,avg(s_dec) as dec FROM ivoa.ObsCore WHERE dataproduct_type='spectrum' AND calib_level>=2 AND instrument_name in ('HARPS','NIRPS') AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' AND target_name IN ('GJ3379','GJ9066','LP938-71','TOI-210','TOI-756','G 99-49') AND t_min>=60676. AND obs_creator_did IS NOT NULL AND obs_creator_did NOT LIKE '%TRUNCAT%' GROUP BY target_name,instrument_name,obs_collection",
+  "status": 200,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+target_name%2Cinstrument_name%2Cobs_collection%2Ccount%28%2A%29+as+n%2Ccount%28distinct+floor%28t_min-0.5%29%29+as+nights%2Cmax%28t_min%29-min%28t_min%29+as+span%2Cavg%28s_ra%29+as+ra%2Cavg%28s_dec%29+as+dec+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27spectrum%27+AND+calib_level%3E%3D2+AND+instrument_name+in+%28%27HARPS%27%2C%27NIRPS%27%29+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+AND+target_name+IN+%28%27GJ3379%27%2C%27GJ9066%27%2C%27LP938-71%27%2C%27TOI-210%27%2C%27TOI-756%27%2C%27G+99-49%27%29+AND+t_min%3E%3D60676.+AND+obs_creator_did+IS+NOT+NULL+AND+obs_creator_did+NOT+LIKE+%27%25TRUNCAT%25%27+GROUP+BY+target_name%2Cinstrument_name%2Cobs_collection&MAXREC=12000",
+  "utc": "2026-12-14T05:17:57.737519+00:00"
+}

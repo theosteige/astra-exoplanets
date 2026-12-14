@@ -1,0 +1,9 @@
+{
+  "extracted": "724641cd7ef6fdb294246d9e563912f06915e4b5ba8c713398aaf242e4d22558",
+  "nbytes": 91,
+  "sha256": "763a9433d13de90750b1efbd6c73bccc0e5672d9ab7eb9740aee488d1607a820",
+  "sql": "SELECT instrument_name,dataproduct_type,calib_level,obs_collection,count(*) as n FROM ivoa.ObsCore WHERE instrument_name LIKE 'NIRPS%' AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' GROUP BY instrument_name,dataproduct_type,calib_level,obs_collection",
+  "status": 200,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+instrument_name%2Cdataproduct_type%2Ccalib_level%2Cobs_collection%2Ccount%28%2A%29+as+n+FROM+ivoa.ObsCore+WHERE+instrument_name+LIKE+%27NIRPS%25%27+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+GROUP+BY+instrument_name%2Cdataproduct_type%2Ccalib_level%2Cobs_collection&MAXREC=12000",
+  "utc": "2026-12-14T05:08:56.386385+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "extracted": "4500bebddfe993603e9b84619eaa2b5c8f8e04b710368aecef53ef544ada5db5",
+  "nbytes": 107,
+  "sha256": "3c0669845aaba1db89a77f2bd0d2dfcc52e9fcc81961653ad18c2679a713f8cf",
+  "sql": "SELECT target_name,count(*) as n,count(distinct floor(t_min-0.5)) as nights FROM ivoa.ObsCore WHERE instrument_name='NIRPS' AND obs_collection='NIRPS' AND dataproduct_type='spectrum' AND calib_level=2 AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' AND target_name IN ('GJ3379','GJ9066','LP938-71','TOI-210','TOI-756','G 99-49') AND t_min>=59945 AND obs_creator_did LIKE '%S1D_FINAL%' GROUP BY target_name",
+  "status": 200,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+target_name%2Ccount%28%2A%29+as+n%2Ccount%28distinct+floor%28t_min-0.5%29%29+as+nights+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27NIRPS%27+AND+obs_collection%3D%27NIRPS%27+AND+dataproduct_type%3D%27spectrum%27+AND+calib_level%3D2+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+AND+target_name+IN+%28%27GJ3379%27%2C%27GJ9066%27%2C%27LP938-71%27%2C%27TOI-210%27%2C%27TOI-756%27%2C%27G+99-49%27%29+AND+t_min%3E%3D59945+AND+obs_creator_did+LIKE+%27%25S1D_FINAL%25%27+GROUP+BY+target_name&MAXREC=12000",
+  "utc": "2026-12-14T05:17:45.379326+00:00"
+}

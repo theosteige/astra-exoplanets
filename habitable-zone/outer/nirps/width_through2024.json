@@ -1,0 +1,9 @@
+{
+  "extracted": "95aff020ebf52bea49ecc2225b9d4090066fd805e8850ee0c545efbc6702c2b0",
+  "nbytes": 768,
+  "sha256": "1a9d4646752d73ddd81e17c30a44bddb5e2284001c5257997d8323a3017aef90",
+  "sql": "SELECT target_name,dataproduct_subtype,obstech,count(*) as n,count(distinct floor(t_min-0.5)) as nights,min(em_min) as l0,max(em_min) as l1,min(em_max) as h0,max(em_max) as h1,min(em_xel) as n0,max(em_xel) as n1 FROM ivoa.ObsCore WHERE instrument_name='NIRPS' AND obs_collection='NIRPS' AND dataproduct_type='spectrum' AND calib_level=2 AND obs_release_date IS NOT NULL AND obs_release_date<='2026-12-13' AND target_name IN ('GJ3379','GJ9066','LP938-71','TOI-210','TOI-756','G 99-49') AND t_min>=59945 AND t_min<60676. GROUP BY target_name,dataproduct_subtype,obstech",
+  "status": 200,
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+target_name%2Cdataproduct_subtype%2Cobstech%2Ccount%28%2A%29+as+n%2Ccount%28distinct+floor%28t_min-0.5%29%29+as+nights%2Cmin%28em_min%29+as+l0%2Cmax%28em_min%29+as+l1%2Cmin%28em_max%29+as+h0%2Cmax%28em_max%29+as+h1%2Cmin%28em_xel%29+as+n0%2Cmax%28em_xel%29+as+n1+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27NIRPS%27+AND+obs_collection%3D%27NIRPS%27+AND+dataproduct_type%3D%27spectrum%27+AND+calib_level%3D2+AND+obs_release_date+IS+NOT+NULL+AND+obs_release_date%3C%3D%272026-12-13%27+AND+target_name+IN+%28%27GJ3379%27%2C%27GJ9066%27%2C%27LP938-71%27%2C%27TOI-210%27%2C%27TOI-756%27%2C%27G+99-49%27%29+AND+t_min%3E%3D59945+AND+t_min%3C60676.+GROUP+BY+target_name%2Cdataproduct_subtype%2Cobstech&MAXREC=12000",
+  "utc": "2026-12-14T05:17:21.662999+00:00"
+}
