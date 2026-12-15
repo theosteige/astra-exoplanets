@@ -26,6 +26,7 @@ The evidence supports a **candidate for independent review**. The two custom ape
 | [Target analyses](results/) | Derived results grouped by target or experiment |
 | [Release packages](release/) | Selected measurements and offline checks |
 | [Environment records](provenance/) | Recorded package versions and a snapshot of excluded local caches |
+| [Initial search chat log](provenance/chat-logs/initial-search.md) | Message-level transcript ([JSONL](provenance/chat-logs/initial-search.jsonl)) of the initial discovery session through `MISSION COMPLETE — STOPPING` |
 
 Treat each historical rank and plan as a snapshot. HIP 37171 is a useful example of a rejected target. An eclipse on a faint star about 33 arcsec away can reproduce a planet-like signal in the bright star's aperture. See the [difference images and positions](results/hip37171/location/) and [Gaia field](results/hip37171/field.csv). [HIP 8152](reports/HIP8152.pdf) is an earlier research case with separate priority considerations.
 
