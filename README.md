@@ -2,6 +2,10 @@
 
 A private research archive for searching public light curves, rejecting false positives and testing transit candidates. The scripts and notes were produced with an AI research assistant. Scientific interpretations require independent review.
 
+## Fly to TOI-2215
+
+The [interactive flight](site/README.md) starts on Earth and ends at an artist’s rendering of the candidate. Explore its proposed orbit, compare it with Earth and move the shadow across the star to see the measured TESS dimming. From the repository root, run `python3 site/build.py assets site/dist/index.html` and open the generated file in a browser. The site also builds separately for static hosting.
+
 ## TOI-2215 at 14.245 days
 
 **[Read the discovery note](release/TOI-2215/TOI-2215.pdf)** · [Reproduce the analysis](release/TOI-2215/README.md) · [Verification record](reports/TOI-2215-verification.md) · [Inspect the public-record review](release/TOI-2215/checks/priority/README.md)
